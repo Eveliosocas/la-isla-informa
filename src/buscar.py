@@ -1,0 +1,64 @@
+"""Busca noticias, las verifica, las redacta, crea su imagen y las propone por Telegram.
+
+Se ejecuta varias veces al día desde GitHub Actions (flujo «buscar»).
+"""
+
+from __future__ import annotations
+
+import hashlib
+
+from . import telegram
+from .agrupar import agrupar, seleccionar
+from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json
+from .fuentes import recoger_todo
+from .imagenes import crear_imagenes
+from .redactar import redactar
+
+
+def main() -> None:
+    print(f"Búsqueda del {ahora_local():%d/%m/%Y %H:%M} (hora de Canarias)")
+    print("Leyendo fuentes…")
+    articulos = recoger_todo()
+    noticias = agrupar(articulos)
+    vistas: list[str] = leer_json("vistas.json", [])
+    candidatas = seleccionar(noticias, set(vistas), CANDIDATAS_POR_BUSQUEDA)
+    print(f"{len(articulos)} artículos, {len(noticias)} noticias distintas, {len(candidatas)} confirmadas y nuevas.")
+
+    pendientes: dict = leer_json("pendientes.json", {})
+    redactadas = []
+    for noticia in candidatas:
+        if len(redactadas) >= CANDIDATAS_POR_BUSQUEDA:
+            break
+        vistas.append(noticia.clave())  # no volver a proponerla, se publique o no
+        print(f"- {noticia.articulos[0].titulo} ({len(noticia.grupos)} medios, oficial={noticia.oficial})")
+        publicacion = redactar(noticia)
+        if not publicacion:
+            continue
+        id_ = hashlib.sha1(noticia.clave().encode()).hexdigest()[:10]
+        imagen = PUBLICACIONES / f"{ahora_local():%Y-%m-%d}" / f"{id_}.png"
+        enlaces = [a.enlace for a in noticia.articulos if a.enlace]
+        redactadas.append((id_, publicacion, imagen, enlaces))
+
+    crear_imagenes([(p, img) for _, p, img, _ in redactadas])
+
+    for id_, publicacion, imagen, enlaces in redactadas:
+        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces)
+        pendientes[id_] = {
+            **publicacion,
+            "imagen": imagen.relative_to(PUBLICACIONES.parent).as_posix(),
+            "enlaces": enlaces,
+            "estado": "esperando",
+            "telegram_mensaje": mensaje,
+            "propuesta": ahora().isoformat(),
+        }
+        print(f"  Enviada a Telegram: {publicacion['titular']}")
+
+    if not redactadas:
+        print("No hay noticias nuevas que cumplan las reglas en esta búsqueda.")
+
+    guardar_json("pendientes.json", pendientes)
+    guardar_json("vistas.json", vistas[-1000:])
+
+
+if __name__ == "__main__":
+    main()

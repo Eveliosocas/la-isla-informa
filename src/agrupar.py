@@ -1,0 +1,133 @@
+"""Agrupa artículos que cuentan la misma noticia y comprueba si está confirmada.
+
+Regla (ver «Fuentes y reglas de verificación»): una noticia está confirmada si
+la publica una fuente oficial, o si la publican al menos dos medios de grupos
+empresariales distintos.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from dataclasses import dataclass, field
+
+from .fuentes import Articulo
+
+PALABRAS_VACIAS = set(
+    """
+    a al algo ante antes como con contra cual cuando de del desde donde durante e el ella ellas ellos en entre era es
+    esa ese esta este esto estos estas fue han hay la las le les lo los mas mientras muy no o os para pero por que se
+    segun ser si sin sobre su sus tambien tras un una uno unos unas y ya ha he hoy ayer tras sera son esta este
+    """.split()
+)
+
+CANARIAS = [
+    "canarias", "canario", "canaria", "canarios", "canarias7", "gran canaria", "tenerife", "lanzarote",
+    "fuerteventura", "la palma", "la gomera", "el hierro", "la graciosa", "las palmas", "santa cruz",
+    "cabildo", "arrecife", "puerto del rosario", "valverde", "san sebastian de la gomera", "la laguna",
+]
+
+ISLAS = {
+    "Gran Canaria": ["gran canaria", "las palmas de gran canaria", "telde", "maspalomas"],
+    "Tenerife": ["tenerife", "santa cruz de tenerife", "la laguna", "adeje", "arona"],
+    "Lanzarote": ["lanzarote", "arrecife", "la graciosa"],
+    "Fuerteventura": ["fuerteventura", "puerto del rosario", "corralejo"],
+    "La Palma": ["la palma", "santa cruz de la palma", "los llanos"],
+    "La Gomera": ["la gomera", "san sebastian de la gomera"],
+    "El Hierro": ["el hierro", "valverde"],
+}
+
+
+def normalizar(texto: str) -> str:
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    texto = "".join(c for c in texto if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9 ]+", " ", texto)
+
+
+def palabras(texto: str) -> set[str]:
+    return {p for p in normalizar(texto).split() if len(p) > 2 and p not in PALABRAS_VACIAS}
+
+
+def parecido(a: set[str], b: set[str]) -> float:
+    if not a or not b:
+        return 0.0
+    return len(a & b) / min(len(a), len(b))
+
+
+@dataclass
+class Noticia:
+    articulos: list[Articulo] = field(default_factory=list)
+    _palabras: set[str] = field(default_factory=set)
+
+    @property
+    def grupos(self) -> set[str]:
+        return {a.grupo for a in self.articulos if not a.verificador}
+
+    @property
+    def oficial(self) -> bool:
+        return any(a.oficial for a in self.articulos)
+
+    @property
+    def confirmada(self) -> bool:
+        return self.oficial or len(self.grupos) >= 2
+
+    @property
+    def texto(self) -> str:
+        return " ".join(f"{a.titulo} {a.resumen}" for a in self.articulos)
+
+    @property
+    def de_canarias(self) -> bool:
+        t = f" {normalizar(self.texto)} "
+        return any(f" {c} " in t for c in CANARIAS)
+
+    @property
+    def isla(self) -> str:
+        t = f" {normalizar(self.texto)} "
+        cuenta = {isla: sum(t.count(f" {n} ") for n in nombres) for isla, nombres in ISLAS.items()}
+        mejor = max(cuenta, key=cuenta.get)
+        if cuenta[mejor] > 0:
+            return mejor
+        return "Canarias" if self.de_canarias else "España"
+
+    @property
+    def desmentida(self) -> bool:
+        """Un verificador habla del tema: hay que revisarlo con más cuidado."""
+        return any(a.verificador for a in self.articulos)
+
+    def puntuacion(self) -> float:
+        return len(self.grupos) + (2 if self.oficial else 0) + (3 if self.de_canarias else 0)
+
+    def clave(self) -> str:
+        return " ".join(sorted(self._palabras))[:200]
+
+
+def agrupar(articulos: list[Articulo], umbral: float = 0.5) -> list[Noticia]:
+    noticias: list[Noticia] = []
+    for art in articulos:
+        p = palabras(art.titulo)
+        if len(p) < 3:
+            continue
+        mejor, mejor_valor = None, 0.0
+        for n in noticias:
+            valor = parecido(p, n._palabras)
+            if valor > mejor_valor:
+                mejor, mejor_valor = n, valor
+        if mejor and mejor_valor >= umbral:
+            mejor.articulos.append(art)
+            mejor._palabras |= p
+        else:
+            noticias.append(Noticia([art], set(p)))
+    return noticias
+
+
+def seleccionar(noticias: list[Noticia], ya_vistas: set[str], cuantas: int) -> list[Noticia]:
+    """Las noticias confirmadas más relevantes que no se hayan propuesto antes."""
+    candidatas = []
+    for n in noticias:
+        if not n.confirmada:
+            continue
+        if any(parecido(n._palabras, set(v.split())) >= 0.6 for v in ya_vistas):
+            continue
+        candidatas.append(n)
+    candidatas.sort(key=lambda n: n.puntuacion(), reverse=True)
+    return candidatas[: cuantas * 2]  # margen: la IA puede descartar algunas

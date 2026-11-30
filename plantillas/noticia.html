@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  body { margin: 0; }
+  .lienzo { width: 1080px; height: 1350px; box-sizing: border-box; display: flex; flex-direction: column;
+            background: #FFFFFF; font-family: Inter, sans-serif; color: #0B3A5B; }
+  .cabecera { display: flex; align-items: center; justify-content: space-between; padding: 40px 64px; background: #0B3A5B; }
+  .marca { display: flex; align-items: center; gap: 20px; font-family: 'Space Grotesk', sans-serif;
+           font-size: 40px; font-weight: 700; color: #FFFFFF; }
+  .isla { font-size: 26px; font-weight: 600; color: #0B3A5B; background: #F2B705; padding: 10px 22px; border-radius: 999px; }
+  .grafico { height: 520px; margin: 48px 64px 0; border-radius: 24px; background: #0F4A72; display: flex;
+             flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+  .grafico .nombre { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #FFFFFF; }
+  .cuerpo { flex-grow: 1; display: flex; flex-direction: column; gap: 24px; padding: 44px 64px 0; }
+  h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: {{TAM_TITULAR}}px; font-weight: 700;
+       line-height: 1.08; letter-spacing: -1px; }
+  p { margin: 0; font-size: 30px; line-height: 1.4; color: #2B4458; }
+  .pie { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 32px 64px 44px;
+         border-top: 2px solid #E6EDF2; margin-top: 24px; }
+  .fuente { font-size: 24px; color: #3D5A70; }
+  .sello { display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 600; background: #FFF3CC;
+           padding: 10px 20px; border-radius: 999px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="cabecera">
+    <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
+    <span class="isla">{{ISLA}}</span>
+  </div>
+  <div class="grafico">
+    {{MAPA}}
+    <div class="nombre">{{ISLA}}</div>
+  </div>
+  <div class="cuerpo">
+    <h1>{{TITULAR}}</h1>
+    <p>{{RESUMEN}}</p>
+  </div>
+  <div class="pie">
+    <span class="fuente">Fuente: {{FUENTE}}</span>
+    <span class="sello">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 L10 17 L19 7" fill="none" stroke="#0B3A5B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Verificado
+    </span>
+  </div>
+</div>
+</body>
+</html>

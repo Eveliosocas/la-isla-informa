@@ -1,0 +1,97 @@
+"""Recoge las respuestas de Telegram y publica en Instagram lo aprobado, respetando el ritmo.
+
+Se ejecuta cada 20 minutos durante el día (flujo «revisar»).
+"""
+
+from __future__ import annotations
+
+from datetime import datetime, timedelta
+
+from . import instagram, telegram
+from .ajustes import (
+    HORA_FIN, HORA_INICIO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
+    ahora, ahora_local, guardar_json, leer_json, url_publica,
+)
+
+CADUCIDAD_HORAS = 12  # una propuesta sin respuesta en 12 h ya no es actualidad
+
+
+def recoger(pendientes: dict) -> None:
+    estado_tg = leer_json("telegram.json", {"offset": 0})
+    respuestas, estado_tg["offset"] = telegram.recoger_respuestas(estado_tg["offset"])
+    for accion, id_, mensaje in respuestas:
+        p = pendientes.get(id_)
+        if not p or p["estado"] != "esperando":
+            continue
+        if accion == "ok":
+            p["estado"] = "aprobada"
+            p["aprobada"] = ahora().isoformat()
+            telegram.marcar(mensaje, "✅ Aprobada. Se publicará en su turno.")
+        else:
+            p["estado"] = "descartada"
+            telegram.marcar(mensaje, "❌ Descartada.")
+    guardar_json("telegram.json", estado_tg)
+
+
+def caducar(pendientes: dict) -> None:
+    limite = ahora() - timedelta(hours=CADUCIDAD_HORAS)
+    for p in pendientes.values():
+        if p["estado"] in ("esperando", "aprobada") and datetime.fromisoformat(p["propuesta"]) < limite:
+            p["estado"] = "caducada"
+            telegram.marcar(p["telegram_mensaje"], "⌛ Caducada sin publicar: ya no es actualidad.")
+
+
+def toca_publicar(pendientes: dict, urgente: bool) -> bool:
+    hora = ahora_local()
+    if not (HORA_INICIO <= hora.hour < HORA_FIN):
+        return False
+    hoy = [
+        datetime.fromisoformat(p["publicada"]) for p in pendientes.values()
+        if p["estado"] == "publicada" and datetime.fromisoformat(p["publicada"]).astimezone(ZONA).date() == hora.date()
+    ]
+    if urgente:
+        return True  # la última hora no espera turno
+    if len(hoy) >= MAX_PUBLICACIONES_DIA:
+        return False
+    return not hoy or ahora() - max(hoy) >= timedelta(hours=HORAS_ENTRE_PUBLICACIONES)
+
+
+def publicar(pendientes: dict) -> None:
+    aprobadas = sorted(
+        (p for p in pendientes.values() if p["estado"] == "aprobada"),
+        key=lambda p: (p["tipo"] != "ultima_hora", p["aprobada"]),
+    )
+    for p in aprobadas:
+        if not toca_publicar(pendientes, p["tipo"] == "ultima_hora"):
+            break
+        texto = f"{p['texto_publicacion']}\n\n{' '.join('#' + h for h in p['hashtags'])}"
+        try:
+            ig_id = instagram.publicar_imagen(url_publica(RAIZ / p["imagen"]), texto)
+        except Exception as error:
+            print(f"No se pudo publicar «{p['titular']}»: {error}")
+            p["intentos"] = p.get("intentos", 0) + 1
+            if p["intentos"] >= 3:
+                p["estado"] = "error"
+                telegram.marcar(p["telegram_mensaje"], f"⚠️ No se pudo publicar en Instagram: {error}")
+            break
+        p["estado"] = "publicada"
+        p["publicada"] = ahora().isoformat()
+        p["instagram_id"] = ig_id
+        telegram.marcar(p["telegram_mensaje"], "📲 Publicada en Instagram.")
+        print(f"Publicada: {p['titular']}")
+
+
+def main() -> None:
+    pendientes: dict = leer_json("pendientes.json", {})
+    recoger(pendientes)
+    caducar(pendientes)
+    publicar(pendientes)
+    # Se guarda solo lo de los últimos 7 días para que el archivo no crezca sin fin.
+    limite = ahora() - timedelta(days=7)
+    pendientes = {k: v for k, v in pendientes.items() if datetime.fromisoformat(v["propuesta"]) >= limite}
+    guardar_json("pendientes.json", pendientes)
+    print(f"Revisión del {ahora_local():%d/%m %H:%M} terminada.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,34 @@
+name: Renovar token de Instagram
+
+# El token de Instagram caduca a los 60 días. Este flujo lo renueva el día 1 de cada mes.
+# Necesita el secreto GH_PAT (token de GitHub con permiso para escribir secretos de este
+# repositorio). Si no existe, solo avisa por Telegram para renovarlo a mano.
+on:
+  schedule:
+    - cron: "0 9 1 * *"
+  workflow_dispatch: {}
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests PyYAML
+      - name: Renovar
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            python -c "from src import telegram; telegram.avisar('🔑 Toca renovar el token de Instagram (caduca a los 60 días). Mira el README, apartado «Renovar el token».')"
+            exit 0
+          fi
+          NUEVO=$(python -c "from src import instagram; print(instagram.renovar_token())")
+          echo "::add-mask::$NUEVO"
+          gh secret set INSTAGRAM_TOKEN --body "$NUEVO" --repo "$GITHUB_REPOSITORY"
+          python -c "from src import telegram; telegram.avisar('🔑 Token de Instagram renovado para otros 60 días.')"

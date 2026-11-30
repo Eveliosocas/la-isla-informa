@@ -1,0 +1,102 @@
+# Fuentes de noticias de La Isla Informa.
+#
+# grupo:   medios del mismo grupo empresarial cuentan como UNA sola fuente
+#          al comprobar si una noticia está confirmada por dos medios.
+# oficial: true si es un organismo público; basta por sí solo para confirmar.
+#
+# Las direcciones RSS se comprueban con `python -m src.comprobar_fuentes`.
+# Si una falla, el sistema la ignora y sigue con las demás.
+
+feeds:
+  # --- Medios canarios ---
+  - nombre: Canarias7
+    url: https://www.canarias7.es/rss/2.0/portada
+    grupo: canarias7
+  - nombre: La Provincia
+    url: https://www.laprovincia.es/rss/section/1
+    grupo: prensa-iberica
+  - nombre: El Día
+    url: https://www.eldia.es/rss/section/1
+    grupo: prensa-iberica
+  - nombre: Diario de Avisos
+    url: https://diariodeavisos.elespanol.com/feed/
+    grupo: diario-de-avisos
+  - nombre: Canarias Ahora
+    url: https://www.eldiario.es/rss/canariasahora/
+    grupo: eldiario
+  - nombre: RTVC
+    url: https://rtvc.es/feed/
+    grupo: rtvc
+
+  # --- Medios nacionales ---
+  - nombre: El País
+    url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada
+    grupo: prisa
+  - nombre: RTVE
+    url: https://www.rtve.es/api/noticias.rss
+    grupo: rtve
+
+  # --- Fuentes oficiales ---
+  - nombre: Gobierno de Canarias
+    url: https://www3.gobiernodecanarias.org/noticias/feed/
+    grupo: gobierno-canarias
+    oficial: true
+
+  # --- Verificadores (para detectar bulos, no para publicar) ---
+  - nombre: Maldita.es
+    url: https://maldita.es/feed/
+    grupo: maldita
+    verificador: true
+  - nombre: Newtral
+    url: https://www.newtral.es/feed/
+    grupo: newtral
+    verificador: true
+
+# Búsquedas en Google Noticias: reúnen artículos de muchos medios a la vez.
+# Cada artículo trae el nombre de su medio, que se usa como fuente.
+busquedas_google_news:
+  - Canarias
+  - Gran Canaria
+  - Tenerife
+  - Lanzarote
+  - Fuerteventura
+  - La Palma
+  - La Gomera
+  - El Hierro
+  - Gobierno de Canarias
+  - 112 Canarias
+
+# Medios que aparecen en Google Noticias y su grupo empresarial.
+# Un medio que no esté aquí cuenta como su propio grupo.
+grupos_por_medio:
+  La Provincia: prensa-iberica
+  El Día: prensa-iberica
+  eldiario.es: eldiario
+  Canarias Ahora: eldiario
+  El País: prisa
+  Cadena SER: prisa
+  RTVE: rtve
+  RTVE.es: rtve
+  Europa Press: europa-press
+  EFE: efe
+  Agencia EFE: efe
+  COPE: cope
+  ABC: vocento
+  El Correo: vocento
+
+# Nombres que identifican una fuente oficial en Google Noticias.
+medios_oficiales:
+  - Gobierno de Canarias
+  - Cabildo de Gran Canaria
+  - Cabildo de Tenerife
+  - Cabildo de Lanzarote
+  - Cabildo de Fuerteventura
+  - Cabildo de La Palma
+  - Cabildo de La Gomera
+  - Cabildo de El Hierro
+  - 112 Canarias
+  - AEMET
+  - Parlamento de Canarias
+  - La Moncloa
+  - Guardia Civil
+  - Policía Nacional

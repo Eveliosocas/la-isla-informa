@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  body { margin: 0; }
+  .lienzo { width: 1080px; height: 1350px; box-sizing: border-box; padding: 72px 64px; display: flex;
+            flex-direction: column; gap: 48px; background: #0B3A5B; font-family: Inter, sans-serif; color: #FFFFFF; }
+  .arriba { display: flex; align-items: center; justify-content: space-between; }
+  .etiqueta { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: 2px;
+              color: #0B3A5B; background: #F2B705; padding: 14px 28px; border-radius: 12px; }
+  .hora { font-size: 28px; font-weight: 500; color: #CFE0EC; }
+  h1 { margin: 0; flex-grow: 1; display: flex; align-items: center; font-family: 'Space Grotesk', sans-serif;
+       font-size: {{TAM_TITULAR_UH}}px; font-weight: 700; line-height: 1.05; letter-spacing: -1.5px; }
+  p { margin: 0; font-size: 34px; line-height: 1.4; color: #E3EDF4; }
+  .pie { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 32px;
+         border-top: 2px solid rgba(255,255,255,0.25); }
+  .marca { display: flex; align-items: center; gap: 18px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; }
+  .fuente { font-size: 24px; color: #CFE0EC; text-align: right; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="arriba">
+    <span class="etiqueta">ÚLTIMA HORA</span>
+    <span class="hora">{{HORA}} · {{ISLA}}</span>
+  </div>
+  <h1>{{TITULAR}}</h1>
+  <p>{{RESUMEN}}</p>
+  <div class="pie">
+    <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
+    <span class="fuente">Fuente: {{FUENTE}}</span>
+  </div>
+</div>
+</body>
+</html>

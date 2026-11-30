@@ -1,0 +1,41 @@
+name: Revisar aprobaciones y publicar
+
+# Cada 20 minutos entre las 7:00 y las 22:40 UTC.
+on:
+  schedule:
+    - cron: "*/20 7-22 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: estado
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests PyYAML
+      - name: Recoger respuestas de Telegram y publicar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+        run: python -m src.revisar
+      - name: Guardar estado
+        run: |
+          git config user.name "La Isla Informa"
+          git config user.email "actions@users.noreply.github.com"
+          git add estado
+          git diff --cached --quiet && exit 0
+          git commit -m "Revisión $(date -u +%Y-%m-%dT%H:%M)"
+          git pull --rebase
+          git push
