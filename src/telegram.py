@@ -96,16 +96,25 @@ def marcar(mensaje_id: int, texto: str) -> None:
 
 
 def mostrar_chat_id() -> None:
-    """Ayuda para la puesta en marcha: escribe el id del chat de quien pulsó «Iniciar» en el bot."""
-    novedades = _llamar("getUpdates", timeout=0)
+    """Ayuda para la puesta en marcha: escribe el id del chat de quien escribió al bot."""
+    bot = _llamar("getMe")
+    print(f"Bot conectado: @{bot.get('username')} ({bot.get('first_name')})")
+    # Por si el bot tuviera un webhook puesto, que se quedaría con los mensajes.
+    info = _llamar("getWebhookInfo")
+    if info.get("url"):
+        print(f"El bot tenía un webhook ({info['url']}); se quita para poder leer los mensajes.")
+        _llamar("deleteWebhook")
+    novedades = _llamar("getUpdates", timeout=0, allowed_updates=["message", "callback_query"])
     vistos = set()
     for n in novedades:
-        chat = (n.get("message") or {}).get("chat", {})
+        chat = ((n.get("message") or {}).get("chat")
+                or ((n.get("callback_query") or {}).get("message") or {}).get("chat") or {})
         if chat.get("type") == "private" and chat["id"] not in vistos:
             vistos.add(chat["id"])
             print(f"Chat de {chat.get('first_name', '')}: {chat['id']}")
     if not vistos:
-        print("No hay mensajes. Abre el bot en Telegram, pulsa «Iniciar» y vuelve a ejecutar esto.")
+        print("No hay mensajes recientes. Comprueba que escribes al bot de arriba,")
+        print("mándale «hola» y vuelve a ejecutar esto en menos de 24 horas.")
 
 
 if __name__ == "__main__":
