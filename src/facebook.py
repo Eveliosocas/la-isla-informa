@@ -1,8 +1,9 @@
-"""Publica también en la página de Facebook, con el mismo token del usuario del sistema.
+"""Publica también en la página de Facebook, con el mismo token que Instagram.
 
-Solo funciona si a ese usuario del sistema se le ha asignado la página y el token tiene los
-permisos pages_show_list, pages_read_engagement y pages_manage_posts. Si no, se omite sin
-afectar a Instagram.
+INSTAGRAM_TOKEN puede ser un token de página (no caduca y sirve también para Instagram si la
+cuenta está vinculada a la página) o un token de usuario/usuario del sistema con los permisos
+pages_show_list, pages_read_engagement y pages_manage_posts. Si no da acceso a ninguna página,
+se omite sin afectar a Instagram.
 """
 
 from __future__ import annotations
@@ -33,6 +34,12 @@ def pagina() -> tuple[str, str] | None:
         return None
     datos = requests.get(f"{BASE}/me/accounts", params={"fields": "id,name,access_token", "access_token": token},
                          timeout=30).json()
+    if "error" in datos:
+        # Puede ser directamente un token de página: entonces "me" es la propia página.
+        yo = requests.get(f"{BASE}/me", params={"fields": "id,name,category", "access_token": token},
+                          timeout=30).json()
+        if "category" in yo:
+            return yo["id"], token
     paginas = datos.get("data") or []
     elegida = os.environ.get("FACEBOOK_PAGE_ID")
     for p in paginas:
