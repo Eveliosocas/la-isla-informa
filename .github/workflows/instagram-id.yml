@@ -1,0 +1,19 @@
+name: Puesta en marcha - ver id de Instagram
+
+# Ejecútalo a mano una vez, después de guardar el secreto INSTAGRAM_TOKEN.
+# En el registro aparece el id de la cuenta: va en el secreto INSTAGRAM_USER_ID.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  instagram-id:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests PyYAML
+      - env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: python -m src.instagram

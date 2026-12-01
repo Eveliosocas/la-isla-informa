@@ -1,9 +1,15 @@
-"""Publica en Instagram con la API de Instagram (inicio de sesión de Instagram).
+"""Publica en Instagram con la API de Instagram.
+
+Funciona con los dos tipos de token que da Meta:
+- Inicio de sesión unificado (apps nuevas): token de usuario del sistema (SUAT), empieza
+  por «EAA», no caduca y se usa en graph.facebook.com.
+- Inicio de sesión con Instagram (apps antiguas): empieza por «IG», dura 60 días y se usa
+  en graph.instagram.com.
 
 No necesita página de Facebook. Hace falta:
-- INSTAGRAM_TOKEN: token de acceso de larga duración (dura 60 días; se renueva solo con
-  el flujo «renovar-token», ver README).
-- INSTAGRAM_USER_ID: el id numérico de la cuenta profesional de Instagram.
+- INSTAGRAM_TOKEN: el token de acceso.
+- INSTAGRAM_USER_ID: el id numérico de la cuenta de Instagram (el flujo «Puesta en marcha -
+  ver id de Instagram» lo muestra).
 """
 
 from __future__ import annotations
@@ -15,8 +21,16 @@ import requests
 
 from .ajustes import requerido
 
-VERSION = os.environ.get("INSTAGRAM_API_VERSION", "v23.0")
-BASE = f"https://graph.instagram.com/{VERSION}"
+
+
+def es_token_instagram() -> bool:
+    return requerido("INSTAGRAM_TOKEN").startswith("IG")
+
+
+def base() -> str:
+    if es_token_instagram():
+        return f"https://graph.instagram.com/{os.environ.get('INSTAGRAM_API_VERSION', 'v23.0')}"
+    return f"https://graph.facebook.com/{os.environ.get('FACEBOOK_API_VERSION', 'v27.0')}"
 
 
 def _comprobar(respuesta: requests.Response) -> dict:
@@ -30,6 +44,7 @@ def publicar_imagen(url_imagen: str, texto: str) -> str:
     """Publica una imagen y devuelve el id de la publicación."""
     token = requerido("INSTAGRAM_TOKEN")
     usuario = requerido("INSTAGRAM_USER_ID")
+    BASE = base()
 
     contenedor = _comprobar(requests.post(
         f"{BASE}/{usuario}/media",
@@ -57,6 +72,18 @@ def publicar_imagen(url_imagen: str, texto: str) -> str:
     ))["id"]
 
 
+def mostrar_cuentas() -> None:
+    """Ayuda para la puesta en marcha: escribe el id de las cuentas de Instagram del token."""
+    token = requerido("INSTAGRAM_TOKEN")
+    if es_token_instagram():
+        rutas = ["me?fields=user_id,username"]
+    else:
+        rutas = ["me/assigned_instagram_accounts?fields=id,username", "me/accounts?fields=instagram_business_account{id,username}"]
+    for ruta in rutas:
+        respuesta = requests.get(f"{base()}/{ruta}", params={"access_token": token}, timeout=30).json()
+        print(f"{ruta}:\n{respuesta}\n")
+
+
 def renovar_token() -> str:
     """Pide un token nuevo de 60 días a partir del actual (debe tener más de 24 h)."""
     datos = _comprobar(requests.get(
@@ -65,3 +92,7 @@ def renovar_token() -> str:
         timeout=30,
     ))
     return datos["access_token"]
+
+
+if __name__ == "__main__":
+    mostrar_cuentas()

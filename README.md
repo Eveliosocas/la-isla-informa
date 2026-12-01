@@ -40,15 +40,19 @@ y crea estos secretos:
 ### Conectar Instagram
 
 La cuenta de Instagram debe ser **profesional** (Empresa o Creador). No hace falta página de Facebook.
+Las apps nuevas de Meta usan el **inicio de sesión unificado**, que pide un portfolio empresarial.
 
-1. Entra en [developers.facebook.com](https://developers.facebook.com/) con tu Facebook y crea una
-   app (**Crear app**). Como caso de uso elige el de **Instagram** (gestionar mensajes y contenido).
-2. En **API de Instagram › Configuración de la API con inicio de sesión de Instagram**, pulsa
-   **Añadir cuenta** y entra con la cuenta de La Isla Informa.
-3. Pulsa **Generar token**. Copia el token en el secreto `INSTAGRAM_TOKEN` y el número de la
-   cuenta que aparece al lado en `INSTAGRAM_USER_ID`.
+1. En [developers.facebook.com](https://developers.facebook.com/), crea una app con el caso de uso
+   de **Instagram** (filtro «Administración de contenido») y conecta tu portfolio empresarial.
+2. En **API de Instagram › API setup with Unified login**, crea una configuración con:
+   inicio de sesión «General», identificador «Identificador de acceso de usuario del sistema (SUAT)»,
+   caducidad «Nunca», y como activo tu cuenta de Instagram.
+3. En el paso **Genera identificadores de acceso**, añade la cuenta de La Isla Informa y genera el
+   token. Guárdalo en el secreto `INSTAGRAM_TOKEN`.
+4. En **Actions › Puesta en marcha - ver id de Instagram › Run workflow**, el registro muestra el
+   id de la cuenta. Guárdalo en `INSTAGRAM_USER_ID`.
 
-La app puede quedarse en modo desarrollo: para publicar en tu propia cuenta no hace falta revisión de Meta.
+Este token no caduca. Si usas el método antiguo (token que empieza por «IG»), dura 60 días: mira abajo.
 
 ### Renovar el token
 

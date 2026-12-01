@@ -24,6 +24,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
+          # Los tokens del inicio de sesión unificado (no empiezan por «IG») no caducan.
+          case "$INSTAGRAM_TOKEN" in IG*) ;; *) echo "El token no caduca; nada que renovar."; exit 0;; esac
           if [ -z "$GH_TOKEN" ]; then
             python -c "from src import telegram; telegram.avisar('🔑 Toca renovar el token de Instagram (caduca a los 60 días). Mira el README, apartado «Renovar el token».')"
             exit 0
