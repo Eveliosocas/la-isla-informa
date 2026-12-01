@@ -82,6 +82,15 @@ def mostrar_cuentas() -> None:
     for ruta in rutas:
         respuesta = requests.get(f"{base()}/{ruta}", params={"access_token": token}, timeout=30).json()
         print(f"{ruta}:\n{respuesta}\n")
+        for cuenta in respuesta.get("data", []):
+            if "username" in cuenta and "id" in cuenta:
+                # Consulta de solo lectura que exige el permiso de publicar: no publica nada.
+                limite = requests.get(
+                    f"{base()}/{cuenta['id']}/content_publishing_limit",
+                    params={"fields": "quota_usage,config", "access_token": token}, timeout=30,
+                ).json()
+                ok = "error" not in limite
+                print(f"Permiso para publicar en @{cuenta['username']}: {'SÍ' if ok else 'NO'} -> {limite}\n")
 
 
 def renovar_token() -> str:
