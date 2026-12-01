@@ -15,6 +15,10 @@ crea su imagen y te las manda por Telegram. Solo se publica en Instagram lo que 
 5. **Publicar** (cada 20 minutos, flujo `revisar.yml`): lo aprobado se publica en Instagram entre
    las 8:00 y las 22:00, como máximo 3 al día y con 2 horas entre publicaciones. Las de
    «Última hora» se publican en cuanto las apruebas. Lo que no apruebes en 12 horas caduca.
+6. **Última hora automática**: si una noticia urgente la confirma una fuente oficial o al menos
+   3 medios de grupos distintos, y ningún verificador la desmiente, se publica sola (entre las
+   8:00 y las 22:00) y Telegram te avisa. Para desactivarlo, crea la variable de repositorio
+   `ULTIMA_HORA_AUTOMATICA` con el valor `no`.
 
 ## Puesta en marcha
 

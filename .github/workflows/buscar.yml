@@ -32,6 +32,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MODELO_IA: ${{ vars.MODELO_IA || 'claude-opus-5-5' }}
+          ULTIMA_HORA_AUTOMATICA: ${{ vars.ULTIMA_HORA_AUTOMATICA || 'si' }}
         run: python -m src.buscar
       - name: Guardar estado e imágenes
         run: |
