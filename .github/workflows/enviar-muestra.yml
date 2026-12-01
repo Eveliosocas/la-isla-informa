@@ -1,0 +1,19 @@
+name: Enviar muestra a Telegram
+
+# Manda a Telegram el vídeo de muestra (muestras/reel-con-musica.mp4).
+on:
+  workflow_dispatch: {}
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -s -F chat_id="$TELEGRAM_CHAT_ID" -F supports_streaming=true \
+            -F caption="🎬 Muestra de Reel con la música de noticias" \
+            -F video=@muestras/reel-con-musica.mp4 \
+            "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendVideo" | grep -o '"ok":[a-z]*'
