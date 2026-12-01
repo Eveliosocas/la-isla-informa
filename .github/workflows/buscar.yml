@@ -26,6 +26,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y ffmpeg
       - name: Buscar, verificar y proponer por Telegram
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

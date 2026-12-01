@@ -23,10 +23,12 @@ def recoger(pendientes: dict) -> None:
         p = pendientes.get(id_)
         if not p or p["estado"] != "esperando":
             continue
-        if accion == "ok":
+        if accion in ("ok", "reel"):
             p["estado"] = "aprobada"
             p["aprobada"] = ahora().isoformat()
-            telegram.marcar(mensaje, "✅ Aprobada. Se publicará en su turno.")
+            p["formato"] = "reel" if accion == "reel" and p.get("reel") else "imagen"
+            como = "como Reel" if p["formato"] == "reel" else "como imagen"
+            telegram.marcar(mensaje, f"✅ Aprobada {como}. Se publicará en su turno.")
         else:
             p["estado"] = "descartada"
             telegram.marcar(mensaje, "❌ Descartada.")
@@ -66,7 +68,10 @@ def publicar(pendientes: dict) -> None:
             break
         texto = f"{p['texto_publicacion']}\n\n{' '.join('#' + h for h in p['hashtags'])}"
         try:
-            ig_id = instagram.publicar_imagen(url_publica(RAIZ / p["imagen"]), texto)
+            if p.get("formato") == "reel":
+                ig_id = instagram.publicar_reel(RAIZ / p["reel"], texto)
+            else:
+                ig_id = instagram.publicar_imagen(url_publica(RAIZ / p["imagen"]), texto)
         except Exception as error:
             print(f"No se pudo publicar «{p['titular']}»: {error}")
             p["intentos"] = p.get("intentos", 0) + 1
@@ -78,6 +83,12 @@ def publicar(pendientes: dict) -> None:
         p["publicada"] = ahora().isoformat()
         p["instagram_id"] = ig_id
         aviso = "⚡ Publicada automáticamente en Instagram." if p.get("automatica") else "📲 Publicada en Instagram."
+        if p.get("historia"):
+            try:
+                instagram.publicar_historia(url_publica(RAIZ / p["historia"]))
+                aviso += " También en historias."
+            except Exception as error:
+                print(f"No se pudo publicar la historia: {error}")
         telegram.marcar(p["telegram_mensaje"], aviso)
         print(f"Publicada: {p['titular']}")
 

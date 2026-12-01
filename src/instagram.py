@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import os
 import time
+from pathlib import Path
 
 import requests
 
@@ -40,36 +41,72 @@ def _comprobar(respuesta: requests.Response) -> dict:
     return datos
 
 
-def publicar_imagen(url_imagen: str, texto: str) -> str:
-    """Publica una imagen y devuelve el id de la publicación."""
-    token = requerido("INSTAGRAM_TOKEN")
-    usuario = requerido("INSTAGRAM_USER_ID")
-    BASE = base()
-
-    contenedor = _comprobar(requests.post(
-        f"{BASE}/{usuario}/media",
-        data={"image_url": url_imagen, "caption": texto, "access_token": token},
-        timeout=60,
-    ))["id"]
-
-    # Instagram procesa la imagen; esperamos a que esté lista (normalmente segundos).
-    for _ in range(12):
+def _esperar(contenedor: str, token: str, intentos: int = 40) -> None:
+    """Instagram procesa la imagen o el vídeo; esperamos a que esté listo."""
+    for _ in range(intentos):
         estado = _comprobar(requests.get(
-            f"{BASE}/{contenedor}",
-            params={"fields": "status_code", "access_token": token},
+            f"{base()}/{contenedor}",
+            params={"fields": "status_code,status", "access_token": token},
             timeout=30,
-        )).get("status_code")
-        if estado == "FINISHED":
-            break
-        if estado == "ERROR":
-            raise RuntimeError("Instagram no pudo procesar la imagen.")
-        time.sleep(5)
+        ))
+        if estado.get("status_code") == "FINISHED":
+            return
+        if estado.get("status_code") == "ERROR":
+            raise RuntimeError(f"Instagram no pudo procesar el archivo: {estado.get('status')}")
+        time.sleep(6)
+    raise RuntimeError("Instagram tardó demasiado en procesar el archivo.")
 
+
+def _publicar(contenedor: str, token: str, usuario: str) -> str:
+    _esperar(contenedor, token)
     return _comprobar(requests.post(
-        f"{BASE}/{usuario}/media_publish",
+        f"{base()}/{usuario}/media_publish",
         data={"creation_id": contenedor, "access_token": token},
         timeout=60,
     ))["id"]
+
+
+def publicar_imagen(url_imagen: str, texto: str) -> str:
+    """Publica una imagen en el perfil y devuelve el id de la publicación."""
+    token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")
+    contenedor = _comprobar(requests.post(
+        f"{base()}/{usuario}/media",
+        data={"image_url": url_imagen, "caption": texto, "access_token": token},
+        timeout=60,
+    ))["id"]
+    return _publicar(contenedor, token, usuario)
+
+
+def publicar_historia(url_imagen: str) -> str:
+    """Publica una imagen vertical como historia."""
+    token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")
+    contenedor = _comprobar(requests.post(
+        f"{base()}/{usuario}/media",
+        data={"image_url": url_imagen, "media_type": "STORIES", "access_token": token},
+        timeout=60,
+    ))["id"]
+    return _publicar(contenedor, token, usuario)
+
+
+def publicar_reel(video: Path, texto: str) -> str:
+    """Sube el vídeo directamente a Instagram (subida «resumable») y lo publica como Reel."""
+    token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")
+    creado = _comprobar(requests.post(
+        f"{base()}/{usuario}/media",
+        data={"media_type": "REELS", "upload_type": "resumable", "caption": texto,
+              "share_to_feed": "true", "access_token": token},
+        timeout=60,
+    ))
+    contenedor = creado["id"]
+    destino = creado.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{base().rsplit('/', 1)[1]}/{contenedor}"
+    datos = video.read_bytes()
+    _comprobar(requests.post(
+        destino,
+        headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos))},
+        data=datos,
+        timeout=300,
+    ))
+    return _publicar(contenedor, token, usuario)
 
 
 def mostrar_cuentas() -> None:

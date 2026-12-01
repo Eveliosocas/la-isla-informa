@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  body { margin: 0; }
+  /* Formato vertical 9:16 para historias y Reels. Las zonas de arriba (≈220 px) y abajo
+     (≈340 px) se dejan sin texto importante porque Instagram pone ahí sus botones. */
+  .lienzo { width: 1080px; height: 1920px; box-sizing: border-box; padding: 220px 80px 340px;
+            display: flex; flex-direction: column; gap: 56px; background: #0B3A5B;
+            font-family: Inter, sans-serif; color: #FFFFFF; }
+  .arriba { display: flex; align-items: center; justify-content: space-between; }
+  .marca { display: flex; align-items: center; gap: 20px; font-family: 'Space Grotesk', sans-serif;
+           font-size: 42px; font-weight: 700; }
+  .etiqueta { font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #0B3A5B;
+              background: #F2B705; padding: 12px 26px; border-radius: 999px; }
+  .mapa { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 40px 0;
+          border-radius: 32px; background: #0F4A72; }
+  .mapa .nombre { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; }
+  .centro { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+  h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: {{TAM}}px; font-weight: 700;
+       line-height: 1.08; letter-spacing: -1.5px; }
+  .texto { font-size: {{TAM_TEXTO}}px; line-height: 1.35; font-weight: 500; }
+  .texto span { background: #F2B705; color: #0B3A5B; padding: 4px 14px; border-radius: 10px;
+                box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .pie { display: flex; align-items: center; justify-content: space-between; gap: 24px;
+         padding-top: 32px; border-top: 2px solid rgba(255,255,255,0.25); font-size: 30px; color: #CFE0EC; }
+  .sello { display: flex; align-items: center; gap: 10px; font-weight: 600; color: #0B3A5B; background: #FFF3CC;
+           padding: 10px 22px; border-radius: 999px; white-space: nowrap; }
+  .oculto { display: none; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="arriba">
+    <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
+    <span class="etiqueta">{{ETIQUETA}}</span>
+  </div>
+  <div class="mapa {{CLASE_MAPA}}">
+    {{MAPA}}
+    <div class="nombre">{{ISLA}}</div>
+  </div>
+  <div class="centro">
+    <h1 class="{{CLASE_TITULAR}}">{{TITULAR}}</h1>
+    <div class="texto {{CLASE_TEXTO}}"><span>{{TEXTO}}</span></div>
+  </div>
+  <div class="pie">
+    <span>Fuente: {{FUENTE}}</span>
+    <span class="sello">✓ Verificado</span>
+  </div>
+</div>
+</body>
+</html>

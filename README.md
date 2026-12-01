@@ -83,3 +83,15 @@ céntimos por noticia redactada: con unas 12 noticias al día, alrededor de 10 a
 Para gastar menos, crea la variable de repositorio `MODELO_IA` (Settings › Secrets and variables ›
 Actions › Variables) con `claude-sonnet-5-5` (más o menos la mitad) o `claude-haiku-5-5`
 (menos de 1 € al mes, con algo menos de calidad), (el flujo `buscar.yml` ya la lee).
+
+## Historias y Reels
+
+Cada noticia propuesta llega a Telegram con su imagen y, justo debajo, la vista previa del Reel
+(vídeo vertical de unos 15-20 s, sin voz). Puedes elegir:
+
+- **🖼 Publicar imagen**: se publica la imagen en el perfil.
+- **🎬 Publicar Reel**: se publica el vídeo como Reel (también aparece en el perfil).
+- **❌ Descartar**.
+
+En los dos casos se publica además una historia con la noticia. Si quieres música de fondo,
+sube un archivo libre de derechos a `musica/fondo.mp3`; si no existe, el vídeo va en silencio.

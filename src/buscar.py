@@ -12,7 +12,7 @@ from .agrupar import agrupar, seleccionar
 from .ajustes import MEDIOS_PARA_AUTOMATICA, ULTIMA_HORA_AUTOMATICA
 from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json, requerido
 from .fuentes import recoger_todo
-from .imagenes import crear_imagenes
+from .imagenes import crear_imagenes, crear_verticales
 from .redactar import redactar
 
 
@@ -50,12 +50,22 @@ def main() -> None:
         redactadas.append((id_, publicacion, imagen, enlaces, automatica))
 
     crear_imagenes([(p, img) for _, p, img, _, _ in redactadas])
+    verticales = {id_: (img.with_name(f"{id_}-historia.png"), img.with_name(f"{id_}-reel.mp4"))
+                  for id_, _, img, _, _ in redactadas}
+    try:
+        crear_verticales([(p, *verticales[id_]) for id_, p, _, _, _ in redactadas])
+    except Exception as error:  # sin historia ni Reel, la publicación normal sigue adelante
+        print(f"No se pudieron crear historias y Reels: {error}")
 
     for id_, publicacion, imagen, enlaces, automatica in redactadas:
-        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces, automatica)
+        historia, reel = verticales[id_]
+        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces, automatica, reel)
         pendientes[id_] = {
             **publicacion,
             "imagen": imagen.relative_to(PUBLICACIONES.parent).as_posix(),
+            "historia": historia.relative_to(PUBLICACIONES.parent).as_posix() if historia.exists() else None,
+            "reel": reel.relative_to(PUBLICACIONES.parent).as_posix() if reel.exists() else None,
+            "formato": "imagen",
             "enlaces": enlaces,
             # Las automáticas quedan aprobadas: «revisar» las publica justo después.
             "estado": "aprobada" if automatica else "esperando",

@@ -23,12 +23,15 @@ def _llamar(metodo: str, archivos=None, **datos):
 
 def _botones(id_: str) -> dict:
     return {"inline_keyboard": [[
-        {"text": "✅ Aprobar", "callback_data": f"ok:{id_}"},
+        {"text": "🖼 Publicar imagen", "callback_data": f"ok:{id_}"},
+        {"text": "🎬 Publicar Reel", "callback_data": f"reel:{id_}"},
+    ], [
         {"text": "❌ Descartar", "callback_data": f"no:{id_}"},
     ]]}
 
 
-def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], automatica: bool = False) -> int:
+def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], automatica: bool = False,
+             reel: Path | None = None) -> int:
     """Manda la imagen y el texto con los botones. Devuelve el id del mensaje.
 
     Si es automática (última hora muy confirmada), se avisa y no se ponen botones.
@@ -56,6 +59,14 @@ def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], auto
             caption=texto,
             **({} if automatica else {"reply_markup": json.dumps(_botones(id_))}),
         )
+    if reel and reel.exists() and not automatica:
+        try:  # vista previa del Reel, como respuesta a la propuesta
+            with reel.open("rb") as v:
+                _llamar("sendVideo", archivos={"video": v}, chat_id=requerido("TELEGRAM_CHAT_ID"),
+                        caption="🎬 Así quedaría el Reel", supports_streaming="true",
+                        reply_parameters=json.dumps({"message_id": mensaje["message_id"]}))
+        except RuntimeError as error:
+            print(f"  No se pudo enviar la vista previa del Reel: {error}")
     return mensaje["message_id"]
 
 
@@ -81,7 +92,7 @@ def recoger_respuestas(desde: int) -> tuple[list[tuple[str, str, int]], int]:
         if chat != dueno or ":" not in boton.get("data", ""):
             continue
         accion, id_ = boton["data"].split(":", 1)
-        aviso = "Aprobada, se publicará en su turno" if accion == "ok" else "Descartada"
+        aviso = "Descartada" if accion == "no" else "Aprobada, se publicará en su turno"
         try:
             _llamar("answerCallbackQuery", callback_query_id=boton["id"], text=aviso)
         except RuntimeError:

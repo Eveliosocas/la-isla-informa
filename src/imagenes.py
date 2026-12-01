@@ -80,3 +80,114 @@ def crear_imagenes(publicaciones: list[tuple[dict, Path]]) -> None:
             pagina.set_content(rellenar(publicacion), wait_until="networkidle")
             pagina.screenshot(path=str(destino), type="png")
         navegador.close()
+
+
+# --- Formato vertical: historias y Reels ------------------------------------------------
+
+import re
+import subprocess
+import tempfile
+
+
+def _frases(publicacion: dict) -> list[str]:
+    """Las frases del texto, sin la línea de fuente, agrupadas en bloques cortos para el Reel."""
+    texto = publicacion["texto_publicacion"].split("Fuente:")[0]
+    frases = [f.strip() for f in re.split(r"(?<=[.!?])\s+", texto) if len(f.strip()) > 3]
+    bloques, actual = [], ""
+    for f in frases:
+        if actual and len(actual) + len(f) > 150:
+            bloques.append(actual)
+            actual = f
+        else:
+            actual = f"{actual} {f}".strip()
+    if actual:
+        bloques.append(actual)
+    return bloques[:3] or [publicacion["resumen"]]
+
+
+def rellenar_vertical(publicacion: dict, titular: bool = True, texto: str | None = None, mapa: bool = True) -> str:
+    plantilla = (PLANTILLAS / "vertical.html").read_text(encoding="utf-8")
+    t = publicacion["titular"]
+    texto = publicacion["resumen"] if texto is None else texto
+    valores = {
+        "TITULAR": html.escape(t),
+        "TEXTO": html.escape(texto),
+        "FUENTE": html.escape(publicacion["fuente_principal"]),
+        "ISLA": html.escape(publicacion["isla"]),
+        "ETIQUETA": "ÚLTIMA HORA" if publicacion.get("tipo") == "ultima_hora" else html.escape(publicacion["isla"]),
+        "LOGO_PEQUENO": logo(130),
+        "MAPA": logo(560, publicacion["isla"]),
+        "TAM": str(_tam_titular(t, 92, 68)),
+        "TAM_TEXTO": "46" if titular else "56",
+        "CLASE_TITULAR": "" if titular else "oculto",
+        "CLASE_TEXTO": "" if texto else "oculto",
+        "CLASE_MAPA": "" if mapa else "oculto",
+    }
+    for clave, valor in valores.items():
+        plantilla = plantilla.replace("{{" + clave + "}}", valor)
+    return plantilla
+
+
+def _captura(pagina, contenido: str, destino: Path) -> None:
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    pagina.set_content(contenido, wait_until="networkidle")
+    pagina.screenshot(path=str(destino), type="png")
+
+
+SEGUNDOS_POR_DIAPOSITIVA = 4.5
+FUNDIDO = 0.6
+
+
+def crear_verticales(publicaciones: list[tuple[dict, Path, Path]]) -> None:
+    """Para cada (publicación, png de la historia, mp4 del Reel) crea ambos archivos."""
+    if not publicaciones:
+        return
+    with sync_playwright() as p:
+        navegador = p.chromium.launch()
+        pagina = navegador.new_page(viewport={"width": 1080, "height": 1920})
+        for publicacion, historia, reel in publicaciones:
+            _captura(pagina, rellenar_vertical(publicacion), historia)
+            with tempfile.TemporaryDirectory() as tmp:
+                diapositivas = [rellenar_vertical(publicacion, texto="")]  # 1: titular y mapa
+                diapositivas += [rellenar_vertical(publicacion, titular=False, texto=b, mapa=False)
+                                 for b in _frases(publicacion)]               # 2-4: lo que pasó
+                diapositivas.append(rellenar_vertical(publicacion, titular=False,
+                                                      texto="Síguenos en @laislainforma para más noticias verificadas de Canarias"))
+                cuadros = []
+                for i, contenido in enumerate(diapositivas):
+                    cuadro = Path(tmp) / f"{i}.png"
+                    _captura(pagina, contenido, cuadro)
+                    cuadros.append(cuadro)
+                montar_video(cuadros, reel)
+        navegador.close()
+
+
+def montar_video(cuadros: list[Path], destino: Path) -> None:
+    """Une las diapositivas con fundidos en un MP4 vertical apto para Reels (con pista de audio muda)."""
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    d = SEGUNDOS_POR_DIAPOSITIVA
+    entradas = []
+    for c in cuadros:
+        entradas += ["-loop", "1", "-t", str(d), "-i", str(c)]
+    n = len(cuadros)
+    total = n * d - (n - 1) * FUNDIDO
+    filtros = [f"[{i}:v]scale=1080:1920,setsar=1,fps=30,format=yuv420p[v{i}]" for i in range(n)]
+    previo = "v0"
+    for i in range(1, n):
+        filtros.append(f"[{previo}][v{i}]xfade=transition=fade:duration={FUNDIDO}:offset={i * (d - FUNDIDO):.2f}[x{i}]")
+        previo = f"x{i}"
+    musica = PLANTILLAS.parent / "musica" / "fondo.mp3"
+    if musica.exists():  # música libre de derechos opcional
+        audio = ["-stream_loop", "-1", "-i", str(musica)]
+        mapa_audio = [f"{n}:a", "-af", f"volume=0.35,afade=t=out:st={total - 1.5:.2f}:d=1.5"]
+    else:  # Instagram prefiere vídeos con pista de audio: se añade una silenciosa
+        audio = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+        mapa_audio = [f"{n}:a"]
+    comando = [
+        "ffmpeg", "-y", "-loglevel", "error", *entradas, *audio,
+        "-filter_complex", ";".join(filtros), "-map", f"[{previo}]", "-map", *mapa_audio,
+        "-t", f"{total:.2f}", "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p",
+        "-r", "30", "-b:v", "5M", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+        "-movflags", "+faststart", str(destino),
+    ]
+    subprocess.run(comando, check=True)
