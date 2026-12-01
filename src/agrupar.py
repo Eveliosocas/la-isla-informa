@@ -10,6 +10,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from dataclasses import dataclass, field
+from datetime import datetime, timezone
 
 from .fuentes import Articulo
 
@@ -95,7 +96,27 @@ class Noticia:
         return any(a.verificador for a in self.articulos)
 
     def puntuacion(self) -> float:
-        return len(self.grupos) + (2 if self.oficial else 0) + (3 if self.de_canarias else 0)
+        """Importancia estimada: cuántos medios la cuentan, si es de Canarias, si es oficial y si es reciente.
+
+        Cuantos más medios distintos cubren una noticia, más gente la está leyendo.
+        """
+        medios = len(self.grupos)
+        articulos = min(len(self.articulos), 20)
+        # Aparece en varias búsquedas de Google Noticias (varias islas o temas): afecta a más gente.
+        busquedas = len({a.extra.get("consulta") for a in self.articulos if a.extra.get("consulta")})
+        fechas = [a.fecha for a in self.articulos if a.fecha]
+        reciente = 0.0
+        if fechas:
+            horas = (datetime.now(timezone.utc) - max(fechas)).total_seconds() / 3600
+            reciente = 3 if horas < 6 else 1 if horas < 12 else 0
+        return (
+            2 * medios
+            + 0.5 * articulos
+            + busquedas
+            + (3 if self.oficial else 0)
+            + (6 if self.de_canarias else 0)  # la cuenta es, ante todo, de Canarias
+            + reciente
+        )
 
     def clave(self) -> str:
         return " ".join(sorted(self._palabras))[:200]

@@ -34,7 +34,7 @@ def main() -> None:
         if len(redactadas) >= CANDIDATAS_POR_BUSQUEDA:
             break
         vistas.append(noticia.clave())  # no volver a proponerla, se publique o no
-        print(f"- {noticia.articulos[0].titulo} ({len(noticia.grupos)} medios, oficial={noticia.oficial})")
+        print(f"- [{noticia.puntuacion():.1f}] {noticia.articulos[0].titulo} ({len(noticia.grupos)} medios, oficial={noticia.oficial})")
         publicacion = redactar(noticia)
         if not publicacion:
             continue
