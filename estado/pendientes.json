@@ -118,9 +118,12 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTk1ZFhrRDlNMGlnTlZSRHpoQkIydlJETkluSE5tckdBR3FiRVh4WTJpakVWQ0pMZVVBR2NhbG1BVnl5ZjBuNkR5WXZQUHRYT1lsMGFta2tQdkdreXR3WkVKN0dQVVVXZ3RBMFJ2ejduREN2MDNfUXJET3doTDRNYk5xdmhPNHZoQ0N4SXpRVXVpVkNkRDlfUHN2N0oyTXo4ZVRrM0x2ZC1QRFVMLThFa3JXbVJ2SjNkVWMwejBZTmlFdTZQT00yQlNtUHlGR0U?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbllRMVFqVmsxYWxDZ0dXU3dWNXgyeTFMblE3cUxfSTJMdVpnb1pPNGVITmlNUU1VcXlKNGZqV0hsVTR4Q2ZEcGc1b0NnYWhtM2VLaW92SjQzQy0zS2t1Y2lXMVpkbVM3aVdJQ01jb1JYU2VjSDNtUGJjM2pNVk8ybWRrWFVpbzc1dVN4YVc2eGxaVE5ZSlhPY2xfaDZ1c1VpUUwwZVM2UHNmcjQ2aVHSAa4BQVVfeXFMUG5ZUTFRalZrMWFsQ2dHV1N3VjV4MnkxTG5RN3FMX0kyTHVaZ29aTzRlSE5pTVFNVXF5SjRmaldIbFU0eENmRHBnNW9DZ2FobTNlS2lvdko0M0MtM0trdWNpVzFaZG1TN2lXSUNNY29SWFNlY0gzbVBiYzNqTVZPMm1ka1hVaW83NXVTeGFXNnhsWlROWUpYT2NsX2g2dXNVaVFMMGVTNlBzZnI0NmlR?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "publicada",
     "telegram_mensaje": 10,
-    "propuesta": "2026-12-01T21:01:44.641691+00:00"
+    "propuesta": "2026-12-01T21:01:44.641691+00:00",
+    "aprobada": "2026-12-01T21:06:24.199161+00:00",
+    "publicada": "2026-12-01T21:06:40.071840+00:00",
+    "instagram_id": "18132646345876006"
   },
   "a2d5fa69db": {
     "publicable": true,
@@ -153,8 +156,9 @@
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ySzdONzZicjZvb1NBMFlJWExXRW5NTzJzM091Q1E2WEZCLVZuYmZFZVBxZnFqY0VxOUZ0bmJQR2F2bTROSmlXVXpTbS10Xy1MWWJhU041cXV5Y0J0SUxNWkZZUkloUTE3aGF0NEJvQkkweUo5SjdIMHN1WXZrOTA?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWlmYUZnNjVyTHZCWmw2ZGRfY0JvelE5Ukc1ajFvZ1hMOG4tMmlfR01QRE1sd25zcDR4djlJdzRBQ0hLanpuTXNJYldzNTVpT0NpelNlWlMwRDZzR1dJZ2M5dDZyOUdnNlZQeEJiSW8wc05xckdZVEtDNVNIOTVib2pXbGdOZkpJRHhxMk12N1pDZWpsS3FNWWNoVlk2NWFwb0JkbS1PeHpQT1VKNXJGVUhET21qWFdNYUdV?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "telegram_mensaje": 11,
-    "propuesta": "2026-12-01T21:01:45.709988+00:00"
+    "propuesta": "2026-12-01T21:01:45.709988+00:00",
+    "aprobada": "2026-12-01T21:06:25.175831+00:00"
   }
 }
