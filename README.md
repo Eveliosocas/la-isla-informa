@@ -93,5 +93,5 @@ Cada noticia propuesta llega a Telegram con su imagen y, justo debajo, la vista 
 - **🎬 Publicar Reel**: se publica el vídeo como Reel (también aparece en el perfil).
 - **❌ Descartar**.
 
-En los dos casos se publica además una historia con la noticia. Si quieres música de fondo,
-sube un archivo libre de derechos a `musica/fondo.mp3`; si no existe, el vídeo va en silencio.
+En los dos casos se publica además una historia con la noticia. Los Reels llevan de fondo una de las
+sintonías propias de `musica/` (creadas con `herramientas/componer_musica.py`, sin derechos de terceros).

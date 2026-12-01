@@ -176,8 +176,10 @@ def montar_video(cuadros: list[Path], destino: Path) -> None:
     for i in range(1, n):
         filtros.append(f"[{previo}][v{i}]xfade=transition=fade:duration={FUNDIDO}:offset={i * (d - FUNDIDO):.2f}[x{i}]")
         previo = f"x{i}"
-    musica = PLANTILLAS.parent / "musica" / "fondo.mp3"
-    if musica.exists():  # música libre de derechos opcional
+    # Sintonías propias (herramientas/componer_musica.py); cada Reel toma una según su nombre.
+    pistas = sorted((PLANTILLAS.parent / "musica").glob("*.mp3"))
+    musica = pistas[sum(destino.stem.encode()) % len(pistas)] if pistas else None
+    if musica:
         audio = ["-stream_loop", "-1", "-i", str(musica)]
         mapa_audio = [f"{n}:a", "-af", f"volume=0.35,afade=t=out:st={total - 1.5:.2f}:d=1.5"]
     else:  # Instagram prefiere vídeos con pista de audio: se añade una silenciosa
