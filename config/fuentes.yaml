@@ -12,12 +12,8 @@ feeds:
   - nombre: Canarias7
     url: https://www.canarias7.es/rss/2.0/portada
     grupo: canarias7
-  - nombre: La Provincia
-    url: https://www.laprovincia.es/rss/section/1
-    grupo: prensa-iberica
-  - nombre: El Día
-    url: https://www.eldia.es/rss/section/1
-    grupo: prensa-iberica
+  # La Provincia y El Día bloquean la lectura automática de su RSS;
+  # sus noticias llegan igualmente a través de Google Noticias.
   - nombre: Diario de Avisos
     url: https://diariodeavisos.elespanol.com/feed/
     grupo: diario-de-avisos

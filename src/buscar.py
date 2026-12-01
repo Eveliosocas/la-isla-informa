@@ -9,13 +9,16 @@ import hashlib
 
 from . import telegram
 from .agrupar import agrupar, seleccionar
-from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json
+from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json, requerido
 from .fuentes import recoger_todo
 from .imagenes import crear_imagenes
 from .redactar import redactar
 
 
 def main() -> None:
+    # Comprobar las claves antes de gastar nada en la IA.
+    for secreto in ("ANTHROPIC_API_KEY", "TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID"):
+        requerido(secreto)
     print(f"Búsqueda del {ahora_local():%d/%m/%Y %H:%M} (hora de Canarias)")
     print("Leyendo fuentes…")
     articulos = recoger_todo()

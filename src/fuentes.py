@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import re
+import time
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus
@@ -47,10 +48,14 @@ def _fecha(entrada) -> datetime | None:
     return None
 
 
-def _descargar(url: str):
-    respuesta = requests.get(url, headers={"User-Agent": AGENTE}, timeout=20)
-    respuesta.raise_for_status()
-    return feedparser.parse(respuesta.content)
+def _descargar(url: str, intentos: int = 3):
+    for intento in range(intentos):
+        respuesta = requests.get(url, headers={"User-Agent": AGENTE}, timeout=20)
+        if respuesta.status_code == 429 and intento < intentos - 1:
+            time.sleep(10 * (intento + 1))  # demasiadas peticiones seguidas: esperar y reintentar
+            continue
+        respuesta.raise_for_status()
+        return feedparser.parse(respuesta.content)
 
 
 def leer_feed(fuente: dict) -> list[Articulo]:
@@ -113,6 +118,8 @@ def recoger_todo(registro=print) -> list[Articulo]:
         for q in config.get("busquedas_google_news", [])
     ]
     for nombre, tarea in tareas:
+        if nombre.startswith("Google Noticias"):
+            time.sleep(3)  # Google limita las peticiones muy seguidas
         try:
             articulos = tarea()
         except Exception as error:  # una fuente caída no detiene el resto
