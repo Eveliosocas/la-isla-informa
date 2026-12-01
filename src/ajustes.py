@@ -26,6 +26,11 @@ HORA_FIN = int(os.environ.get("HORA_FIN", "22"))
 # Solo se consideran noticias de las últimas N horas.
 HORAS_ANTIGUEDAD = int(os.environ.get("HORAS_ANTIGUEDAD", "24"))
 
+# Las noticias de «última hora» se publican sin esperar aprobación si las confirma una
+# fuente oficial o al menos este número de medios de grupos distintos.
+ULTIMA_HORA_AUTOMATICA = os.environ.get("ULTIMA_HORA_AUTOMATICA", "si").lower() in ("si", "sí", "true", "1")
+MEDIOS_PARA_AUTOMATICA = int(os.environ.get("MEDIOS_PARA_AUTOMATICA", "3"))
+
 MODELO_IA = os.environ.get("MODELO_IA", "claude-opus-5-5")
 
 # Dirección pública donde GitHub sirve los archivos del repositorio.

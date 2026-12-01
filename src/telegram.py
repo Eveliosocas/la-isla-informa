@@ -28,8 +28,11 @@ def _botones(id_: str) -> dict:
     ]]}
 
 
-def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str]) -> int:
-    """Manda la imagen y el texto con los botones. Devuelve el id del mensaje."""
+def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], automatica: bool = False) -> int:
+    """Manda la imagen y el texto con los botones. Devuelve el id del mensaje.
+
+    Si es automática (última hora muy confirmada), se avisa y no se ponen botones.
+    """
     import json
 
     fuentes = "\n".join(f"• {e}" for e in enlaces[:4])
@@ -41,6 +44,8 @@ def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str]) -> i
         f"Comprobación: {publicacion['motivo']}\n"
         f"Artículos consultados:\n{fuentes}"
     )
+    if automatica:
+        texto = "⚡ Se publica sola en unos minutos (última hora confirmada).\n\n" + texto
     if len(texto) > 1024:  # límite de Telegram para el pie de una foto
         texto = texto[:1020] + "…"
     with imagen.open("rb") as f:
@@ -49,7 +54,7 @@ def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str]) -> i
             archivos={"photo": f},
             chat_id=requerido("TELEGRAM_CHAT_ID"),
             caption=texto,
-            reply_markup=json.dumps(_botones(id_)),
+            **({} if automatica else {"reply_markup": json.dumps(_botones(id_))}),
         )
     return mensaje["message_id"]
 

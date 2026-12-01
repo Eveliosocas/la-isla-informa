@@ -77,7 +77,8 @@ def publicar(pendientes: dict) -> None:
         p["estado"] = "publicada"
         p["publicada"] = ahora().isoformat()
         p["instagram_id"] = ig_id
-        telegram.marcar(p["telegram_mensaje"], "📲 Publicada en Instagram.")
+        aviso = "⚡ Publicada automáticamente en Instagram." if p.get("automatica") else "📲 Publicada en Instagram."
+        telegram.marcar(p["telegram_mensaje"], aviso)
         print(f"Publicada: {p['titular']}")
 
 

@@ -42,3 +42,17 @@ jobs:
           git commit -m "Búsqueda $(date -u +%Y-%m-%dT%H:%M)"
           git pull --rebase
           git push
+      # La última hora automática se publica en cuanto su imagen ya está en GitHub.
+      - name: Publicar la última hora automática
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+        run: |
+          python -m src.revisar
+          git add estado
+          git diff --cached --quiet && exit 0
+          git commit -m "Publicación automática $(date -u +%Y-%m-%dT%H:%M)"
+          git pull --rebase
+          git push

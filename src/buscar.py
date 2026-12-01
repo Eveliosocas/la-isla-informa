@@ -9,6 +9,7 @@ import hashlib
 
 from . import telegram
 from .agrupar import agrupar, seleccionar
+from .ajustes import MEDIOS_PARA_AUTOMATICA, ULTIMA_HORA_AUTOMATICA
 from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json, requerido
 from .fuentes import recoger_todo
 from .imagenes import crear_imagenes
@@ -40,20 +41,30 @@ def main() -> None:
         id_ = hashlib.sha1(noticia.clave().encode()).hexdigest()[:10]
         imagen = PUBLICACIONES / f"{ahora_local():%Y-%m-%d}" / f"{id_}.png"
         enlaces = [a.enlace for a in noticia.articulos if a.enlace]
-        redactadas.append((id_, publicacion, imagen, enlaces))
+        automatica = (
+            ULTIMA_HORA_AUTOMATICA
+            and publicacion["tipo"] == "ultima_hora"
+            and (noticia.oficial or len(noticia.grupos) >= MEDIOS_PARA_AUTOMATICA)
+            and not noticia.desmentida
+        )
+        redactadas.append((id_, publicacion, imagen, enlaces, automatica))
 
-    crear_imagenes([(p, img) for _, p, img, _ in redactadas])
+    crear_imagenes([(p, img) for _, p, img, _, _ in redactadas])
 
-    for id_, publicacion, imagen, enlaces in redactadas:
-        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces)
+    for id_, publicacion, imagen, enlaces, automatica in redactadas:
+        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces, automatica)
         pendientes[id_] = {
             **publicacion,
             "imagen": imagen.relative_to(PUBLICACIONES.parent).as_posix(),
             "enlaces": enlaces,
-            "estado": "esperando",
+            # Las automáticas quedan aprobadas: «revisar» las publica justo después.
+            "estado": "aprobada" if automatica else "esperando",
+            "automatica": automatica,
             "telegram_mensaje": mensaje,
             "propuesta": ahora().isoformat(),
         }
+        if automatica:
+            pendientes[id_]["aprobada"] = ahora().isoformat()
         print(f"  Enviada a Telegram: {publicacion['titular']}")
 
     if not redactadas:
