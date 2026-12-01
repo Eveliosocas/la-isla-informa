@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 
-from . import instagram, telegram
+from . import facebook, instagram, telegram
 from .ajustes import (
     HORA_FIN, HORA_INICIO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
@@ -89,6 +89,15 @@ def publicar(pendientes: dict) -> None:
                 aviso += " También en historias."
             except Exception as error:
                 print(f"No se pudo publicar la historia: {error}")
+        try:
+            if facebook.activo():
+                if p.get("formato") == "reel":
+                    p["facebook_id"] = facebook.publicar_video(RAIZ / p["reel"], texto)
+                else:
+                    p["facebook_id"] = facebook.publicar_imagen(url_publica(RAIZ / p["imagen"]), texto)
+                aviso += " Y en Facebook."
+        except Exception as error:
+            print(f"No se pudo publicar en Facebook: {error}")
         telegram.marcar(p["telegram_mensaje"], aviso)
         print(f"Publicada: {p['titular']}")
 

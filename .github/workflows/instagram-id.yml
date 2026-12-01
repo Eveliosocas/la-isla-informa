@@ -1,4 +1,4 @@
-name: Puesta en marcha - ver id de Instagram
+name: Puesta en marcha - ver id de Instagram y página de Facebook
 
 # Ejecútalo a mano una vez, después de guardar el secreto INSTAGRAM_TOKEN.
 # En el registro aparece el id de la cuenta: va en el secreto INSTAGRAM_USER_ID.
@@ -17,3 +17,6 @@ jobs:
       - env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
         run: python -m src.instagram
+      - env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: python -m src.facebook
