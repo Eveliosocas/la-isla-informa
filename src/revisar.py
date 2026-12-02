@@ -122,7 +122,7 @@ def main() -> None:
     recoger(pendientes)
     if TODO_AUTOMATICO:  # las que quedaron esperando respuesta de antes del cambio entran en la cola
         for p in pendientes.values():
-            if p["estado"] == "esperando":
+            if p["estado"] == "esperando" and datetime.fromisoformat(p["propuesta"]) > ahora() - timedelta(hours=6):
                 p.update(estado="aprobada", aprobada=ahora().isoformat(), formato="auto")
     caducar(pendientes)
     publicar(pendientes)
