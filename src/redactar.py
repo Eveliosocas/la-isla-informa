@@ -65,6 +65,10 @@ def _describir(noticia: Noticia) -> str:
     return "\n".join(lineas)
 
 
+class SinSaldo(RuntimeError):
+    """La IA rechaza las peticiones por falta de crédito o por una clave no válida."""
+
+
 def redactar(noticia: Noticia, cliente: anthropic.Anthropic | None = None) -> dict | None:
     """Devuelve la publicación redactada, o None si no se puede publicar."""
     cliente = cliente or anthropic.Anthropic()
@@ -82,6 +86,9 @@ def redactar(noticia: Noticia, cliente: anthropic.Anthropic | None = None) -> di
         print("  Límite de uso de la IA alcanzado; se reintentará en la próxima búsqueda.")
         return None
     except anthropic.APIStatusError as error:
+        mensaje = str(error.message).lower()
+        if error.status_code in (401, 402, 403) or "credit balance" in mensaje or "billing" in mensaje:
+            raise SinSaldo(f"{error.status_code}: {error.message}") from error
         print(f"  Error de la IA ({error.status_code}): {error.message}")
         return None
     except anthropic.APIConnectionError:

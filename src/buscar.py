@@ -6,6 +6,7 @@ Se ejecuta varias veces al día desde GitHub Actions (flujo «buscar»).
 from __future__ import annotations
 
 import hashlib
+from datetime import datetime, timedelta
 
 from . import telegram
 from .agrupar import agrupar, seleccionar
@@ -13,7 +14,7 @@ from .ajustes import MEDIOS_PARA_AUTOMATICA, TODO_AUTOMATICO, ULTIMA_HORA_AUTOMA
 from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json, requerido
 from .fuentes import recoger_todo
 from .imagenes import crear_imagenes, crear_verticales
-from .redactar import redactar
+from .redactar import SinSaldo, redactar
 
 
 def main() -> None:
@@ -35,7 +36,23 @@ def main() -> None:
             break
         vistas.append(noticia.clave())  # no volver a proponerla, se publique o no
         print(f"- [{noticia.puntuacion():.1f}] {noticia.articulos[0].titulo} ({len(noticia.grupos)} medios, oficial={noticia.oficial})")
-        publicacion = redactar(noticia)
+        try:
+            publicacion = redactar(noticia)
+        except SinSaldo as error:
+            print(f"Sin saldo o clave de la IA no válida: {error}")
+            avisos = leer_json("avisos.json", {})
+            ultimo = avisos.get("sin_saldo")
+            if not ultimo or ahora() - datetime.fromisoformat(ultimo) > timedelta(hours=12):
+                telegram.avisar(
+                    "⚠️ La Isla Informa no puede redactar noticias: la IA (Anthropic) rechaza las peticiones "
+                    "por falta de saldo o porque la clave no es válida.\n\n"
+                    "Recarga saldo en console.anthropic.com → Billing. Lo ya preparado se sigue publicando, "
+                    "pero no entran noticias nuevas hasta que haya saldo."
+                )
+                avisos["sin_saldo"] = ahora().isoformat()
+                guardar_json("avisos.json", avisos)
+            vistas.pop()  # no darla por vista: se intentará otra vez cuando haya saldo
+            break
         if not publicacion:
             continue
         id_ = hashlib.sha1(noticia.clave().encode()).hexdigest()[:10]
