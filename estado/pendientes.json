@@ -827,7 +827,7 @@
     "imagen": "publicaciones/2026-12-02/3c85702630.png",
     "historia": "publicaciones/2026-12-02/3c85702630-historia.png",
     "reel": "publicaciones/2026-12-02/3c85702630-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-roza-el-millon-de-personas-trabajando-y-alcanza-un-record-historico-de-empleo/",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVh6NmxhTl9iZGdrTTluT25FQzgwUUI4eGdBbnNhaVFyRk55RGhzVlZUNkVJWDZDN29QV2lQZ19kZzR6MEc1NmlFVTRjRFk4RWEwN2JqdGg0Tm5qVHRVSTJ5WVZRcnZaWGQwX3RkMlZfTFNDSHktWktFWUNYeWdBNjdTUWdaalFNTUVPdnNlMnppV0NybUE?oc=5",
@@ -841,11 +841,14 @@
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1BndnZSSC0td2F5djNDSXJrbnF5U2xoRGJZcUNJZ01KRnZ5MnNObEV0S0RublZ5UmlSdk5XM0IyZ2xrSnRJQUR4blpzS1M3aGtUMzY1endrWThUcHFzR1ZoVXZfd2hpWlBaSDgzRG9DRTVfbGYxa0RkUy1mVUVEbEdnS3JCYXBUYV9mdkFBS0V1RGY3UWxISER4ZkZjclFGVjF3eXpHdmZLZk0?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGtzZkktY252QWZmM0d1bVl5bzgxN0lxV1hqc1lzbW1JZG5pUkU3dmxhWHo1WWNpNGoxYW4wa24tOFA5S1BOYjNXS0tKa1Z3YW9FZFdHYi1RdFJVeUZPbzhKOEJCWS10ODI0TWhLRFBJcW5VUkRwXzVtUHZtRzN5M19YcjNPVjJ6dGdVNmtncmszMDhrSkZJcU40dGlma3h5YWV6SkVldUIxSFhzTWJDckVETVBrNU5UVVpkZnprUm43SFlGb0FTcw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 68,
     "propuesta": "2026-12-02T17:03:24.208871+00:00",
-    "aprobada": "2026-12-02T17:03:24.208888+00:00"
+    "aprobada": "2026-12-02T17:03:24.208888+00:00",
+    "publicada": "2026-12-02T19:58:13.090788+00:00",
+    "instagram_id": "17913843183574996",
+    "facebook_id": "1467509492219706"
   },
   "3ca8e35f26": {
     "publicable": true,
