@@ -18,9 +18,9 @@ ZONA = ZoneInfo("Atlantic/Canary")
 
 # Cuántas noticias se proponen cada vez que se busca, y cuántas se publican al día.
 CANDIDATAS_POR_BUSQUEDA = int(os.environ.get("CANDIDATAS_POR_BUSQUEDA", "4"))
-MAX_PUBLICACIONES_DIA = int(os.environ.get("MAX_PUBLICACIONES_DIA", "3"))
+MAX_PUBLICACIONES_DIA = int(os.environ.get("MAX_PUBLICACIONES_DIA", "14"))
 # Horas mínimas entre dos publicaciones, y franja horaria en la que se publica.
-HORAS_ENTRE_PUBLICACIONES = float(os.environ.get("HORAS_ENTRE_PUBLICACIONES", "2"))
+HORAS_ENTRE_PUBLICACIONES = float(os.environ.get("HORAS_ENTRE_PUBLICACIONES", "1"))
 HORA_INICIO = int(os.environ.get("HORA_INICIO", "8"))
 HORA_FIN = int(os.environ.get("HORA_FIN", "22"))
 # Solo se consideran noticias de las últimas N horas.
