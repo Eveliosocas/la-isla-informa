@@ -677,7 +677,7 @@
     "imagen": "publicaciones/2026-12-02/bab0df46d9.png",
     "historia": "publicaciones/2026-12-02/bab0df46d9-historia.png",
     "reel": "publicaciones/2026-12-02/bab0df46d9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-servicio-de-urgencias-canario-cumple-hoy-32-anos-de-atencion-a-las-urgencias-sanitarias-en-las-islas/",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNkF1aTgxZGFxWkE0azNubm5waWN5Rksydnk4dXJCcXhjSFBmbnlfQk5tRHZZZVhqWUxJRlhSWEtzOW9jMFpFdF95NHUtRkhGcWhKSFZxWmxFNHNWQW1sbjh4M1EwcXlBRXY4T1dBbFBjWE5VQmhOeHhkV3RNN0d4SjItWGFWN2xud01TVQ?oc=5",
@@ -687,11 +687,14 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlB5Z1c3YVpjUnU1bEFfUGljTS1wZElhOTFXUFpqaUFpazZWXzZ1MHl1ZjM5bURzWGVLYW05eWFlVTFWMDVGUW11NW8xV2x1NmZMaXRSTkhkdGtNSWg5WThhcElBU2p6Wms0Y1Vuang2RjN6Yy1NbWxQN3RqZWdUTmQwQUlvMFNLYWJTbVBKOGFpOUZqSEw4SktFbU1FOUVMVTA0TXJNM0pGdS1RMDhlcEFkTlc2Zzk4eExSZ2QycFRXSFJ0N1hHcm1LcW1mM0RNVHcteHdyMTFhc1RHQmkwNmFvYTVsZw?oc=5",
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlB5Z1c3YVpjUnU1bEFfUGljTS1wZElhOTFXUFpqaUFpazZWXzZ1MHl1ZjM5bURzWGVLYW05eWFlVTFWMDVGUW11NW8xV2x1NmZMaXRSTkhkdGtNSWg5WThhcElBU2p6Wms0Y1Vuang2RjN6Yy1NbWxQN3RqZWdUTmQwQUlvMFNLYWJTbVBKOGFpOUZqSEw4SktFbU1FOUVMVTA0TXJNM0pGdS1RMDhlcEFkTlc2Zzk4eExSZ2QycFRXSFJ0N1hHcm1LcW1mM0RNVHcteHdyMTFhc1RHQmkwNmFvYTVsZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 51,
     "propuesta": "2026-12-02T12:03:55.580714+00:00",
-    "aprobada": "2026-12-02T14:08:29.319497+00:00"
+    "aprobada": "2026-12-02T14:08:29.319497+00:00",
+    "publicada": "2026-12-02T16:55:20.050297+00:00",
+    "instagram_id": "18102881984431686",
+    "facebook_id": "2656085841578351"
   },
   "61720e2efd": {
     "publicable": true,
