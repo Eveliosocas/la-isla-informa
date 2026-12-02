@@ -2,7 +2,7 @@
 
 GitHub retrasa o se salta muchas ejecuciones programadas, así que un único trabajo corre
 unas 5 h y media: mira Telegram cada minuto (los botones responden enseguida), publica cuando
-toca, lanza las búsquedas a su hora y, al terminar, el flujo se vuelve a lanzar a sí mismo.
+toca, lanza las búsquedas a su hora (6 al día) y, al terminar, el flujo se vuelve a lanzar a sí mismo.
 """
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ from datetime import datetime, timedelta
 from . import buscar, revisar
 from .ajustes import ZONA, ahora, ahora_local, guardar_json, leer_json
 
-HORAS_BUSQUEDA = [int(h) for h in os.environ.get("HORAS_BUSQUEDA", "7,12,17").split(",")]
+HORAS_BUSQUEDA = [int(h) for h in os.environ.get("HORAS_BUSQUEDA", "7,10,13,16,19,22").split(",")]
 MINUTOS = float(os.environ.get("MINUTOS_VIGILANCIA", "330"))
 PAUSA = 60
 
