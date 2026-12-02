@@ -31,7 +31,7 @@ def _botones(id_: str) -> dict:
 
 
 def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], automatica: bool = False,
-             reel: Path | None = None) -> int:
+             reel: Path | None = None, en_cola: bool = False) -> int:
     """Manda la imagen y el texto con los botones. Devuelve el id del mensaje.
 
     Si es automática (última hora muy confirmada), se avisa y no se ponen botones.
@@ -49,6 +49,9 @@ def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], auto
     )
     if automatica:
         texto = "⚡ Se publica sola en unos minutos (última hora confirmada).\n\n" + texto
+    elif en_cola:
+        texto = "🕐 En cola: se publicará sola en su turno. Pulsa Descartar si no quieres que salga.\n\n" + texto
+    botones = {"inline_keyboard": [[{"text": "❌ Descartar", "callback_data": f"no:{id_}"}]]} if en_cola else _botones(id_)
     if len(texto) > 1024:  # límite de Telegram para el pie de una foto
         texto = texto[:1020] + "…"
     with imagen.open("rb") as f:
@@ -57,9 +60,9 @@ def proponer(id_: str, publicacion: dict, imagen: Path, enlaces: list[str], auto
             archivos={"photo": f},
             chat_id=requerido("TELEGRAM_CHAT_ID"),
             caption=texto,
-            **({} if automatica else {"reply_markup": json.dumps(_botones(id_))}),
+            **({} if automatica else {"reply_markup": json.dumps(botones)}),
         )
-    if reel and reel.exists() and not automatica:
+    if reel and reel.exists() and not automatica and not en_cola:
         try:  # vista previa del Reel, como respuesta a la propuesta
             with reel.open("rb") as v:
                 _llamar("sendVideo", archivos={"video": v}, chat_id=requerido("TELEGRAM_CHAT_ID"),

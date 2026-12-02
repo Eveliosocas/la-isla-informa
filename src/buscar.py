@@ -9,7 +9,7 @@ import hashlib
 
 from . import telegram
 from .agrupar import agrupar, seleccionar
-from .ajustes import MEDIOS_PARA_AUTOMATICA, ULTIMA_HORA_AUTOMATICA
+from .ajustes import MEDIOS_PARA_AUTOMATICA, TODO_AUTOMATICO, ULTIMA_HORA_AUTOMATICA
 from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json, requerido
 from .fuentes import recoger_todo
 from .imagenes import crear_imagenes, crear_verticales
@@ -59,21 +59,22 @@ def main() -> None:
 
     for id_, publicacion, imagen, enlaces, automatica in redactadas:
         historia, reel = verticales[id_]
-        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces, automatica, reel)
+        en_cola = automatica or TODO_AUTOMATICO
+        mensaje = telegram.proponer(id_, publicacion, imagen, enlaces, automatica, reel, en_cola)
         pendientes[id_] = {
             **publicacion,
             "imagen": imagen.relative_to(PUBLICACIONES.parent).as_posix(),
             "historia": historia.relative_to(PUBLICACIONES.parent).as_posix() if historia.exists() else None,
             "reel": reel.relative_to(PUBLICACIONES.parent).as_posix() if reel.exists() else None,
-            "formato": "imagen",
+            "formato": "auto" if en_cola else "imagen",
             "enlaces": enlaces,
             # Las automáticas quedan aprobadas: «revisar» las publica justo después.
-            "estado": "aprobada" if automatica else "esperando",
+            "estado": "aprobada" if en_cola else "esperando",
             "automatica": automatica,
             "telegram_mensaje": mensaje,
             "propuesta": ahora().isoformat(),
         }
-        if automatica:
+        if en_cola:
             pendientes[id_]["aprobada"] = ahora().isoformat()
         print(f"  Enviada a Telegram: {publicacion['titular']}")
 

@@ -28,6 +28,8 @@ HORAS_ANTIGUEDAD = int(os.environ.get("HORAS_ANTIGUEDAD", "24"))
 
 # Las noticias de «última hora» se publican sin esperar aprobación si las confirma una
 # fuente oficial o al menos este número de medios de grupos distintos.
+# Todo lo verificado entra solo en la cola de publicación; Telegram queda como aviso (con «Descartar»).
+TODO_AUTOMATICO = os.environ.get("PUBLICAR_TODO_AUTOMATICO", "si").lower() in ("si", "sí", "true", "1")
 ULTIMA_HORA_AUTOMATICA = os.environ.get("ULTIMA_HORA_AUTOMATICA", "si").lower() in ("si", "sí", "true", "1")
 MEDIOS_PARA_AUTOMATICA = int(os.environ.get("MEDIOS_PARA_AUTOMATICA", "3"))
 

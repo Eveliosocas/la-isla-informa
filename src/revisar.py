@@ -22,8 +22,10 @@ def recoger(pendientes: dict) -> None:
     respuestas, estado_tg["offset"] = telegram.recoger_respuestas(estado_tg["offset"])
     for accion, id_, mensaje in respuestas:
         p = pendientes.get(id_)
-        if not p or p["estado"] != "esperando":
+        if not p or p["estado"] not in ("esperando", "aprobada"):
             continue
+        if p["estado"] == "aprobada" and accion != "no":
+            continue  # ya en cola: solo se puede descartar
         if accion in ("ok", "reel"):
             p["estado"] = "aprobada"
             p["aprobada"] = ahora().isoformat()
@@ -59,6 +61,16 @@ def toca_publicar(pendientes: dict, urgente: bool) -> bool:
     return not hoy or ahora() - max(hoy) >= timedelta(hours=HORAS_ENTRE_PUBLICACIONES)
 
 
+def elegir_formato(pendientes: dict, p: dict) -> str:
+    """Más vídeos que imágenes: Reel, salvo que las dos últimas publicaciones ya fueran Reels."""
+    if not p.get("reel"):
+        return "imagen"
+    ultimas = sorted((x for x in pendientes.values() if x["estado"] == "publicada"), key=lambda x: x["publicada"])[-2:]
+    if len(ultimas) == 2 and all(x.get("formato") == "reel" for x in ultimas):
+        return "imagen"
+    return "reel"
+
+
 def publicar(pendientes: dict) -> None:
     aprobadas = sorted(
         (p for p in pendientes.values() if p["estado"] == "aprobada"),
@@ -67,6 +79,8 @@ def publicar(pendientes: dict) -> None:
     for p in aprobadas:
         if not toca_publicar(pendientes, p["tipo"] == "ultima_hora"):
             break
+        if p.get("formato") == "auto":
+            p["formato"] = elegir_formato(pendientes, p)
         texto = f"{p['texto_publicacion']}\n\n{' '.join('#' + h for h in p['hashtags'])}"
         try:
             if p.get("formato") == "reel":
