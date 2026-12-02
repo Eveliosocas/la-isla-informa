@@ -789,7 +789,7 @@
     "imagen": "publicaciones/2026-12-02/d3d4731bdb.png",
     "historia": "publicaciones/2026-12-02/d3d4731bdb-historia.png",
     "reel": "publicaciones/2026-12-02/d3d4731bdb-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/prision-dos-detenidos-tras-hallazgo-cadaver-emparedado-20261202112100-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/prision-detenidos-cadaver-emparedado-del-punta-hidalgo/",
@@ -800,11 +800,14 @@
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPci1vZzlBSG5Mc2RnLUVWWDMxVVlOaEFLTWpieW9EM0Nqdjk0UjBPOERHUU01c2NuMGpzTWN4c0ZCTVEwS1ZhdHFxNnhVTkFMUzhmVThVdThRZHgzb1BDOU1WaXk1U3VNdXFyTkRtZFltbW5QSTVTZHZMS3ZVQ0dJbF9OZVZSSnpRS2cwQlByc2wweVRvdXZ2NDc3V3FDMVdSbldJVFotQzBwRnJRNWg0QW03cldLaUtTejc1LVJ30gG-AUFVX3lxTE9yLW9nOUFIbkxzZGctRVZYMzFVWU5oQUtNamJ5b0QzQ2p2OTRSME84REdRTTVzY24wanNNY3hzRkJNUTBLVmF0cXE2eFVOQUxTOGZVOFV1OFFkeDNvUEM5TVZpeTVTdU11cXJORG1kWW1tblBJNVNkdkxLdlVDR0lsX05lVlJKelFLZzBCUHJzbDB5VG91dnY0NzdXcUMxV1JuV0lUWi1DMHBGclE1aDRBbTdyV0tpS1N6NzUtUnc?oc=5",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkpNNGlNY0JubnJ4WjRweGc1T1NtLVZPaVdlT1lQSWpNRU5xcnluVnZUd0J5c1VlZERnaTVhd2ZuZzRkcTFvVmdCUDlqQ0NncnBKVkdTTWRXclBUeDZSSmFveWJkSFgtUnVNbUlfeldPdjFvUDhiN3lLMUJrX0xiQ3dybEpodDlOMnpKM3hxVjBZdFMzWWlnazBCLXB2QQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 57,
     "propuesta": "2026-12-02T12:04:05.618870+00:00",
-    "aprobada": "2026-12-02T14:08:29.319521+00:00"
+    "aprobada": "2026-12-02T14:08:29.319521+00:00",
+    "publicada": "2026-12-02T19:40:15.214960+00:00",
+    "instagram_id": "17938131156145916",
+    "facebook_id": "1867671260921633"
   },
   "3c85702630": {
     "publicable": true,
