@@ -563,10 +563,11 @@
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUExjSFQ2dFJzSGV1WEprbTBzQWVOVmJHNm9ZdlNvQ0F6UVlqcmY3T0tHcmpqYVIwX0dQNE5PTUdTczl5Ui1MRDA2YnJUcEhxRzlEMTNDU3VEM19Rd2hMWmZxTC1mdmx6X3U5Vm95eExITTVwODdKM2dTQWZ1NjZPS3BGcHdlVEp0QkpMMWY3dWRGVVNOei12TUlHN0VwaWN2Vmc?oc=5",
       "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pN2E3cnp3ZmRBbTFjVjc0dU9yV2RkNTRNRGhkWXRRZmpHNXlkWGRnSWpoZlRoMFFfd0FJR2xDcWt5OHRsUWtIR0NYR1Atay1VTkdFN2Z3WWV3aWVocmJMSW5BQUVLbTlKR1dxZkpn?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "automatica": false,
     "telegram_mensaje": 34,
-    "propuesta": "2026-12-02T11:49:18.924958+00:00"
+    "propuesta": "2026-12-02T11:49:18.924958+00:00",
+    "aprobada": "2026-12-02T11:56:13.402660+00:00"
   },
   "4d265ca304": {
     "publicable": true,
