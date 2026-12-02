@@ -671,7 +671,7 @@
     "imagen": "publicaciones/2026-12-02/bab0df46d9.png",
     "historia": "publicaciones/2026-12-02/bab0df46d9-historia.png",
     "reel": "publicaciones/2026-12-02/bab0df46d9-reel.mp4",
-    "formato": "imagen",
+    "formato": "auto",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-servicio-de-urgencias-canario-cumple-hoy-32-anos-de-atencion-a-las-urgencias-sanitarias-en-las-islas/",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNkF1aTgxZGFxWkE0azNubm5waWN5Rksydnk4dXJCcXhjSFBmbnlfQk5tRHZZZVhqWUxJRlhSWEtzOW9jMFpFdF95NHUtRkhGcWhKSFZxWmxFNHNWQW1sbjh4M1EwcXlBRXY4T1dBbFBjWE5VQmhOeHhkV3RNN0d4SjItWGFWN2xud01TVQ?oc=5",
@@ -681,10 +681,11 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlB5Z1c3YVpjUnU1bEFfUGljTS1wZElhOTFXUFpqaUFpazZWXzZ1MHl1ZjM5bURzWGVLYW05eWFlVTFWMDVGUW11NW8xV2x1NmZMaXRSTkhkdGtNSWg5WThhcElBU2p6Wms0Y1Vuang2RjN6Yy1NbWxQN3RqZWdUTmQwQUlvMFNLYWJTbVBKOGFpOUZqSEw4SktFbU1FOUVMVTA0TXJNM0pGdS1RMDhlcEFkTlc2Zzk4eExSZ2QycFRXSFJ0N1hHcm1LcW1mM0RNVHcteHdyMTFhc1RHQmkwNmFvYTVsZw?oc=5",
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlB5Z1c3YVpjUnU1bEFfUGljTS1wZElhOTFXUFpqaUFpazZWXzZ1MHl1ZjM5bURzWGVLYW05eWFlVTFWMDVGUW11NW8xV2x1NmZMaXRSTkhkdGtNSWg5WThhcElBU2p6Wms0Y1Vuang2RjN6Yy1NbWxQN3RqZWdUTmQwQUlvMFNLYWJTbVBKOGFpOUZqSEw4SktFbU1FOUVMVTA0TXJNM0pGdS1RMDhlcEFkTlc2Zzk4eExSZ2QycFRXSFJ0N1hHcm1LcW1mM0RNVHcteHdyMTFhc1RHQmkwNmFvYTVsZw?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "automatica": false,
     "telegram_mensaje": 51,
-    "propuesta": "2026-12-02T12:03:55.580714+00:00"
+    "propuesta": "2026-12-02T12:03:55.580714+00:00",
+    "aprobada": "2026-12-02T14:08:29.319497+00:00"
   },
   "61720e2efd": {
     "publicable": true,
@@ -705,7 +706,7 @@
     "imagen": "publicaciones/2026-12-02/61720e2efd.png",
     "historia": "publicaciones/2026-12-02/61720e2efd-historia.png",
     "reel": "publicaciones/2026-12-02/61720e2efd-reel.mp4",
-    "formato": "imagen",
+    "formato": "auto",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/aemet-tiempo-canarias-2-diciembre-2026/",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUstTllkT0dnSkdwOU5xM1hDbG5YT3BSZUZ4OFMxQ3Z4eW14OU5xM2F4TkVrQUVoTXVraTg3b2Z5UmFzRk4wVEJESVhhTHhTUGFkczZLdW4wMlVKVVBtMUs5NFZPcGRJU3Y2bDZ1WVctVjN5MWNPYk54dEJmdnFITWVkS2RPV1BzU3B2X9IBkgFBVV95cUxPQXN2dXJCU2ROT1VIWHktLXZCbWZnODViNTI0bmNkUlFVcGNxNUpCb1hzNXZldTFpaEJ6MklmVUREaUJNV1RWYzlTTVhWWGdLQXBCbnpIeVVXaGpnaDJCSVZsUGdoMjQ1M2IxUTNTN3BzVGwzcmpHUkR1dWtlRDVNcGhJTzhFazczQ2l1V2tmUEM5dw?oc=5",
@@ -715,10 +716,11 @@
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUw5TU1aOVpOZ3JHMXpyUUJaV0JFeS1qWkEwY3U0X3BSbXNTaUVrSVNOT0R1N05ycS0tWG8zdkpENDZzU25HT0JYc0xEcjlvZnNzZDNJanRKX1p4Ry01NmNJMm5wNjNQMW5OZHVzc01MRDQ1WDVkdjI4V0tXc1JSb3JrVXR1Q2dIaUR2Q1N2V253MFFjOW45c3dESDUzUkRLSXJlMkpGLWhJV0tGcTMzYmhKNNIBuAFBVV95cUxOUFI4ektIWUFqRUl6SEx6OHRmaTBfSzhLcGpMTGVSYmlSLWJWRGVqSnVVaG82MnRMMHpBYVNMS0FCYm5Na1NIS1FlNlo2QllOckg4WGZURVkxNGxuclR0QTJEMUYxMGpzVEpENWxTejJSeV81NHNhYVBWV3lkUE9GYlJVdEREZkh4bmhWaFBLeGMteWNHNy1tMmVWMG9JZ0I4YWNVSWZmcXlJcnVJeHoxWXJ5T2F2TVA3?oc=5",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxOWlhHSjJ5OVA2aXFidEQya3hoZGZuYVd0UlE2OTdLYlBfaW9STWkwU01OTXgwdkl5bFZyM3RzX0xjS0tEbHAzX25BWTNQMXVFNnhwNmRZLU5LMzNyODRBNUFydGdsNmZseXR5aTU5ZXZkLW9VLTg0Smxvd2RrSVU2STJfYjZIeDFfZHljZHB5RXlPUWFDSGlOOFhJcDBLd9IBngFBVV95cUxOWlhHSjJ5OVA2aXFidEQya3hoZGZuYVd0UlE2OTdLYlBfaW9STWkwU01OTXgwdkl5bFZyM3RzX0xjS0tEbHAzX25BWTNQMXVFNnhwNmRZLU5LMzNyODRBNUFydGdsNmZseXR5aTU5ZXZkLW9VLTg0Smxvd2RrSVU2STJfYjZIeDFfZHljZHB5RXlPUWFDSGlOOFhJcDBLdw?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "automatica": false,
     "telegram_mensaje": 53,
-    "propuesta": "2026-12-02T12:03:58.576861+00:00"
+    "propuesta": "2026-12-02T12:03:58.576861+00:00",
+    "aprobada": "2026-12-02T14:08:29.319511+00:00"
   },
   "673c8b0224": {
     "publicable": true,
@@ -739,7 +741,7 @@
     "imagen": "publicaciones/2026-12-02/673c8b0224.png",
     "historia": "publicaciones/2026-12-02/673c8b0224-historia.png",
     "reel": "publicaciones/2026-12-02/673c8b0224-reel.mp4",
-    "formato": "imagen",
+    "formato": "auto",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-acceso-a-urgencias-del-hospital-molina-orosa-se-modifica-temporalmente-por-obras-de-reasfaltado/",
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdzdFWTJlS0lmMjVudG9nbUVzVHRtOURwWnRqWHZEVHdUM053Vy1DUUF6ekdHVUhhaXlCd3BhdDI4QXZPTjdFbWpicFJYNUZVZnpkdEhOODdYX0V3c1pkWGU2V3JBa1VKRXZmbE5fbkZpVUE5SWJJR2taemJlSWVjWGtkTHBxdGtxdzI3MUxycllzQQ?oc=5",
@@ -747,10 +749,11 @@
       "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSS1JNDZDS0t0eHR2aXpiTUM2R3pSXzAwRDVvUzJ5ckRrN18tel9feWZIc25Ucldtb3lOUi1NZmVaY2I3TEtBTVUzVGtJb0FxQnlsVUQ4eF9kSWFJdElzcWR3YWxMSW1uX0tEZ2lJbGJCaWRzM3d1NWt0bEx2b2NSUFZlN0c5VXFIc1c2TUxHN2NMN0RLelR4V1pFVmN4Q3htcERyX0U5c0Y1aUR6WjZJUEZ1elo1d0RpeEVtVi1fLTRDYndkM21ZT3RDVkJFRGlybzd3WkxiTnRpbE9iTjNQOXUtaFBBc3RtVlJNbjZOT0R1SF9Z?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZVAtcEpuSGNKV1ZJZFE1UjNIMVhTUHpnNjNpdWZ5ODRmcV9jMWUxTWpTZ0x0bnltRVhIRGJEbnRRSk1XZW15eWlqWDBkcGFaR2ZDMzUxbW51UmN5eHhVV1V2bmRoYkxkcjd0UkFWc28wRG9fZ29EN3hWaWRqRDU0NF9VVFBMRmFzT2hqZWwyTDg3YnpEeFJIaWJHZl9rTDhzbGhOTEJNTVRteEJvQWRDTGxiakZLWHA3SVhF?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "automatica": false,
     "telegram_mensaje": 55,
-    "propuesta": "2026-12-02T12:04:01.982584+00:00"
+    "propuesta": "2026-12-02T12:04:01.982584+00:00",
+    "aprobada": "2026-12-02T14:08:29.319517+00:00"
   },
   "d3d4731bdb": {
     "publicable": true,
@@ -771,7 +774,7 @@
     "imagen": "publicaciones/2026-12-02/d3d4731bdb.png",
     "historia": "publicaciones/2026-12-02/d3d4731bdb-historia.png",
     "reel": "publicaciones/2026-12-02/d3d4731bdb-reel.mp4",
-    "formato": "imagen",
+    "formato": "auto",
     "enlaces": [
       "https://www.canarias7.es/sucesos/prision-dos-detenidos-tras-hallazgo-cadaver-emparedado-20261202112100-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/prision-detenidos-cadaver-emparedado-del-punta-hidalgo/",
@@ -782,9 +785,10 @@
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPci1vZzlBSG5Mc2RnLUVWWDMxVVlOaEFLTWpieW9EM0Nqdjk0UjBPOERHUU01c2NuMGpzTWN4c0ZCTVEwS1ZhdHFxNnhVTkFMUzhmVThVdThRZHgzb1BDOU1WaXk1U3VNdXFyTkRtZFltbW5QSTVTZHZMS3ZVQ0dJbF9OZVZSSnpRS2cwQlByc2wweVRvdXZ2NDc3V3FDMVdSbldJVFotQzBwRnJRNWg0QW03cldLaUtTejc1LVJ30gG-AUFVX3lxTE9yLW9nOUFIbkxzZGctRVZYMzFVWU5oQUtNamJ5b0QzQ2p2OTRSME84REdRTTVzY24wanNNY3hzRkJNUTBLVmF0cXE2eFVOQUxTOGZVOFV1OFFkeDNvUEM5TVZpeTVTdU11cXJORG1kWW1tblBJNVNkdkxLdlVDR0lsX05lVlJKelFLZzBCUHJzbDB5VG91dnY0NzdXcUMxV1JuV0lUWi1DMHBGclE1aDRBbTdyV0tpS1N6NzUtUnc?oc=5",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkpNNGlNY0JubnJ4WjRweGc1T1NtLVZPaVdlT1lQSWpNRU5xcnluVnZUd0J5c1VlZERnaTVhd2ZuZzRkcTFvVmdCUDlqQ0NncnBKVkdTTWRXclBUeDZSSmFveWJkSFgtUnVNbUlfeldPdjFvUDhiN3lLMUJrX0xiQ3dybEpodDlOMnpKM3hxVjBZdFMzWWlnazBCLXB2QQ?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "automatica": false,
     "telegram_mensaje": 57,
-    "propuesta": "2026-12-02T12:04:05.618870+00:00"
+    "propuesta": "2026-12-02T12:04:05.618870+00:00",
+    "aprobada": "2026-12-02T14:08:29.319521+00:00"
   }
 }
