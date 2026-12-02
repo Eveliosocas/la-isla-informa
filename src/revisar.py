@@ -5,6 +5,7 @@ Se ejecuta cada 20 minutos durante el día (flujo «revisar»).
 
 from __future__ import annotations
 
+import random
 from datetime import datetime, timedelta
 
 from . import facebook, instagram, telegram
@@ -58,7 +59,17 @@ def toca_publicar(pendientes: dict, urgente: bool) -> bool:
         return True  # la última hora no espera turno
     if len(hoy) >= MAX_PUBLICACIONES_DIA:
         return False
+    proxima = leer_json("ritmo.json", {}).get("proxima")
+    if proxima:  # hueco aleatorio fijado al publicar la anterior
+        return ahora() >= datetime.fromisoformat(proxima)
     return not hoy or ahora() - max(hoy) >= timedelta(hours=HORAS_ENTRE_PUBLICACIONES)
+
+
+def fijar_proxima() -> None:
+    """Hueco aleatorio hasta la siguiente: entre la mitad y vez y media de la media (40 min → 20-60)."""
+    media = HORAS_ENTRE_PUBLICACIONES * 60
+    minutos = random.uniform(media * 0.5, media * 1.5)
+    guardar_json("ritmo.json", {"proxima": (ahora() + timedelta(minutes=minutos)).isoformat()})
 
 
 def elegir_formato(pendientes: dict, p: dict) -> str:
@@ -96,6 +107,8 @@ def publicar(pendientes: dict) -> None:
             break
         p["estado"] = "publicada"
         p["publicada"] = ahora().isoformat()
+        if p["tipo"] != "ultima_hora":
+            fijar_proxima()
         p["instagram_id"] = ig_id
         aviso = "⚡ Publicada automáticamente en Instagram." if p.get("automatica") else "📲 Publicada en Instagram."
         if p.get("historia"):
