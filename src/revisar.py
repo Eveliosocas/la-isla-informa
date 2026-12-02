@@ -14,6 +14,7 @@ from .ajustes import (
 )
 
 CADUCIDAD_HORAS = 12  # una propuesta sin respuesta en 12 h ya no es actualidad
+CADUCIDAD_APROBADA_HORAS = 24  # una aprobada que no salió por la noche aún puede salir por la mañana
 
 
 def recoger(pendientes: dict) -> None:
@@ -36,9 +37,9 @@ def recoger(pendientes: dict) -> None:
 
 
 def caducar(pendientes: dict) -> None:
-    limite = ahora() - timedelta(hours=CADUCIDAD_HORAS)
     for p in pendientes.values():
-        if p["estado"] in ("esperando", "aprobada") and datetime.fromisoformat(p["propuesta"]) < limite:
+        horas = CADUCIDAD_APROBADA_HORAS if p["estado"] == "aprobada" else CADUCIDAD_HORAS
+        if p["estado"] in ("esperando", "aprobada") and datetime.fromisoformat(p["propuesta"]) < ahora() - timedelta(hours=horas):
             p["estado"] = "caducada"
             telegram.marcar(p["telegram_mensaje"], "⌛ Caducada sin publicar: ya no es actualidad.")
 

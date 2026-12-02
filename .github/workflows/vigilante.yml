@@ -1,0 +1,50 @@
+name: Vigilante (busca, revisa y publica)
+
+# Un solo trabajo largo hace todo el trabajo y al acabar se relanza a sí mismo, porque GitHub
+# retrasa o se salta muchas ejecuciones programadas. Los horarios de abajo solo sirven para
+# arrancarlo de nuevo si alguna vez se parase.
+on:
+  schedule:
+    - cron: "7 */3 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: estado
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y ffmpeg
+      - name: Vigilar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          MODELO_IA: ${{ vars.MODELO_IA || 'claude-opus-5-5' }}
+          ULTIMA_HORA_AUTOMATICA: ${{ vars.ULTIMA_HORA_AUTOMATICA || 'si' }}
+        run: |
+          git config user.name "La Isla Informa"
+          git config user.email "actions@users.noreply.github.com"
+          python -m src.vigilante
+      - name: Relanzar el siguiente turno
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run vigilante.yml --ref main
