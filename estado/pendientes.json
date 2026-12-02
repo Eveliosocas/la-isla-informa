@@ -524,10 +524,11 @@
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb29hdDNuZU1ZUVRwYnpUWlF2U3FCWXZfc01JU0xrbWRjTm41dll3UHZDanZYWDBOSlFPMFpMT0M5Znd0ODVfSmpieWhfQUxGOXEtU25Db2d0RGtVMEZScEZtMFZDd1R0Z1RzRUpMWkMybUhoN2RWdWUyWXpnV2R4ZWlCMmdjaVRaZzBaZjVnZU1LcS0wNmFsSkxPaVdScHhBMlJvTE5hR2Zub1o0QmpIbVlTdDJBZnpyS2J4TGdnOER3Qy1jcXVCZWFaRTVFcEhR?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelpaMl9tUlRWbFhZOXZXUlZfOHhieU5PUE5pYkJEQW56cTk3YzJxcTlUYkxtQ3lyNHdpM2ZpLVZRUklHaWhSRUFTNHJaUUt2SFlUcUU2cDZUSldNQjBRLXEwaTZaeUc3UnNreTVsNlZRajhER1h2ZXlWdGNmVzQtNGo3WEdDRl9GZHBTa3BWZEItYmJGM0lMMWVrSmJ1TjdxUXBjTDMyYnEwVXhnYUxjdHltYU9BM1JKa2U5cTJhekdLZw?oc=5"
     ],
-    "estado": "esperando",
+    "estado": "aprobada",
     "automatica": false,
     "telegram_mensaje": 32,
-    "propuesta": "2026-12-02T11:49:15.693246+00:00"
+    "propuesta": "2026-12-02T11:49:15.693246+00:00",
+    "aprobada": "2026-12-02T11:57:17.302477+00:00"
   },
   "b8d3919afb": {
     "publicable": true,
