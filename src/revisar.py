@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 
 from . import facebook, instagram, telegram
 from .ajustes import (
-    HORA_FIN, HORA_INICIO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
+    HORA_FIN, HORA_INICIO, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
 )
 
@@ -120,6 +120,10 @@ def publicar(pendientes: dict) -> None:
 def main() -> None:
     pendientes: dict = leer_json("pendientes.json", {})
     recoger(pendientes)
+    if TODO_AUTOMATICO:  # las que quedaron esperando respuesta de antes del cambio entran en la cola
+        for p in pendientes.values():
+            if p["estado"] == "esperando":
+                p.update(estado="aprobada", aprobada=ahora().isoformat(), formato="auto")
     caducar(pendientes)
     publicar(pendientes)
     # Se guarda solo lo de los últimos 7 días para que el archivo no crezca sin fin.
