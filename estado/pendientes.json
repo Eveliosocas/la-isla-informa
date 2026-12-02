@@ -753,7 +753,7 @@
     "imagen": "publicaciones/2026-12-02/673c8b0224.png",
     "historia": "publicaciones/2026-12-02/673c8b0224-historia.png",
     "reel": "publicaciones/2026-12-02/673c8b0224-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-acceso-a-urgencias-del-hospital-molina-orosa-se-modifica-temporalmente-por-obras-de-reasfaltado/",
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdzdFWTJlS0lmMjVudG9nbUVzVHRtOURwWnRqWHZEVHdUM053Vy1DUUF6ekdHVUhhaXlCd3BhdDI4QXZPTjdFbWpicFJYNUZVZnpkdEhOODdYX0V3c1pkWGU2V3JBa1VKRXZmbE5fbkZpVUE5SWJJR2taemJlSWVjWGtkTHBxdGtxdzI3MUxycllzQQ?oc=5",
@@ -761,11 +761,14 @@
       "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSS1JNDZDS0t0eHR2aXpiTUM2R3pSXzAwRDVvUzJ5ckRrN18tel9feWZIc25Ucldtb3lOUi1NZmVaY2I3TEtBTVUzVGtJb0FxQnlsVUQ4eF9kSWFJdElzcWR3YWxMSW1uX0tEZ2lJbGJCaWRzM3d1NWt0bEx2b2NSUFZlN0c5VXFIc1c2TUxHN2NMN0RLelR4V1pFVmN4Q3htcERyX0U5c0Y1aUR6WjZJUEZ1elo1d0RpeEVtVi1fLTRDYndkM21ZT3RDVkJFRGlybzd3WkxiTnRpbE9iTjNQOXUtaFBBc3RtVlJNbjZOT0R1SF9Z?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZVAtcEpuSGNKV1ZJZFE1UjNIMVhTUHpnNjNpdWZ5ODRmcV9jMWUxTWpTZ0x0bnltRVhIRGJEbnRRSk1XZW15eWlqWDBkcGFaR2ZDMzUxbW51UmN5eHhVV1V2bmRoYkxkcjd0UkFWc28wRG9fZ29EN3hWaWRqRDU0NF9VVFBMRmFzT2hqZWwyTDg3YnpEeFJIaWJHZl9rTDhzbGhOTEJNTVRteEJvQWRDTGxiakZLWHA3SVhF?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 55,
     "propuesta": "2026-12-02T12:04:01.982584+00:00",
-    "aprobada": "2026-12-02T14:08:29.319517+00:00"
+    "aprobada": "2026-12-02T14:08:29.319517+00:00",
+    "publicada": "2026-12-02T18:57:10.700644+00:00",
+    "instagram_id": "17879556681584292",
+    "facebook_id": "122095266393575456"
   },
   "d3d4731bdb": {
     "publicable": true,
