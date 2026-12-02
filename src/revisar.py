@@ -66,7 +66,7 @@ def toca_publicar(pendientes: dict, urgente: bool) -> bool:
 
 
 def fijar_proxima() -> None:
-    """Hueco aleatorio hasta la siguiente: entre la mitad y vez y media de la media (40 min → 20-60)."""
+    """Hueco aleatorio hasta la siguiente: entre la mitad y vez y media de la media (30 min → 15-45)."""
     media = HORAS_ENTRE_PUBLICACIONES * 60
     minutos = random.uniform(media * 0.5, media * 1.5)
     guardar_json("ritmo.json", {"proxima": (ahora() + timedelta(minutes=minutos)).isoformat()})

@@ -15,7 +15,7 @@ from datetime import datetime, timedelta
 from . import buscar, revisar
 from .ajustes import ZONA, ahora, ahora_local, guardar_json, leer_json
 
-HORAS_BUSQUEDA = [int(h) for h in os.environ.get("HORAS_BUSQUEDA", "7,10,13,16,19,22").split(",")]
+HORAS_BUSQUEDA = [int(h) for h in os.environ.get("HORAS_BUSQUEDA", "7,9,11,13,15,17").split(",")]
 MINUTOS = float(os.environ.get("MINUTOS_VIGILANCIA", "330"))
 PAUSA = 60
 
