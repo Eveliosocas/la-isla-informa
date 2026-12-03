@@ -984,7 +984,7 @@
     "imagen": "publicaciones/2026-12-03/d253cb900b.png",
     "historia": "publicaciones/2026-12-03/d253cb900b-historia.png",
     "reel": "publicaciones/2026-12-03/d253cb900b-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JNjE2SE5WUWZvaWVmeFhMRVRoUXRjM1V1MV9pdG5HTlFjb2hXN1NJLURKNjZPbUVSUlNySGFhd1VVZ1pmOFdtN0NlZWpMeklmVHZsRGIzU202S2d2YzVmVllUN0t3ZVZCQ2FGSHJmTG1MazNXNFYyMWdXSjBObHc?oc=5",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSkRLVHBxRlUyUTVCbV9CN21uTGFtbFJrZWNuN2FSMnpMY2RBazd2V2dRWGRBUXJPdEpmZWlsd180THplTXNzVzFRT3F6bENsb1FOY2EyMEJia3VOYmVERXk4R05KYWlTWUx2SnFENFAwdFh3Nl9FT1drcGRFMWRvWWxSbDZER1ZlSFZfZU92TWZmemxTUC15RTFNNDNlZzNOaUHSAacBQVVfeXFMTVFPUGVIZ3BjT2tBVXRUZzgydnpnTTdWR3FaMW5IMmkwV09KX3NNb3RQek5DWVlBQ2xzaTBXVUhYSXNSZzNTblhUQzhienFkSXdKUDRQY0hSN21sV293cmVsN0FubnZoUDlwOEMtSS1PcGFTMlBXbGwzVlJxTldndkxOeVF6WVJTUVdRNmZFeE1ZMklfWjNNZk9CNVVMdERDOUMxQVRsRjQ?oc=5",
@@ -1000,11 +1000,14 @@
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcEROaVNXUG5JRnF5LW5OWU53QnhkeWNNV0dDYjFCbjBfb2ZFT0o4ZWNFLXEydTVIaDk4cUp4SnR0Z1Y3UEd0bW9UQWtJQWYxMVg4MUVQN1MzZUtnWGxzR0M0bnEzS2xzU245ZnI3RlpYbDVOTk9FUHU4Y1hUVnk5RTFrVE1uQ2IwQzlRdFJTaXB4eGJWdVNmN3hLV1Vidk8wN1JOXzhzM2dfb2ZWd2RIWHJUWmNzYVVEYjVhUHdwREVhbkZvV0E?oc=5",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWJ5NGc5amcycHFEd1FfS01qTG9HdERrd2kwRWM1TGozeDVENkt5VE84bndFWFhZU1Y0dmR3ZzVLNDczSTJkT0dMcEoteVV0c2tMdjJYUER6QmpBeFgxU0UwQ3ZyMHpNZjNrR3NuRTRxRWQ3UmxRenpLMlIzbDVZSjgwVWFfZHR3ZURn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 76,
     "propuesta": "2026-12-03T07:03:27.675085+00:00",
-    "aprobada": "2026-12-03T07:03:27.675103+00:00"
+    "aprobada": "2026-12-03T07:03:27.675103+00:00",
+    "publicada": "2026-12-03T09:23:18.773400+00:00",
+    "instagram_id": "18130626100858819",
+    "facebook_id": "122095588521575456"
   },
   "7a9fea4d07": {
     "publicable": true,
