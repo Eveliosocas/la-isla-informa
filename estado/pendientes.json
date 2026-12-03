@@ -947,7 +947,7 @@
     "imagen": "publicaciones/2026-12-02/80dfb96ab7.png",
     "historia": "publicaciones/2026-12-02/80dfb96ab7-historia.png",
     "reel": "publicaciones/2026-12-02/80dfb96ab7-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/canarias-segunda-demora-ver-especialista-media-lista-espera-quirurgica_1_13711986.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-se-mantiene-por-debajo-de-la-media-nacional-en-demora-quirurgica/",
@@ -956,11 +956,14 @@
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMzZZeElyV0JlUFBEV2RHZnRabVhvNEtWZGdxMHhPeUxMZVlEblFtSC02Q0JXYllubmVSRUFHblR2UHZMZnFiQVMxT0xEdUVDNGJiMkFCNHF3MVp0MGY4R0hFQTRac2NCRXJ3SXJFQmd1aFZZMEZqT0NqMEZIUlVTMkttc0dQTUdONi1sSUhqQklid0UtRWhOMTk3YUw3WnBLZFFHTVhNeGIzcGI2a2pVdFppMXh4anFmTnZISDRKc2pweHYwV3FPVjJrSm9JcDJmN0J0MlNnU1A?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU3BwWWthQlE0eWRpcWFUQlRQNlcyLUVOczV5Zld1UXNMVU1KU1hfT0x3N3JOZWE3a2pxLXNHWXBobl9UQXJITFBmTnFoWjFRUnBJcm1FMENOY0JzdzRwNUtkd0lvLTN4Nk5wVGtvNHE3ZUM0N0ItbFIxUWxoejJ1N0pocTlhenlPLUNJV2NSNFY3eWtYWjJ6TklMRkVCbTNRS3gyTWdwb0t0QVJnRjBCX0ViMmNuTlEtX19uMlFVSHktRkw5alNPTWRkNVRvQdIB0wFBVV95cUxPNG9aRkdaTGx2RmtZbWJ4MjAzcjFwTmluc09nM2pkWHRIMXRBNTZVS00zOURGdTF6NVFuR3NwZjJFZHRLRy1ndVZCUEhVRUlEYnBfeHZ3UU1DVUg3TUZkNzdTVklOZjh5dTA5ZXhGa0h1SDd3SXZmaFlyNEZXcG4yTFk2SEJTVnJuZGxzVzdYUi1hb0s4MFMtOVl3NUhUTEVnN3pDWnJFb3dRb2hKeGsweEUtRWhIN1ozYmJwS3d2VDMtci1jbDRMWmpJV0kxLW9INnpn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 71,
     "propuesta": "2026-12-02T17:03:26.147308+00:00",
-    "aprobada": "2026-12-02T17:03:26.147327+00:00"
+    "aprobada": "2026-12-02T17:03:26.147327+00:00",
+    "publicada": "2026-12-03T08:46:10.530107+00:00",
+    "instagram_id": "18138655873731324",
+    "facebook_id": "1812898809960867"
   },
   "d253cb900b": {
     "publicable": true,
