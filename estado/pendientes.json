@@ -1153,7 +1153,7 @@
     "imagen": "publicaciones/2026-12-03/1250e4b762.png",
     "historia": "publicaciones/2026-12-03/1250e4b762-historia.png",
     "reel": "publicaciones/2026-12-03/1250e4b762-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-reconoce-a-nueve-personas-y-entidades-que-han-contribuido-a-conectar-las-islas/",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE92YlB4WkVOcU9tZzNKTndRWWQ0cDlfRERkQ3JrYl8zMnQ3T2VEblRRWTdwbktWME9wRDJ1TVYtaWhSVTcwWnV4QTRQbTRZeWxoY0dPdFVQdkRXT3FHdEVDbEp0c0w2dVZBQzc0clNfenRXWHI4?oc=5",
@@ -1167,11 +1167,14 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE92YlB4WkVOcU9tZzNKTndRWWQ0cDlfRERkQ3JrYl8zMnQ3T2VEblRRWTdwbktWME9wRDJ1TVYtaWhSVTcwWnV4QTRQbTRZeWxoY0dPdFVQdkRXT3FHdEVDbEp0c0w2dVZBQzc0clNfenRXWHI4?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVEc2Ung5bzdnc1hNZXVTMDdwQmVoNWNWZU5oaXRqbmxNTFpoM091bU9pRVBabzlDUFIzYnExdlR1N0tWUUQxdFA1UlM5SWZybjI2STBrTl9EQnBwczl3OW5BMXZydEE1Y2RiOUpDU0pjVmR4OXlZeEtOZGNQUl95c2ZET1VpM0Jva0dEcFcxZFYtc1hROW9Xckh4XzNFaHV3ZDdsT0RrWnhiWG9MZWp3TG9ENmJ2NGpmMXlRaVFVN3lQUHVHYS1rNDhPVnlEZFZBaEpXVDhTYw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 80,
     "propuesta": "2026-12-03T07:03:30.698436+00:00",
-    "aprobada": "2026-12-03T07:03:30.698453+00:00"
+    "aprobada": "2026-12-03T07:03:30.698453+00:00",
+    "publicada": "2026-12-03T11:30:30.556889+00:00",
+    "instagram_id": "17876530350648988",
+    "facebook_id": "2082158162402831"
   },
   "19584cd953": {
     "publicable": true,
