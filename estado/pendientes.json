@@ -1111,7 +1111,7 @@
     "imagen": "publicaciones/2026-12-03/1d2afe8c1e.png",
     "historia": "publicaciones/2026-12-03/1d2afe8c1e-historia.png",
     "reel": "publicaciones/2026-12-03/1d2afe8c1e-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/en-directo-eldense-cd-tenerife/",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeXBlWnJUa242UVRJQTFJWUNubXdEQUEtNDZJbUhlcmxRZm1Ka0o2ZXlWNVlobk5BUDR0LXlhdTFVZGFrSVYzSWl4OVZSZ25wY01wUXJ6NV9aV3FGTTZCbXpiZ2ctUzJOMFBvOGw3Sm9rUEd3SGJkNGdoN2pNV0RQYTB6YzI0RjREV2RlVVBqYS1lOWRuejFLNVh6U0lRajNfVmNNREJsUktRMTN6THh3bTcyT0V6RWt4S0tNaEdOVdIBxAFBVV95cUxPa2ZndWRHMTJpZ2EwdDE2cWRwT1g2NVhMYnE4bWhGd2RGWUpTRVRlUHZFRDBIN2FCYm53aFpfemlCYnVtckY4Qks5YkVVUVRWeUJSUjhjUFUzYkFBb0xKaHNTRlpRWVBiQi1vclQwNWVMSzlUMTFPSXJsMkxfcjZnU2FmNzBvZk10M1NhQXEzeFVNcjhITUREVkJDU3YwLUVxWmlCbmpHODEyLWt0TlhhTXItVVpGR2RDaUFhTVp3enhrelZq?oc=5",
@@ -1126,11 +1126,14 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHo3c2RlME9oam5qX2VIaEgxV2k2cDhhTHlaVG5uR0FZZGc1UDM4WEpLTTFfTG1IZFlFWjE0d2lNTjAya0JqekNEMFl0SzYxUHRlN0dLalhGaUJTams3OWE2M0FWWXJLMW9uMkJGMEJ2eGdCNjRCNUVGVUJTR05xMEd6RzR4Z2VCWHdHdEEwTGFkNE9ZVmFINGNJc2lMQmx2N25kbFFsQVBzTVMxbTVFYU90bHYtc3NnaVQyX0E2aw?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU1HWWg0WHEzM2lpa2FQbllUR2NvSHNpTW41YmVHMmpFNW1DN0w0Y0k4MXp3RGRUWmNFelh0dVJucHVlT28tY2hsb1dqVFRyTWFZZnExbUZaOEZPNFMyTGRjZWdYUklHdTdFNXJ6cjlJQWxzb0NDaW9lVVYxUl9pUGV4OXIxLUNqYllObVE0RnRsbXJxa1VIT2x30gGfAUFVX3lxTE4ydXBrcjc5TS1zelpFeEI2azhKRmF4RXFXTGE3N1pjelVvMEE5MndTaklPdjBTbUR2NW5CbzhibnMxOE5oQXNsd1c4VTNMSVhxU096Ql8zdVBPWjZOZWhuR2lhVzZrcEZEX1QzQUM1dW1nUGk5SlpzbTRiRnFfTjNya085aHJNOGhhWll6WXN5bWhBUGRORDVnTWR1a0Y2QQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 79,
     "propuesta": "2026-12-03T07:03:29.953128+00:00",
-    "aprobada": "2026-12-03T07:03:29.953144+00:00"
+    "aprobada": "2026-12-03T07:03:29.953144+00:00",
+    "publicada": "2026-12-03T11:13:32.735048+00:00",
+    "instagram_id": "18108828776369061",
+    "facebook_id": "122095644945575456"
   },
   "1250e4b762": {
     "publicable": true,
