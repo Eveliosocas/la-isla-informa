@@ -1276,7 +1276,7 @@
     "imagen": "publicaciones/2026-12-03/893172ec6e.png",
     "historia": "publicaciones/2026-12-03/893172ec6e-historia.png",
     "reel": "publicaciones/2026-12-03/893172ec6e-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/parlamento-canario/parlamento-canarias-primer-pleno-monografico-discapacidad-40-anos_1_13712946.html",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZDJwN01oUEFIRHF4eG1kRmZQN1dWYnl6aXZ5Y1F0OTZfZndsVklYcUxKZ3VDcG53dkpHaWc2TzJTdjMtVUxnU29PNWhfRFd4S2JpZHFBUC1BNEExUU0wLTFTTHQ0Q2VQWExkVkxaV2xtLWlha0UzVkFubGcxWG5RTXpoTGw4UEVQdE1xeWlnMEd2Q2lzMlhNbmhJRjNiRGNsOXBPUkVOcXkxeS1YOC1UdDNxeU93SmJoN1ZRbEIzOE1FNDZLZ0RIRmtzQQ?oc=5",
@@ -1286,11 +1286,14 @@
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxORkNRTHh3bVRneWU3bHJOVS1ITVQxNXFObklSN1prbzlxcVFpYlRKVlFiQ1p1bXNFclNSTGFSR3FRZDlJcGppVXVWdE9PNzI5emVja1ZuMHdBV1cwdEpCUnBKdUo2LWZrRS1xWGZlbWtYR1RwMnVsREh0U2pDSEZZWDRWbjljMExFTjB1ekk2MmRETTJtLUxCM3JVSTFJMDZaaFVIYkJhS2Jab0duZmxWTUwzZkplMi0tXzBuazhCWjZac3JDYkw3ZkpR?oc=5",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZW43dEtLYUdWdWViTXQxZTNlNzJqTFRFNkRUeTVPSzZ2UWJlb1F2TlFQamVJZ1g1Vk1QR2tkUEZERTNMU3k3QWlFcV9STFpiZ3BnZ2UwbHRWVU12LW9YWEpxeXQtYzVsVHVqQ191RUVyUEd0NVBPcER2OGV2WTdabXB3VHhXeGk3eEZQQmNhb2dZS1M4b0lRUHhiZkw1eXZsaVg2d3U3elNyLXkyS1gydG5sbHg3N084ZnhKVW9YV0xtbUpyVV9aajdWREoxaWxDaDQ1adIB2gFBVV95cUxPXzZkZUswd3JwOTQ1Wl9kMU5wT1k1Mml2LXU4X0JJQmpDRlNEN0ZwLXBYWE15UE5vNzlNNDI1aDZrSFdhMF83TjFpb1gzUTY0RHUzdTlCaGxYcnhsS3pwY3JpUUhtY0tkbVRKN1JOOWd6bXBSaURnajFoUXAxRzNCSTZlU3VDNVFqbUo3RVg5OEhJcTltb2JBZllmNmRSQ1htbEVBUVVvUnYtMWNqSkZhN0RkSk9QVUVlbXh2ZnI2ME0xd2YxblFwUkdDX2ZNbzlUOURwOTBMYWxSdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 86,
     "propuesta": "2026-12-03T09:02:57.480082+00:00",
-    "aprobada": "2026-12-03T09:02:57.480098+00:00"
+    "aprobada": "2026-12-03T09:02:57.480098+00:00",
+    "publicada": "2026-12-03T13:08:46.573068+00:00",
+    "instagram_id": "18171424933467808",
+    "facebook_id": "2041284489891823"
   },
   "fe5e31e1d5": {
     "publicable": true,
