@@ -1464,7 +1464,7 @@
     "imagen": "publicaciones/2026-12-03/8891a4780d.png",
     "historia": "publicaciones/2026-12-03/8891a4780d-historia.png",
     "reel": "publicaciones/2026-12-03/8891a4780d-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/intento-asalto-club-cannabico-tenerife-dueno-detenido/",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXdONnRpaktBN0hVUWZvUkVOekZlbWJMZUM2ZDdOSEM3aGc1bDFOY1FpSkI3VTVpNVdxeV9QSHplSlNOblU2cGQ2UGMyY3BUX1ZtamVVV0FIZ19HeHduTkMzYzFvaFM5cl9oX0d3SS1CVDJGVk5YR3VnbHlrMUt0cG1NWXJBOVJxSWhmSHVnc3c0cDdHNWhVcFlrdw?oc=5",
@@ -1473,11 +1473,14 @@
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHBSeUVfYV96Zkctb3FJWERBc05pWW9qaWdJR1MxTDEtNkVKZjhjX2gzQlVkWFRkekhNNHlzUDFzSjNUaFRQVjM1a1M1YTh3V1dGSDZmWkd1ZjE1SUkwUlA1TzBxMU56Y2N3dk54UnFpTHhITFUwMnQ5QkdMUG5TRV9NUmN5ZGJaRUdhbVA0MmJ6eWI4ZHhaVmVlcWNLMnVkOEwxcWJYVndDMlJhdjVzSEtSMVBYeFdtajFVUlhiazBfNkdEVzdmS3NOVUwtRGlfMnFjZFVpdw?oc=5",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUGE1NUxUQVR0WF9ybDhnMUZ6Nm5uOWdTY0JJVGJFU3FXUnFrNUxOcW9LX3d3dDFGdFRMMzdtVUpRX21wLUo1N0sycXFHRnVlVXJQTlh3SVV1a2F5Zkd1czVvZDZXd21saEJLekZIREV1eFlRc2VQbTBWbi1BTThzQXlzSWtQWi0zZ2xPOVhEcXNXejhYNDhKQ2JPX2c4Y0tWLXdRUXp3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 94,
     "propuesta": "2026-12-03T11:04:13.926402+00:00",
-    "aprobada": "2026-12-03T11:04:13.926418+00:00"
+    "aprobada": "2026-12-03T11:04:13.926418+00:00",
+    "publicada": "2026-12-03T16:10:34.497903+00:00",
+    "instagram_id": "18133013077831272",
+    "facebook_id": "4355977817996486"
   },
   "4d4fd0ec8e": {
     "publicable": true,
