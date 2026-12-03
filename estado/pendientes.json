@@ -1573,7 +1573,7 @@
     "imagen": "publicaciones/2026-12-03/44dc6964f9.png",
     "historia": "publicaciones/2026-12-03/44dc6964f9-historia.png",
     "reel": "publicaciones/2026-12-03/44dc6964f9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/palmas-gran-canaria-queda-puertas-capitalidad-cultural-20261203121922-nt.html",
       "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/navidad-patrullas-permanentes-palmas-gran-canaria-20261202132228-nt.html",
@@ -1593,11 +1593,14 @@
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpS1BIczJ0ZEkxQzA3VGFteWw2bTJUU3ZkMWhQSjgtYTh3VHU2ZndJRGlCaDE0ZlU4NHZMOHo5U25fVDQwbFhZQ0hjNmFjMHRCa3NEZ3lTTE9iYnhNeFlTSmNucDN1NHozMmZxd2JuWll5M2c?oc=5",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFByMW5pekFLV0lxWUkwUS1TZTF3RnB6S0dlWHprS3lVSjJYZmcteUNwenVTMU9Wa1NLN1RaZEMtLXZRZ1VFX1BJd1JTNkhMcExKVU9KdzBGX1RyOEU1TU02OFVlMmd2ZUJxeEpVQ1h2Z0pkdWNxc0wwamI0b0x5QmRHSlVZSGM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 101,
     "propuesta": "2026-12-03T13:04:20.801336+00:00",
-    "aprobada": "2026-12-03T13:04:20.801354+00:00"
+    "aprobada": "2026-12-03T13:04:20.801354+00:00",
+    "publicada": "2026-12-03T19:17:43.541460+00:00",
+    "instagram_id": "18137859907763454",
+    "facebook_id": "1149451154399366"
   },
   "21cfa3e0a0": {
     "publicable": true,
