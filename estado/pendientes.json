@@ -1621,7 +1621,7 @@
     "imagen": "publicaciones/2026-12-03/21cfa3e0a0.png",
     "historia": "publicaciones/2026-12-03/21cfa3e0a0-historia.png",
     "reel": "publicaciones/2026-12-03/21cfa3e0a0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/cultura/musica/palma-incluida-gira-mundial-jennifer-lopez-acogera-20261203113552-nt.html",
       "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xRXJpQWJRR1dUcFdOTHJvT1VnZlY5TGFtdmlid2ZHZGVzQTFYYVZHU0dxa1c5QjVzS2xOQTVpMDdTZDJRNU9vQTZvdXp5bXlJNTNiU004OU5waXJ3SGkzOEhJbHdNUQ?oc=5",
@@ -1633,11 +1633,14 @@
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkxHWU9pMDYtTmduVmhmaGtHS01iYkVwSFpNVXVMZ0swNWs0VUtBQk1VQjA5Z2NZdmFrb3FKbWRpazhIWG1qV3FuV2Ywa1hDWUdydlVPalNHanBRUWYzdUtLbmJhbUZBTmQ5VF9yNjN3NXozUk9MbHY2LXhfb1RNUmFmb3QwZ2dvbGZMaGJWbFA2WkVIU1N3blBDYm0zRS1nNUVlRVdOZ9IBtAFBVV95cUxNZktGcWhmWGZqY2ZaVk0tTUJfbnF0ZHlWc0w3RDUzTzJJRERwamZGQlJVd3JwTVlOaUNvd0JHd3JuUVhMS202Vk13M3RudTc5Mi1QWlNtZFAxWkxQamM5MWxyX2FvYjlYaFVVS0p5VUViN1Rrd1hOQkUyclhfUHh3eXlOblgzUFo2ZmtwSS1tU2YycEVnNHVid05vUE53a3hfTHNONXJiZmxwOGJiTU44YmFQOHc?oc=5",
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTdTckx3OUplZU51MWlqVndkaVg4bnhrR05KdERhcnhjcjVDT1VCVldmVjlQaldFb3phazJJamR4cEg3akNTVHFrcTdqLWlGNmlxRm5ONS15UE04U1FsWV9WamZKbFh1VjByS2FjZmpXTG4xODNOQ2JOMC04elpLMmwtTi1lVGxm?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 102,
     "propuesta": "2026-12-03T13:04:21.693621+00:00",
-    "aprobada": "2026-12-03T13:04:21.693636+00:00"
+    "aprobada": "2026-12-03T13:04:21.693636+00:00",
+    "publicada": "2026-12-03T19:58:48.085922+00:00",
+    "instagram_id": "18162351892502154",
+    "facebook_id": "1966922997807198"
   },
   "8cea6ce3fa": {
     "publicable": true,
