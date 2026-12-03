@@ -1194,7 +1194,7 @@
     "imagen": "publicaciones/2026-12-03/19584cd953.png",
     "historia": "publicaciones/2026-12-03/19584cd953-historia.png",
     "reel": "publicaciones/2026-12-03/19584cd953-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sucesos/muere-hombre-atropellado-avenida-maritima-palmas-gran-canaria_1_13712939.html",
       "https://www3.gobiernodecanarias.org/noticias/un-hombre-fallece-tras-ser-atropellado-en-gran-canaria-3/",
@@ -1211,11 +1211,14 @@
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONVpZeFRBNlZQSXJKc1VOeXVfUjdIV2IzajRmVGx5M1JlUl9yVnI2d2E2RkJiQlRDZmY4UlBFSzBNRl94dnV5VkNDaVIxdEVaS1JtSXpMam52UVRORHp2V3l3OVVQTU9jR3VQdkstemVVVm1DYndkRWU3WFB5STdvbTRJT012TDk5bWtSbjVNWVhVemlWY21lSTduUHdXWnZUTl9mYkdFbk1JN1ZJRm5uS0FlT1V6SHJBOG9Da0lNZGhYdw?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVW02aTNRWWpCWjh4UXBqd3hVUldoeXFXM29nV2t5V0E4SktfeXc4TkhTSzFSVFpPWTF5bEdyY0VMYy1RM0pwaVItU3R1bDVpQUVlT280d2U5eDlKZmxhMEJWSVppa3BpdmQ1ODRsWmlOYzNTdWxkUXVpRWJZTElQWXBuYXgtdXkxVFR2NEhTREZoUjFWSTN0Z25lN21uNHBhcXktZHpLZ1VWWVhRTW8tTmNDa2FEVFdlQjFzX1Jwa3LSAcYBQVVfeXFMUFp4aURfcU1VRnEyZFBTU3RvS2hXYzBVYVJKMU9maXpfU25TWmR3dHlrUU1fZHRfVFp1Ri1QZ1hITkxFRVJvZTVlNENnYzhobkEyZW5jSkFoMkpvbnpTeUxvY0FyM1hwMm5qQWlPWG14M3BYSmw5VTVuRjZiZ0xMT01Fdk1OLWhMVHNZZkhtZ2FMWEowMGQwajJTT2hOTmM3Wmd0VXFNMlU5dDZTSTFFS1B4SEZxXzR3dURBbkl6WlZ4ajRvM1FR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 84,
     "propuesta": "2026-12-03T09:02:55.865773+00:00",
-    "aprobada": "2026-12-03T09:02:55.865793+00:00"
+    "aprobada": "2026-12-03T09:02:55.865793+00:00",
+    "publicada": "2026-12-03T12:09:29.270610+00:00",
+    "instagram_id": "18106133759384883",
+    "facebook_id": "1828947308414919"
   },
   "bd312e12ce": {
     "publicable": true,
