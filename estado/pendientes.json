@@ -1351,7 +1351,7 @@
     "imagen": "publicaciones/2026-12-03/792ceaa825.png",
     "historia": "publicaciones/2026-12-03/792ceaa825-historia.png",
     "reel": "publicaciones/2026-12-03/792ceaa825-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/141-explotaciones-agricolas-recibiran-962500-euros-cabildo-20261203071700-nt.html",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmp4WTdwM3NrLVBlOEpEbHdGV1ZUSXFEZ2NGbWJZcVdiUjhrc2VlZEY1aUpEYkxHYjVNWHJPVllldDU1blNRbVkyY3lwWDVNdWFuWTlVUENDbTlHSFhwMThPZEFHcWxXZlBiWmdSYmdKaFZRSS1MRTQyRTBOckhicVN2QkZFZFVxME5zV3VKMnRVVl9MNFhiQy1FZmxibGR4OE9kSG5DRC1iQTExcGxQRjhnRVpTNXNK0gG-AUFVX3lxTE1DOERPdWJ6RkJabDMxS1JjeWw2d1BFZm5ubUlCZ0lTV3FmVkkzVk5vTFhDSk50c2xrR251Mm1FR0dEVzJpZERmSEZ3aW9TTDJGZmd6cDNSSm9XT0hUOFc4dVZUaldNdUd5eDF5VzRydGFJNlpDdWQ0dDdrU2l6LXJzLVlwREFsTVlwQmdGLTRVYnBLUFBKUENSYWM1OFVfZjRqaDBxT3dOUmx5bFR2UXJxTzhDNV9PR0c2ZFJiQnc?oc=5",
@@ -1361,11 +1361,14 @@
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW9xUEVpY0ZCVDlfQ2I0aUNuSTZIeTUwdTJZa3pNRFBtUXRKMFlaUG5rcXlqVXdGTjFoVkJYem5xSy1BUUEwVmpsbXN5d3VXYjQ2UkF4eXpGcU9VMXRwNWEzdGVQZGNNbWhBNEw0bGVjNWphOVFUalBPbHNEcm1wWExDSEV5WElHeDNnWTk5UjIyTXpKcWp1Q3YzamxVOTBmM05N?oc=5",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnZkNEN1TGgtS0lfS2hoY3NKNGZIemNaZHBncWFxM3ZyUC1wN3U5dWVyUUc1eV9TNy1aNWFWMkhMQUhBUmdiYnhtd3Z6VkJaekZNVGNEVXdIVUc1TzZWbFFDZFN5dkZQQkVYQ3BGTGhjNHBLWmE4WVN2VVRlMjJST1Foa2pRVTg5Zk82dWFlUENRUmxkSTE3eXQtdXpmMlBTeUlJcHlwZXM3c3BKd0xFakVzNUZJYkNRTGdmMEs2ZFYtRjFMM2c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 88,
     "propuesta": "2026-12-03T09:02:59.127581+00:00",
-    "aprobada": "2026-12-03T09:02:59.127596+00:00"
+    "aprobada": "2026-12-03T09:02:59.127596+00:00",
+    "publicada": "2026-12-03T14:17:39.434632+00:00",
+    "instagram_id": "18010813835791702",
+    "facebook_id": "1666862824883781"
   },
   "78f7e400f4": {
     "publicable": true,
