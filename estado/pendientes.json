@@ -1069,7 +1069,7 @@
     "imagen": "publicaciones/2026-12-03/481fe9a954.png",
     "historia": "publicaciones/2026-12-03/481fe9a954-historia.png",
     "reel": "publicaciones/2026-12-03/481fe9a954-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/fernando-clavijo-ensalza-el-talento-las-capacidades-y-la-aportacion-social-de-las-personas-con-discapacidad/",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUY3RXYwWDNCZmVuN0w5b2FNUG11bDZmRUg0QTJ0VmRxbU1adVExbnk1T29obXB0ekJlWnladkxCRURfdU9iS1ZXNUJPX2NLNmRMclVZdk9OZTc3UTNOYnhjRjlveGFGMC1oY3BXRVdxR0NMYWxYVm9nUVNEc3pVMXg1aDlzS2dVYnVlSG9GSjcyWFdNZnZKQllIVU9MZjljcVJ0NWNvcEpxcEp3bzNR0gG0AUFVX3lxTE5lZHQxdGdQX1FLYTJFZDFscWI4ZkY4QkVGRThpN1ZIbjdhMzBlekdJRlpyYVNSTUh1YVdiS09RNjd6NWhvVFFMWUhpQ1BpUi1ldm45ZEpOVlItby1QQ242M2w4MHJWQ1BxSzhjZG1tWlVXaTNrTXNxUjNDNnJXQTVBNlMwTFhJNDhScDZDUUhjQzdLYmZVU1Z4ekNqdl9fMzdjTXI5UVdpQW4xOWVITGNNQWg1bQ?oc=5",
@@ -1083,11 +1083,14 @@
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUY3RXYwWDNCZmVuN0w5b2FNUG11bDZmRUg0QTJ0VmRxbU1adVExbnk1T29obXB0ekJlWnladkxCRURfdU9iS1ZXNUJPX2NLNmRMclVZdk9OZTc3UTNOYnhjRjlveGFGMC1oY3BXRVdxR0NMYWxYVm9nUVNEc3pVMXg1aDlzS2dVYnVlSG9GSjcyWFdNZnZKQllIVU9MZjljcVJ0NWNvcEpxcEp3bzNR0gG0AUFVX3lxTE5lZHQxdGdQX1FLYTJFZDFscWI4ZkY4QkVGRThpN1ZIbjdhMzBlekdJRlpyYVNSTUh1YVdiS09RNjd6NWhvVFFMWUhpQ1BpUi1ldm45ZEpOVlItby1QQ242M2w4MHJWQ1BxSzhjZG1tWlVXaTNrTXNxUjNDNnJXQTVBNlMwTFhJNDhScDZDUUhjQzdLYmZVU1Z4ekNqdl9fMzdjTXI5UVdpQW4xOWVITGNNQWg1bQ?oc=5",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU28xcUV3OEg1SnM5eU1aVmFtWXNuYXh1X1hSQUp2MTA5aWFPclRrM1ZNTGFtUzl2bC1oZ0xvWVVUdVNKMWdVYnNIeDlzUE41eHZveVRWUUJQWm04SG5CQWJ4WGs0UzRZbjF1VEhKR0dVc25xUGM3MHFOdFV1WC01MG9nSGV4dFdOdW5zczBVOEhzNGR5bVhER2c3eFhoaWszQXZCWU9ZTlc2aGlzU091dlBPaWJoQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 78,
     "propuesta": "2026-12-03T07:03:29.221324+00:00",
-    "aprobada": "2026-12-03T07:03:29.221341+00:00"
+    "aprobada": "2026-12-03T07:03:29.221341+00:00",
+    "publicada": "2026-12-03T10:37:21.417229+00:00",
+    "instagram_id": "18184919719436338",
+    "facebook_id": "1472789777581744"
   },
   "1d2afe8c1e": {
     "publicable": true,
