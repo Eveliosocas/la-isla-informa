@@ -1238,7 +1238,7 @@
     "imagen": "publicaciones/2026-12-03/bd312e12ce.png",
     "historia": "publicaciones/2026-12-03/bd312e12ce-historia.png",
     "reel": "publicaciones/2026-12-03/bd312e12ce-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-dedica-la-navidad-2026-a-los-villancicos-canarios-mas-recordados-y-al-sentimiento-que-nos-une/",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjduRjVIUDhOZFhxNmNFMndvZElFOG1YVzFlUzZuaVRRYml0YVRnMFNlVlptY254VVF0SE9RU01qZWNCZlMtaDR3YlNtclYwV21qRm5UMS1kM3NDQ1FnczZVVldhNlc2a2tYWFJSRHpvcFh0MUZTZncwOUpRX0ZwaDFMOHRiTzV0NWJrbEJzMGg1QkM3NDI3T2h3YnVISWhQdnVtaA?oc=5",
@@ -1248,11 +1248,14 @@
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGJWUWctdGVzbmRtQ1Bzb2R2bjEwYkRzVmsycThzUVMxNzR3d0NOc2d3dXMzYjZEYkVUMFFFV3N4Z1hGWFkyS1JicS1YTFVxVm9pdTFLSjBKMEJTSEduRkxlWU5uQ240SGNlVG9qNVl3LTdUZkpERVZIeF9jbE8wREtoWE43NElHNjR6VU5nZFFnU3V1UWVqZTd2bkRUMk5FLXpxOF9qMTIyekRFeE9rbEZxTm9mVk04Z3VDSW9vSVVKbmwwZlQxNXM3ZTZZUFVSVG1Ec2JnMWpNb3VDMXRVY1BB0gHnAUFVX3lxTFBxdnpoUzZZZ2liRXZJNHpTQWM3cXZsV2RGUEQ1cmFlcWNtMUFSSG13U1ozSWZVeXFyWUFZeUpfRVh5UVN0WlROVlNiUVliQnVQRzV4djdqRmlzemFWLVdPb1hLampkTzR5U00wdHphRjRRT01BcVJ2Um9IcmstQ2dyUTZldlFNRGxlVDNtLWdRaGREUU8xTFFTQU9naTMzNHlWZzVGTFlzOEVLMllIS1h1ZFdTMVNaRDZIZkZpaFJOSkNXSGcwRkRfSHZpNFk4MTB5WGtyWGc3cHJFbVB2QjVWa3lVVE5Pcw?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXc4dXBpVDcxYXk2YUVBaWNuYmloVUF0MXRJUmw2YTMyaTdpQzRiM2RZSy1aOXEwQWlFdXpHTWNyUXgzWDQwN0dmdVVwQXA1SDJnYWE3M3VKZmZwRWd6S0pCcF9HaE5EaHlmM2FrMlVnWldnakhwdjJWampmTjVmTl9FdnFkYUhNY1hNVFdJc2YybHByX0RIcW40VHFCVFE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 85,
     "propuesta": "2026-12-03T09:02:56.750578+00:00",
-    "aprobada": "2026-12-03T09:02:56.750595+00:00"
+    "aprobada": "2026-12-03T09:02:56.750595+00:00",
+    "publicada": "2026-12-03T12:42:16.040691+00:00",
+    "instagram_id": "18445554331194119",
+    "facebook_id": "122095688385575456"
   },
   "893172ec6e": {
     "publicable": true,
