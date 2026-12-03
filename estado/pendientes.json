@@ -1427,7 +1427,7 @@
     "imagen": "publicaciones/2026-12-03/76c47bc0af.png",
     "historia": "publicaciones/2026-12-03/76c47bc0af-historia.png",
     "reel": "publicaciones/2026-12-03/76c47bc0af-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPek9wd3V0ZUtPYVpqSzh0alZsSEtmS29MLV9qNzJsM2p0Wm5oRXJUWllFVGp6ZV9SQ245VHdRcGhLNENiUVdSbldNTF83ZVVwaDBjQ19XREMzdHhiZm00eWdiTFRNenVvWUJ0LXJ3M0RoU2JBUmhKdDdlX0V5WWtSMHg3WERMdVpZVmUwb2RuSVBhM2o4cWs5SnlLM0NHUE5vRTA1SDA5cFFSdzNzNnRYejNtOVpzdDdtZU5ibmpFZWpNSnhoSDJHSC1XdlFsdU1nbHBKd09WNWUzMlBlVEJRT3hIOGdTUzd2czZobXdqVHdKUQ?oc=5",
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPek9wd3V0ZUtPYVpqSzh0alZsSEtmS29MLV9qNzJsM2p0Wm5oRXJUWllFVGp6ZV9SQ245VHdRcGhLNENiUVdSbldNTF83ZVVwaDBjQ19XREMzdHhiZm00eWdiTFRNenVvWUJ0LXJ3M0RoU2JBUmhKdDdlX0V5WWtSMHg3WERMdVpZVmUwb2RuSVBhM2o4cWs5SnlLM0NHUE5vRTA1SDA5cFFSdzNzNnRYejNtOVpzdDdtZU5ibmpFZWpNSnhoSDJHSC1XdlFsdU1nbHBKd09WNWUzMlBlVEJRT3hIOGdTUzd2czZobXdqVHdKUQ?oc=5",
@@ -1437,11 +1437,14 @@
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaGp2dWlQZ29zRmlzZXFyV3pSNHhVeXRicnpmRi0yUEowYUNfaWpJOUtYcFctVWR1dGliTHF5SE11WEREWlJnLVBQWl9vREJFOWdUQ3pWMGs5b04zSzl0b0tCLUVtUlMtNS1adFpnZE9Ob3ROeE9fdVhPX0ZFVkNBdFA1cEN1aG9XRVNDcmZEZ1FlV1hpV194SmNSQmtvMndVVXl6TtIBqgFBVV95cUxPNERPSlMtNFlxWENrWnVwZURpQkc3aHZ0a0ZDT2JaM2ZMZmJWcFFYbGJDeXk5c0NkTmVEUk10TE16NTVMRTVJMjdSZHhJS2s5VVdqS3F4VDVTcDBzTlF1WUh4d1FYN0tvNGluR3FXN25HejItUmdQV2RaQ1VkVEF1djNPRGlwYVoxbHJPaDl6bFhicVpyRDdJRFp1SWZHbThyNndKeFBUUlhUQQ?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlRSUmViMVIyT3RsY0J1LWFCcFdsOTBmdmlKbzc2aUJxYk56Zkw4UE82Ujkwc3Q4bUNpcXNFbW9qdVFXQU5XeHREcmFUY1BSakZVekktOTZhZTBDY19zZV9FczJwWkVya3NQQlVicVZXa3k0TVl3bmUzN2JCeGNPNmVpcHlpaDNWZDBQS1JpZGR4cWpmQzlnMF9RaHRHdVZFbmgyYjUzU3pfdjJGeXNieVJpdmZfckE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 93,
     "propuesta": "2026-12-03T11:04:13.210577+00:00",
-    "aprobada": "2026-12-03T11:04:13.210593+00:00"
+    "aprobada": "2026-12-03T11:04:13.210593+00:00",
+    "publicada": "2026-12-03T15:38:18.517297+00:00",
+    "instagram_id": "18144281653617981",
+    "facebook_id": "122095771287575456"
   },
   "8891a4780d": {
     "publicable": true,
