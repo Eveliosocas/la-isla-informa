@@ -1028,7 +1028,7 @@
     "imagen": "publicaciones/2026-12-03/7a9fea4d07.png",
     "historia": "publicaciones/2026-12-03/7a9fea4d07-historia.png",
     "reel": "publicaciones/2026-12-03/7a9fea4d07-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/accidente-moto-tranvia-santa-cruz-tenerife/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sucesos/herido-motorista-colisionar-tranvia-santa-cruz-tenerife_1_13712463.html",
@@ -1042,11 +1042,14 @@
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUjJhRHltTHNuYlN0clB6ZF9GTGhqRFdxNnlURnFHdHZFZk15Tkp3YUN1ZXlvSHEtQXlKRFczUklHbTh0Wl8xR3d1djNPcnpIX1lYQlpGSExtSVV1SnhZVHZKWktITDgwSkNjR2FYTDNsaWFXOElNUDVLay1ncngzQURRR09qQ1dRVG8ydzNwcDFTcnlvYXEyN1RQZUhDcjl3bjhiZm8wOXUybTFqeGVmZ2h0ZEJaRUFZeWIyMFY1WTVfRXJKSk8zNTdPa1V2OV85X1BiSk9tOGJnYUVwcDhHT2RzOUI0YUpZSUE?oc=5",
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQzk2WnFQVU5MRnRrbDA4d0lhTk1BOEJvR0FwTmdXXzVzYnExZVdNX0FCOEFQUmdYTGxYREVKZTcyQ3VweDFGWEc5SEhmMWFPaFM1Qzl1Y1dsZWFWVHBUczl0cEpRVmwzNTZ0UmFCWnV3X2F2OVFlWTVnbm10ejVMTmx6RHgtd1VzOTZhZjJ3UDU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 77,
     "propuesta": "2026-12-03T07:03:28.399468+00:00",
-    "aprobada": "2026-12-03T07:03:28.399484+00:00"
+    "aprobada": "2026-12-03T07:03:28.399484+00:00",
+    "publicada": "2026-12-03T09:51:15.115288+00:00",
+    "instagram_id": "17915641665570398",
+    "facebook_id": "1511357034218141"
   },
   "481fe9a954": {
     "publicable": true,
