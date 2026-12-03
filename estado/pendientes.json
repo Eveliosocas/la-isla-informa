@@ -1313,7 +1313,7 @@
     "imagen": "publicaciones/2026-12-03/fe5e31e1d5.png",
     "historia": "publicaciones/2026-12-03/fe5e31e1d5-historia.png",
     "reel": "publicaciones/2026-12-03/fe5e31e1d5-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/islas-canarias-se-estrena-en-el-astroturismo-digital-con-la-primera-recreacion-en-tiempo-real-de-su-cielo-nocturno/",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxONi1WYXloSU10S3cwNFl2VWJ2SDNJUjE4Vm5MVWJhTWZUZGVPaHZNR2tCVzVJaXViTk4xekhZa2l0aUJQVTZqWnlFN3FDYjBnb0RlT3pmblotNG4xVEJ4b0lTeGhXVnJYNTJKWXFQZmZ3c2kxTWcxUVFOQzJ0ZURaLUNmWm1nTWV6dHpodUNmbE05S2NDYnJXd3JSMWFtd0dKcnc?oc=5",
@@ -1323,11 +1323,14 @@
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjF4amRHWVFOQlJBa2hXNHNMem44SzhJVWVPcUVKMkxHaGozUVN1VDBrSkRzVEl0eGxDZVJaNHNFQ0VwTkJNbVFjMTVBWmoySzdTYVc5bm9wRmpqbWlydkp5OTVvRTNUd1dCSWxKd3ItM0pqLTVNVi13TGtKRG9KbnBIaXZGVkxUNkdrMG1rNDBBTkVZSm9mdlo2MkNRMUlfMGhZYXhaVUNFaVNqWWgzU1V2czRGQTJpRGZ2WS1jSXdaRUpFM2hjOQ?oc=5",
       "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBNm5wMjdxR1J3N1dLdFRNVVpjZUVJd2Y1dkNLY21YY2puemcxM0p6d3dKRlFNN01IaEwxSWFEdkk4a1NOclRaZFVqZE9fZHJCblBnOEU5dFlUSVVHYUlWZjFDOA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 87,
     "propuesta": "2026-12-03T09:02:58.256958+00:00",
-    "aprobada": "2026-12-03T09:02:58.256993+00:00"
+    "aprobada": "2026-12-03T09:02:58.256993+00:00",
+    "publicada": "2026-12-03T13:32:22.446694+00:00",
+    "instagram_id": "18403350775204011",
+    "facebook_id": "122095713249575456"
   },
   "792ceaa825": {
     "publicable": true,
