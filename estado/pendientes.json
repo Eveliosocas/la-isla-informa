@@ -1501,18 +1501,21 @@
     "imagen": "publicaciones/2026-12-03/4d4fd0ec8e.png",
     "historia": "publicaciones/2026-12-03/4d4fd0ec8e-historia.png",
     "reel": "publicaciones/2026-12-03/4d4fd0ec8e-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-supera-los-150-000-autonomos-por-primera-vez-y-alcanza-un-nuevo-record-historico/",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTFSVXZybFk1eWNsTGwtUWYwTm5IRURIRkdpNlFpSE0xLXJDZ000cFZ0Y2JQX1F3SmNwX0d2NGNFbDVRb3hYQlBHSEVWRFBrclR5eV9SVFg5ZVRlXzNKcUc4aTZUb2pwdGVRRV9Ibmo3SDNfUUxlSVNfMGFDTmtQY0RBSS1FZm5TV3BUZ3FGcFMyNWpiT2tyZEpmWHhLZEhDeVJuSkZ1cjFwSmVDZUVBeHV0bE1rZzNndnV5LXBjVXlwR0MycE5GbEJKRkpUR0FXa1J3VjNn?oc=5",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc25HRUVIRnRSdnVVTFI5R1Z2TWlfUTVLeG1LSjFxaV9XTHJDY3hmRl9kTjY2TFJGZEwzbkw0b1RZQl9XQ1hpTmxpbXE1cWVlVFVOT2R4YTRNVFZyYmpzemJMNHF1RTFRNzVyZndFZnZJNWdVdGZiZjdKbXNldGhRUFY3S0txUVhsd0E?oc=5",
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2JnM1ExMXdvWVRjN3JqaFRXb1hkWGZuSWkzQ0hWWjRNNnN0Q1lPOVQwczNoZHBLR1JJaU1kOVJFRjBNVmo1MDM2dWNzVndmSGdmc1R5LUFURU9iNEdhM3BrLTRBWWZDeGFmZUFUdEhCX2NUbjRRczdYb2RDRXZlS2pn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 95,
     "propuesta": "2026-12-03T11:04:14.658908+00:00",
-    "aprobada": "2026-12-03T11:04:14.658925+00:00"
+    "aprobada": "2026-12-03T11:04:14.658925+00:00",
+    "publicada": "2026-12-03T16:36:32.017252+00:00",
+    "instagram_id": "18428883817154120",
+    "facebook_id": "4709168542652837"
   },
   "372353cbcf": {
     "publicable": true,
