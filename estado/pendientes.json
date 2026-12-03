@@ -1630,7 +1630,7 @@
     "imagen": "publicaciones/2026-12-03/8cea6ce3fa.png",
     "historia": "publicaciones/2026-12-03/8cea6ce3fa-historia.png",
     "reel": "publicaciones/2026-12-03/8cea6ce3fa-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/prealerta-calima-canarias-2/",
       "https://www.eldiario.es/canariasahora/tiempo-canarias/prealerta-calima-canarias-puente_1_13714077.html",
@@ -1642,11 +1642,14 @@
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tY2pCQU50Vlhfd21yTktsY1Q5eTFudGRPTUE1NThaMm9nYk93MHZseDlDNjFTOFlmdWo3bV9ZU1FmSUZNcngtaE1TcDNzaEpBbUt2SVNEWkNTRnRuWC1kUjhnM1U1eS1DeEMyVnhVek5fU0dlT2t2Y05pUGhkUdIBgwFBVV95cUxOTXJQdkMwVlliRkJhS0ZIR1Z0VW5weGJsWmJiVkk3S3lwSkR4UWhrTlFsZm04eXFnMklTMktNYkl6aVpnNjIyLXpmQmpqbHJrRXhGZnZFLXRRdDFrUjlPY0hieWxwbU5hRGNwSjJMT3FDS0pZZ0szWUVzZTF5MUhSU2tIZw?oc=5",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2haSXcySVZmVC1BX19QZHl5MTFmSkpZTE53RU1aMmFzcGpnSklDVXU3ZWE0MHpQSTV0VERFTG5Hc01FSklGODh0V3ZacUZZTnNVMXJwbC1jTlFSTVl0UWJ1VW5TMEZJenN1dl9XN1VxMHVCdzBHcHQ0YXYwZkVNNGZJUlJJeWplcW5EM3RKVDJ2aHJOZlA2UGpMOWNsdUw2VF8tU2YzSGJVZjA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 103,
     "propuesta": "2026-12-03T13:04:22.721954+00:00",
-    "aprobada": "2026-12-03T13:04:22.721972+00:00"
+    "aprobada": "2026-12-03T13:04:22.721972+00:00",
+    "publicada": "2026-12-03T13:04:56.394517+00:00",
+    "instagram_id": "18456358711127935",
+    "facebook_id": "40395826563396261"
   },
   "bc99319917": {
     "publicable": true,
