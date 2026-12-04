@@ -2270,7 +2270,7 @@
     "imagen": "publicaciones/2026-12-04/222bbc9bd0.png",
     "historia": "publicaciones/2026-12-04/222bbc9bd0-historia.png",
     "reel": "publicaciones/2026-12-04/222bbc9bd0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/canarias-identifica-13-656-edificaciones-litoral-5-500-encuentran-dominio-publico_1_13714642.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-presenta-el-primer-censo-de-edificaciones-del-litoral-13-656-en-zonas-de-dominio-publico-y-de-servidumbre/",
@@ -2282,11 +2282,14 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOHpxTEhpMWh4MGdCWUNybk9zd2YyZzV3UkxKc2QtNTZfTWVqZTNValJsUjU1X1NUYmFmV0xVSG41MmdyeDJFQ096dHM3b2FmbnE2YnhRNDlEYzFqeGxJYkdJN1dtUlkyQ0U0Q1lfdDhmM2FCelBxX2k3eUZQUkttbGJyaFJtOVNWYVNVX0p3U3VnWHJKOHJlQWQxbWhHdWkybE83YjlEdjUxQVEtWlozUUNNV3pSSDZ5WFZUWmtSZjB1clRkaDYtU0hUMWJLWUg2aExNbWVrUVhudm9K0gHiAUFVX3lxTE1SUDJyR1UzbVppMHpDQnJwcUdRRFY2VVJiYjRFY2VfT0hqZk4zZGpxR0JhNGc3QWROeWZlTkJiUnVObjF5YU1RemhRaEVZdkIwMXU3dW9abHNiNTI3T05GR25CNXBnU0pkTXhSS2hKZHFwS0l4bEJCblNzSU9ENWQ3VmVPSHRoY0FDTjB3cmlNeGhvY2c0UmRPVUJ3MmhtYkYyZmlBdGZEZVduVi1iYWtmZERDcHF1RTdSclNLSVpKZmJBMU1MM3JMU3JISzM4R09ybEJBSmMyekQ1eFcyN0g2c3c?oc=5",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVJ4a1RzRTdmSEx0akpEYWpRMDNXQnBZRWFBR2lQY3F2R0F5dHFvRG9LaTdqTUd3alhxWHdpUDZRUGF3RUtWdDBVMTQ0NFc4UjNGVDNGUE52Wjhib09aWUJjN0tvM2s4bi05YTFYOUptblN3WnZBNjMxc19VVm9QT2hpUmliRHE3c1VPNWsyWWhIQUZpWTAxRjNCNy1SZWpHbFowN0owcGhUQ19rNWE0d2VCc25qYXZuREdzZWRGMnVVR3Bka1N4VlM3aw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 129,
     "propuesta": "2026-12-04T07:04:13.916470+00:00",
-    "aprobada": "2026-12-04T07:04:13.916489+00:00"
+    "aprobada": "2026-12-04T07:04:13.916489+00:00",
+    "publicada": "2026-12-04T14:58:51.859360+00:00",
+    "instagram_id": "18121580009104263",
+    "facebook_id": "1853518772507861"
   },
   "16367e2522": {
     "publicable": true,
