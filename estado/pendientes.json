@@ -1894,7 +1894,7 @@
     "imagen": "publicaciones/2026-12-03/b47360775d.png",
     "historia": "publicaciones/2026-12-03/b47360775d-historia.png",
     "reel": "publicaciones/2026-12-03/b47360775d-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/joven-devuelve-39-decimos-loteria-tenerife/",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDRESGRialoxWWVFcldsb05WcUlEOFh0S2hrUEw1NkREcjJ0cjFfemJtUXNpbWxJRmpaTF9laVVJNWNaWHhrV0liRWlGdnpwYmRpM1BoUWE4aUNocTFYYjVRbkRMZWtmdlE2N0Z2MkcwNktLay05a25UUTZNbTh3VUg2VU1wSnVCYTlZQ3dYeGFnRVF5andwdUEwY00xeXZ6SjUzSg?oc=5",
@@ -1904,11 +1904,14 @@
       "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSjFEd2NMV2JSU0owdGtGd281ckpvSU9lMEZyLXZreWhDOTN0UUtLX1Q3RHplNks1UDdyUUl4RzlGMHd1QXE2U25za1lpcmQxbURzSmkzZGxoV0xzMkdEaHNfd0t6VDJDT1VMQzdxMjZ5VzJ3ZEY1bVh4QVpXZ0k2T19vRm5nWG4wQ3dla1FPMXg3SEtFbExXd0Z5MEpJMDRKbndWQjh6emlpbnJ3LTVqdk80WWxYVk1BV1M1aUtWMXB4OEt5RDZTQkhfWTNYZlpxNjhxMGVUMHdxUzVtZ0h6NVB3Nmw2Q2ZacmJwNlc4eDJJR1ZraklsYmpB?oc=5",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONTZ3M1hoMDN3azQ0X3F0UzhUWnhKNjZMb0kwX2l1ak10Qkp2NXZXQ19MekRIa1Q1N2pvMGJJMjBROWVMdWdmQVNFd0VzWDV6aW84bXFtOV9QWU9yemNXbmFSYTNzOGNpV2wzV0VaMUtyR2pFTm93TWZrTVpaRHE2b3ZWQ2JGQmFTcTMzWEgtWWo1RnBtdWF4YTVNOHV4UFJ3MHh6Sm1Ud2tLNzBKNmlMQmxNLVlFR2syak1uaEtMQUpxSDJVUUZ3ZGNFemc4QlNCbDdKcFlTM1pPS1M4UnVRaklETXhFaEVhQmg0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 114,
     "propuesta": "2026-12-03T15:03:37.972893+00:00",
-    "aprobada": "2026-12-03T15:03:37.972912+00:00"
+    "aprobada": "2026-12-03T15:03:37.972912+00:00",
+    "publicada": "2026-12-04T10:46:38.071813+00:00",
+    "instagram_id": "18159601702598700",
+    "facebook_id": "2233052014303251"
   },
   "972f19378a": {
     "publicable": true,
