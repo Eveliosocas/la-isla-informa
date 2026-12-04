@@ -1854,7 +1854,7 @@
     "imagen": "publicaciones/2026-12-03/ca33efb032.png",
     "historia": "publicaciones/2026-12-03/ca33efb032-historia.png",
     "reel": "publicaciones/2026-12-03/ca33efb032-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/detenido-canarias-fugitivo-agresion-sexual-menor/",
       "https://www.eldiario.es/canariasahora/sociedad/detenido-gran-canaria-joven-acusado-agredir-sexualmente-menor-francia_1_13714330.html",
@@ -1866,11 +1866,14 @@
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV3JYUVdzZHNGdmRHNXVEcXRGV0J5eVdqY0ktdk53Vl9pVzZHekE0UWZTX2JBdl9SY0U1ZEluQ2RYdlQyWUg5UEQtNl9QNGVRSjBDdHB2Vzc0UmhWcmI2MWw0ZW1ONFIwclJjVVFpUmNfckd4ZTcwODJ1ZDUyOFNJWW5ZTUZTREVTQjR3OUNLRWdBcDdzWWM4RWoycTZEdlBRUnVSUGRId3hzcmxUMW1TbnZPY0FKSzY4RXdETXZyaGJSR011VkNnY3hORm5tSjBzaEROa1hGak9mSFYxQXVtN09Odw?oc=5",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDdzZ3NlMVpFa1hWQXlhYXh2eWwtWTJvb0xrNmpja0NRU1ZYZnRxSktxT2VKU3M2Qmd0X0diTmE5Wk9pd0VZbWN0aE1iclhRNE1LaDBwODE4Y2VISnF6cnVUQUVwYVQ5dGwzRjFfQ2xaQ3l3NWhzdWlfSzVFQ19TWmNtNVNOOU82a0NNd2pPQ0VnbGZkdUxj?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 113,
     "propuesta": "2026-12-03T15:03:36.535169+00:00",
-    "aprobada": "2026-12-03T15:03:36.535188+00:00"
+    "aprobada": "2026-12-03T15:03:36.535188+00:00",
+    "publicada": "2026-12-04T10:06:35.862676+00:00",
+    "instagram_id": "18157364326537243",
+    "facebook_id": "2414441352694201"
   },
   "b47360775d": {
     "publicable": true,
