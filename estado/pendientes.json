@@ -2310,7 +2310,7 @@
     "imagen": "publicaciones/2026-12-04/16367e2522.png",
     "historia": "publicaciones/2026-12-04/16367e2522-historia.png",
     "reel": "publicaciones/2026-12-04/16367e2522-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/migraciones/llega-el-hierro-cayuco-personas-migrantes_1_13715681.html",
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclUxbHJtR0xrNDIwOWsyZlZSRUl4bjhNUUZCUzFaS0pBLTdmWTJSUGlSUk9XYy1Tb3RsZkxGbVprRkY0ZXYwUHR1NE9nQlYxYzdVMnA5TE03Tk9yTGxneDFubTZPMUN5SVNGd3pzVE1uYjdPN3hVc0NaSHdHa1luWmsyRlROb2pSTi1kYmtaRTlDYzVUa2ZVOTBaYlRsMVZJTVRjSXY4UnlBMVU2eXBmctIBsAFBVV95cUxPclUxbHJtR0xrNDIwOWsyZlZSRUl4bjhNUUZCUzFaS0pBLTdmWTJSUGlSUk9XYy1Tb3RsZkxGbVprRkY0ZXYwUHR1NE9nQlYxYzdVMnA5TE03Tk9yTGxneDFubTZPMUN5SVNGd3pzVE1uYjdPN3hVc0NaSHdHa1luWmsyRlROb2pSTi1kYmtaRTlDYzVUa2ZVOTBaYlRsMVZJTVRjSXY4UnlBMVU2eXBmcg?oc=5",
@@ -2320,11 +2320,14 @@
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGZ1SnJ6eFkydWx5MzczVW1IazIwVldla2VlNEc3VkV0cFdsZXVyQkVGNm1NbDV5UDRmQUI1ZXk0bG01bVVMTGpISkE0TEFrSkJmQ1A4Ym9YUTdVV1hyRnhoNkhQSHpsclN2U3pmTHd3TGFNTUJwZXdxWG9IbG1tQlRfOGxnekot?oc=5",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDc3TU50NW9yR096aVRsOVBENmdnaks0QmdSNXBLSkJabVdSZEE2OEQyM3dDTnozcW9lem5CZUVTYmkzbVRSNGJuODR6RDQwd04wQ3Q4eVczQW5LeWRhYlltUnJnZnI1MWNvWjBCeDRUcVJGRmU0M0JMMDZ3UlhRVmpqQ1piaF9RRG92N0YxMzVEV3JIOGtRNEt2S3ZlTEl6a19XZUFCa3JaYnhxQVMyUnhfX3l4ZXBMTjNJWUowYjlfVUE4NlZ5clB1WlRhVzYzQlB4a9IB7wFBVV95cUxOSWZVakdnOWRYM2FvQ0xuVnk1ZzRyN3ZOSE1xaDFfRS1rR3E3TUVfc0pBNVdUdE9FX09xaldvZkVEcTVlMnU0NUoyenhQMFJGSGU1T2RnOERrRnltTy1WT3RDc3VvYjdHUFphNHJQX3RXc0pJbWNRTWtnQnI2OE9KeXRuV1g3RHQxdnpJZ29oVm5BRzRWZmFfS0ZzMDQwZnBNeDllQklzSmFiWmZtQzU4MElybVBHYlJpQUhsZU5oN2NvcnJkQkRQZnNzTEVPZWhNLUdweUQ4eDJfalRFR0RuSkJxaW1OMVk3X2V0bUhMRQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 130,
     "propuesta": "2026-12-04T07:04:15.789292+00:00",
-    "aprobada": "2026-12-04T07:04:15.789311+00:00"
+    "aprobada": "2026-12-04T07:04:15.789311+00:00",
+    "publicada": "2026-12-04T15:17:51.389881+00:00",
+    "instagram_id": "18121476056283606",
+    "facebook_id": "1799722807802712"
   },
   "b38818bc7b": {
     "publicable": true,
