@@ -2099,7 +2099,7 @@
     "imagen": "publicaciones/2026-12-03/4f7e2c7f07.png",
     "historia": "publicaciones/2026-12-03/4f7e2c7f07-historia.png",
     "reel": "publicaciones/2026-12-03/4f7e2c7f07-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/las-medidas-preventivas-frente-a-la-gripe-aviar-afectan-en-canarias-unicamente-al-municipio-de-pajara/",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLWhvQWY4OEp6RFl2endiX1pZYk9mam5na0VpZy1ZTy1mdFY2MzZxMDJHc1Rzc0hTVERNbTN6S0M0UGFOX2RSQXdScUZWTXZndGUyZUFtdjVmZENDMjdILWdCZzFnRkJhb25zdjRIcHNwcEVOdy1wSEJUMHhwMi13OXIwT2FxRTJ5SGpTblVsaTRBV2QzV3hTTk5sSnFuRVFGSGg4LXFnZjRzNV9vRC1vczZFUHZ2S3lJRU1qYWhFUmdLY2dvTE55aGJSS043aDFkYUpCM2RB?oc=5",
@@ -2110,11 +2110,14 @@
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb2gxLXB3c3dXMGZQdXdUX3pTLUgxdnYxY05rV0R4cGlsNzVqTG85ZnNDMVk5LWI1UGltWjBXN3BvdEdxWnh0NERhcWRWODBNSGprVWp5YU1XMWNVT1RLMEc5SnplZXZSdTVqYk5SNThvZDV1R0pUZ1l4WTVoQldOY2ZSUlRvYUJNcG1kQVlHS0lHWDhyUzJ0akJvRU5kMUpsdXRZQ2d5eTAwaWZIUzJGNGVzcFpBSjhjSGFEQzJBTVV5V1JHRzZvaF9rYnk?oc=5",
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQVhqRENHNE5YRG1XdFNsM1hrT0lZdTZVaTRydUYwZzRobFJlREVMNEZlZzRnYUFqa1NpRVBKRDFUR01sSGJBOEdGcVFBeFlfYVdpd1Z4UXBxUzltak1BdEpjT1NMTHhYNms2dTRtNHNLeHlieDh6REh0aS03NkRJbkJVMi12cHVFRmJOaXdfUzFsd3RPZGZTSUZXazF2OHRWUjdYM0UxNG12TWY0M19rUEVYTzJsQW9kZnFiYjFMZnowTy1SN1dzUk9Fb0IyYW1FR0J6RWFYNlFnSU9sVW9HZVNvbDVVaUdvMzNnN2Y5bDQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 122,
     "propuesta": "2026-12-03T17:05:56.006161+00:00",
-    "aprobada": "2026-12-03T17:05:56.006178+00:00"
+    "aprobada": "2026-12-03T17:05:56.006178+00:00",
+    "publicada": "2026-12-04T13:17:27.043636+00:00",
+    "instagram_id": "17919721854552937",
+    "facebook_id": "122096435517575456"
   },
   "49ed7c0726": {
     "publicable": true,
@@ -2776,12 +2779,15 @@
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNckI1WC1fUW45QlZHV3pNMFJkQkpNYWp5enhiZkktUHdpdWZvbndZME9OR3I2YVVBQ1Z1VHRKeHdxcjRTcWZhWU5RQ2xXZXJDMU9rUVJ6MEkxOXBWWVhpNWNZNTltZkNUMm5ZUFA2cjh0dkJBS0JwcDk4TTl3SFJXQ195Z0R1QWkwWkpzT19lY3ZsTHZpc0Qtekl1NUJmTTFGVXdvVlJrV0d4WWN4OWlxNFR1NEZMcTl1aFBiMENvQ3dvODlYSy1BX3V4aU1jR3FHMnV5bXJjMVRTdHfSAeABQVVfeXFMT0IyUFVyeEc1S1dxZ3Y4MGoySFhqTmhLc0NPcDFvOVE4NkNILWdxUjl4V2s3S093dGJRZTN3a3QxQWFqZE9lZ012d0hLSDRra0Y5M3BsQXB5LXd1R0ZUX0dkVWtrTzk4NmduNjlsUzFiNFR2MEJRZm5fQmxHSWJZTWV5Q0laUFV1RjBRNFpudnRxRnRCa0tJNExscHk3cVNnRVZmNkZTWFRBcVR1Wi1vdEpOOGFmTTkwdGZBMlZBR2kyLXNnUldTYTQ0OWxUMHJFLTZKQ01NbU91WEM0NHpjU3k?oc=5",
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzR2QU5md3JudmVnOVBBVEJzTW1PdlZtM05pVXVrSWlXc1NOUFhpMDJHS2F0UE1RbUt4M0FTZmZYX3VyNGtTWVpMTHdEc0lSZlAwOFQ3bnA3bV9TRjNLOHQtMWZ0TlctMlNIT2xnMnhlSkdHa3lyc0lzblZ6bzA1Mk5pNmxBT0hfTmdkMHJsMWQ2Mmo5cFg0d3ZoWHpwSHU2?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 154,
     "propuesta": "2026-12-04T13:04:49.244533+00:00",
     "aprobada": "2026-12-04T13:04:49.244550+00:00",
-    "intentos": 2
+    "intentos": 2,
+    "publicada": "2026-12-04T13:17:07.179965+00:00",
+    "instagram_id": "18143043481650006",
+    "facebook_id": "1722614339435564"
   },
   "277501fe76": {
     "publicable": true,
