@@ -2385,7 +2385,7 @@
     "imagen": "publicaciones/2026-12-04/72dd9d6fe5.png",
     "historia": "publicaciones/2026-12-04/72dd9d6fe5-historia.png",
     "reel": "publicaciones/2026-12-04/72dd9d6fe5-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/rosa-bella-cabrera-cuota-canaria-gestora-federal-20261204082933-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/rosa-bella-cabrera-canarias-gestora-psoe/",
@@ -2398,11 +2398,14 @@
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUl4cFVzNExaRmJwSXF5b3dDcmJHcTBueUhqbVlSeW1HM05VSFFDTmg0LUlJb3NWS1dnd0toUXRmNWVIdHV0S2ZhdnZja0x3VTBfLWZZNmg2M1ZzZDN4X1VwLWtSbUk1VXM1ZWo2UkV5LU5jS0xQQzZfdUhHaWlOU3NhUURTUlo5aWhRbTM5V09vbEtGaUtBSGEyMEdfX0hE0gGmAUFVX3lxTE1MVlJ5R3BDM2Z2NHBlQ3dBS3FPNFhwRlZRN3BTakN6bUJpckNUMGxlOWVEcFZ1NGxCb2YzZHNna3Y4SFlka012QUZWcVdpZnFhalpoUXBpTHV5RmxKTzg1RUw3bUs3MTloZXlfb1FabjNYWjlXNVh2WGg1M1YxdUp1Q1FsNVBhQnlaWUNBZHJUaU84a0MwRlFIcjYyWmZNdXIyNWJqQ1E?oc=5",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONllYN3RUSEtWSlhoU1l5dldsUU1kWXJ5bUNuQUNxeTgwcnZZOGEtUkpDN2c4WUQzMkppMnJIWGREVktvMlNnYmxJdHdWenBldzFWMzFRU0ZDZXZUdXZpalZnQl9idEhyamJxQkk1V2t0cFNkOTdjY181Qk9WLWFUb09kOGhvSXluaXB3aXh6a25WS0Q3R0tJTVJlSkVsMlJUNWliX2ZkbDhHclgxWmZ4d041dzZibVZGeW5MRWxmQmNKQWI3NUs1X1V4OWFpRnJfRmV2Y9IB6AFBVV95cUxNMmtXRlJqT2FGaUNVWlNyWGFVRUY0N0tUX1VxdnBGOERaalhCbmFnMTJIMkdKMWNPMmhueHphU2lweHhNeldWT1I1XzdUMjNQWk4yYXFScXJ3alYxd2pCZUg5ZUdhdHU0cFkxZzlnbmVHaU5jdFpGZEpOV1ZJQm5rREhsc1J3b2dZb2NpalNRYldXTGxvVm5nUzVnN2hvQm9rZjY5QTc2a3JzNWFhT0tOeXpsWEZOdi1XZ2wtWU5OV3JlY2hXcFdNOHF6amZZMEpmdXJtMnFRTXkyVGRNSXJCOVFvcmJLTDVN?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 134,
     "propuesta": "2026-12-04T09:03:27.937245+00:00",
-    "aprobada": "2026-12-04T09:03:27.937263+00:00"
+    "aprobada": "2026-12-04T09:03:27.937263+00:00",
+    "publicada": "2026-12-04T15:54:40.106714+00:00",
+    "instagram_id": "18151854481492120",
+    "facebook_id": "2114228282544879"
   },
   "f85bb0b655": {
     "publicable": true,
