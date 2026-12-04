@@ -1773,7 +1773,7 @@
     "imagen": "publicaciones/2026-12-03/5c089461b2.png",
     "historia": "publicaciones/2026-12-03/5c089461b2-historia.png",
     "reel": "publicaciones/2026-12-03/5c089461b2-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/parlamento-canarias-aprueba-nueva-ley-accesibilidad-universal_1_13713900.html",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUVzSk5NRGFtUURfNUdpYmJNcWx0cGhRZlY1c0x2RXZtdUdKTGxCS250Qnd6Vi1fSXFHYmpHeUl0aU5ubXZ0ampMbWhMNDlFSlpNSFgtX0w4enBtQ1RTbXNWMjJaanJ5UGRpdjdiZ1lKOTJORHVWRnprLU1jMXAxaWRsVjRaZkRPbUxIVE1yVWdWSDRNZW1BbWxLN25KZw?oc=5",
@@ -1786,11 +1786,14 @@
       "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc0drM2c0dWR0ZDBLZTlMQVRNWm5DeEhHMG96MzVueWdlcTB4eno3NnpPcnkwSy1HSF83VnRYeElobll6dkNSejI1Nmo0dGU0NzdJaXVRSjFRSklwY2NXTkZOUDhRbk40cngtYk9RV1BOYllNcUsxbG9FeUI3d1FBSzl4R2J1eDNrR0lxalhCNVN4NG5NbnBFazlHMzhhcG1iSFN6dEpUZEpvNVA4dW43VDc2cEhnVTJvYXZBTVRwM01iZDkxUUtLZFVtODFCWW54ck9uMVEzaGctVEFGMTNhNkFFSUZrTndRQk9xVnV4TU5leE8zbVBrM1VhMzNqVER4Y2ZQbWxR?oc=5",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RUW5FZ3VvTFdqcHB6VmlKZmlQd3dIbDVncEdjRVMwOWZxTVpNVnRGbnVJQ2NSbHhiNlNjUzRmR2JIcmpZZEtVSktkUVZGZUNnWnBoRDJNVWZFWEM3NEdsR3I2U2VXWlRLOER1Tjc0YTAwM1NjTXc4Qg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 111,
     "propuesta": "2026-12-03T15:03:34.563803+00:00",
-    "aprobada": "2026-12-03T15:03:34.563821+00:00"
+    "aprobada": "2026-12-03T15:03:34.563821+00:00",
+    "publicada": "2026-12-04T09:09:09.563316+00:00",
+    "instagram_id": "17978061879186857",
+    "facebook_id": "1494489449276522"
   },
   "152359104a": {
     "publicable": true,
