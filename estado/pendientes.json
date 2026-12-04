@@ -2569,7 +2569,7 @@
     "imagen": "publicaciones/2026-12-04/cf68d70c23.png",
     "historia": "publicaciones/2026-12-04/cf68d70c23-historia.png",
     "reel": "publicaciones/2026-12-04/cf68d70c23-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/aemet-preve-llegada-fenomeno-canarias-enciende-aviso-20261204070000-nt.html",
       "https://www.eldiario.es/canariasahora/tiempo-canarias/aviso-amarillo-canarias-aemet-puente_1_13713834.html",
@@ -2581,11 +2581,14 @@
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY3JFQXNPdTQ2UU9wZUNBOXdPc2F4dHo1Q0FRZktvZEJNM1ZacHBwWVcwdm9ib3FDY210eUx3OS1Cd3pGeTBtWXRGeFR6bmkyckp1M2toR2FnUzRranJFckVUTDN0MFFhWWdkd0JBMVhyM0Z6Z0lZSHl3ZkJOVDRSV3RnRExwZ1c3Yzl6Q2pvU2Nkc2V3T1g0QzFheV9taWJ1M0hSR19KTzZSVTZMTFlOUll2Ym8wMTlOYTM1d2Z6UktQT25MS2xRTVh3QzhESVNlajV2NVhHLU9RQQ?oc=5",
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVGxGRTIxZ3h0Z29yOVZDU0ZmVmxfV0ttWEZ3RldTYm1Za04yQ0Z2aFM1ak1rLVNqaXMySFdvMWZzOTgtaTJsOTYzV3R3TWs0dEhLTVUzXzBMZnkwYXhORVU2c2tiZEhWbEpLMWl2RDhYMF80UkJNUVVZVlI3azA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 144,
     "propuesta": "2026-12-04T11:04:15.997162+00:00",
-    "aprobada": "2026-12-04T11:04:15.997180+00:00"
+    "aprobada": "2026-12-04T11:04:15.997180+00:00",
+    "publicada": "2026-12-04T11:04:32.910545+00:00",
+    "instagram_id": "18019040576975244",
+    "facebook_id": "122096361801575456"
   },
   "88669076aa": {
     "publicable": true,
