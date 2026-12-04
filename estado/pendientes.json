@@ -2508,7 +2508,7 @@
     "imagen": "publicaciones/2026-12-04/1a96fa8be1.png",
     "historia": "publicaciones/2026-12-04/1a96fa8be1-historia.png",
     "reel": "publicaciones/2026-12-04/1a96fa8be1-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/cohesion-atlantica/canarias-mauritania-refuerzan-cooperacion-ocho-nuevos-proyectos-interreg-mac_1_13713788.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-activa-en-mauritania-los-proyectos-interreg-mac-que-refuerzan-una-cooperacion-de-vecindad-de-20-anos/",
@@ -2516,11 +2516,14 @@
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEdrQ3BVbFRyeEt4TW13Z2pRVzJXeFZ2c2VhLUNUR2IwLWdNRTBucmd1YS1rSjJKaU5jUWJYZnQzOTg5LU1veHpOV2o3ODBUbVhnNndtb2lNMXprMm9ZYXhoS19EUVJmSkN0cGxZM2tTZkx0N0l4eEM5dUZRVllqRmtKZXBnbm5VUGJLeVk3WUYwX3lW?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUI1MnVQWXRxWm9GeENJOTdsVVVzaEZjUzZJWUdBU0tYdVRrQlRNa3hUZkVSQmptZzFMRV9Kck9aelh3RkdkV0x5ME1kSWo2ekItUEZ6U05ObjljRjF4cnFZSVB4X1pkUDZoRWd2U0w4R29rNjJZNlkwbW1pMllsNnIyY3lIekpoTnFQd1BFdXg4Wk1rajFaSHNmdWZ2c1ZfcFFUV2IydkpCZW5NdFNmWkVjTW1DUXYxSDBpYm8yT3E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 137,
     "propuesta": "2026-12-04T09:03:30.538614+00:00",
-    "aprobada": "2026-12-04T09:03:30.538633+00:00"
+    "aprobada": "2026-12-04T09:03:30.538633+00:00",
+    "publicada": "2026-12-04T17:10:36.489411+00:00",
+    "instagram_id": "18648235786043988",
+    "facebook_id": "2381314612720040"
   },
   "fb259dc7f1": {
     "publicable": true,
