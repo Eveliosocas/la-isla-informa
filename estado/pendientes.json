@@ -1967,7 +1967,7 @@
     "imagen": "publicaciones/2026-12-03/83e7c883e6.png",
     "historia": "publicaciones/2026-12-03/83e7c883e6-historia.png",
     "reel": "publicaciones/2026-12-03/83e7c883e6-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/detectan-nueve-casos-meningitis-virica-dos-brotes-20261203162959-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/brotes-meningitis-tenerife-menores/",
@@ -1984,11 +1984,14 @@
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0stUGJSS0JHYmRJVDNaNXlnMFFxYWxKSmJsaHEzME9HWUZCR0dmOFZGMV9LQUtDbjJaRHJJT1NsQzBsQ1MyRFlWSEdST01tR2pBOU9jN2FwRk13RUNSTll0clNXRnM5S0RIWkxZdU1kWUplbU0xMkFNR1J6M1BSRmNFSnF5QldUTWhsTGxHbk5jQnlNT0ppUGVEV2MtYTZaZVJtY1Rraw?oc=5",
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMUFBbW95d1kzVUtRbFluSzgxc2h4TWhLaEtlMktsZm00VllrUnZPNUZHTmpYYjZ1U20yeE9pcVFEWWY2V3BLMlNTR1Y3QU9DRklWZnV5NlNkUTU5WWo2MlQ5aFZDTHFtQlpqcmZEQ3hoOUJBckFQcWZoWVZxYVVxczFXMDBPUFZ4Z3BhNXcxVXJRd25hWVZ5Wm9Va05Jbmo2bUgtMUNyTE1tSDVTb1JRUEh1dHI5c0F0TVJHbnZ0N1paRGd1ZUNOOWI3dVhPeVlJQnhMeWladEVsMUU1eEUtVVRLaw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 119,
     "propuesta": "2026-12-03T17:05:53.298846+00:00",
-    "aprobada": "2026-12-03T17:05:53.298863+00:00"
+    "aprobada": "2026-12-03T17:05:53.298863+00:00",
+    "publicada": "2026-12-04T11:43:37.554159+00:00",
+    "instagram_id": "18141167527731260",
+    "facebook_id": "1473964460761905"
   },
   "d86c903a23": {
     "publicable": true,
