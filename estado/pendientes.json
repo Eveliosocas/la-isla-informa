@@ -1814,7 +1814,7 @@
     "imagen": "publicaciones/2026-12-03/152359104a.png",
     "historia": "publicaciones/2026-12-03/152359104a-historia.png",
     "reel": "publicaciones/2026-12-03/152359104a-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/clavijo-destaca-el-impacto-del-sector-aeroespacial-con-mas-de-7-500-empleos-y-482-millones-de-valor-anadido/",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnZjb3Z3ckl5VUFQOTNPMVJJLW9RQ1pQX1pvNWozbEFXR0JnZ0M0cE9rcXNtUThVQUJlaWU0QkxzamhoV1R2dHJLTUJ2TlVETkxXZUt0SzEyaFRnN0NsdEo5Zi16SnYwdEtCdDFCZy1XcTJ3NVJfOWdmMTBkajhNVkJUY0xWc2J5SXFhY1VRQldBVTNCVTZ5RGpEc2dGRVRXc1ZRbUVR?oc=5",
@@ -1827,11 +1827,14 @@
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ3pWbVktTG9TaG5BU0Q1WG8xYVJ3YkFSeXB4dmg2OExhbkJpTFhhTkFaR29lN19NOXRxRlFoVUJUNmRTaF9OYnVoRFhWOUpLaGZDWjd6cGNEN3RaSnl0YkJ3cVVNNXc3LTdCTUpVT0RwY1RoTERyUjBBblktVDRkZnNmQzM5T19SbzhiZHJFSUF0VzVHVW1GVjU1R1diNkVqVHFCOFNKZEhMUDhhemRrX0Z1LS1DRDg3Qi1qRmJzaWFieU1wY01pa21RbDJRQTFtRDdiMEMzQ0LSAd4BQVVfeXFMTmJhV2xFRURJRzVxSGhMQkdwWVJZeVpsQXcxZl9SdTdKbFVoWTl2RmZzTUxUVnNaZGVQMXp4ZklwdmRKaC1ya1ZWVnRvOWt1MjVjdVVsSWtMQXpxQjhVY0hLVGEydy1vQ1RUS2Q0MDZGNGkzNVlUQkQ2Mm1ES1lkeExBTzRQdTZuQmZtTnZweGdBenc0U0YxVXJiYkQwZmItaUFRdWF2MVFFbEd1N01yeVNUUVlxdV9wMmdSYWt4TmwtVnlNV09UZjlRNWJXQU90amRxRzdDMzJjWUNLRUdB?oc=5",
       "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOFNIbzc2WVN5U2Q3eUNmTFdLaExEQ0RHcUNXTjFSYWloV0xDS0I1VWQxMGtxbHV6RTlJYk5EZldaci1PRXZzamNBLWxENlBWNlVpVmNCOVhjRVZ1OUJ6ZklUb3EyM0NDMGhtTFhFeURfR1h6amlJTGlQTEdQazhDWHljd3dCYTd3ZkpaaDM4OVpIVExFcnVXemc2cWpmTzY2X0swYURRbGtqQXZzbDM5YklIUGxkUHhHd0ZUdXBfaTRhUjFrX3VTbFVzTzBkcUNWV2NVb0xQWnZwNFU0cXBkN1JkRzVMOEZWbGRlb3UwWXdETTVPZlZCMjhfQVA5RWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 112,
     "propuesta": "2026-12-03T15:03:35.534589+00:00",
-    "aprobada": "2026-12-03T15:03:35.534603+00:00"
+    "aprobada": "2026-12-03T15:03:35.534603+00:00",
+    "publicada": "2026-12-04T09:37:43.030657+00:00",
+    "instagram_id": "18121544788998032",
+    "facebook_id": "122096314659575456"
   },
   "ca33efb032": {
     "publicable": true,
