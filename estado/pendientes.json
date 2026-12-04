@@ -2543,7 +2543,7 @@
     "imagen": "publicaciones/2026-12-04/fb259dc7f1.png",
     "historia": "publicaciones/2026-12-04/fb259dc7f1-historia.png",
     "reel": "publicaciones/2026-12-04/fb259dc7f1-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-sector-pesquero-defiende-una-aplicacion-de-la-normativa-europea-adaptada-a-la-realidad-de-la-flota-artesanal/",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUhkbG04b1NGNW1EUVE0Z1VzbTkxak51U0FJNGJzUjlQamZMUmx2MXVoUE02bFR3bURuTkV3X3V6MVdzMWV1WkNvUmJHa01acW9GNktRZFh4ZUVzMm9jYTZqN3hrYVlERzYtSk9ZcmVJdkE5eWdnUmJDVC1pZ0cxOEx6TmVPcUEtRE94ZHRNQ2ktNmMyWWhvdmxDYi1hOF9XbFJSUm1nUnVMZ3NudzNN?oc=5",
@@ -2552,11 +2552,14 @@
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUhkbG04b1NGNW1EUVE0Z1VzbTkxak51U0FJNGJzUjlQamZMUmx2MXVoUE02bFR3bURuTkV3X3V6MVdzMWV1WkNvUmJHa01acW9GNktRZFh4ZUVzMm9jYTZqN3hrYVlERzYtSk9ZcmVJdkE5eWdnUmJDVC1pZ0cxOEx6TmVPcUEtRE94ZHRNQ2ktNmMyWWhvdmxDYi1hOF9XbFJSUm1nUnVMZ3NudzNN?oc=5",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcXh4QUJqUUpmbXlGamQybGE1TTdnTFNxeVJuSlZ3dEhvSEtpcGoxaU5IdmlKVnZsMmJCZEZEUEM3c2FWRmkyQjIyemo0TzhNeEIweEJrS0x0cVRrdG9oRzdwLU5hQzI5UGMzX3NsUzAyNWIwMlNrTDVFcmhjWDl2aWxxRHFMbUJxZWZaQVlYdUNhRHRLcnBMV3FrYW9nOFNQdnR1blBZbVotRE9LcFVqTHpTTWdXMlI5bzEzWEtPWDZpdlBKYUc2d0ZuUVk3WXBBVjgzTHllQUJIZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 138,
     "propuesta": "2026-12-04T09:03:31.220690+00:00",
-    "aprobada": "2026-12-04T09:03:31.220709+00:00"
+    "aprobada": "2026-12-04T09:03:31.220709+00:00",
+    "publicada": "2026-12-04T17:50:06.165227+00:00",
+    "instagram_id": "17914524828307604",
+    "facebook_id": "1689405779313568"
   },
   "c40d3fdb0b": {
     "publicable": true,
