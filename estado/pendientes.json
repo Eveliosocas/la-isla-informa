@@ -2137,7 +2137,7 @@
     "imagen": "publicaciones/2026-12-03/49ed7c0726.png",
     "historia": "publicaciones/2026-12-03/49ed7c0726-historia.png",
     "reel": "publicaciones/2026-12-03/49ed7c0726-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekx0MDlJYmZyVmhJU1V3ZDFmSVhMSWlSdXlGckFaNnFWOFNIcl9NV2VLYmM0d01QQ3FOZE56eVQwenRrUVFvQnBUV0dERGVLdHIxTEUyLVVaaWpRZ0pDdnpEejQyd0ViY1JwMl9uU0pGZmdhaWdyRzhacmpRd2ozWjFMbkZLNnJBZ3NQN1Rkb011cHJpOWc?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzVCV3BfX1U5MURDZTJhZ3NudlBZYVcwN1JnZDZ1bWJfSFZCNXBEdkk3aC1HY1BVZW1SZURnekNibDE0dG8tZ0ExT1FRYTFJQldDTkR4VDVnWDJybE9HVzRLZlZtSGZBN1laV0M0S2M2UHpzQTU0NVlCaFhaYmFBYWtOUUZ3QVVhMm0tRmtTVUgzTmk2dU9lYjFwVERIYkhxcDVkNW45bDVCeVI1M1BlR1BnYzRXYVV5RmpjQXZsdUw?oc=5",
@@ -2147,11 +2147,14 @@
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQzdPWW1ENXlQazBFczcyU2hqekZNb1Q3NUVxVnBwS3VsZEU3TFprZi1qZjdrc3lPREd4Y3lkUkJBTHIyeVlZU3pHTkVDOWN6aXJkRFZhUFktUUwyNFRZN2huM2hUWUM3RXpKOWh6aWhEZm1OVUVpNEtDLUx1dTdTT2FDdkhvZ2h3RTNMR3ViUE9zWWlrMkNuekh5UFViOER5b0p2al9ldUNFWjBfY3FCYXduRXRIaDI2T015VlJtUWtzcDFtOEdBemNKZHd1U05PRkNJVHBJdUZnUjg?oc=5",
       "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaVI0azdxY1RDUlU4bjNMLUhwTmg4bERyQWR0U2xTazlPb2ozeFBjd2tiemRjTDNoWUd4ckhMNFZCenJWeHh3dzhaOVI5ZUxkZDFRVHpuLUFPOHpRcjcwbUFSa2pzMmhxd0VYcnlwV3g2bElFVG5YMVN0VmhGdXZHcEQwR2UxX2h1WWhzMExQSHRXV0dyN09Sbk5xWDBxcTFKMnlQRXhYR0U4dVI5LWxtYVNyRzVjV2tkSC13RW5OZmJLRG9IQVpiMFBlVzlhcUh5Mmt3djJmS3ZnbHJybWpvRzdJV3ZpWF9Ec3JjeGJtU1RNazdC0gH6AUFVX3lxTFBLekFPeHJ1RS1OU0s5ZV8zWnRjb1ZzMHlyb1FHc19nZjA0TnBIZGY3eGxRUlFYei1xcVZPRWN4U25Wd2NTdHFnXzYzQThaOWJyNWdpenFBVEp3dG5sWWRpOGRuQVFwb1A1X1Y5aGdFLXVvTVE4YlJmVHd4MlF6ZV8xaUdKWHRydi1kbmVmalJpVjJCTVhpejFfYWtaVzJVTTZqcVBJc01GNVpkclJXdUF4WE5CNGM1WndqWkdRUkZjSm1mN0stbzE1aENrVWJWazFpeFY4SVpyTXl5TmRzSGd0OHI3V0ZOZ2hpMWVGTXNUNDVFbXlIbXNNb2c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 123,
     "propuesta": "2026-12-03T17:05:57.287228+00:00",
-    "aprobada": "2026-12-03T17:05:57.287245+00:00"
+    "aprobada": "2026-12-03T17:05:57.287245+00:00",
+    "publicada": "2026-12-04T13:58:23.198341+00:00",
+    "instagram_id": "18130212919916254",
+    "facebook_id": "3559722577521925"
   },
   "4021e5e37a": {
     "publicable": true,
