@@ -1931,7 +1931,7 @@
     "imagen": "publicaciones/2026-12-03/972f19378a.png",
     "historia": "publicaciones/2026-12-03/972f19378a-historia.png",
     "reel": "publicaciones/2026-12-03/972f19378a-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-consulta-de-duelo-gestacional-y-perinatal-del-hospital-general-de-fuerteventura-se-consolida-como-apoyo-familiar/",
       "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWVVa0dMcUhmZUJhLWRlR3NMZWExcDJ0WVBFT1poSHNzZEpqSkZyMnBHbl8xSENhRGdNb18tUTVuWUhvMXNlS25BYzA2US1Jc2Z6bnFHdmtsNllGZkVPaENEVWJneTUyQU5hNlU2Q2xnNTRfdGYtTDdpUmNhYUMzSDlIVXM3UFdnWkVnam4xQmFuRElyNE5HMWY1aElYSGVpWjRjaHJXZ3o4S3pxQnR1MmRiV19FbGdUeGJvRERmM2E0V3V0SUFFN2hyLUk0NTFHUnNkS0dnYTVUM3d5aFFieE1QaGVVTEZPV3RpN3NaZm1hdmRKOWdDSi1MSloteW1QNWc?oc=5",
@@ -1939,11 +1939,14 @@
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGlqZEFOU19RYzRRek1WNkVCZExBYXdqMTIteEpqdzFDTEViVVhDa1FTZVNuVVhHNkNvdGR6aWtueUhkWUhGcERrSXJpVVdzQ0ZCU2hycUxoR2pMaElXZDdMSTBwLUk4OGxfQnQ0TkxjOG9mR2w2cFp5N2IySTFBY1h0RmFuWFg2dmVJREpCYUJoUTloVkdreFFvREFLbUEybWRrYi12YnJSQ05lZG1uN0NMU0tJYm5HTHBxc18zSWp2ekVvWUwzNERJT0I?oc=5",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmJqbllfaU1mbjZjUEgzM1diVV9LTDhtSDN5alZreUtNSzFDemJoTUZzMC02d2VjMEMtY1lkTTgza05VdnM2S1B4TG1DTlE2akVaeWhGekxCM0VwM1FBOHN1MjVyV09jdGpOWEZlMFY5NkwwN3lyRTlxUFAycVFvNWtUMGo3OFh1MnYyLXhpOThUUWNkdnoxUjhEMndxYzU1NWpHWUUxc0lIQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 115,
     "propuesta": "2026-12-03T15:03:38.979544+00:00",
-    "aprobada": "2026-12-03T15:03:38.979561+00:00"
+    "aprobada": "2026-12-03T15:03:38.979561+00:00",
+    "publicada": "2026-12-04T11:16:37.923572+00:00",
+    "instagram_id": "18001454454062713",
+    "facebook_id": "3030087287347752"
   },
   "83e7c883e6": {
     "publicable": true,
