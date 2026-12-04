@@ -1700,7 +1700,7 @@
     "imagen": "publicaciones/2026-12-03/bc99319917.png",
     "historia": "publicaciones/2026-12-03/bc99319917-historia.png",
     "reel": "publicaciones/2026-12-03/bc99319917-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-comision-europea-comunica-al-gobierno-de-canarias-que-trabaja-en-el-refuerzo-de-la-vigilancia-aerea-en-senegal/",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTGpKUWxENDJzRkJ0VGRRUmwyRVc3SkFoa3Q0RHNqc0xaa3NFX2EteEwwVTRPNmdFVllibWdzVTZPZGNSTEpLUHE3X0tZbnB2XzVZN1lybXZQY2xLR2drcWpncU4wNWt3N3JjdlNpRmxVQ1BWNWowQVV5SVI1TlZuU3piRmVlUUhzUmwxTzRrbmNTekdacEJKVnJxQUI1d1M5N24ybXBJT2RMQ3k0RmNDRGRpTVRlRmNRUFZoTHl6bElQSjQ0TUhtUHRSTkF6RERJSFIyUUFrRXFCaFlBQk5jcGN2UTNvbmtPblVtQ9IB8gFBVV95cUxQTkxKWUJnM1JlUXE5VmxpclIxZ2RmUFFRVEJpaWhKYlBxX0ZPd2YxS05qQ1daN3BQTXZMYjFPWjliRDdfYWowOUU5RkpZZkxKSU0xWW1DeURmanY4bjlqcVNLeHotQ2NZOXRKQzJmNXlDbWYwbU9fLXVDWGgxOWpMUWtSTXBTd2JUN1lQeUNiZEt3ckVKUjg5REhqcDhLYk9Yb3NFWGFVR0pKLXFqWDBHWXZSMXNqNURPdFhRbndMRFhqRUNidFllOWxJTm05emd4bDBGTnVnOWFXazkzMWJGQ2ZHdGNHWE1BaVA3ek95cmFZUQ?oc=5",
@@ -1709,11 +1709,14 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDFmZVl4V2N3ZVlLZW93Nk5ocGt0N3NoYkM1NDM4QWYzMDR5bERxTkl5WVhyWmlYNFF2eWRjSFZmRjkzNDdsRnRPWTdXV2VLcWM5cFpLNnNFZzNZN2tyNUFqMXRObXFwUFh4RUNPN2JqYTVDemF0aXpYb2xvSVRjVmdVa1pFYURIMW81T2FRUUJyTk4xakdXUzNtS2Vlc3NyZnlEcDI5a2RfSjVGMDAzdnF4Vk5NVkE?oc=5",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWtJLWJ2d0lvSUZ2dUFMSkFFYmNRU2VsSG0zMEh2d1NrMzlFYV94VmhPS0syQlM3aVJvT3RWdkg5dEtfaTdZVzYxNU9VRVE4R3A4cEJtZHNuWFBKbU5mdTZ2MC14SV9SYzkza2J6c3BqSnl4eTFmVlZjM2ZDekpnazlMdDhmVXUyMGZZX2V3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 104,
     "propuesta": "2026-12-03T13:04:23.697791+00:00",
-    "aprobada": "2026-12-03T13:04:23.697815+00:00"
+    "aprobada": "2026-12-03T13:04:23.697815+00:00",
+    "publicada": "2026-12-04T08:00:49.008057+00:00",
+    "instagram_id": "18185054767433761",
+    "facebook_id": "122096252103575456"
   },
   "0519404d6e": {
     "publicable": true,
