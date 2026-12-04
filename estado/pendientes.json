@@ -2059,7 +2059,7 @@
     "imagen": "publicaciones/2026-12-03/164b2f9fc4.png",
     "historia": "publicaciones/2026-12-03/164b2f9fc4-historia.png",
     "reel": "publicaciones/2026-12-03/164b2f9fc4-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/economia/canarias-pone-cara-producto-local-campana-navidad-20261203163555-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-pone-cara-al-producto-local-en-su-nueva-campana-de-navidad/",
@@ -2071,11 +2071,14 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdHM4ODBTV2Q2cmxkellyZ3ZKMFZzWnh5R2ZZa3F4b1RvaVlVZmVYM2pmY2ttblhMbkhEVkJ2OWp3MmF6NndpMnV4dGptLTBPZm5BWHBFOXJNZXRUdnhVQ0hqaWg2SklmSlY0T1BUSlNOay1fNm1BSk5QS1p2NkJma3ZFbTJLZzA3NVVpU1laOWFlLWFuMDdyNi1iR1NIbHpxTmFlaGlJTFBQdzVyMVh3bnhHODcyMl9CRTFDMkN6dkstS0VyUEY1aXZfUjZfSy1najk0?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOE53Wi03eFBYdDR0Qm1kVEpTSUNLWVA4RzRCTHNZY3NBTkhlNUhLSXBDdXBfaDk2OG5MazVZTUlxQXlBSWpydGRHMFp5YUhLS01WRVl3QWY2THpucXk0TWhxUGhwWm5GNmtlS1llYkQzYUppc1lZa1hPUTdQaU5tOHM0SUh6blU1cmUtQlVmcXBvVFdvaXVibC1VOVlRRzZpblZPamFhbXJBcHBKR3BZb0VVRkJjSzlRVFltczRzM3o4U1U?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 121,
     "propuesta": "2026-12-03T17:05:55.121987+00:00",
-    "aprobada": "2026-12-03T17:05:55.122004+00:00"
+    "aprobada": "2026-12-03T17:05:55.122004+00:00",
+    "publicada": "2026-12-04T12:34:28.311858+00:00",
+    "instagram_id": "18117844831846160",
+    "facebook_id": "1072083639236040"
   },
   "4f7e2c7f07": {
     "publicable": true,
