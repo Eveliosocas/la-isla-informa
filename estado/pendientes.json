@@ -2764,7 +2764,7 @@
     "imagen": "publicaciones/2026-12-04/512ec78ff7.png",
     "historia": "publicaciones/2026-12-04/512ec78ff7-historia.png",
     "reel": "publicaciones/2026-12-04/512ec78ff7-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sociedad/sanidad-pide-extremar-precauciones-ante-calima-calidad-20261204115925-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/sanidad-recomienda-a-las-personas-mas-sensibles-extremar-las-precauciones-ante-el-episodio-de-calima-5/",
@@ -2780,7 +2780,8 @@
     "automatica": true,
     "telegram_mensaje": 154,
     "propuesta": "2026-12-04T13:04:49.244533+00:00",
-    "aprobada": "2026-12-04T13:04:49.244550+00:00"
+    "aprobada": "2026-12-04T13:04:49.244550+00:00",
+    "intentos": 1
   },
   "277501fe76": {
     "publicable": true,
