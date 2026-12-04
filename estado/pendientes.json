@@ -2230,7 +2230,7 @@
     "imagen": "publicaciones/2026-12-04/826b5ed7bd.png",
     "historia": "publicaciones/2026-12-04/826b5ed7bd-historia.png",
     "reel": "publicaciones/2026-12-04/826b5ed7bd-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/sucesos/rescatado-helicoptero-parapentista-accidentado-palma_1_13715760.html",
       "https://www3.gobiernodecanarias.org/noticias/el-helicoptero-del-ges-evacua-al-hospital-a-un-parapentista-accidentado-en-la-palma/",
@@ -2243,11 +2243,14 @@
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVZTYjQ4SzlTbnhfbWNXNlJMV3YzSFlUX201MEpHYTBMS3pYVHJxdzZzNFRuZy1rbTZjN3V1OXJLeFpUanFZb1A4a1ROLUl0cEtrMWhPSkdfQjM0VEFER1FUQVhzVFZnak1CUEQ5V1ZHRDgxeU9BQVgxcnNGVzdZRTVTMzRIUTd5TW15Q21qVQ?oc=5",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcjZUVVZ1Yk96cXhJRnkzUWd2ZWIyZTU5MWtRbENkV1RxdnNENFU2Y3o0RjQzbnBiQW82RWJ2TFhIVkdON0x4a3hUNUlVblc0ZGFFRDBJcTVIQ3c5VmM0OE90dlVQZF9kM1dSREo4eVNuSUk2M2NRYzFualJtc0lRSXBBZjJKN3VqUWFQT1pEWV9weGpxT1dWNGN6RW0xN1Q0XzQ5b1l1Z0FDc1I5THpHQl9ZQjFvek45Tk1CWnhWNUpnUzd0ZF9pWHJQWHNwV2tta3JERXhn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 128,
     "propuesta": "2026-12-04T07:04:13.244136+00:00",
-    "aprobada": "2026-12-04T07:04:13.244155+00:00"
+    "aprobada": "2026-12-04T07:04:13.244155+00:00",
+    "publicada": "2026-12-04T14:38:58.033315+00:00",
+    "instagram_id": "18099067832671891",
+    "facebook_id": "122096478111575456"
   },
   "222bbc9bd0": {
     "publicable": true,
