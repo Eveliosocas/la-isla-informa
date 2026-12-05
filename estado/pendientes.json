@@ -2928,7 +2928,7 @@
     "imagen": "publicaciones/2026-12-04/c8be87f819.png",
     "historia": "publicaciones/2026-12-04/c8be87f819-historia.png",
     "reel": "publicaciones/2026-12-04/c8be87f819-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/canarias-atiende-19-180-alertas-violencia-genero-noviembre_1_13717166.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-atiende-19-180-alertas-por-violencia-de-genero-hasta-noviembre/",
@@ -2937,11 +2937,14 @@
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzVmU19fYTJzTmo4ZVU1a19pOG8tQXEwLXg0YjZoR1dzRXhPc29MX2N4cWRYUlVWOEFNRWhGTlFhOXRGUm02ZmZNMy1xRVg3Q19XVERWSEZsTWtCTXg0WUtvZVBsczFaZVJmZHVNYnYyTFhiZWd1QW1qS1BiVW13R3ljRnZFSkEyajh0QVVLeGlScUM0Yk9JYXlMNW1oTE03Tzd5OFhTMXl3bFMxNUw3ZnNfTEdpQWN4cjc0cGpR0gHDAUFVX3lxTFBGa2hhUFppRFMxY2RZRmZpZ3pnRXlKa0VRUVl5MlRJVlhuWjRZdUVYSlduaGJhOEFEWjd6YTB6bGpwTXlOZjZSSmhTN1E4cEpuaFU4YjlNQnFZcmdXdFZtYV9FMHFhbE1pLWNEWmYwUVJHWjZQNlUtaWdfUkhFU0Z1eHdWdkVJNHczdFcwZmNFRWVwc2RPd3lZNmc1Tk1XSUs3MmpWSHA0bTc0X25PaDFkM1QydDR3Wl9iNFFoZjRjNVVVNA?oc=5",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRDFRMllyWEE3SEpYb3A3dkpmdHZaQTNpTE9aTTdGS2FQb2NjdW9wVktaYWk1UFRqNzFqc0RJV2piZVpweVRBTk5OaGxkdjRfVGdpUHloV3RtV3M4dWVadjJMT3YwbV9sSVlmVFNvdzExdnZBcl9jWXNrVDRnblVuSUtWOUNCdnpVZ2RCS2xfQmdsVkM2Y3NuNnhYOGdMRndnbHFKVWZmWlZSaXQwZmZRVVlMWVNYQ091SE1yQVVGTEhCN2lpMHZ2N3J2cGs2ZG8?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 157,
     "propuesta": "2026-12-04T13:04:52.037804+00:00",
-    "aprobada": "2026-12-04T13:04:52.037823+00:00"
+    "aprobada": "2026-12-04T13:04:52.037823+00:00",
+    "publicada": "2026-12-05T11:19:45.768472+00:00",
+    "instagram_id": "18112215125371762",
+    "facebook_id": "122097161643575456"
   },
   "47d53fa994": {
     "publicable": true,
