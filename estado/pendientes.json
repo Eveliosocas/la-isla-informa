@@ -2659,7 +2659,7 @@
     "imagen": "publicaciones/2026-12-04/88669076aa.png",
     "historia": "publicaciones/2026-12-04/88669076aa-historia.png",
     "reel": "publicaciones/2026-12-04/88669076aa-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-logra-un-reparto-mas-favorable-de-la-cuota-de-patudo-para-su-flota/",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDRtdjI5NGZSazdEaXZPNWo0TDlTajhYR19vYWJBeVcySzBtSTJONVR4WXlCMXFpRWtXYlVTWUN0azhBeThoTEJib0pPOTExX1FNcjRlaVNnVFJFaUxkajYxRGFaWE5iWTRicjhUakF2aDJuRUNGdGdacWptX1JobmY0WVhkTWd3TTlYYmoyaTR6aFU1RVJabG9NM19pZWpDVmVjX1ZHTk0?oc=5",
@@ -2668,11 +2668,14 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3lGM081OXJzdXU1TF93aUFrelk0LUVrWi0zRDZiWFBiTUNEcG9qV0ZJRi16ejZYR01YVEJMeW9jbVV1YnktNmI5ekZNQzYwMWlsNVNXekFlaDZoNWNYWHVHSm95ZExibmhZUXdHcjNUSnVLYWdaWWV0SVRnNU94RTRGNC1ackRmTkdBU01rd0lEazAtQnhodWEzaXB3UE5lblRETTVRVTNjLWo3aHpCNnBHNXR0ellaVzQ0c3RNT3JVWEVhcThVQWZkZFcwM255R2FJYzZwSDBQYjhI?oc=5",
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEZjUUtRVDY2ZXBBOUlPQm1vYVpNcHd1cWFQQXVtQThlTXR3aF9yU1BBQzVfWFVleDh5eXFZRDMzRng0anFhWkxxTDY3NGI5WmplQXJIRXNMLTJaRzcyUVJjNm1GQ0hmeHZBZUE2aUJKU0Zsa0hLUmZNb1BKZ1k5c1gyT3ptNnFFdjVkblg0R2lXWEJpb1lWVldmMnFHODB6QUZz0gGoAUFVX3lxTE9mOTF5RXd5R2tfb0NwNi1WTFl2ZjNIMG12SWlmM0wyQjdqZ1VoVWZrR1h3LVFTam5EdTlGUHMwNTdnQlVzYk9GYTFwSXFISTg3WXJHSmFWRWJIejVWZk9xZkdoZnZtU0o4MkpCRnpmVm9wcXJiQ2dQeTFXUXQxRjFGMDU5WnhhTjVLTzk3Z3I4UndLa2EtTHFYeWcydENDUlFENkxiWjBxbg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 145,
     "propuesta": "2026-12-04T11:04:16.868851+00:00",
-    "aprobada": "2026-12-04T11:04:16.868869+00:00"
+    "aprobada": "2026-12-04T11:04:16.868869+00:00",
+    "publicada": "2026-12-05T08:43:38.214150+00:00",
+    "instagram_id": "18608691400064429",
+    "facebook_id": "2601738890338198"
   },
   "1f2a30fa0f": {
     "publicable": true,
