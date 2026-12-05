@@ -3281,7 +3281,7 @@
     "imagen": "publicaciones/2026-12-04/08fcb6c812.png",
     "historia": "publicaciones/2026-12-04/08fcb6c812-historia.png",
     "reel": "publicaciones/2026-12-04/08fcb6c812-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-licita-por-176-millones-de-euros-la-construccion-de-100-viviendas-protegidas-en-tazacorte/",
       "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZHpuV0hjZmVHSndrR3BPZGlESENXNWRHT3F2VEVWRDVQVFBFMHhVVnIwalAtV1cwT1ZGSkJPbVVobDh3cmlCYkRsdVJUdWNBYi1yRllPVmZFdXU0dmdEbkhQbmlQZnNpQ1hGQS1XOWIzM0xoanVIdWd4LWV3aDdYYXlxX2p3a0Z0d1ptRi00TThYV3dsRmhjbUhvYi1sWnlVM1YxQWUwVUZvckZvLXdfN0JTSlp4WFZWUTNRZWtEb081WHRWVmtBbE0yZFVNVExJNXhMdTljdURTTzRZNWlMQktGOUU3VFVm0gHuAUFVX3lxTE9zeUQ5ODVXOF94V1JDeThnQTBVS2U3RUx5UkM0MGZRUGFneF8yVFZBVHA3NnI4RXJrbEFxdFk0TWRQNGVsRUdsTUo4OFZTSE9PMVdnTk1kbjdvdXFaOFRuMVdGaW10TVMxT0g3TzJpQWR4Y2ZaSzh1XzBDcTdLN3ZGOFMtenZuMURwOWFpR0NhdG9wdDhGYUt6RHBHTGlIZWxJWno3aDRidDhPbFplOElpSU9maXJyVkR0MW9HcDFBdFdSQTNvanJNWjdlNDBBU09oZWhaMDdFRlo4anZONFVlNm0xbjJGODFsZGxtdXc?oc=5",
@@ -3290,11 +3290,14 @@
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjIyRWhyd2pkRDJTajRMTnRjX0N5WHkyaUpmQjE5SDRyUWZrZEhlUzFhYnFLX19icm5zWDFzTFJPbm9jS2pKMDJBMk1wcE94bkpzMlBuYlB3YU5LNFZrT1JUcFU3MTV0WmQyUTZYSVhEazU5Q21XSmJ2RXhiaTFmMGg2cFZMcDBzWkVreXY5TmEwMHVMSXBRakdB?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQlNlRXF1eW5tTGY1bEs2b0ZTTHBLdnNaU05sbnNLaHlEcVZDZkNHbFo5b0JTX1JZYVoycGFUTk9oa0lFdHluR3BqdkRXNlZoLUhrS3F5N0l0akstdEptUzlkTHc1eXgybVYxNzBfT0sxdzRhV0I3Q1VkQXV1bThMQ21ZVk9XUkFpSEZFQ0ZGTE9SWmRGR3JEdHh0WXU4b0kwMkhaX01YME1HNGJUc3UzLW9ILWRBZVc5aHptcGNrNml2RmNCdFQ4ZFZISEJ1Q0NHUnJQVnBLZ1AwSDQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 177,
     "propuesta": "2026-12-04T17:03:59.167773+00:00",
-    "aprobada": "2026-12-04T17:03:59.167792+00:00"
+    "aprobada": "2026-12-04T17:03:59.167792+00:00",
+    "publicada": "2026-12-05T16:01:31.392178+00:00",
+    "instagram_id": "18081859895729473",
+    "facebook_id": "122097348267575456"
   },
   "86c1dffb59": {
     "publicable": true,
