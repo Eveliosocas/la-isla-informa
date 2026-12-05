@@ -2965,7 +2965,7 @@
     "imagen": "publicaciones/2026-12-04/47d53fa994.png",
     "historia": "publicaciones/2026-12-04/47d53fa994-historia.png",
     "reel": "publicaciones/2026-12-04/47d53fa994-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/cd-tenerife-andorra-copa-del-rey/",
       "https://www.eldiario.es/canariasahora/Deportes/futbol/tenerife-condenado-visitar-andorra-copa-rey_1_13717678.html",
@@ -2984,11 +2984,14 @@
       "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qelNDTHNnSjYwWWJNN19JSFhZZTEyZ3F2NVhXZXhERkUwcGpMUF9kM2R5T3QzaUxBLXpCRUtZazZjcjNvR0VVeHdaNk1hQ2R2RHVqTHplckhLQ013WXN0Q3hvVllrRG9QcFpkMTkwZFl3a0NVaWJFdWhfUXo?oc=5",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFBmcURybXRBY0o2UDhDZlMyd08wUTFjclBQM25MeUE2b01nZXhwTkJaYkdtM1JJOXR4TjdCdktmZFFJM2p2ZFdiVkttMy1SQWNUcEpHVTNWMHdzUUhTenExa2duNTVnc1I4eGlBZ1AyeHgzRS1pWHZiYkxscWNDQ1JVYWVmV0VRTUV2NUtVWGpUM3RW?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 164,
     "propuesta": "2026-12-04T15:03:05.721917+00:00",
-    "aprobada": "2026-12-04T15:03:05.721935+00:00"
+    "aprobada": "2026-12-04T15:03:05.721935+00:00",
+    "publicada": "2026-12-05T11:41:47.948504+00:00",
+    "instagram_id": "18352567375252150",
+    "facebook_id": "1143850418632052"
   },
   "1ce0a4f0c7": {
     "publicable": true,
