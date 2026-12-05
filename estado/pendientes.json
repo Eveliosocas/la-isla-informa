@@ -2580,7 +2580,7 @@
     "imagen": "publicaciones/2026-12-04/c40d3fdb0b.png",
     "historia": "publicaciones/2026-12-04/c40d3fdb0b-historia.png",
     "reel": "publicaciones/2026-12-04/c40d3fdb0b-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/tiempo-canarias-puente-diciembre-2026-aemet/",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGhlMDZLQW1pa3ZsMEJmMlFHUFQ5ay1IRm5relNUY3ZxZ1k3YkpJbzEyZUdDZHoyeVNZOEdmS3UxSjE0TG5MU1lGUVZzTkxLaDRmZ3ZCZjhnYzhaNzdNWEJrWDlWQ1YxN3pjd0pLOFkzSTVmbDFIS2VNYTlxQlkwczZFMXdrVDJJWEJvNWdSZ0JuSDTSAZgBQVVfeXFMTXctd1RZbnlUajJXcmJ2VjZUX2hRWFhzTlcxQV9fVk5panNsSnk1UUZIcDZlcDd3cTJTLW1qNTZ6VVU2dXo5TnNyUFQwQ0JnQTJRSkQxZGoxamxCcjhENmt0MzBrQkpkSDJZbFJhVnZDYmJpWHltV1k3RkExRlJmSVFGbllOREwxLVl2VWc3LWVVTzlRTHF0LWE?oc=5",
@@ -2592,11 +2592,14 @@
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGhlMDZLQW1pa3ZsMEJmMlFHUFQ5ay1IRm5relNUY3ZxZ1k3YkpJbzEyZUdDZHoyeVNZOEdmS3UxSjE0TG5MU1lGUVZzTkxLaDRmZ3ZCZjhnYzhaNzdNWEJrWDlWQ1YxN3pjd0pLOFkzSTVmbDFIS2VNYTlxQlkwczZFMXdrVDJJWEJvNWdSZ0JuSDTSAZgBQVVfeXFMTXctd1RZbnlUajJXcmJ2VjZUX2hRWFhzTlcxQV9fVk5panNsSnk1UUZIcDZlcDd3cTJTLW1qNTZ6VVU2dXo5TnNyUFQwQ0JnQTJRSkQxZGoxamxCcjhENmt0MzBrQkpkSDJZbFJhVnZDYmJpWHltV1k3RkExRlJmSVFGbllOREwxLVl2VWc3LWVVTzlRTHF0LWE?oc=5",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlo1YTZnWXdfUHY0bUNwZHRaVDM0MFRzamJhbGxLV0loVmZNb2ljVkxMeTY1Ym1Edk9mY2Rha0J2QXFZYmRZR25DSUlGM1VrNW4xSW9IZDhxcjB0U2tvTEJtV1lDMEFXamZQUnpiNFRnbmh1R3dlS2dVanBXT1ZKQ0swM2tpM2VlcWhUN1lxUGJDRVBCOGZXcdIBngFBVV95cUxQcmI5OThZWDNoLW52aWFyallEMmR4bUlSRWZnbWgwUE5TREtvUDFNdFppNzZwVmhQYUYzMEFQSUFyeGhXZjVnTFotVk1rT3RRN00ybDk4cHNHQ1BZdjlRSTN2QjYxRWlWWkJ6eU9idVgzbHE0Wmg4Z3pCWE9laTEtUk0zS2xiOGRPRWlJaU5NV2JGNk5nNEIwbl91Rlhjdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 143,
     "propuesta": "2026-12-04T11:04:15.154856+00:00",
-    "aprobada": "2026-12-04T11:04:15.154875+00:00"
+    "aprobada": "2026-12-04T11:04:15.154875+00:00",
+    "publicada": "2026-12-05T08:01:11.616001+00:00",
+    "instagram_id": "18008132865033771",
+    "facebook_id": "2389324011883819"
   },
   "cf68d70c23": {
     "publicable": true,
@@ -3392,7 +3395,7 @@
     "imagen": "publicaciones/2026-12-05/c8cd7a0a97.png",
     "historia": "publicaciones/2026-12-05/c8cd7a0a97-historia.png",
     "reel": "publicaciones/2026-12-05/c8cd7a0a97-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/suspendido-tranvia-de-tenerife/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sociedad/tranvia-tenerife-servicio-este-fin-de-semana_1_13718383.html",
@@ -3406,11 +3409,14 @@
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2FOMTJkN1hHU3ZKa0ozMGdCT09neXdKR2NDNy1IMkxGMUY2TElSNXV4NGNrdW81UVBaY1Yya25VYWRFcVBvcTJxLXl0OFk0YnhXYW9sejFWalVGbDA2a1NGU2xHNEhoSXN2aGxkTW9hRFpMWWZ4Ym9hV3VTUF9VRS1meXptVEdtOGhqUnU4dGRJaEJIUVlndXo4UmVJalJ6bnZoVFQ4cWtFM2tWY2JsOG5CblNfbl9xTUtyQVB2dzN0MmI3enpvM2tHblFvX3dkOW9IR2lEZ0FsRkdZdnhUOF9R0gHiAUFVX3lxTFBjYU4xMmQ3WEdTdkprSjMwZ0JPT2d5d0pHY0M3LUgyTEYxRjZMSVI1dXg0Y2t1bzVRUFpjVjJrblVhZEVxUG9xMnEteXQ4WTRieFdhb2x6MVZqVUZsMDZrU0ZTbEc0SGhJc3ZobGRNb2FEWkxZZnhib2FXdVNQX1VFLWZ5em1UR204aGpSdTh0ZEloQkhRWWd1ejhSZUlqUnpudmhUVDhxa0Uza1ZjYmw4bkJuU19uX3FNS3JBUHZ3M3QyYjd6em8za0duUW9fd2Q5b0hHaURnQWxGR1l2eFQ4X1E?oc=5",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1oxQWRVVzJrQm5VX1hMQnhzdzBfMm5rWHAyMUhPcnBuQnNvNkZzRzJmb29UYUozaHRHWm9GNXdNOWd3S0xUbF9kUmhqX3dDSjJVZTRaVTNPNk1OeVJSbjg3VVBiQ29TY0pWMGh3Tk9JQUdobFZlcnpSMXp2NjVhNmFsUE9DNW95b3J1YkVLcjdxZC1pd3lCTm8tb2lNRVVrTlVkRUt3bnlFeDUxejR4WnJ1YnlLcnFObE1LOUFR0gHDAUFVX3lxTE9qaFZ4Tjk3elJ3b3gxaXVrcGZxSHlCZ3hucm04c2g4NFd2cHNSRnNoeGJLUnc4ZjZHTmhaWndxOEtLSmlLT3RrRmdDZk00RW5BUHplTnoxMVE2U3dRNmJNSVdoajVEV043UjN5YlExbWxzNkpGZWpWeVZqMFNKalFyZDlXYjBoTTBiUFN2SjNGSVk4S2ZhTGRfeFJuTG5yVG1XNU1vWTZKLUVJSFV5WWhFaTBhME9ya1VuNTBlNHh5N2VxMA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 183,
     "propuesta": "2026-12-05T07:03:50.163064+00:00",
-    "aprobada": "2026-12-05T07:03:50.163083+00:00"
+    "aprobada": "2026-12-05T07:03:50.163083+00:00",
+    "publicada": "2026-12-05T08:00:31.288913+00:00",
+    "instagram_id": "17913601023574781",
+    "facebook_id": "122096985435575456"
   },
   "7544ba8db2": {
     "publicable": true,
