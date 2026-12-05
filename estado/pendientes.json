@@ -2772,7 +2772,7 @@
     "imagen": "publicaciones/2026-12-04/a6efcce5dd.png",
     "historia": "publicaciones/2026-12-04/a6efcce5dd-historia.png",
     "reel": "publicaciones/2026-12-04/a6efcce5dd-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/migraciones/drones-gobierno-canario-refuerzan-dispositivo-emergencia-migratoria-hierro_1_13716915.html",
       "https://www3.gobiernodecanarias.org/noticias/los-drones-del-ges-refuerzan-el-dispositivo-de-emergencia-en-el-hierro-con-vuelos-de-reconocimiento/",
@@ -2788,11 +2788,14 @@
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa3ZLR3VJX3l0X2VkUzR5d0tGeGxXM1FEd1Nfek9OU1h2MFJfbjRHUHllRmxzMXFBNUkxY0xkd3ZXUnM1cUJJeGZMMDRKXzZ6U3U2QTFhQXk2ZHRlWDJJX0ZWYzVfS3dJa0J1TFBaT1pITXhWdXpIcjhyRVlESWtmZmdZQmNLMldURG9naENCc09GbkVkelI0bU05LVpIN1J5UWRoRkVRNFRfUW16?oc=5",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlM2ZnhxU1RtQlpFZlZYODdrMkZ0dzQwQlQ0dzcwV2dXSjNrS1h3dmp0eVRKTEQtOEIzdEN5dW9LdDFJdEgyWGxJZUc1OHhWSzRIVTc0N0FReE5NWHV6OThQTGhGYUFMN0lHLUFPWENXOHB1SW9RMzBFTGJuWnl2X2ZEb19ESEtsWjlJcm81S0lHV1NoQlp6Q3hzWE5hRzh5ZXZNdWpONVc0U0ZHSm05UUFzLXFybHNJWWNUd0VTVnd0WGI0VHAzMzJXVzk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 153,
     "propuesta": "2026-12-04T13:04:48.399521+00:00",
-    "aprobada": "2026-12-04T13:04:48.399540+00:00"
+    "aprobada": "2026-12-04T13:04:48.399540+00:00",
+    "publicada": "2026-12-05T10:17:04.518220+00:00",
+    "instagram_id": "17999325306021514",
+    "facebook_id": "1551148863722740"
   },
   "512ec78ff7": {
     "publicable": true,
