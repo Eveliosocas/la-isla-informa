@@ -3746,7 +3746,7 @@
     "imagen": "publicaciones/2026-12-05/e4c56ee4e9.png",
     "historia": "publicaciones/2026-12-05/e4c56ee4e9-historia.png",
     "reel": "publicaciones/2026-12-05/e4c56ee4e9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/calima-en-canarias-17/",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEZBa0xDbmRySXZRTF9ZWTNYVXRlR2QwS2p1am54SEpDZE85UmdZOG5TY0JaeVBXZHRIemFYMnpLeS1fZkhuMnl0YVBYR19iUVhsM0lxaGNRZ0xuenFoMzJLVzduM0FBTkk4eXNURmYyREhkVW1NM3M2NzB6clh4UTZnOWRITUJKX3pN?oc=5",
@@ -3762,11 +3762,14 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1RYMXMtcDItXy1JZ0tEY1M0eC12Tjh3REV5YVBiZDV6bG84R2R2LTgwWjYyTUdIQmh2YlZIYUUtVW1iVmUwcTBfNWhvWlBRakp2ZzgzMkdLUFA0cWZvaGVEQXFBVTdlODhqNEJ0aW01MHczbmJReWdLYi16TDEtYUs1c2RURWE2Y3lqMHd0MVh5MnNyQTR3ZHZhQTBiNlFvTmVoR3otZlhGWFo2LW11UXdudDlHVTJLS3lhaWozRjM?oc=5",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MZ0djbXc0SU0ycmFpdXVtVERoZkZDLWNtaTMwc0NrZTdZS0I0R0toUjVjSDhacE1VejVqS0dETy1rM3hkem45MjdQMkcwWEYzVVllM2JsajdQZlZ6RFo0NmRpOHpFMF9OSkhzbHJsT3ZnaExxX3fSAXtBVV95cUxOcWNZWU5RRWJJSlFZUjk5UHplSHBDS1NNbkRsWEdlNFhZWFJYLTB0ZElYNDhaeFM5V080WXIyVWoxZkdBR1IyNC1HTnc1dmVRS3JKTVlOZzJKZUpjVGJHNXNIMWp4QkZDQWJrZ1BvN2VJdExlZFJwRzZHUWM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 200,
     "propuesta": "2026-12-05T11:03:22.059346+00:00",
-    "aprobada": "2026-12-05T11:03:22.059364+00:00"
+    "aprobada": "2026-12-05T11:03:22.059364+00:00",
+    "publicada": "2026-12-05T11:04:01.590011+00:00",
+    "instagram_id": "17946262416096847",
+    "facebook_id": "29320701100920454"
   },
   "9dfb1505a5": {
     "publicable": true,
