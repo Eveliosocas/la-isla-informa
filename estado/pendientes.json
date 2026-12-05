@@ -3242,7 +3242,7 @@
     "imagen": "publicaciones/2026-12-04/c30be6836b.png",
     "historia": "publicaciones/2026-12-04/c30be6836b-historia.png",
     "reel": "publicaciones/2026-12-04/c30be6836b-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-43o-festival-internacional-de-musica-de-canarias-llevara-a-la-gomera-cuatro-propuestas-musicales/",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVS1MQjNQQ0Fkb2V2YWlDX3ZpbUJjUGJkZ016TE9XTzVDTW4xSUZDTkZlV096aXFXN2s0ZC1oNDJBc09nSkNHemVzNHJkNk1fWHpvMVQ1cmw1UWlqYTJmYkdyQ3hSNTlsLUkydm1qaUVMYkp6RlJUVkFiMEtwNER0V3RvLXl4N1psbVlNLXVpWWtZMWdIV1FLLVEwNEY5NXhxYTFvSWYtSXBjenRadzFqSVFR?oc=5",
@@ -3253,11 +3253,14 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmFhUnMzaFU1Vks2c3VibDBwaVIzYm4ycmJsWGFCLV9ySVZfSUNXZVRJTzF0RGhLV1M2QUhGOUdOdl9sdFgxQ1RJVS10dGNCdnZLdjhSaW14QkdFaVd5TjloUzVXN3ZWRnVmRnRPYk9ialFHc19CUzIyYkZVdDl6ZnRwMjhDUzNnQzRPSEVqWUZ1NGdTbFdmZ0VhaGJmV1h2ZDlSSDIwRXJyejRJbUE?oc=5",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVS1MQjNQQ0Fkb2V2YWlDX3ZpbUJjUGJkZ016TE9XTzVDTW4xSUZDTkZlV096aXFXN2s0ZC1oNDJBc09nSkNHemVzNHJkNk1fWHpvMVQ1cmw1UWlqYTJmYkdyQ3hSNTlsLUkydm1qaUVMYkp6RlJUVkFiMEtwNER0V3RvLXl4N1psbVlNLXVpWWtZMWdIV1FLLVEwNEY5NXhxYTFvSWYtSXBjenRadzFqSVFR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 176,
     "propuesta": "2026-12-04T17:03:58.487043+00:00",
-    "aprobada": "2026-12-04T17:03:58.487062+00:00"
+    "aprobada": "2026-12-04T17:03:58.487062+00:00",
+    "publicada": "2026-12-05T15:34:49.405526+00:00",
+    "instagram_id": "18342720064277040",
+    "facebook_id": "1158489203491694"
   },
   "08fcb6c812": {
     "publicable": true,
