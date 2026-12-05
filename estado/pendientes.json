@@ -3204,7 +3204,7 @@
     "imagen": "publicaciones/2026-12-04/461f0d2c90.png",
     "historia": "publicaciones/2026-12-04/461f0d2c90-historia.png",
     "reel": "publicaciones/2026-12-04/461f0d2c90-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-implantara-una-nueva-aplicacion-web-para-centralizar-la-gestion-de-las-licencias-de-pesca-recreativa/",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS2JJQUdWc0xDRm9YdHJTcmZ5WHVFcDlFMWpURUdnTU5feGFKTlFxMUJjWUkzZmM5dFZaWEN5RjBQM0VXUG5GbEZfTW8xSlRFcklyUGg0a1hkRXE2U3VPdTZ0QmZ3MkQ2dF82dWhFcnRRTl8wMFhScUFXenBnemNqcXRUU2pGTVlBWFNMMmJiWnA0aUFOM1hVSVJ3?oc=5",
@@ -3214,11 +3214,14 @@
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS2JJQUdWc0xDRm9YdHJTcmZ5WHVFcDlFMWpURUdnTU5feGFKTlFxMUJjWUkzZmM5dFZaWEN5RjBQM0VXUG5GbEZfTW8xSlRFcklyUGg0a1hkRXE2U3VPdTZ0QmZ3MkQ2dF82dWhFcnRRTl8wMFhScUFXenBnemNqcXRUU2pGTVlBWFNMMmJiWnA0aUFOM1hVSVJ3?oc=5",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LdWlmY1ZPYVdJcmtCSFhOSmM4TUJ5Znc4ZGluT2hDVHoyQ09CdlBkTTE2OUJ3UW0tNmNiWk01MGd3NVdtenVydWx6ZzJDQ0paM1BQZ1NHbkJCRVpLT0dEVUVySmlWYkpDNnFiODdJTGZPaXRwR2FR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 175,
     "propuesta": "2026-12-04T17:03:57.764615+00:00",
-    "aprobada": "2026-12-04T17:03:57.764635+00:00"
+    "aprobada": "2026-12-04T17:03:57.764635+00:00",
+    "publicada": "2026-12-05T15:03:57.281494+00:00",
+    "instagram_id": "18141186298644035",
+    "facebook_id": "1401411801889075"
   },
   "c30be6836b": {
     "publicable": true,
