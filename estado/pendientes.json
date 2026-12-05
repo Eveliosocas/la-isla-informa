@@ -3407,7 +3407,7 @@
     "imagen": "publicaciones/2026-12-05/9ca791bf4b.png",
     "historia": "publicaciones/2026-12-05/9ca791bf4b-historia.png",
     "reel": "publicaciones/2026-12-05/9ca791bf4b-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sucesos/accidente-moto-coche-deja-mujer-grave-palmas-20261204184545-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/grave-mujer-accidente-moto-coche-centro-palmas-gran-canaria_1_13718158.html",
@@ -3424,11 +3424,14 @@
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGNvdFp5dFFIa2lXcUt0SXM4UFJnaVpRUEpQamZicUg4MFdlV3pJT1JKYTRwaGV0c1pWNHc3WEJHaXN4UlltS3NxNER4SnhUd1FXYldPa1FNX2VWbjlhd1ROZnpZRnAyZFBmV29zOURYazdYeU8wbFVWZnJBbmp3aFdYZTlxbzFwU3V2YXNsQV9RakQtXzhkdzBsOGNuRmJBT3U5c3dRY29pWmPSAbABQVVfeXFMTmQtSGUyUU1KQVFPTjk2QWd2WU1GeThKeXRBU3QzMkNYWi1Ea1VtZ052RnhRX1dldnFWdTFrQUFlSlQ1cndCcDJuV2xvYVFqdmtRVjdoMmx0YVg5dE50d3NTaUZGVklrbDBPLVZ4a282V0tGbDVaX0tyLXZEaVFtRVBrVmUwYUYtSF9EbkNvQU5wN1BjMjZydEwwS3NZanlhS0xYNDZMbkMwN1ZDUTlHRnk?oc=5",
       "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TSUh3V3RwS2h1Q1NmUUdheVhoZ3FuUzZuNzQ1Smxjb2ZNeHZvT19SREtPY3V2N3VNVG9zS2pqQnpMVEd3cEFvYjNxbHQzaXRMOFp2VlFkQnJUeGlWZE1GRFRsWUFJblhRZVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 182,
     "propuesta": "2026-12-05T07:03:49.482333+00:00",
-    "aprobada": "2026-12-05T07:03:49.482360+00:00"
+    "aprobada": "2026-12-05T07:03:49.482360+00:00",
+    "publicada": "2026-12-05T17:11:18.325164+00:00",
+    "instagram_id": "18118750154138869",
+    "facebook_id": "122097388167575456"
   },
   "c8cd7a0a97": {
     "publicable": true,
