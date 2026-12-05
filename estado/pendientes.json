@@ -3011,7 +3011,7 @@
     "imagen": "publicaciones/2026-12-04/1ce0a4f0c7.png",
     "historia": "publicaciones/2026-12-04/1ce0a4f0c7-historia.png",
     "reel": "publicaciones/2026-12-04/1ce0a4f0c7-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/sociedad/sanidad-brotes-meningitis-virica-tenerife_1_13714871.html",
       "https://www3.gobiernodecanarias.org/noticias/sanidad-notifica-dos-brotes-de-meningitis-virica-leve-con-nueve-casos-asociados-en-tenerife/",
@@ -3022,11 +3022,14 @@
       "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOb1F4ZU1SN3hYQ1BTMnh2Uk80UXNzZ1U0YUh5RXlfc2V1RXJMRk9HOF9SMGR3eUZfZGZnb2lYWDlOYW9Sd2x5VXdXNkZra2JtY05ZTThNQkczSFlnMTJqMFdPRW5JRE5xaEhqUXE3eUQxZGJ1ak90bUhNSUhqSGxnWEdHRlJMV1RlQkdqSjFUY0puNDBzLWtfOURPZVltVmhhWWRha0tvRVp2eWFTR3p1SzQ5T1VUNkJRTTJjWHE3ZnR2b0tBeU9ETnZfaUhQSU5veDVXUHBxNUZaNWdEX1huNzJxNDNUZU520gH8AUFVX3lxTE1sMDBjbE95cHRqZnNMdDZLY1dOS2RabGtsVVZSTkRLNXo3am9jRlN0N1lsbHpyRjZ1a1dwQ21PSmFkekpyd3NHY3lZRE94Z09WWkFSRmFXcEk4U1ZGTFotMzV5Wk4tZ0FkWDVYMWVGcGkxUWJ6TEJiQzF0NjFEdHlnV3RWaWxHcnBIZHNtVU1OSjdkdGk2dmt1LTBDQWZuM0xpZE1jZFUwUlRRbVN5ZmM0ZTd0QzBzWGpzMXY3YVg3dnhlR1JGTEFxWTl0bjRmempremFiWDZHUThLeEt0RENJN21ocHhwSmluVGIzYXVtVHdiZVQ0bXFOcERieA?oc=5",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFhIN3lXSUg4SnVFMzAyNXJiNkhuZ3NkNWRuQ2FPMWxuT2xZYzFYZzAxYndDdUdiRksxMW5KVmR5cFhuNXNiYXBJX0c5Qm9JclFfN1hSOUYxQ3VHdF9lb2ljekRuVm1tZWNmZzBZR3RvM1liQkRKSlEwNnpDSGNNSVVfV3ZHaWPSAY4DQVVfeXFMTy1mM193ci1YTTJ6SlZNWlhZLXgxRFViZWw2dVl1MU9za0U5THBjU1B0NkNTTnAxdDdkdWZKNHpHLVNGalFJbGxQdVlOVEgydWpadHZvOG5KdUIzMWtLaFRaT2liN3ZfNHkwcGpTN1ZDUmdrQ0lwRG1sSXRJS1RFdVcwOHAwTWg2M1h0NnlZZVN6UkF0MVdzeDN4T09YM0N2NlZXeDFnNlZ6ZjVCcUpPOTAxaFFkQTRfQmFYelFRNlBFc1NLWkV3YXN0YVMtY2RJalNHa3dXZlVOejJGQzJ0T281SXAtZlNFdEUxdDBQS0Ezb3ZPbEpCWjhhRW0zTjdpeHZIT19aV2hNQzVuUHB6VFk2N1NBamtXbjJCMGNiaUpBS3dCVzh0RjhOV2IzSUtsSzZJNFRMOW9lQ3N3RElpamxmdFBNUlcxSGhvUzF6V09XTlZFYS1UWjFBNGw1NzdvMGE5aTJyRnNDVFNTVzFibkVlTEFxYk44ejdWOGxjdDZIQUMtdGxoajVMQkU1cEE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 165,
     "propuesta": "2026-12-04T15:03:06.695425+00:00",
-    "aprobada": "2026-12-04T15:03:06.695444+00:00"
+    "aprobada": "2026-12-04T15:03:06.695444+00:00",
+    "publicada": "2026-12-05T12:06:52.212607+00:00",
+    "instagram_id": "18453603526130791",
+    "facebook_id": "1564262035514335"
   },
   "30f300bb29": {
     "publicable": true,
