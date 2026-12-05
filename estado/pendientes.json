@@ -3533,7 +3533,7 @@
     "imagen": "publicaciones/2026-12-05/de7824f0e3.png",
     "historia": "publicaciones/2026-12-05/de7824f0e3-historia.png",
     "reel": "publicaciones/2026-12-05/de7824f0e3-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-llama-al-consenso-para-adaptar-la-normativa-turistica-a-la-sentencia-del-supremo/",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGcxejJobTNYOEEwYTQ2Tm1qYkl3Qk1qcTlXLVdLeE9EWFhvU3FNZER3M2I3LXpiNUhCX3JwTGF2WHJKTWtaSHhhOW93UXlZM1l5dWtyeUpaNXBQS0s4UE5PVUtsYjhrS1d1ZHN0aGp0MllFUEJnOElaS2ZFU3RDb2RLbjYxZHcwcENMSjBjQjByMWtqYkh4UmsxTFRLRmRsMFM3WkhqYURpNUc5Q3pLLUREZw?oc=5",
@@ -3542,11 +3542,14 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3ZzQWFPY0tRcW50dHhHYUdXdTBQMGZScXFKdzVmRGdjTElrNjludUlJR29idmJZbzZ4WGFHZ2QxUFdVMW1iaGlycTNMTDE5VXEyU2xJWWxOUFVMaGJ6VHJsLXNoWngtSk1NSXRKdlE3S1p5b1h4SGlydm5RbnM4V2ItMElHQTAyaXAtcW52MmdHNE0yTVNEZEhQSVhiLTh0NUYzd2JZcXJya0RVUXpWOGp0M3h4UVVDNkNNQmR5UXBtZzdIMmlyaUNCTQ?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUTdTVDhEcE5nMHl6T0k3WDFVWVZYazJwYmhDMk1jTHBWSFlmc2pYS1pRV096VHpORGk3RlJNTlZrVExKWmhNS19KOUdqMFNOM01EZ085M0tkcFo4dVptUVJ1MmtvamVBSjRTdmZ5d0tpZWViczhwM3pMdXhCMmlkYU9RX1VVelhQU19FMWVpZ0ZRM2NpT1hLN0JsNmZVV2VhVDhOdFdUclZyS0hsLUlSNXBwWkd0MmdVcS10XzdQMk9MMWV2dWFpWEd2VlFsdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 185,
     "propuesta": "2026-12-05T07:03:51.548331+00:00",
-    "aprobada": "2026-12-05T07:03:51.548350+00:00"
+    "aprobada": "2026-12-05T07:03:51.548350+00:00",
+    "publicada": "2026-12-05T18:11:26.412304+00:00",
+    "instagram_id": "18124017517951142",
+    "facebook_id": "1444995914369917"
   },
   "fe52507ed9": {
     "publicable": true,
