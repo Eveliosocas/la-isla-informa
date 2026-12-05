@@ -3089,7 +3089,7 @@
     "imagen": "publicaciones/2026-12-04/568ee3c4a9.png",
     "historia": "publicaciones/2026-12-04/568ee3c4a9-historia.png",
     "reel": "publicaciones/2026-12-04/568ee3c4a9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/migrantes-cayucos-canarias-viernes/",
       "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RT1hEN3VYS0UtZW1jbDk3R0Z0RGU3WEo1bFhHdXU2SDhIdDZZRV9Wa3BWSElOWFhNZFRiZmI2OWFTcWstSG5JQUVOZ0JxMFM2SzR0VXhVR0xDUGkyQ3BrT2paaG0wOW5pYkE?oc=5",
@@ -3101,11 +3101,14 @@
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT0t4LVJsQmhub25UcU9vYm5lMmdieWFsRzJ2dHEwdXZGS0lXRkk1U2xFZk5GRlk1SHZPelpzWFMxdEtsMVZLZDNhX1A3YlpQSFRidW9kenVCRTFtcndPLUJLU2t3S3lCU05McHdpeGswaHpfcVppZHp4bzFzYmxrZlhfYU45amp1LXpnWjFIaFJwX1loSjgzZjNKdEo2T1hfdHY4TFBmc1FsMlgwU2pyMDVjMHVManMzWTQ3RnZUUm1IQmRQNEJVajRUNUR6TzVwcUp4RnFaRGVqMUYtN3lr0gHqAUFVX3lxTE1iOFNEMnQwbGRjMnpXSk9hQV9ET21RYWpaTmxxSEg1OENLSldjZUl5ci1SOEJHVy1PR3NyOTdZeXhvMk1qSGloYlpaNTE3ZVRKV1JUUk5wRHhKWFhsUG9fV0xRR1FoNVN0X1hmX0h5Q1RkMlBBVEVNMExGLVVMU0tRN0FEU29QRlQzdnJCaWJBR0U1czVUdmRud1BHdElISFNrdHhLZnZXVXRfYWlDZkJXQkZBQWRScjFaRlN5NzJOY2lOcHJjVS16ekc2YndHdFl1QWJ3aDkxTElMZktwRjd2UVNWdl9oOGI4Zw?oc=5",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUm40dlpfVC1BQVlxQ3lLektsVTNqS2l6dUVNeFhIRmh3VExnaUNyOThVYWlSRHQ0b0M5TF9QWHRyUGhJZHdaWDhNa2czTTF2ZDBCaVhWSW1qVWxZSW42S20zRUVqaFc5UWV6QnJzRF9JNWF5ZFlRNldKVnp6eUpnRmV3TWdhSDjSAYwBQVVfeXFMTW1fM3Nmc1dVMkMtcmZuZWhEeFdud1EzTG1sMXpzbWJPdlZEM3RkUXFETzlhelZ6aU9WYVdTdEFNVzdFUFJCUUtNRGhYVTdZdVJmZkxLMTBENE9lT2RkSjlOZW5UTkM0RUd6MEVmaTREbmNmLTh5M1pyd1ROMndMYjF4alRqZXpvenBfclY?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 167,
     "propuesta": "2026-12-04T15:03:08.662824+00:00",
-    "aprobada": "2026-12-04T15:03:08.662843+00:00"
+    "aprobada": "2026-12-04T15:03:08.662843+00:00",
+    "publicada": "2026-12-05T13:14:21.104019+00:00",
+    "instagram_id": "18123661546962977",
+    "facebook_id": "1146144458176857"
   },
   "cfac9b4fd1": {
     "publicable": true,
