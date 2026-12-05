@@ -3318,7 +3318,7 @@
     "imagen": "publicaciones/2026-12-04/86c1dffb59.png",
     "historia": "publicaciones/2026-12-04/86c1dffb59-historia.png",
     "reel": "publicaciones/2026-12-04/86c1dffb59-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-recupera-la-obra-poetica-de-carlos-gavino-de-franchy-con-una-antologia/",
       "https://news.google.com/rss/articles/CBMickFVX3lxTE1wYml3RXlXY3QzbnFIRzRPTEYwbjhQUnQxRC1CYTFhQVl2cGVyV3VmTlh0UmRmUnpCeWpucWV6NExGNkk0emdOT091c1BhTDBfQ183ZkZzc3Vsb3AxWUxIaElQTjJSRnMyNHVHb200VDhOUQ?oc=5",
@@ -3327,11 +3327,14 @@
       "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaTFObHp1MzQ3UkpQM0RfcVh4SVJ5eVZXTy1LRV9CX21xc2MzamZxbVN4eVBsbXJJVE9ZZFk2UWpzaExNc204NnlVV3JiYUwxeXQzeFJFdWdaLXI0YUdNWFF2U3BMS0k2WlROX0kxVy1zZG56cDRrbWtfODlZbXExYW55Q1lVZVJySXVVZGs5d0hmQXlnajh5QnFkZ3E0S0xqQ1NxMDdDN0ZzaFppY3AwY1FJWk8tbFJkaDNycWZ0V2FXUjhYU05ZaTBfMXBxRFBReWhDTXAyU01wN21KbXg2NVNpdHdEUUVaVlRBNi1BcGpqam5wVDhsMFlIeC1Bdw?oc=5",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWS1rNno0eEVaNjEtNVpBVzZYbzh0SE9QSTlYekpYMTJFbVR6V09QQ0ZOcGxuZ3dHYWllUWtiR0J5dnlxNUtLYXFWMkVUS3E3NGVOSF9TQnZldmUtLWx5aF90ajZqR0Q1OHEzZTRLdXFxZ2JkY1dSLXB0QTQyUTNram56UVF6NkRlb2tDcTJ1S2FGaG5WbDMxUlZuYzE5ekRPSHoxeW5zWmZQNDdNaERN?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 178,
     "propuesta": "2026-12-04T17:04:00.011575+00:00",
-    "aprobada": "2026-12-04T17:04:00.011599+00:00"
+    "aprobada": "2026-12-04T17:04:00.011599+00:00",
+    "publicada": "2026-12-05T16:33:40.244001+00:00",
+    "instagram_id": "18104290754385254",
+    "facebook_id": "1169625999239488"
   },
   "b4d6e3eb4d": {
     "publicable": true,
