@@ -3050,7 +3050,7 @@
     "imagen": "publicaciones/2026-12-04/30f300bb29.png",
     "historia": "publicaciones/2026-12-04/30f300bb29-historia.png",
     "reel": "publicaciones/2026-12-04/30f300bb29-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-estudia-crear-espacios-comerciales-compartidos-para-impulsar-a-los-nuevos-autonomos/",
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWZBME4xaEg2N2hoTlFlaHpYdG9ib0ZONlRja2lFVW1jVHY2RmZ1c1pVU1BLUzRoMjREdTJuVTltWDZGdFM5ckZoeGFtTEJjNlF5Y3pIREJtSldNUV90R2Q1YTE4OXBaZjFvc2F2VnhHSVlKejJYdERidTBhVlpMbllhZGtpUmVFWGpXNkdOVHREWjBwV3RFVlBKd3NkbXVlOExHZ3lCRGFlRUZKakQtSDBVcERJT0hfZlg1NkdEdGpvQzVxZXZpeGpNM3l4ZG5DMVRr?oc=5",
@@ -3061,11 +3061,14 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWZBME4xaEg2N2hoTlFlaHpYdG9ib0ZONlRja2lFVW1jVHY2RmZ1c1pVU1BLUzRoMjREdTJuVTltWDZGdFM5ckZoeGFtTEJjNlF5Y3pIREJtSldNUV90R2Q1YTE4OXBaZjFvc2F2VnhHSVlKejJYdERidTBhVlpMbllhZGtpUmVFWGpXNkdOVHREWjBwV3RFVlBKd3NkbXVlOExHZ3lCRGFlRUZKakQtSDBVcERJT0hfZlg1NkdEdGpvQzVxZXZpeGpNM3l4ZG5DMVRr?oc=5",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbm1QMHZFc0RWMm5yTWFrZ29zZHFUWFhrUGljdG5kaGZIdEN3YVFqOGNaVHpHVkRiYzNHZjdvV21ZTFRqX3ZKMkRBcUdySHh4QndEcTMzQlJHOEtzWjgtLU90dUV1ay1WME5EYXIwVWJ3a3VQdmVnaURZcXptYnYyQUJNQVpTdmw3Q3c4aUVOOUlyMmZuNElBWFl6U3p1eFQwTFdHSXlja3dzMzZMWUw2NUxTYW1IcTVmV2h4bHBlSTR0azlfSnF4aXNOMA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 166,
     "propuesta": "2026-12-04T15:03:07.551617+00:00",
-    "aprobada": "2026-12-04T15:03:07.551636+00:00"
+    "aprobada": "2026-12-04T15:03:07.551636+00:00",
+    "publicada": "2026-12-05T12:42:39.897596+00:00",
+    "instagram_id": "18123480811979985",
+    "facebook_id": "122097214869575456"
   },
   "568ee3c4a9": {
     "publicable": true,
