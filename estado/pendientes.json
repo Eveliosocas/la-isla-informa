@@ -2735,7 +2735,7 @@
     "imagen": "publicaciones/2026-12-04/171a126080.png",
     "historia": "publicaciones/2026-12-04/171a126080-historia.png",
     "reel": "publicaciones/2026-12-04/171a126080-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/fuegos-artificiales-aeropuerto-tenerife-norte/",
       "https://www.eldiario.es/canariasahora/sucesos/restringidos-despegues-aterrizajes-tenerife-norte-fuegos-artificiales-no-autorizados_1_13716041.html",
@@ -2745,11 +2745,14 @@
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjdxNEhXVDJCRENTakNzaHlBczFPcjQ1YmpBa0E0SGdmaDVCU2R4OTdldzhVUHIydlRNUWcxbUlTcS1YWm5sVXlURHdDUVIzYmpBNmRwOUZTY1NKeTBUckRVNGxFT184YWk5ZExMR3dCSmdwVTVMZUY1MkRnemNWTFpJdzNJY2VFekZhUG50VF95LUVMdlkwR0tBTi0wWEpSamdDOWhPMU9oSGQ1TnZzQldRYmlHUXJP?oc=5",
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVUk0cU1WaTl3aGVRVlBnX3VGX1BTRWo0MlNJR25mWjk5aEZOWmF6RjY3V2JYaEVZTUs3aDVNVGg2NWxBYnJYMEVldW01dWRuNjIxczZrbk50Nnc4V1JHSVRqZndXbDRVeVV2VkxRZkg4TFZQdmlnazJkcjZuVklEdTYzNWEwYlViUVNFbzE1TEdmMFFmalc3TG5zR3RIdkVRRmMwS1IwTTBJZk01RElXbVFCak12QnhXNXFWekVYVjlmLS1lUkNzTVhaYTR1RkxoMWRxbGlQYjZEWUdTc0dIYm13S3l0SlBsMHgzbmlXOA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 147,
     "propuesta": "2026-12-04T11:04:18.523003+00:00",
-    "aprobada": "2026-12-04T11:04:18.523022+00:00"
+    "aprobada": "2026-12-04T11:04:18.523022+00:00",
+    "publicada": "2026-12-05T09:54:58.965342+00:00",
+    "instagram_id": "17979615603169210",
+    "facebook_id": "1777133010053116"
   },
   "a6efcce5dd": {
     "publicable": true,
