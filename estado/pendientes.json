@@ -3993,7 +3993,7 @@
     "imagen": "publicaciones/2026-12-05/ba5801ede0.png",
     "historia": "publicaciones/2026-12-05/ba5801ede0-historia.png",
     "reel": "publicaciones/2026-12-05/ba5801ede0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sociedad/gala-pequeno-valiente-recauda-150000-20261205093019-nt.html",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONEViTFhRMHZJV0NRb3lTQUt0djZVamFwYkV2Ym1oOF8zNlRUeWd4dHA4ZjZzQkc0Q2drWkJRZ1lLMkNUZFZWOWdDWl81SUlUUzhad09lOWlUWWpCbERSdFF5SDl2a04weWYxM3k4VUFZaTdLcWZiTFoxQnlGZ0tjb3VvY3o1YnNHQ3NtWTZYaDdjMl85NGVBWWJnN0Zia01KZVJXZlNFUzlSUdIBrwFBVV95cUxNenF4OFdaUEs4ODRFY1NPMXQzTG9WRlY1d1FhS3NrZFZVakN1ODZoRWFtUHp5TVRhNEEzSW84cTFlZFZIVzZFc2pvdm5HSE5rWHpXdlYyS2ZGaUxtZU1jZXkxX3VyLUZNc1dvX1BiLVNwTWtscW55WGpfY2Fvc3dOYThMcWFOWGdQbC1rVngxTUM3Q2w3TnAwb0R2OVBFYTRTdHRkaEZMaVQtdVVUb2ZN?oc=5",
@@ -4005,11 +4005,14 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS080eC11Qjd1WlJtSWJrWG82V3F5S1FkZUJNQm5xOWJNSXF1d193dFBQdHJ1ZVFpdkxPbDR4NmJUd2tRTS0yRk82VmxSYWQ0WVZiRkdQVVc5VXdGYS02OXJQbThxaW5wYXR5MmIzSVB4cGFtc2pIUnJ6ZU5oVWh1NWZ5RG5kWHdEY2dHVEJaNVpBNHJKVVE?oc=5",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS080eC11Qjd1WlJtSWJrWG82V3F5S1FkZUJNQm5xOWJNSXF1d193dFBQdHJ1ZVFpdkxPbDR4NmJUd2tRTS0yRk82VmxSYWQ0WVZiRkdQVVc5VXdGYS02OXJQbThxaW5wYXR5MmIzSVB4cGFtc2pIUnJ6ZU5oVWh1NWZ5RG5kWHdEY2dHVEJaNVpBNHJKVVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 210,
     "propuesta": "2026-12-05T13:03:24.549751+00:00",
-    "aprobada": "2026-12-05T13:03:24.549768+00:00"
+    "aprobada": "2026-12-05T13:03:24.549768+00:00",
+    "publicada": "2026-12-06T12:33:32.028275+00:00",
+    "instagram_id": "17912826228599159",
+    "facebook_id": "1708419827398434"
   },
   "8ab43ba77d": {
     "publicable": true,
