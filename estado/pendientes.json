@@ -4173,7 +4173,7 @@
     "imagen": "publicaciones/2026-12-05/2d690009cf.png",
     "historia": "publicaciones/2026-12-05/2d690009cf-historia.png",
     "reel": "publicaciones/2026-12-05/2d690009cf-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/salvamento-maritimo-suma-tercera-tripulacion-dispositivo-hierro-repunte-ruta-canaria_1_13718933.html",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaC1VcU51LU8zamNqbnRnNXdneHA0ODVLN0VqeFAzQnIyMHVmeEpFRWhNT29HbklIV3RaMjdNRlBucHBSZ2czYm5LQnNEa2xCTV8weXIxVDJ2XzVmWG4yTTNZZ3RKeVFob3FGd3BOaERLM3VIVmF4RUJnNjZ5Yy1aV00waDlPT3Q2VUIyeUJqLWZlNVgtWXRzMGUtdlFnWmxhQ3oxQ0YxNzQtNEdldU91ZjRPU1dPZ0ZrY1VjV1NDSXJkS0FTNVRUckt1RDIzajZEVmtsVGRtNlNrS0ZiZGV6cdIB5gFBVV95cUxQLVJ1WDlaLU9yeWEtZ0RnQ3hUOWg5Rk9iOTc1LU1VUXE5T2hGU1pFWFFRZjVGaWhDM0syYmJKd3dhRFR6N1Z1dkluTVBUVHhEVkdRM0dCcGxCdWYxVF9HOWpUdlJsWEY3Y1ZQWlpwTlNvVWx1NUxNMnNybnpDRmNUc1E4cUtiWF93TFFuSVQ4ak5wMHRLU0pDOHI3Y3FsUFJIX2tuZDF3LTRGT1BjUTBmdU9TUzIxdm9pemtxcUhoZWZrM0tKal9fZmJQTDZPckY4RkwtRWNZSFptLVNGaHFia2t5MFc1dw?oc=5",
@@ -4182,11 +4182,14 @@
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmZuRlVwTjFaOGs0Zm5USUtSenNOd3Rta09GSlVQNFgzS00yVmtQM010R21QYmV2U3d1UU5iYlY1bmViNHJoSDJKbGpiSHBYNTh1cVdBMFNtQzNsRGZseGctcTZZOHRMaC1HNlA4bFdITWptN0plOFdVWEQ4YlR0ZDluSWtvY09yOFppT1pRQUtYSHByOWhRcHBWVHZKLUg4bURzbGJfb1dONS1EWHVvLTRQME1zMG1yVkJ6dzIyUFNDQnZqamk4Q0lscFJkal9wRkozLUVXLVFNWHNvTXNz0gHqAUFVX3lxTE9lRHpYc19QQWZBcFhaa1NIOGRaWHdHN3Q3NG1HdXFFSFJyWlVtNng0QVRiazlkZFlaNkFaVUJ1eDE4ZHdPR1BwaGlId3VsbERVV0RqQlpQNWtYOXdjc2N5TElnODBxMzRkT1MxamVmUzZwZXhBMUZMOElfbjJhVERDNGZaOXJCeFEzSnNEODBEY1B3eXFxc2VuY3ZNRTkxRzZ4UEZsTHJfUFZjbTRBN1l1TlpzamlWWFY5dHlNd2NDOHBnZldRUGNGSzBXQ0ZraUxETXZxRHNfT2lwSjNaSXdOMFhtRm5pdHllZw?oc=5",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUkoycGczYU9yQkR0N2ltajE3MFBrdDMxSGhreFVQYUpkaDhEQ2VwWDlIRnpZQ1JnUjB3WEF5N212Mk5DLXpWZG1nUW1pZ2psYVViVExpb2k4Vk9MTndDa25IVjdSV3BrZGpKMUU0UjNNZnRqN0thN2o5UXUybVFUaUFCdlZXN0NFdkRoOVI2ekpkcERzRkR5Wm9YcjIyUDFQNEh4MWo3UE5BeWp0aE9jbVpOT2JhbVJsUTdwQ3ZGTmFPbExtSGczNENMYllQWVgzVXFJOGpB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 218,
     "propuesta": "2026-12-05T15:03:18.868506+00:00",
-    "aprobada": "2026-12-05T15:03:18.868523+00:00"
+    "aprobada": "2026-12-05T15:03:18.868523+00:00",
+    "publicada": "2026-12-06T13:35:26.766816+00:00",
+    "instagram_id": "17976132261197524",
+    "facebook_id": "2424050885023028"
   },
   "c25cdb3ef4": {
     "publicable": true,
