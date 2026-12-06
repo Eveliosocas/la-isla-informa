@@ -4586,7 +4586,7 @@
     "imagen": "publicaciones/2026-12-06/51a579cb09.png",
     "historia": "publicaciones/2026-12-06/51a579cb09-historia.png",
     "reel": "publicaciones/2026-12-06/51a579cb09-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/buscan-siete-migrantes-desaparecidos-gran-canaria/",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOEhqZzk0aWljSzBMTjROMS1zUGtBUDE3eWZ5bWFOYk5KLUxZZkxPV0NHUGNiQklOOWd3ekN5SFM3M0VtWkVCa2NIRG54SFVqZ1RPUHhrRUlFZVRmdW42VmxqcGpqa0tISU12UlQ4YW1TbGFHblFjVUxLSlgxOVNWMWg0Z2FQNzFjLVd4U2dCLTVNQk05ZFIxNUd6VzlWVGctWWdNOUZUTGNMNFJGdGpyT3ZWdFZiLTQtQl9ZanNwVzRzakZndDNabE5sSkw4ei1LdWRqWVMtTERzZw?oc=5",
@@ -4597,11 +4597,14 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUlBSzFtUGU3VUh1WTBsWHJMbHNaNnl3dkhwMWktSVlqUUx4THk4X0N5TzJIMkJrSWdBbUhfLVlLV1o0R2dLN3NtYUJ6N2FBT3FZdnh1ci1hRlhVSnYtRmxyS0lWd3RzVzhRQzNnRV9ISE5zd3BEUVl1MlhVWkZDTFp2WWk0Zl9TSXFESkNSWVkwRktLT2dWdUs3ZmUzRnZCWEE3TTJPSFU4WDBYMHFxeFFXNC1WZEZDMEtBZ0lsTXY2QW5mWmlyYVRWeW1YOHVtRHpzejg2X0VCQjhMLVREcGtlR00?oc=5",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkNDQXByM1JyUHlKREoyVHo4VXJaOGs5SHJIcThFb2Z0MXB6OVdlcUVoWTJNdW1CenpLMk05VUxqMHF6OUxnajBTS0k3NHF2QWpuWllkSkdXanVta1A4Z2JNZzFUYTNrbVgzaENqWEhmV2V5OFhJVjZQakgxZ3MtQU1oVk1zV09hbVRjdExXN0lyQ2V4dkxxd3FmUlVQOTRVNUtnZS1RdXIwV0ZjYUhWSUVMbHp2QzRzUW1Yem5RUVUtTkpWRUZV?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 237,
     "propuesta": "2026-12-06T07:02:51.230119+00:00",
-    "aprobada": "2026-12-06T07:02:51.230137+00:00"
+    "aprobada": "2026-12-06T07:02:51.230137+00:00",
+    "publicada": "2026-12-06T19:18:38.111613+00:00",
+    "instagram_id": "18031807856696730",
+    "facebook_id": "122098392651575456"
   },
   "88a4fa9055": {
     "publicable": true,
