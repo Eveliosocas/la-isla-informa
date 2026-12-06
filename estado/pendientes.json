@@ -3648,7 +3648,7 @@
     "imagen": "publicaciones/2026-12-05/d562eceac2.png",
     "historia": "publicaciones/2026-12-05/d562eceac2-historia.png",
     "reel": "publicaciones/2026-12-05/d562eceac2-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/Deportes/futbol/anexo-gran-canaria-pasa-llamarse-estadio-zebensui-ramos-gonzalez_1_13718126.html",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUlh3SUY3NWNVZEVLZ1YwSUpQLTJxc1pXbndhb2h3Njd6Tm9ycmNudlZPMmwxX2NzS0VSODExRnJDZEJYaVJaOFBFQlpfTng0RWowOUU3VjhkNFNOYV9hci1TOHVKQjR0LTBxY1FqY1V6Q2Z4WF9KVEY1UVNYMlpVZDl0WVhZWkR0cXNaUHpnWG5KQUpRdVIyejE4LTdJQlFEQlVmSWtUb05kN0ViaEEwcVdxOXYtbXQ0NDVFaHY2OGk5Vmh5aFhZ0gHMAUFVX3lxTE1zNHpXeFA3SXByZjEtanMzM0hvQjc1ZHE5U0Q2N2txVmVRTGFtZXhYYktHZ0g5QVNiYkJpa2FncFJUZGlFY2xwem9DSndjbHpmLUNwSW94dkxDQTcwOWxjVHZWUDlYYWlJYzVmQ3NENWxHTkphdGNVM3NfaEFqWlhrM09fNnFUcmQzal9NakR0ZHU5ZEdkM1Qwc29pSUcycXF4MHh3YlAxcFFGcmxRWTVQLWNaY2Q4OUxOTDk1OGZEakstdVk2d0dHb2FBag?oc=5",
@@ -3659,11 +3659,14 @@
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd05mVTRxbTBtNWNBS2hZeEQ3M3ZzT0xaQTVuU1JZV3J5TEljQmRNYzFSLURpZ0NDd3c5LWZtQXBSZ2l2TWtGbUdiaGRsWmZNRHhUS2RfVVlWTzI1Nks2V2JSWVpoY0QyeExsenI3UTZBZXJaYW4xOGRtb2t0MndQQUpfTVpXNWM2S1BiYTFHSnZGeHBRWVJtTlMxTWozTmg1QktVQW5PZ0txU204VzRJSWpwTVEtdXNmV3BRS0xFQTUyMnA4ekR5c2RwSXPSAeABQVVfeXFMTXNFQXFNYlFEdnlrcmdCMnVNUzBoX3hLNWstamswR3ZOMnhOR0dUUXBMcjZHUFJ2LUxsbkdBLXZzMXdyenFmNko0Ymxuakp5VEQtZDAzeWo0T3pvSjByeXZvY1VMYlFBZWkyazkxVE41YzRpckVydjIwNTVRTndsT0xxbDdVTFh6bzhLajZrLXIzbk9yY2lXeGNEZ2lmaFJwT3BJdVg5WnAtLTdWRk16by1xX3VNem1HZll5dERPQ3F1OVc0MEFJVUQ3OTJGRF9hdldZN252OUNIWmEyUDkxNmk?oc=5",
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYUI3aW8yUndZM0tpbENqOFpMdlJyM2lFc1NkVndTaDJ6Z04wNWc3X0xXblk3eC1KYVRjaDkxRHg5amFFLTNZLUhlOG9ZV0V5SXRETmZWdGdKTVZkTFRrdXBXMGFnLXBBWl9kUGZLWFJzNlB3VmR4SXVkdjlkdmtVTEZaLTJKZXA1LW5ndTg2NHNGamJFZG4xaHBJWGdxRHhxRUVpUnRhemhFTTBack1SY0dVTDloOHBVVVVhamU1UEN5QnoxRTN2aEl5Rm1QSDNBR1E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 191,
     "propuesta": "2026-12-05T09:03:25.969876+00:00",
-    "aprobada": "2026-12-05T09:03:25.969893+00:00"
+    "aprobada": "2026-12-05T09:03:25.969893+00:00",
+    "publicada": "2026-12-06T08:59:38.446485+00:00",
+    "instagram_id": "17942799480404277",
+    "facebook_id": "1699620375175470"
   },
   "f965241d19": {
     "publicable": true,
