@@ -3921,7 +3921,7 @@
     "imagen": "publicaciones/2026-12-05/6a60bb1a34.png",
     "historia": "publicaciones/2026-12-05/6a60bb1a34-historia.png",
     "reel": "publicaciones/2026-12-05/6a60bb1a34-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/canarias-concepto-unidad-explotacion-turistica-sentencia-supremo_1_13717812.html",
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOblFkcnp6THpKUmtaTlg4cDY2YUhYc0ZRV0dOc002c2pFT2ZQWkdSQlhxZE5hWFpBOTJQeWE2NGEydG5uUThfZUFmME5nelFwZElZa3hzSjJqdnNlZFBmajVNU0ppd19vSGp2Ynk5OEhQRTlfUmFGNzhfUzF4XzlUUTBIMV9hTjBodHYxM3lJdGdsZEtfTk9kcGtqTWJNbERaNkJQSFJqaUEyUlRoekkzRV9wU2didDVaTlNKTmR0WHVRcVRrUUl1NTR1dEtXWUQ0NnZLbldJcFUtUE1fUHZrSHZBN2QxczB2YUYzb2lB0gH4AUFVX3lxTE9mS3YxRFlZMWxIQUhKWW5zbmFfWGZTUkk3bG1LbGktSlpBN0liNVdRNXRwLVd5emNyZG9tYUVnSm9DcXlSLVFORjdVVzBYZ0NzQ3ZWVjlRTmQ5UmpocFQ5cUdDV01kNTA2SlEwQTFTM1Bvc05uMnBOOGxTZ0xHa0t3S3dDVUJxd2EyN1lRZU9DUVN1Ri1YT1BnZy1uZVpDblBqeGZqMjlzUUhKcGg0Vk41ejNkV0NiaWRWM05mMnJqOUk2WmFHTi1jUDI1eW93VFRyb1prRy1wbGVLX1dMcEM4dWJaTXoyRjEwSk5nZjJVTHlDZzg4WmVi?oc=5",
@@ -3929,11 +3929,14 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjN6Zm1qbTQwX3lwQU1KWGx5dUlzd3hNcHQzV3hRZ2lLXzFjQUVQRHREQUFyaG9kTUZ0dl9DcFMtdEc0dXlHcTk0SU9CS1BhUW1Oc19VeWN2ZFNLNTFQQ0Robzh0eXREYXBidXdNMG9LLXlwREVOT1A4czk2VFJRb3cycEYtWjZlZEhIMm9aOWVGWHZuX20xNHp3TlVjVV9FM2FVbDA5bEZoNV81a3NBOExn0gG3AUFVX3lxTFB2djhBWU9qSlVLWjBFekZfTkg0NlhuNjFNa2piazk1YVBXYXBNekdoYzk1MFFzekVyV0lIQ3Z1YTZITC03RGVvbUYwYi1mSHhfZklfaGVwTTNwWTAxVUxXaXFjR0p1ekY1Yy1VZ21XOXh2X3R0NnVZMTVFTVV6UHFDSlNKQml1d2pRaUFWQjJwdjZUMjdNMHB0czUxZHZuSG1CNjh5OF8xSWR5eFZ5V09SeHB2NmRrUQ?oc=5",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUhmREVFS2ZfdGxteUFlOGFleXZLTFcwMDNOOTgxLV9IOUkwUllWbUZOX3IzNHBzU2pNcTVEdVM2NHlKVXlWNEF0dXB6ZWNRcjExbGxqVVNTTVZ6emV1VVQwMFpZdS1PRXB5aFp4X3BzY2lHZGN3Ml9ndUJ3MWlJLTY3cW9hX0JGSHdBazJWeVRNR3B2MS03QVZyNk0zQTUyWjdzQUI2TW5OQmxPeGQtV29iLTFmcmVRYVdyYmM0bHI2NkxmUGZVbVBGTdIBywFBVV95cUxQWUhmREVFS2ZfdGxteUFlOGFleXZLTFcwMDNOOTgxLV9IOUkwUllWbUZOX3IzNHBzU2pNcTVEdVM2NHlKVXlWNEF0dXB6ZWNRcjExbGxqVVNTTVZ6emV1VVQwMFpZdS1PRXB5aFp4X3BzY2lHZGN3Ml9ndUJ3MWlJLTY3cW9hX0JGSHdBazJWeVRNR3B2MS03QVZyNk0zQTUyWjdzQUI2TW5OQmxPeGQtV29iLTFmcmVRYVdyYmM0bHI2NkxmUGZVbVBGTQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 203,
     "propuesta": "2026-12-05T11:03:24.691480+00:00",
-    "aprobada": "2026-12-05T11:03:24.691497+00:00"
+    "aprobada": "2026-12-05T11:03:24.691497+00:00",
+    "publicada": "2026-12-06T10:44:35.724640+00:00",
+    "instagram_id": "17904139092675204",
+    "facebook_id": "122098019541575456"
   },
   "f116c6a5a1": {
     "publicable": true,
