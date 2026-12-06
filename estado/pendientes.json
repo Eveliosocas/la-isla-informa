@@ -4948,5 +4948,168 @@
     "telegram_mensaje": 257,
     "propuesta": "2026-12-06T11:03:49.961729+00:00",
     "aprobada": "2026-12-06T11:03:49.961748+00:00"
+  },
+  "3e2b4c4049": {
+    "publicable": true,
+    "motivo": "Varios medios coinciden en la declaración pública del presidente de Canarias sobre la migración, un hecho noticioso de interés general que se recoge atribuyendo la cita, sin valorarla.",
+    "tipo": "noticia",
+    "titular": "Clavijo: lo que ocurre en la ruta canaria con la migración «es insostenible»",
+    "resumen": "El presidente de Canarias, Clavijo, afirmó este 6 de diciembre que lo que está ocurriendo con la migración en la ruta canaria «es insostenible».",
+    "isla": "Canarias",
+    "fuente_principal": "Radio Televisión Canaria",
+    "texto_publicacion": "El presidente de Canarias, Clavijo, ha afirmado este sábado 6 de diciembre que lo que está ocurriendo con la migración en la ruta canaria «es insostenible». Sus declaraciones han sido recogidas por varios medios a lo largo de la mañana. La ruta canaria es una de las vías de llegada de migrantes por mar hacia el archipiélago.\n\nFuente: Radio Televisión Canaria, Teleprensa, PressDigital, Diario Siglo XXI",
+    "hashtags": [
+      "Canarias",
+      "Migración",
+      "RutaCanaria",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/3e2b4c4049.png",
+    "historia": "publicaciones/2026-12-06/3e2b4c4049-historia.png",
+    "reel": "publicaciones/2026-12-06/3e2b4c4049-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW1Ta1JnQnRnbEJmWUFpUTA4eDk1N2R5MFpidkl0MTR0T20xWlo1VkJybzNjTFhYSFFTN2VyNVpyUEpseHNoWHZGcTZHc0thd3VuRTNoQ1FLcU81Si1PZjNLOGJHYkJvbW83bFhmMUhuVG1kTjd2UEFYb2VlN01VNXFWUWpiaXd4QW45TktFUkdiSzBKX2RGcXNQcXZkaEZrV1QzeEJB?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDhIZ3hqNHd6Vmp4WUJvcWYyc3BkSkR6Z2hTMWMzcmlwdjF4aVZlSy1xdkRoN19lN3RmQWlYb1Foc3lMSXFuZHNiSTZNS3pZZWN6Zi15Y3hTbVBzX0ZtcVNHNk9qWm9qR2xBbVhQaEFzNGQwRWo2QUxHUkhobXRZTUdHdF9wajY0dTQ2bEZFRGVCZHh4b3U1QWtQbUx1bGtfV0JJb29zMUZnX0VxeUJzTlhwZlBPclVFY012dTNZRmU1Z2tHOFUycWY2dHhpVFZ2Nkw1MHhQUGl3ZDNqTDR3VNIB5gFBVV95cUxNbElHYk1IbTNEZWRpTWJLQlZaNUlSLUZoLVRLVjBrVG1wR2dZQnR2Q1oxSFFiVk5jbUlwMi0zQ01ydUs3c3B6ZGg5eTBiY1d4Uld3TFdJQjdRbVJ1UGxlc3d6OGxZcUlRTUEtZldqWEZ4cVFBb2ItRGlnMWhPaFBKY0NGSjF0T2hyUDFZOUc5a2cwN2laOTNNZFJ6WUtFOVdjNlUxVy1pb292M3J0T3k4MXQtbEthdU1vN1R5YmF2RFJlcERkV2lzTDBUVDlLcERqcDFtODFPMDN4Q0xGMzNmMVc3OEh4QQ?oc=5",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc29mMzl3Uk55MzM5UmoxREFVQjUxaDFhdFdfY1ZxR3pEMG1aT3ZrWkxYMHlDT1gxZXh0N2lvNC15ODBEN1VMcm9kcGdJS3lqcElLaE5BWngySTdFTXZwRFRIN2p4RFBYM3liRUpKQVE4bkQwNmlXWFdPc2c0bHhZVGhHVGVaUExKcTlONG5lbDJxdlJuZ1JGTjNGdEk?oc=5",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc29mMzl3Uk55MzM5UmoxREFVQjUxaDFhdFdfY1ZxR3pEMG1aT3ZrWkxYMHlDT1gxZXh0N2lvNC15ODBEN1VMcm9kcGdJS3lqcElLaE5BWngySTdFTXZwRFRIN2p4RFBYM3liRUpKQVE4bkQwNmlXWFdPc2c0bHhZVGhHVGVaUExKcTlONG5lbDJxdlJuZ1JGTjNGdEk?oc=5",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc29mMzl3Uk55MzM5UmoxREFVQjUxaDFhdFdfY1ZxR3pEMG1aT3ZrWkxYMHlDT1gxZXh0N2lvNC15ODBEN1VMcm9kcGdJS3lqcElLaE5BWngySTdFTXZwRFRIN2p4RFBYM3liRUpKQVE4bkQwNmlXWFdPc2c0bHhZVGhHVGVaUExKcTlONG5lbDJxdlJuZ1JGTjNGdEk?oc=5",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW1Ta1JnQnRnbEJmWUFpUTA4eDk1N2R5MFpidkl0MTR0T20xWlo1VkJybzNjTFhYSFFTN2VyNVpyUEpseHNoWHZGcTZHc0thd3VuRTNoQ1FLcU81Si1PZjNLOGJHYkJvbW83bFhmMUhuVG1kTjd2UEFYb2VlN01VNXFWUWpiaXd4QW45TktFUkdiSzBKX2RGcXNQcXZkaEZrV1QzeEJB?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDhIZ3hqNHd6Vmp4WUJvcWYyc3BkSkR6Z2hTMWMzcmlwdjF4aVZlSy1xdkRoN19lN3RmQWlYb1Foc3lMSXFuZHNiSTZNS3pZZWN6Zi15Y3hTbVBzX0ZtcVNHNk9qWm9qR2xBbVhQaEFzNGQwRWo2QUxHUkhobXRZTUdHdF9wajY0dTQ2bEZFRGVCZHh4b3U1QWtQbUx1bGtfV0JJb29zMUZnX0VxeUJzTlhwZlBPclVFY012dTNZRmU1Z2tHOFUycWY2dHhpVFZ2Nkw1MHhQUGl3ZDNqTDR3VNIB5gFBVV95cUxNbElHYk1IbTNEZWRpTWJLQlZaNUlSLUZoLVRLVjBrVG1wR2dZQnR2Q1oxSFFiVk5jbUlwMi0zQ01ydUs3c3B6ZGg5eTBiY1d4Uld3TFdJQjdRbVJ1UGxlc3d6OGxZcUlRTUEtZldqWEZ4cVFBb2ItRGlnMWhPaFBKY0NGSjF0T2hyUDFZOUc5a2cwN2laOTNNZFJ6WUtFOVdjNlUxVy1pb292M3J0T3k4MXQtbEthdU1vN1R5YmF2RFJlcERkV2lzTDBUVDlLcERqcDFtODFPMDN4Q0xGMzNmMVc3OEh4QQ?oc=5",
+      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQXzNWb0wxYV9VQWR5RkFBSHZRdG5fbElNbWtRRW80MUg2R1VNTTVkVjh4MnJQeXNzVkdzWS1VelMxTWZXM3R5aWU1cE5pb0VOTGJyZFJidmNlYVpGRnNaRy1PdmhheWtuZVUwUFRIMENjb3hQTG5BNkZkZGhPVnVVMjR3NUpfa3pDWWVQOHBSOXFIbWp3T28yMDVOWnpmcnpVaks0aGhmMFN3UC1venQyLTNsZHQ2UFUtbklhMTBoZzA5SG0ybk5TYlZTY25tT2YxS1R3Y3hn?oc=5",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc29mMzl3Uk55MzM5UmoxREFVQjUxaDFhdFdfY1ZxR3pEMG1aT3ZrWkxYMHlDT1gxZXh0N2lvNC15ODBEN1VMcm9kcGdJS3lqcElLaE5BWngySTdFTXZwRFRIN2p4RFBYM3liRUpKQVE4bkQwNmlXWFdPc2c0bHhZVGhHVGVaUExKcTlONG5lbDJxdlJuZ1JGTjNGdEk?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 260,
+    "propuesta": "2026-12-06T13:02:53.891193+00:00",
+    "aprobada": "2026-12-06T13:02:53.891210+00:00"
+  },
+  "bae609ae36": {
+    "publicable": true,
+    "motivo": "Son declaraciones públicas del presidente canario recogidas por varios medios, con un dato concreto sobre llegadas a El Hierro, y se pueden contar de forma atribuida y neutral.",
+    "tipo": "noticia",
+    "titular": "Clavijo ve «insostenible» la situación migratoria en Canarias",
+    "resumen": "El presidente canario, Clavijo, ha calificado de «insostenible» la situación migratoria y cifra en cerca de 2.000 las llegadas de migrantes a El Hierro en los últimos cinco días.",
+    "isla": "El Hierro",
+    "fuente_principal": "Diario de Avisos",
+    "texto_publicacion": "El presidente de Canarias, Clavijo, ha advertido de que la presión migratoria en la ruta canaria es «insostenible». Según sus datos, cerca de 2.000 migrantes han llegado a El Hierro durante los últimos cinco días. Las declaraciones han sido recogidas este 6 de diciembre por varios medios del archipiélago.\n\nFuente: Diario de Avisos, Canal 4 Tenerife, Demócrata",
+    "hashtags": [
+      "Canarias",
+      "ElHierro",
+      "Migración",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/bae609ae36.png",
+    "historia": "publicaciones/2026-12-06/bae609ae36-historia.png",
+    "reel": "publicaciones/2026-12-06/bae609ae36-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/clavijo-crisis-migratoria-canarias-insostenible/",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVRRNmpMWXp3ZmlWTXh1Qkc3TE9wTjBQaWlwQXBybkxhbFdQcGxhbGZIbkVkajFGbFNDR2FUSjcxelZLdV8yQkNUT2NoeVpqclVNNndmYzB6alROMUJRZHJEUURackRVWmZqZ2pwVzI4VWVKdlZrVmUwOG91WlllMVpWb1pwV0hJN1NfVkFGWU84LUlDSDJuSNIBngFBVV95cUxQanFnTno2N0lQQ3NRWXlmY3IxbU1kN0V2RC0tWk4zdUhoX2N5QV9OZ0pXSFJWM2VCd083NWdHYThjTXhpanFSdGZpV0pFRFBlSUg5WlFWRjl6V1VOZkRUNXUwZ2VQUjJwVjVoMTNmTzlBanV0MFhicHpyOUdoWFRfMGdNSlFsOXZyNkJWVi1ETUpCQk9fVkZnRUEzREFoZw?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHAweHlxQjhhM2ZONTFITEFCeGpRVnA3dlJVMjlzQmpEaGszN0JCWERZYWM5ZUNuaG83d2ZxcG1Ia21TbW50UU55cGRENjJxQ0NrTzUyQkx0b2dpekNoNl9PbEpmbzlGOVhUVzVLTGpMcm5LMThOaGJFX1k1ZzVMNl9ZTHlEZy1oVVphQUMwRlpEQWdUeHlJWGZpSEdWZGpkTjE0MElHbzBnX0FVX2NYTlJZcnoyaWk5bkE?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHAweHlxQjhhM2ZONTFITEFCeGpRVnA3dlJVMjlzQmpEaGszN0JCWERZYWM5ZUNuaG83d2ZxcG1Ia21TbW50UU55cGRENjJxQ0NrTzUyQkx0b2dpekNoNl9PbEpmbzlGOVhUVzVLTGpMcm5LMThOaGJFX1k1ZzVMNl9ZTHlEZy1oVVphQUMwRlpEQWdUeHlJWGZpSEdWZGpkTjE0MElHbzBnX0FVX2NYTlJZcnoyaWk5bkE?oc=5",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVRRNmpMWXp3ZmlWTXh1Qkc3TE9wTjBQaWlwQXBybkxhbFdQcGxhbGZIbkVkajFGbFNDR2FUSjcxelZLdV8yQkNUT2NoeVpqclVNNndmYzB6alROMUJRZHJEUURackRVWmZqZ2pwVzI4VWVKdlZrVmUwOG91WlllMVpWb1pwV0hJN1NfVkFGWU84LUlDSDJuSNIBngFBVV95cUxQanFnTno2N0lQQ3NRWXlmY3IxbU1kN0V2RC0tWk4zdUhoX2N5QV9OZ0pXSFJWM2VCd083NWdHYThjTXhpanFSdGZpV0pFRFBlSUg5WlFWRjl6V1VOZkRUNXUwZ2VQUjJwVjVoMTNmTzlBanV0MFhicHpyOUdoWFRfMGdNSlFsOXZyNkJWVi1ETUpCQk9fVkZnRUEzREFoZw?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHAweHlxQjhhM2ZONTFITEFCeGpRVnA3dlJVMjlzQmpEaGszN0JCWERZYWM5ZUNuaG83d2ZxcG1Ia21TbW50UU55cGRENjJxQ0NrTzUyQkx0b2dpekNoNl9PbEpmbzlGOVhUVzVLTGpMcm5LMThOaGJFX1k1ZzVMNl9ZTHlEZy1oVVphQUMwRlpEQWdUeHlJWGZpSEdWZGpkTjE0MElHbzBnX0FVX2NYTlJZcnoyaWk5bkE?oc=5",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWFGQkZNbzlacl83N0xtMjdQd21yNW80a09kZHpTTzhTVGF4ZjcxdDFBQ01SY2E2eEdUaXRGU3NibjRBZklIZGZjMElxbklVZTFaX1pHUS1DVUxtclVzMFVnazUzWU5PeEtVZjU0eDBiWFVGY3hCVkpUNXpuSW55ck5LeEVmblc4b0c2bTV3b3lJOTVvbVhxbjhJVi1LV0hVelNZVDhEVlJGZEtDZVRQb2JBcXlKaG1tenFSTUJ1enZxUdIBwgFBVV95cUxPYWFGQkZNbzlacl83N0xtMjdQd21yNW80a09kZHpTTzhTVGF4ZjcxdDFBQ01SY2E2eEdUaXRGU3NibjRBZklIZGZjMElxbklVZTFaX1pHUS1DVUxtclVzMFVnazUzWU5PeEtVZjU0eDBiWFVGY3hCVkpUNXpuSW55ck5LeEVmblc4b0c2bTV3b3lJOTVvbVhxbjhJVi1LV0hVelNZVDhEVlJGZEtDZVRQb2JBcXlKaG1tenFSTUJ1enZxUQ?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 261,
+    "propuesta": "2026-12-06T13:02:54.812846+00:00",
+    "aprobada": "2026-12-06T13:02:54.812863+00:00"
+  },
+  "8e60ade19f": {
+    "publicable": true,
+    "motivo": "Es un suceso confirmado por el 112 del Gobierno de Canarias y recogido por dos medios, sin datos contradictorios; se descarta el artículo del atropello en Tenerife por ser otro hecho.",
+    "tipo": "noticia",
+    "titular": "Una mujer, herida moderada tras volcar su vehículo en Breña Alta",
+    "resumen": "Una mujer resultó herida de carácter moderado el 6 de diciembre tras el vuelco de un vehículo en la LP-3, a la altura del kilómetro 10, en Breña Alta (La Palma).",
+    "isla": "La Palma",
+    "fuente_principal": "Gobierno de Canarias (FUENTE OFICIAL)",
+    "texto_publicacion": "Una mujer resultó herida de carácter moderado tras el vuelco de un vehículo en la carretera LP-3, en el punto kilométrico 10, en el municipio de Breña Alta, en La Palma. El Centro Coordinador de Emergencias y Seguridad (CECOES) 112 del Gobierno de Canarias recibió la alerta a las 09:18 horas del 6 de diciembre. Tras clasificar la llamada, el 112 transfirió el aviso para la atención del incidente.\n\nFuente: Gobierno de Canarias, Canarias7, elDiario.es",
+    "hashtags": [
+      "LaPalma",
+      "BreñaAlta",
+      "Canarias",
+      "Sucesos",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/8e60ade19f.png",
+    "historia": "publicaciones/2026-12-06/8e60ade19f-historia.png",
+    "reel": "publicaciones/2026-12-06/8e60ade19f-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.canarias7.es/sucesos/mujer-herida-moderada-volcar-turismo-palma-20261206122609-nt.html",
+      "https://www3.gobiernodecanarias.org/noticias/una-mujer-herida-caracter-moderado-tras-el-vuelco-de-un-vehiculo-en-la-palma/",
+      "https://www3.gobiernodecanarias.org/noticias/una-persona-herida-de-caracter-moderado-en-un-atropello-en-tenerife/",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmNNdXVEMWZIM2p1ekJfb0NCUnlvbVVOLTFsaUpXUC16Y2tWUnVUdDdJQ2hPNy0zVnVBRUpzZGNHMURFbnNHclpXSkZGdnFrUmM2V1JPeEU2RGVoM09XeGFXT0xQdVZPaDc3dTllU0NuMGZMS1FTNTBURTFUS3hXUEpSRElsVzhGZGJjS0lvXzZXMTFEQ3VBbGpqYWlnZ2VjcTdTZjNuRFk1OUFpRzNYVmNHa0YxdGhHMUdSNNIBwgFBVV95cUxNdko2VWJaQ0pXYTJ0TkFOVkFpa1pqTm5GVy1yNTctS3hQTUZack93OTdraENGRmRNWDZ2WFljcHdOd1pnWGxnb0YzclJ6VlNMSUhBdE5oVkV6cVpyamppWlJJcEFiQjZUcFhCc09aRVpzak1raThOQUxPM2U1bmc1NXNOWF83R3BEWHVYX1FqVUZWMlZGUTNiVzVJcHRralpEV21ONFl1N2tVam8tUkVNSEFWSWdWZkVZNlR0UldjU0dfdw?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 262,
+    "propuesta": "2026-12-06T13:02:55.704451+00:00",
+    "aprobada": "2026-12-06T13:02:55.704468+00:00"
+  },
+  "b2e96f97ba": {
+    "publicable": true,
+    "motivo": "Es un hecho informativo de interés general en Canarias, respaldado por varias piezas de El País y sin contradicciones entre ellas.",
+    "tipo": "noticia",
+    "titular": "Hallan dos cuerpos de los siete migrantes desaparecidos en Canarias",
+    "resumen": "Han sido recuperados dos cadáveres de los siete migrantes desaparecidos en Canarias tras saltar al mar desde su neumática para intentar llegar a nado a la costa.",
+    "isla": "Canarias",
+    "fuente_principal": "El País",
+    "texto_publicacion": "Han sido recuperados los cuerpos sin vida de dos de los siete migrantes desaparecidos en Canarias. Los ocupantes de una embarcación neumática se lanzaron al agua para intentar llegar a nado a la costa. Salvamento Marítimo continúa la búsqueda por mar y aire de las demás personas desaparecidas.\n\nFuente: El País",
+    "hashtags": [
+      "Canarias",
+      "Migración",
+      "SalvamentoMarítimo",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/b2e96f97ba.png",
+    "historia": "publicaciones/2026-12-06/b2e96f97ba-historia.png",
+    "reel": "publicaciones/2026-12-06/b2e96f97ba-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://elpais.com/espana/2026-12-06/recuperados-dos-cadaveres-de-los-siete-migrantes-desaparecidos-tras-lanzarse-desde-su-embarcacion-al-mar-para-llegar-a-la-costa.html",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnhCdnhvRi1pZkVLdlRvN3RlX3h2SDgwQktQMmZYeXM5VFNwSGwwZW0yVnREU2dtSEJuU0FWVm1OTldRS0R6bVRiNlBpbHJGVHJkWkp1bjBucldDWW56bm12NkRfQm16NG9OWHRVUl9tbHFkS0o4bEJNS3Fnb1Z6Uk1uRzhnbFNXdGtWRVVuaE5QMHVNTHh5OU15WWJENkxReFFqTjhCOHR6MDgxd1JLWGR4Y2J2UlZGQUNxUUh5Z2VBZElmN3YyeFRVMnBqVzFIZ2lORlRkUmVIWHpnNFlUatIB9AFBVV95cUxPNDBGNTVaZE5iQ3l4NzdWQUl2QlVteDhsUWM4bG5CdHd0UkNFVHZiYTUxMkhSX25fNmRBclJwZ3lzakdtZzRzX2tobUpQNFU0Sk41YmtMdzVENHVwOHBTaGhWUUc3SnNNNnAta1Y4N0NOR3VtS0xabUp6cDMtRHZXVGNiS3FXWWxvM1RSdldVWEtNRVRTcnd3bktwUFpCVUh0dVA0cDNXY0htN05JdkNXejNueFcwVkRGVGVZQ2trb3Vvdmt1UE0xNG9rNWlESUkzMEhpRDRVR1FMUk4zamZDdzQ4YnJpWTF3bjRzdVhsZk5LcmJo?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnhCdnhvRi1pZkVLdlRvN3RlX3h2SDgwQktQMmZYeXM5VFNwSGwwZW0yVnREU2dtSEJuU0FWVm1OTldRS0R6bVRiNlBpbHJGVHJkWkp1bjBucldDWW56bm12NkRfQm16NG9OWHRVUl9tbHFkS0o4bEJNS3Fnb1Z6Uk1uRzhnbFNXdGtWRVVuaE5QMHVNTHh5OU15WWJENkxReFFqTjhCOHR6MDgxd1JLWGR4Y2J2UlZGQUNxUUh5Z2VBZElmN3YyeFRVMnBqVzFIZ2lORlRkUmVIWHpnNFlUatIB9AFBVV95cUxPNDBGNTVaZE5iQ3l4NzdWQUl2QlVteDhsUWM4bG5CdHd0UkNFVHZiYTUxMkhSX25fNmRBclJwZ3lzakdtZzRzX2tobUpQNFU0Sk41YmtMdzVENHVwOHBTaGhWUUc3SnNNNnAta1Y4N0NOR3VtS0xabUp6cDMtRHZXVGNiS3FXWWxvM1RSdldVWEtNRVRTcnd3bktwUFpCVUh0dVA0cDNXY0htN05JdkNXejNueFcwVkRGVGVZQ2trb3Vvdmt1UE0xNG9rNWlESUkzMEhpRDRVR1FMUk4zamZDdzQ4YnJpWTF3bjRzdVhsZk5LcmJo?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 263,
+    "propuesta": "2026-12-06T13:02:56.620261+00:00",
+    "aprobada": "2026-12-06T13:02:56.620278+00:00"
+  },
+  "ae69113520": {
+    "publicable": true,
+    "motivo": "Es una información turística y portuaria de interés general en Canarias, respaldada por dos medios especializados que coinciden en el hecho.",
+    "tipo": "noticia",
+    "titular": "El Costa Smeralda inicia su primera temporada de invierno en Canarias",
+    "resumen": "Costa Cruceros ha iniciado la primera temporada de invierno del Costa Smeralda en Canarias, con Las Palmas como puerto base de la naviera en el archipiélago.",
+    "isla": "Canarias",
+    "fuente_principal": "Expreso - Diario de viajes y turismo",
+    "texto_publicacion": "🚢 Costa Cruceros ha iniciado la primera temporada de invierno del crucero Costa Smeralda en Canarias. Con la llegada de este barco, Las Palmas refuerza su papel como puerto base de la naviera en las islas.\n\nFuente: Expreso - Diario de viajes y turismo, Infopuertos",
+    "hashtags": [
+      "Canarias",
+      "LasPalmas",
+      "Cruceros",
+      "Turismo",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/ae69113520.png",
+    "historia": "publicaciones/2026-12-06/ae69113520-historia.png",
+    "reel": "publicaciones/2026-12-06/ae69113520-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XYVBUa3ZTTUZpYnROVFoxQWJiSGh3bDBQa2JaNVFKQ1l3cGhVcWFjOHFYR3d1V3NvTkdibTZhV3UzS2dkRHozelRKa1dZbHMyaU5qSW9MLVVhT2V6OE5aNi1jRmFzd1N4UFJVa2VHVW1XMUllQUxTeEV4WQ?oc=5",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXlkNmc1VnpycmE0S04zUUFLaGxOTGR2aEd5RUZlYVUtYVlBTHRrMGFtQkpFalVNTzJvdmdyZ0luaGU2Q1NtZWpBM0hLWC0zdU5xUUZocDBfQkE1TTVESXpZSEVtdEt2SXR4V0FpYzhDQXhLblZUT1BSTkNRYi11ZzZZTnRaTzNCLWFYeXpPa195TU1sRnBTWEVNbzZfX3lqRDg0aGN1djIybmhiTld6cXg3SE9uRDA?oc=5",
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XYVBUa3ZTTUZpYnROVFoxQWJiSGh3bDBQa2JaNVFKQ1l3cGhVcWFjOHFYR3d1V3NvTkdibTZhV3UzS2dkRHozelRKa1dZbHMyaU5qSW9MLVVhT2V6OE5aNi1jRmFzd1N4UFJVa2VHVW1XMUllQUxTeEV4WQ?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 264,
+    "propuesta": "2026-12-06T13:02:57.776397+00:00",
+    "aprobada": "2026-12-06T13:02:57.776415+00:00"
   }
 }
