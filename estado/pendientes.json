@@ -5290,5 +5290,136 @@
     "telegram_mensaje": 275,
     "propuesta": "2026-12-06T15:03:42.666755+00:00",
     "aprobada": "2026-12-06T15:03:42.666772+00:00"
+  },
+  "1d3b6bf4cb": {
+    "publicable": true,
+    "motivo": "Varios medios fiables coinciden en la llegada de cayucos a El Hierro y en la búsqueda de siete desaparecidos; se omiten el número de embarcaciones y de personas porque las fuentes no coinciden (cinco cayucos con 507 frente a ocho con 681).",
+    "tipo": "noticia",
+    "titular": "Llegan varios cayucos a El Hierro y buscan a siete desaparecidos",
+    "resumen": "Varios cayucos con cientos de migrantes llegaron a El Hierro el sábado, mientras continúa la búsqueda de siete personas desaparecidas en Canarias.",
+    "isla": "El Hierro",
+    "fuente_principal": "Europa Press",
+    "texto_publicacion": "Varios cayucos con cientos de migrantes a bordo fueron rescatados en aguas de El Hierro o llegaron a la isla durante el sábado. Los medios ofrecen cifras distintas sobre el número de embarcaciones y de personas, por lo que estos datos están pendientes de confirmación. Al mismo tiempo, continúa la búsqueda de siete personas desaparecidas en Canarias.\n\nFuente: Europa Press, Radio Televisión Canaria, Canarias7, Telemadrid, Noticias de Gipuzkoa, ondafuerteventura.es",
+    "hashtags": [
+      "ElHierro",
+      "Canarias",
+      "Migración",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/1d3b6bf4cb.png",
+    "historia": "publicaciones/2026-12-06/1d3b6bf4cb-historia.png",
+    "reel": "publicaciones/2026-12-06/1d3b6bf4cb-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdXVDQ3pWQ2hOS1BJMDFpWUR6MEVRRWYwdjlUSnBlMXk2NjZRWk9NWklpWFB3RlRzVmtoRUtkVXpJT2UxZ0E5em0xV0xwRzNrQk5VUjdLN0hyU25yU25Ua19sTjRwam9xRVBuNnRYdjFtOHJOYXEwRTQ5RENHLUJscVN3QkZPVHhNN0tIOHRTdzMzS1RIc281S3hiUVBpYUdsdGVjbzA1UUdtMEtq0gGsAUFVX3lxTE51dUNDelZDaE5LUEkwMWlZRHowRVFFZjB2OVRKcGUxeTY2NlFaT01aSWlYUHdGVHNWa2hFS2RVeklPZTFnQTl6bTFXTHBHM2tCTlVSN0s3SHJTbnJTblRrX2xONHBqb3FFUG42dFh2MW04ck5hcTBFNDlEQ0ctQmxxU3dCRk9UeE03S0g4dFN3MzNLVEhzbzVLeGJRUGlhR2x0ZWNvMDVRR20wS2o?oc=5",
+      "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWmpBTjlvaXZ3NVdfVDVzTHY4NkFudkpPQVQzaUpiVURLZVJfbzlkeV9tRndJMnRiR3ItQ3A4Rm5XamRzSHphQWFHRExYazJLX3k2Z2NkNndQRXNXd1JiR0pPd0hlMGdBbDhJeEZER0VVWWtOcjYyMWVkR1RmTkEzTTFGajhvRklKS1JIX1c4UnlVajRCUDV0dHM2Nk9lOWVxVkRJdjd6eGdNS2otQlZFcmpXcEVwYXZqZTZ6SWFPX1Fsbjh2b1JlVEYzSUZrb042TzBGdTluX1lWRnZlTjA1ci1RUHdoUdIB6wFBVV95cUxPVWdYRER6Um0zSTRpbnRFTDhrTmlKRUJ6dlBhSHpmNXFIanlpRDlXWFlOTy04eGtfWGdQNXJZZjVaeGZXQVVCTjhGX3Y2OHdfWjNkRDBWWFJZNE0zVWt1OEg5SjZ0OW56UnpkUTlGektRRnY5N00tUXMtY3FNMXlKdVF0Wk9OR2ZLTzUwZFVKV3NXVWhscGNlWGkzMXh4Z3k0SWYyZVp4ZFJ2OXctMllvTERCRm9kUFVSRzVhMEJ6UEdCVE9GcHRRNUNzYTVQU0lBME0zTXZMV3lUWlRBT3BQWDIyOWRRWHhDODA0?oc=5",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjVVaTJvRFVsdzZDWEJLdXJDLWxpbzRJR1VOTENENzBsTlkwT3ZNRWlMdU0yRGF4UDNuYVE0cU9ndlBubXFEV1l5TnBsX0JseFFjaDE5RUZ6UzRYcThScmN6cE5jdVdBNFg4MEZnMzdKcGktMnRHVUY3UVVvMFpwbTRaUWdKdw?oc=5",
+      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSmt0bjhsV3o0cGRQRURyY0U4OVFpSHhObG5LMFdqS2FoeVZMbW1BYWZfLXpXQVhoM3F2SnRodzQ4TjVrQVNreHU3YXhpYVc0dVh4VkVobDhSNnhYYmI3TXliYjQtLTVlSjVCTkhzZXJZY2x1cktmdlQteUxUNkRBOTNicHQzM3ppSkxvZDZTQ1NXaU0wTEdEN3V6WTZRRTlrU0xtZGhNZlFPdkZZVE9MbnB4ZFVRU2x1bmxOZW9vZURLMG1iUXhGU0dMU2lsWldxMWxIQmtuVDRGQlNfVFVvOF9OcTQ5QWxKOUE?oc=5",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUYyaXZsYk01eG9hYWs1M1BiUlQ1N1pwX05RVGNGWjF2Z2hXQ01oMk1mXzBnQnNTS2otS1lURENSaGZXaXZheXplbFhJVlMyeUs0OHVSbDAtZ3dDVEkxTWxvTVoyRzVOWjZ6TkktR05CUzRVdmh6cDZ4SUJRUXdnS3ltZnd1Z0dXUnFKYVdwM3JGU2VhWnk00gGcAUFVX3lxTE9mMkduZlhWN3NwSHZUYm43UGxJZ2Q4bGtSaUFWUF9QS0Q1Z3R4Qmp0UFh6WFhtSkp3a1dBRkZadU9uUVoxMUxNWDFqNGtDbW9nc2F3XzVrUHRqS29xR0I1eVk5aHJlWG9YRldDWk91bk9lYkFoZXZZWHUyNnFVUm9BVk1JSTlrQ1dDa2VVVkJLUVpZUlN1ZjkwOFRrQw?oc=5",
+      "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWmpBTjlvaXZ3NVdfVDVzTHY4NkFudkpPQVQzaUpiVURLZVJfbzlkeV9tRndJMnRiR3ItQ3A4Rm5XamRzSHphQWFHRExYazJLX3k2Z2NkNndQRXNXd1JiR0pPd0hlMGdBbDhJeEZER0VVWWtOcjYyMWVkR1RmTkEzTTFGajhvRklKS1JIX1c4UnlVajRCUDV0dHM2Nk9lOWVxVkRJdjd6eGdNS2otQlZFcmpXcEVwYXZqZTZ6SWFPX1Fsbjh2b1JlVEYzSUZrb042TzBGdTluX1lWRnZlTjA1ci1RUHdoUdIB6wFBVV95cUxPVWdYRER6Um0zSTRpbnRFTDhrTmlKRUJ6dlBhSHpmNXFIanlpRDlXWFlOTy04eGtfWGdQNXJZZjVaeGZXQVVCTjhGX3Y2OHdfWjNkRDBWWFJZNE0zVWt1OEg5SjZ0OW56UnpkUTlGektRRnY5N00tUXMtY3FNMXlKdVF0Wk9OR2ZLTzUwZFVKV3NXVWhscGNlWGkzMXh4Z3k0SWYyZVp4ZFJ2OXctMllvTERCRm9kUFVSRzVhMEJ6UEdCVE9GcHRRNUNzYTVQU0lBME0zTXZMV3lUWlRBT3BQWDIyOWRRWHhDODA0?oc=5",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjkzUnc5SXAxT2pYZV9sZGdWSmVKMGtYdDB5TmRoX2l1c3NLLUloT3ZpbjhJRUpyY1dwOHRuODI1eEdBX0JHUVJSZllwZjBkZDhzdFVDT1lrNTg5eG1WQkdtaE93M3VYOThBc2RBTmtjdE54dkNKMERFamlDNEhxSWEtdjJNTFhNVXF1YVNKRmtDMkVFQ0ZCQ2FkM0wxR1dXdUFB?oc=5",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdXVDQ3pWQ2hOS1BJMDFpWUR6MEVRRWYwdjlUSnBlMXk2NjZRWk9NWklpWFB3RlRzVmtoRUtkVXpJT2UxZ0E5em0xV0xwRzNrQk5VUjdLN0hyU25yU25Ua19sTjRwam9xRVBuNnRYdjFtOHJOYXEwRTQ5RENHLUJscVN3QkZPVHhNN0tIOHRTdzMzS1RIc281S3hiUVBpYUdsdGVjbzA1UUdtMEtq0gGsAUFVX3lxTE51dUNDelZDaE5LUEkwMWlZRHowRVFFZjB2OVRKcGUxeTY2NlFaT01aSWlYUHdGVHNWa2hFS2RVeklPZTFnQTl6bTFXTHBHM2tCTlVSN0s3SHJTbnJTblRrX2xONHBqb3FFUG42dFh2MW04ck5hcTBFNDlEQ0ctQmxxU3dCRk9UeE03S0g4dFN3MzNLVEhzbzVLeGJRUGlhR2x0ZWNvMDVRR20wS2o?oc=5",
+      "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd2hvZmRwWndzX2hBZmpiczR4YzJIVjd0ZzJuRXRwbHp0OF84SEUyMzl5RG5vbEZxNHZ6WjJHajh6OXR4NHJnUUo5Vkcwa3N5bzFDdUVfSTU2T28wcXVlM3B1WC10UkE0ZEJhSkJ0dDlacEJVRzFyUnFXdjVwWjJMUWF3RjluaGtYXzRmLTE2UmVTNVcycnZ4WG9vcmNJSVp0NkFxUFNMTWdsTkZiSUNMYXRXNnJrMWlfaUdTTTJ1bnhmTG9WeVFlVXNnd2o0RWNhY2JBZ21wRlY3ckJWQkVmWkhNdXJFSDJST2taZU5UZDZvY3Vv0gH6AUFVX3lxTE9zd25KYS10SXI3Rlg5YV9GQ0lTLURpQVo5Vk5fNFl0aXRqQ1NRT2wydHVIUEJGZ2RuekdtTTN4LTRFQzF1SklqdU1IMXVxX0VCZzdSclhjOVBfbWlGdU5IRWEtTHhFSzBLeEowT2dab1JwM2dOSEl5STNnSDVGSGZLTEg1NFpiMjN2cGRWUjUxdFpRMEF1UnUxdjFxeENSZldoUXJHekJ6aW02QjljWXRESXFuMTlRUUZfX3JJLWpGNmR1QTFkenpBWDFQNEFjR3NXT1ppQ1VtZHo5UExLZGxVV25zaXVIUkZKXzFwVE5TcUtKSmw0M2FDMXc?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUp1QV9NN3VJYVZaUHptM2E3WlVhMFFkQTNvZDZCLUdaY1dIVjV5c2RyY1BRZXRSY0VuaXhGVGhLSjNjQm1hbGdqVFNsM3JadnRTbUtCd2dBTFhuTW9pTVVUNkx5a2h5cFJpcHJPNzFhWlk0akJ4MXp4OXRxNThEa291blhFUHVUUHliRUVuUU13ckHSAZgBQVVfeXFMT055clBlR2JlV0pGSm43eUV3M0lFTExUM29fUkdWYml3N1Y4LU8wVVhad3AtdUFRNWc2Ry1RaEpWalpLcGlUaThfM0lkMnZTWlFPOXlYWHRYeEFoRGtiV0pCblo0ZXNaNWxvMFJmVVROTDFCQXdjVGp0Y2hFVWlVWUtXUlhEWVBjNENYMlZmamdUUFFaQmQ3U3Y?oc=5",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWRqMWthMWZ3aEpQdGFSMHY5NjZuWEY5dW4tekJlaVFVeHhyZlF3WTVGQ2x2Q3VJc0xlSWVRMjRVZmVpak82RDVzZ2dyaDVOcmRKN1E1aFV6ZEZ0WG10SUx6M2t1ejByZ19wX21oY09vWGpUS1IwRGdoRkdDa1oxa3RfajBpYW81eVMwakxIdkpsY2V2UW00VWk2VTdPZElGWC1BWtIBpAFBVV95cUxNSmwzaTZUX2RBeUxINVRkNGdLZ2tibXczVWZLMDhCNDBVZXdSRzFnWmNYUVJNNzdjdjVYb2xkMVd6WmY5TV9oOWM5SmRpVHZYd3gzYm44ME5yd3ZxYUNYNnY4RmNLNjE2MVJpNnZNdnVFZDY1MEhtYVg3OGhfaTVwcWYxckF6M0pERTAySGZLTXEwZF8yU2RPZUhRNUpDR0ZKamZJZg?oc=5",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYThFWWx0b3o5ZkpCZkVVc0FwUWtMWk1saGd2R2FOOWxSNXdyYW5WTHRHMkxyNXluOVJ1U29sNERjaWZ1T3BDUWtfTjMwLUFfTGNfcHlIX2xOSzdFVFUwblRSY3pZdE0ycDFHanZxa3B2bUhlZC03S3N5U3FrTkZIVWpKaE4wZ0s4bGI5a3NlTWdRVmxtazJCaNIBngFBVV95cUxNNVp5cDZwTERTUDBYempjaDVoaDRtTGJtUXVpdld1QzZ3UlFSNS1rbHZhbVk1X05BM0hDT2tXYmpUUHU5ZnRvUGdPSXVicDBEZmhScndfQ3NmZFJ3QS1JcmZUUTgySzQ2XzhZTmJ1Q3dNQ1k2RmRtcHlabWlHWGh5RjkwbU9jcG1KT3lERmdiR3lvQXZhVWRKemhWbnRzdw?oc=5",
+      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ0FkWHpMaWRZRFZfQTdPUmhCeV9XajI0TThCOWpLUERWdlBCLVRqNFB4Z3JSYTk4U1paY3NuemtGaktxQjVSdlcyOUhMWExUMjRiNDVRSEx2VmM0djNPQm9pQ3dlc3Q0MF84N1hzWU5XcVlaLVg2QWNodVdJRVhZdjFHWDB0aGdjZnpHdlZobUZZZkpRby1YTnZBLVFBMTFKYjdaeTFjcDdLak03SUJ1ZkZwbXNDVGQtVDdlRmRweVFnbXVxOVdLTHU0VVBlRVkxTHF0eFlWQVVrbVVZeXZWQjNJNmVGbnRFQ3UzUjFR0gHuAUFVX3lxTE9DQWRYekxpZFlEVl9BN09SaEJ5X1dqMjRNOEI5aktQRFZ2UEItVGo0UHhnclJhOThTWlpjc256a0ZqS3FCNVJ2VzI5SExYTFQyNGI0NVFITHZWYzR2M09Cb2lDd2VzdDQwXzg3WHNZTldxWVotWDZBY2h1V0lFWFl2MUdYMHRoZ2Nmekd2VmhtRllmSlFvLVhOdkEtUUExMUpiN1p5MWNwN0tqTTdJQnVmRnBtc0NUZC1UN2VGZHB5UWdtdXE5V0tMdTRVUGVFWTFMcXR4WVZBVWttVVl5dlZCM0k2ZUZudEVDdTNSMVE?oc=5",
+      "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZm1DMnFGaEw0cUhsa3FfZVlrNWtCTEpBUFhxZ1dybDRLcXctMlpjMk02T09yMkFKRWVuUFhNY2VPT3hTYldRdjlUOHFwLWpJU251WEhzQWhidnJyTS14c0g5d0ZITDR6bGNxbkFzY2toYWRuejdfX09Wc0VqRWYwY1BIWHpyV2ZrbFl3alNYbHY1ekJJSmV0b2xsa2tMNGJ3NzVNMDduSHJ4X3dvYkJiamhmSWdrN2NJYjZtWXFJZ3hOdElBemVSdjJLcnQxb2tCQXEtZmg4d2VFMzY3T0w4cVpFOEdrT3ZaZWxUbTlNcjQtQXFnb3lr0gH3AUFVX3lxTE5mbUMycUZoTDRxSGxrcV9lWWs1a0JMSkFQWHFnV3JsNEtxdy0yWmMyTTZPT3IyQUpFZW5QWE1jZU9PeFNiV1F2OVQ4cXAtaklTbnVYSHNBaGJ2cnJNLXhzSDl3RkhMNHpsY3FuQXNja2hhZG56N19fT1ZzRWpFZjBjUEhYenJXZmtsWXdqU1hsdjV6QklKZXRvbGxra0w0Ync3NU0wN25Icnhfd29iQmJqaGZJZ2s3Y0liNm1ZcUlneE50SUF6ZVJ2MktydDFva0JBcS1maDh3ZUUzNjdPTDhxWkU4R2tPdlplbFRtOU1yNC1BcWdveWs?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 282,
+    "propuesta": "2026-12-06T17:04:33.123908+00:00",
+    "aprobada": "2026-12-06T17:04:33.123925+00:00"
+  },
+  "cf3bbf20cc": {
+    "publicable": true,
+    "motivo": "Es un hecho verificable de interés general, un fenómeno astronómico registrado sobre Canarias, sin datos contradictorios entre los artículos.",
+    "tipo": "noticia",
+    "titular": "Captan un bólido sobrevolando Canarias en la madrugada del domingo",
+    "resumen": "Un bólido o «bola de fuego» fue captado sobrevolando aguas de Canarias durante la madrugada de este domingo y dejó una estela visible durante 1,5 segundos.",
+    "isla": "Canarias",
+    "fuente_principal": "Diario de Avisos",
+    "texto_publicacion": "Un bólido, también conocido como «bola de fuego», fue captado sobrevolando aguas de Canarias durante la madrugada de este domingo. El fenómeno luminoso fue registrado por Ramón López. Según la información publicada, cruzó la constelación de Casiopea y dejó una estela visible durante 1,5 segundos.\n\nFuente: Diario de Avisos",
+    "hashtags": [
+      "Canarias",
+      "Bólido",
+      "Astronomía",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/cf3bbf20cc.png",
+    "historia": "publicaciones/2026-12-06/cf3bbf20cc-historia.png",
+    "reel": "publicaciones/2026-12-06/cf3bbf20cc-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/bola-de-fuego-cielo-canarias-2/",
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWUzLW40RGZlTkU2R3I0eGp1djU3MGIyb1hLa1BIMDhuVGFzU0ZSdDZRMjVhUHVsTXRDeWRYeXY2TTZsS1hpYnpwNjBBd1RnUW9oRGFWUU9URnREVXZNMGtJeHJZOGJKTzZyQmxZZUV3Sjc1U21RaW9sUG9vbU4xUEpB0gGHAUFVX3lxTE9EOFVsdzhfLU1xTGhoQ2VXQ0cwRFZqUldiVG9hM1hoRHBYb0ZSa2VmUUp2ZWhWckFoSDJjYTRpajh2aXJ6QmY2S0F2eEJ3elliYzQ3ZEpndEgxdjFzdG1GNTJScFU0SUVNdkdPRE9fdmU0cVRLOE42NENyM2xDZGR3US1mN2dNcw?oc=5",
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWUzLW40RGZlTkU2R3I0eGp1djU3MGIyb1hLa1BIMDhuVGFzU0ZSdDZRMjVhUHVsTXRDeWRYeXY2TTZsS1hpYnpwNjBBd1RnUW9oRGFWUU9URnREVXZNMGtJeHJZOGJKTzZyQmxZZUV3Sjc1U21RaW9sUG9vbU4xUEpB0gGHAUFVX3lxTE9EOFVsdzhfLU1xTGhoQ2VXQ0cwRFZqUldiVG9hM1hoRHBYb0ZSa2VmUUp2ZWhWckFoSDJjYTRpajh2aXJ6QmY2S0F2eEJ3elliYzQ3ZEpndEgxdjFzdG1GNTJScFU0SUVNdkdPRE9fdmU0cVRLOE42NENyM2xDZGR3US1mN2dNcw?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 283,
+    "propuesta": "2026-12-06T17:04:34.036219+00:00",
+    "aprobada": "2026-12-06T17:04:34.036237+00:00"
+  },
+  "49a359906d": {
+    "publicable": true,
+    "motivo": "Es un aniversario histórico de interés general en Canarias, respaldado por dos medios que coinciden en la fecha y la efeméride.",
+    "tipo": "noticia",
+    "titular": "La Real Audiencia de Canarias cumple 500 años este 7 de diciembre",
+    "resumen": "La Real Audiencia de Canarias cumple 500 años este lunes 7 de diciembre. Era el tribunal que permitía recurrir las normas de los cabildos.",
+    "isla": "Canarias",
+    "fuente_principal": "Canarias en Pleno",
+    "texto_publicacion": "La Real Audiencia de Canarias cumple este lunes, 7 de diciembre, 500 años de historia. Se trata del tribunal que permitía recurrir las normas dictadas por los cabildos. Dos medios del archipiélago recuerdan este medio siglo de efeméride… y mucho más: cinco siglos de una institución clave en la historia judicial de las islas.\n\nFuente: Canarias en Pleno, Canarias7",
+    "hashtags": [
+      "Canarias",
+      "RealAudiencia",
+      "Historia",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/49a359906d.png",
+    "historia": "publicaciones/2026-12-06/49a359906d-historia.png",
+    "reel": "publicaciones/2026-12-06/49a359906d-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nNEx5eHplbTBqUTdRZlowdmtlX002N2N2ZDRsWVB4aXRHN0Jlby12clhvUUxueVFhV2xmNkp2RFhVZExZUGoySjZrdGZNVG5GM01SbmpBNHIwRVJ0cGNyV2JCNEwxbzA3OWU4QTJOaTBwR01ydlE?oc=5",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRnpkQklMUy10MmlZUUVBdktIT3hEOF9PYU45ZHcxUFZvdHhSSWtkS0gwRE1LZEJWWVRNZFhfTVgtM3lGQkRFMUNkOWdtd0Vfa3lUay1YRzRYZUVqczFxMzUzc3VuRXhDYVJiRDkyZ3kxT3dYTjd3aENPbTB0TDNqY3JpbzUycDlhdXlMdjE5NzhEcERDc01zUDFpbmVuQ0tRSzVVU3JjcW05cjE1WDlfY05ZSlhPQnR5cnJiZi1pZTZFN0JEX0HSAcYBQVVfeXFMUEZ6ZEJJTFMtdDJpWVFFQXZLSE94RDhfT2FOOWR3MVBWb3R4UklrZEtIMERNS2RCVllUTWRYX01YLTN5RkJERTFDZDlnbXdFX2t5VGstWEc0WGVFanMxcTM1M3N1bkV4Q2FSYkQ5Mmd5MU93WE43d2hDT20wdEwzamNyaW81MnA5YXV5THYxOTc4RHBEQ3NNc1AxaW5lbkNLUUs1VVNyY3FtOXIxNVg5X2NOWUpYT0J0eXJyYmYtaWU2RTdCRF9B?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 284,
+    "propuesta": "2026-12-06T17:04:35.040001+00:00",
+    "aprobada": "2026-12-06T17:04:35.040018+00:00"
+  },
+  "87a5f85bc1": {
+    "publicable": true,
+    "motivo": "Dos medios coinciden en la relevancia del sector audiovisual en Santa Cruz de Tenerife y uno aporta una cifra concreta sin contradicciones, aunque la información disponible es limitada.",
+    "tipo": "noticia",
+    "titular": "Santa Cruz de Tenerife cuenta con 137 empresas del sector audiovisual",
+    "resumen": "Santa Cruz de Tenerife tiene 137 empresas dedicadas al sector audiovisual, según Noticias Fuerteventura, y Eldía la sitúa como epicentro de esta industria en Canarias.",
+    "isla": "Tenerife",
+    "fuente_principal": "Noticias Fuerteventura",
+    "texto_publicacion": "Santa Cruz de Tenerife tiene 137 empresas dedicadas al sector audiovisual, según publica Noticias Fuerteventura. Por su parte, Eldía señala a la capital tinerfeña como epicentro del sector audiovisual en Canarias. Ambos medios destacan el peso de esta actividad en la ciudad.\n\nFuente: Noticias Fuerteventura, Eldía",
+    "hashtags": [
+      "Canarias",
+      "Tenerife",
+      "SantaCruzDeTenerife",
+      "Audiovisual",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/87a5f85bc1.png",
+    "historia": "publicaciones/2026-12-06/87a5f85bc1-historia.png",
+    "reel": "publicaciones/2026-12-06/87a5f85bc1-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjlkMDVjTjhTMW1YOExTVTBOdHgwTE1oNEZCNUhBVHZ3UlZIbFYxX0VuYTN4ZEhsV1RJQ0RVYWNnWUd4R3VZa0pRYkxjWmZKSXFfN3Y3WjJXdjREVUwwWU42ZDlrQ0ZDVFFSOTlycHRRZ0F6cmZLMGwxaExFNEd5TVZpRnl3R01HMVBheUZZRml5U0lOTmQwVW5Pd19JSmxaUFdYR0syTWdheHVmU3ZGaHpfQWl2ajNOXzN2dF81TjJUcW8?oc=5",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcURjQ25keHRHRVcyb2FmZG5PSG40aGZxbnk1cDJETDhrdlJCdVR3bjRoNmwxU3AzYVhvcmVxQTliTHNwZmM4TW1PSHJNOHhTVTJ4T0JkcXpMbS1BVVloOG42LXJhT0VQUldWQ3c4TjRhaHBFWmFuV3JaaWNUN213MFZ1SURuaGY5LUN2d1p6UUc5Y3VBdGM4d0I2al80TEtPSG42bTl1WEZjUdIBrwFBVV95cUxOVnduNTFpZTl2ZkJ1blkzVzBZaXNiWXVySjVVTDd6d2RFb05CcUxzZWZDSWhzLTNSSWtyRE9aX0RadFBtRWN4OHRpVDdBTzlaRlZhOERQSzJxQ3hncWo5ckJPMTB4Q1Fuc1JDVnNzMEt3Wjh2NjhmUnhzXzRNSkNFcDhEYUFydldzWUtOQmh1ZkNJODA4THhBYmJFYWN3LXVlWGROS0R1WGdONEpNd1NF?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 285,
+    "propuesta": "2026-12-06T17:04:35.910010+00:00",
+    "aprobada": "2026-12-06T17:04:35.910027+00:00"
   }
 }
