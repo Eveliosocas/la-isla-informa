@@ -4134,7 +4134,7 @@
     "imagen": "publicaciones/2026-12-05/56910faea3.png",
     "historia": "publicaciones/2026-12-05/56910faea3-historia.png",
     "reel": "publicaciones/2026-12-05/56910faea3-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/medicos-de-canarias-suspenden-huelga/",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWFUemFrVDZoX3EzcnRUQko1NnhkdEY0djlJWFZqQWo2d1pRQzNpTExzOEZzZWd4b0ljdnlHQ0tkbkJINGRmNGw4Q1RuaElTcWtlQUlMZUFzV0VUYzdDd3htdlNFaXZfZFhhNEZaUERsdTd1OTVMWGprcWlhTnBKdDlDbFpTa1RNcXpWUnNZRFVMcVAyTVhIQmFCejktQllQb2dEV2l1TjRZc1ZjQ3dPQ21peWNOeG85RS1BZThRUdIBxAFBVV95cUxQT0ZRbGZWQzRsXzVaVnNEbkVxbC1QbTZBRW1WYk8yQXFBSm9NMFNablM0UHFndm1scjdPc28zOWExSXRUYk5WdWV4ZnBObU4xaC0tOWF1bDFzbmZDMy1Zazdyb0dxU2MtZkozWUpFLTczNGRPYnRfRWFUaGgtQ0NaLWlQWG9TNWstcnhDUzVaS1dlMkNXR1pCU09pMm5uTnVqNUVnSUJ6SW9OY3pyN0QzeDNwR2dHTFJsS2Z4M0t3c1lLdkFs?oc=5",
@@ -4146,11 +4146,14 @@
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVHN2T0paWnkzYS04TDNTOUlmckhJS012RWR0MDl2azJpanNsX0lRS0xMSktrZHZBcFdRWWRYU2NaMlpfbVNidU8tSjgxS2l4QnRBM1FyQlV6NndYNGR0cGJwVE9TMVZRUVhiWDR0YlRXRnRzV2ZBYnZUTzdtNHZTZkxsRXRPT1M4LXJRQU5DaVRrQ3hDbFFSbWhTaGlId3lmU0c5V2lGMDRuNzNqQ1dXMFh2UHB2NzE1Y1VLSGhoSzV5WGpfZ2tFRUNJM2tQelZESk0tOFIzSWt4SVlUblpRa2hzYjhlYjA?oc=5",
       "https://news.google.com/rss/articles/CBMickFVX3lxTE9UVDZ5cDBCYTBTOGNTaUY1SjdUUzljNVdNODloQ3lYQXdGOGhDcUJhZ3NZTEdKOVhOb3BxV0FndzNEaWdTa0laNVQ0dUVLRmxleXdzeGp2NHdSXzJsS0xRNDZ4ay1sdG5HbHZyOG1qaUJydw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 217,
     "propuesta": "2026-12-05T15:03:18.223052+00:00",
-    "aprobada": "2026-12-05T15:03:18.223069+00:00"
+    "aprobada": "2026-12-05T15:03:18.223069+00:00",
+    "publicada": "2026-12-06T13:18:27.165113+00:00",
+    "instagram_id": "18101661116659580",
+    "facebook_id": "122098131945575456"
   },
   "2d690009cf": {
     "publicable": true,
