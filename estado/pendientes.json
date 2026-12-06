@@ -3956,7 +3956,7 @@
     "imagen": "publicaciones/2026-12-05/f116c6a5a1.png",
     "historia": "publicaciones/2026-12-05/f116c6a5a1-historia.png",
     "reel": "publicaciones/2026-12-05/f116c6a5a1-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-ciclista-herido-de-caracter-grave-en-un-atropello-en-tenerife/",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVBQMHItVzItUV9GYnJ3ejhITGtNbVk3cWJrWkczbUFtSUQzVERLTmZ0VGhDSFdMVDZWaVdIdEVOVE9lT3lEejdjOF9PdEljdDFEb21GTGNNSnpVUFc4ZE9UTmxfcUxUbGZEejY2T2otSHdjdS1fb0Z5dW8yRHFjRGpicHlPZzBnRnN2SVc1MTFWbENRenZ2Vg?oc=5",
@@ -3965,11 +3965,14 @@
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVBQMHItVzItUV9GYnJ3ejhITGtNbVk3cWJrWkczbUFtSUQzVERLTmZ0VGhDSFdMVDZWaVdIdEVOVE9lT3lEejdjOF9PdEljdDFEb21GTGNNSnpVUFc4ZE9UTmxfcUxUbGZEejY2T2otSHdjdS1fb0Z5dW8yRHFjRGpicHlPZzBnRnN2SVc1MTFWbENRenZ2Vg?oc=5",
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX05Wc19INFNwU1VwOC1Td1NVbWJCWXl6a0tWUk1JVWNKQU1YMWpLb3cwT1BBSE5LVlIzQkFiQkl2UjhiVG0wUkpnelpUQ0pmTklqTk9pOHREU2FiY2VVRU9SVUVBaUR2LUo3RVdnLXotR3RaWXR3elgtZGE4VldxczVQejBNMzA1bnFrUlpDWW9wVVdDQ0hPcW5jXzdLa0dTRlUyZHE2bjQtT3Q0QmJPeHJONlVmSGJxbjFiWEw0NEZHNmlZTFNzeF80RmhTRGRCOFE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 209,
     "propuesta": "2026-12-05T13:03:23.727982+00:00",
-    "aprobada": "2026-12-05T13:03:23.728001+00:00"
+    "aprobada": "2026-12-05T13:03:23.728001+00:00",
+    "publicada": "2026-12-06T11:12:24.894876+00:00",
+    "instagram_id": "18093736961701326",
+    "facebook_id": "29614986498133422"
   },
   "ba5801ede0": {
     "publicable": true,
