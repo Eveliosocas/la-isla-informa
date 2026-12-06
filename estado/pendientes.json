@@ -4354,7 +4354,7 @@
     "imagen": "publicaciones/2026-12-05/d7c0482bc9.png",
     "historia": "publicaciones/2026-12-05/d7c0482bc9-historia.png",
     "reel": "publicaciones/2026-12-05/d7c0482bc9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/ciclista-grave-atropellado-en-tenerife/",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHFRSlFTdDVzUFh5TkVfNWlpQkhhc0RfUTRkQXZUT0dDVTExcWZHVlVQNjZNZmFzMGJ1akxNVjhCSEpDeGNnSHhqU0RBR2d5aG9jTlVtX3Z4RmdZVHJzVWc5YVFtWmUwUE9PNW9veEpwb1pBMThtY2VCY2wzQ0xxb1MxRHA3WGc5al8yZtIBkgFBVV95cUxQb3FSU1FGXzlKQnVVYnVyWU9ab1ZXNVRBXzlBLWpXRmZkeFBNWVluLUlXX2xUS1dISzNMMy1BT1lrS3ktU21qVDZoVEo1MU1kbHJKS3V0V0JtX3NMS0RoeklMMmp4dXg3c1c0ODFsYTYyZVVSOW9WeDFiaHJUa0piMUE2UFdQTzluUFhjWkNjUnFIUQ?oc=5",
@@ -4364,11 +4364,14 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVdleDdiT093MU9ZMzl4ZVptblJjdFc1T3ZCWkszZGR3bDJ1bld4TmQxS1ZyX0lzSkFLQmhob21wTXk4TDRTMEFjS24wd25XOWhFM2xhcEsxNDk3RlAxZjhlWndGU1FFSHQ0TlZVNVYtZWhlQkJQRWw4N2dqZDM4NFUySDgzVmZ0T0N6Ul9LUkY4NWN6dktla1p5SkhuMzVwUGFLTENxRzFHbExpMHFHeWVsZEZNUEhMdjY4V1lVSdIBvwFBVV95cUxPMVdleDdiT093MU9ZMzl4ZVptblJjdFc1T3ZCWkszZGR3bDJ1bld4TmQxS1ZyX0lzSkFLQmhob21wTXk4TDRTMEFjS24wd25XOWhFM2xhcEsxNDk3RlAxZjhlWndGU1FFSHQ0TlZVNVYtZWhlQkJQRWw4N2dqZDM4NFUySDgzVmZ0T0N6Ul9LUkY4NWN6dktla1p5SkhuMzVwUGFLTENxRzFHbExpMHFHeWVsZEZNUEhMdjY4V1lVSQ?oc=5",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUhCU0ZrNDFsSWFaOVRBWk9BUmJVRVhpMXgxRmROSEFGaGdLcHhXT0lMRWw2SU5mMnNoVWlzdWpRbGhNMFRXOW5TdDZhSmpTOGp1NmNsRXAyYzZfbTVtdm9JYlBYM29KQ29wMjJHNE1oVVl2SFg3MjlHQU9TM1ZVeHZXcFVBd2oyMTNzNEpOdHBpMHJPVEhQQU1uTkFIcVE2aG5Hb0F3WlNENWI5NnV2dTVKT0hFQnN3eUEtNW51OA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 228,
     "propuesta": "2026-12-05T17:02:53.976843+00:00",
-    "aprobada": "2026-12-05T17:02:53.976860+00:00"
+    "aprobada": "2026-12-05T17:02:53.976860+00:00",
+    "publicada": "2026-12-06T15:38:13.821367+00:00",
+    "instagram_id": "18133912174843425",
+    "facebook_id": "1502250408540360"
   },
   "de9caf710b": {
     "publicable": true,
