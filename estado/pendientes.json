@@ -5120,5 +5120,163 @@
     "telegram_mensaje": 264,
     "propuesta": "2026-12-06T13:02:57.776397+00:00",
     "aprobada": "2026-12-06T13:02:57.776415+00:00"
+  },
+  "7e1c5fbe2a": {
+    "publicable": true,
+    "motivo": "Varios medios coinciden en el hecho principal (dos fallecidos y cinco desaparecidos tras el rescate de una neumática frente a Gran Canaria) y no hay desmentidos.",
+    "tipo": "noticia",
+    "titular": "Dos migrantes muertos y cinco desaparecidos frente a Gran Canaria",
+    "resumen": "Dos migrantes han fallecido y cinco siguen desaparecidos tras el rescate de una neumática frente a Gran Canaria este sábado. Continúa el dispositivo de búsqueda.",
+    "isla": "Gran Canaria",
+    "fuente_principal": "Diario de Avisos",
+    "texto_publicacion": "Dos migrantes han fallecido y otros cinco permanecen desaparecidos tras el rescate de una embarcación neumática frente a Gran Canaria este sábado. Diversos recursos participan en el dispositivo de búsqueda desplegado tras el rescate. Según La Razón, más de 1.200 migrantes han llegado a Canarias durante el fin de semana.\n\nFuente: Diario de Avisos, La Razón, RFI, El Debate",
+    "hashtags": [
+      "Canarias",
+      "GranCanaria",
+      "Migración",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/7e1c5fbe2a.png",
+    "historia": "publicaciones/2026-12-06/7e1c5fbe2a-historia.png",
+    "reel": "publicaciones/2026-12-06/7e1c5fbe2a-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/dos-cadaveres-canarias-cinco-migrantes-desaparecidos/",
+      "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZE5tZ1ZxNXpsRTN4UHlNSWxOY3FmZjI2UGg2S1RnOHhJckMycS1SWmhjdVlqRm13U0NsVFRuNlhib2tjcHMwZG81bm1wTkRoZmFoV0FLenJpbVF5bURPMWpFdWJ3Z01xdXk1QWZuMTVhTVU4c0FoMjd4WXFjS3E2TFl5MjRYWkVTa3FMbUxaMlZyNEk2eUYzYTI0bk13ZjVCOEMwVUNIYVJuc0FZc1h0VDZiNUFOenp1eXV5NDJMMFZET2dVQzl6N05VS3dpVnRRU0tSem1XTmY3VFZ1S3BJdjNQNTItcU1feHo4aXhnVFlpdWVp0gGIAkFVX3lxTE56bk1Qamlubm5oSFVIYVhJRG1nUVFpTjZuZ0lrSC1uMDQtd2dKUEpPeEs2dWFfTElMblk5VFpsWUdVNElUaW1OLUtNdzd3T1pfZUs2VU5YejNabG9oYS05dEpsa3lqT1NFRnNRUUxMRWN1dzhNdk1EUEhEck9xWWxYMTlVbE5HMUduVjFFV2E4aUhTVTB2clg5REZLNmg4M0FwNXlOZFFBWnV0X2dXbEVPTnI2M2ViSW1uUkI1UnA3dFd0V2VMaEJiRy1NRnVwRkpUMDhKSVNXenFEbl9mbnQxSGtXdjhGZzZOVGRUX3NTQzBGV0p1UHFtSFpMTGJkY0c0cWR3TDFQSg?oc=5",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVRaUVBqU3VCUGhBRHg1dEN3bXljRmMzZ2UtVldDMEtyYXFCQjBweEVxT2RHRUpfZlhibVVISHVBMVloMkczNy1Lb0w2RjFfUzhpTzJFM2d6NUZxSkVZWjJaQlN2cS05eHBvU2lsdGJ0SEtEalJRYkhZMy1mMi1td3dOR0ZfV253cmVxMEJDOW9kSmcyUndnbzRUTXJEX1XSAaQBQVVfeXFMT01rTzZZcWpZMnBnX1ktekZFZGVTcy1xNmpCY2hIOVJkUGp5VkhfTkFBVFhuZ2FnYkY3MHF1aHNQNTFpZU9ibjNLa0NGTjZiVjl3c1R1NUhJTldTTWloaWNhSWtQa0lid3BqVUdHZW5sZmFfcjV3Sk1sWUZIelM5bFVYVGlQekVsYk1ZbllFN04wQ1JwTDVjYmlGQ2NUOXN5M0poR2Y?oc=5",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0tVYk5mMU8zRkFFeU1jb3BxWl9YWlZabG9hcDAzUEI3N1dVOGE5cDRmeVE0U3QxOFlPM25nY1hsdWY0RU1RVDI3eUtHZUU3a1lETlBIanVXZ0xMYjFUcFBMaUlpbXNkZzRwV2tCbFJQVlY5bjAyWWJ4WXdjLUhjRXA2YzNkTDZ3ZnNWcmFuTWo5ZllIdXVQeGdISHVPMllSVUR3Z3Vrc3lXQWM1MmpsdkxlM3c?oc=5",
+      "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZE5tZ1ZxNXpsRTN4UHlNSWxOY3FmZjI2UGg2S1RnOHhJckMycS1SWmhjdVlqRm13U0NsVFRuNlhib2tjcHMwZG81bm1wTkRoZmFoV0FLenJpbVF5bURPMWpFdWJ3Z01xdXk1QWZuMTVhTVU4c0FoMjd4WXFjS3E2TFl5MjRYWkVTa3FMbUxaMlZyNEk2eUYzYTI0bk13ZjVCOEMwVUNIYVJuc0FZc1h0VDZiNUFOenp1eXV5NDJMMFZET2dVQzl6N05VS3dpVnRRU0tSem1XTmY3VFZ1S3BJdjNQNTItcU1feHo4aXhnVFlpdWVp0gGIAkFVX3lxTE56bk1Qamlubm5oSFVIYVhJRG1nUVFpTjZuZ0lrSC1uMDQtd2dKUEpPeEs2dWFfTElMblk5VFpsWUdVNElUaW1OLUtNdzd3T1pfZUs2VU5YejNabG9oYS05dEpsa3lqT1NFRnNRUUxMRWN1dzhNdk1EUEhEck9xWWxYMTlVbE5HMUduVjFFV2E4aUhTVTB2clg5REZLNmg4M0FwNXlOZFFBWnV0X2dXbEVPTnI2M2ViSW1uUkI1UnA3dFd0V2VMaEJiRy1NRnVwRkpUMDhKSVNXenFEbl9mbnQxSGtXdjhGZzZOVGRUX3NTQzBGV0p1UHFtSFpMTGJkY0c0cWR3TDFQSg?oc=5",
+      "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZE5tZ1ZxNXpsRTN4UHlNSWxOY3FmZjI2UGg2S1RnOHhJckMycS1SWmhjdVlqRm13U0NsVFRuNlhib2tjcHMwZG81bm1wTkRoZmFoV0FLenJpbVF5bURPMWpFdWJ3Z01xdXk1QWZuMTVhTVU4c0FoMjd4WXFjS3E2TFl5MjRYWkVTa3FMbUxaMlZyNEk2eUYzYTI0bk13ZjVCOEMwVUNIYVJuc0FZc1h0VDZiNUFOenp1eXV5NDJMMFZET2dVQzl6N05VS3dpVnRRU0tSem1XTmY3VFZ1S3BJdjNQNTItcU1feHo4aXhnVFlpdWVp0gGIAkFVX3lxTE56bk1Qamlubm5oSFVIYVhJRG1nUVFpTjZuZ0lrSC1uMDQtd2dKUEpPeEs2dWFfTElMblk5VFpsWUdVNElUaW1OLUtNdzd3T1pfZUs2VU5YejNabG9oYS05dEpsa3lqT1NFRnNRUUxMRWN1dzhNdk1EUEhEck9xWWxYMTlVbE5HMUduVjFFV2E4aUhTVTB2clg5REZLNmg4M0FwNXlOZFFBWnV0X2dXbEVPTnI2M2ViSW1uUkI1UnA3dFd0V2VMaEJiRy1NRnVwRkpUMDhKSVNXenFEbl9mbnQxSGtXdjhGZzZOVGRUX3NTQzBGV0p1UHFtSFpMTGJkY0c0cWR3TDFQSg?oc=5",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUpqRk81NHppTkE1dzJoYXlva0pKWXI0R181eU4yZ25aZnl6ZnB3eHZKRVM3UHlNeEdueTlVazVSa0pQVUhOWUZwb05TV1VGZHlFeFg2MnJJWEhpc1VPS1ExeTd2YUlBY01ZQ2FjZWNYdjRROWNCY2xmdnVpbFpEUktLQmpyNEMySDRTZnNaUGxXTlE4dVc5dWJzLWxZMjk5amx6eNIBpAFBVV95cUxPaUpqRk81NHppTkE1dzJoYXlva0pKWXI0R181eU4yZ25aZnl6ZnB3eHZKRVM3UHlNeEdueTlVazVSa0pQVUhOWUZwb05TV1VGZHlFeFg2MnJJWEhpc1VPS1ExeTd2YUlBY01ZQ2FjZWNYdjRROWNCY2xmdnVpbFpEUktLQmpyNEMySDRTZnNaUGxXTlE4dVc5dWJzLWxZMjk5amx6eA?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 271,
+    "propuesta": "2026-12-06T15:03:38.825890+00:00",
+    "aprobada": "2026-12-06T15:03:38.825908+00:00"
+  },
+  "9b6f50793b": {
+    "publicable": true,
+    "motivo": "Es un hecho institucional de interés general en el contexto posterior a las elecciones del 29-N, recogido por dos piezas de El País sin contradicciones; el resto de artículos no aportan datos sobre este hecho.",
+    "tipo": "noticia",
+    "titular": "Sánchez y Feijóo se saludan en el Día de la Constitución",
+    "resumen": "Pedro Sánchez, presidente del Gobierno en funciones, saludó a Núñez Feijóo, ganador de las elecciones del 29-N, tras el acto del Día de la Constitución en el Congreso este 6 de diciembre.",
+    "isla": "España",
+    "fuente_principal": "El País",
+    "texto_publicacion": "Pedro Sánchez, presidente del Gobierno en funciones, se acercó a Núñez Feijóo, líder del PP y ganador de las elecciones generales del 29-N, tras el acto institucional del Día de la Constitución celebrado este 6 de diciembre en el Congreso. Según El País, Feijóo le dijo: «Nos vemos uno de estos días», y Sánchez le respondió: «Cuando quieras». El acto reunió a diputados y senadores tras las elecciones, con representación de Vox, aunque sin la presencia de Abascal.\n\nFuente: El País",
+    "hashtags": [
+      "España",
+      "DiaDeLaConstitucion",
+      "Congreso",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/9b6f50793b.png",
+    "historia": "publicaciones/2026-12-06/9b6f50793b-historia.png",
+    "reel": "publicaciones/2026-12-06/9b6f50793b-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://elpais.com/videos/2026-12-06/el-momento-del-saludo-entre-sanchez-y-feijoo-en-el-acto-del-dia-de-la-constitucion.html",
+      "https://elpais.com/espana/elecciones-generales/2026-12-06/el-dia-de-la-constitucion-entre-bambalinas-del-saludo-de-sanchez-a-feijoo-al-avion-del-lider-del-pp-que-llego-tarde.html",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1d4ZlZaVDlxSWRrX0EyN0YwU3BEenVCLXJ5VUtxSE1ySTQzWC1lWTZLQ05nb1FlMGJDS1p1MEQ5X2RWUnM3NURjSmU3Qk1pRDRGS0hPQXlPWFI3ZXl1eGkzQXJhS0F1MG40TzVib0VuUXkxWG5tSVZuallTSURzVDI0aDFEVXZnd044RWI3NThYallSM3V0UU5sZW9rdHEwMFdrU9IBpAFBVV95cUxNM1d4ZlZaVDlxSWRrX0EyN0YwU3BEenVCLXJ5VUtxSE1ySTQzWC1lWTZLQ05nb1FlMGJDS1p1MEQ5X2RWUnM3NURjSmU3Qk1pRDRGS0hPQXlPWFI3ZXl1eGkzQXJhS0F1MG40TzVib0VuUXkxWG5tSVZuallTSURzVDI0aDFEVXZnd044RWI3NThYallSM3V0UU5sZW9rdHEwMFdrUw?oc=5",
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KbC1iQmMzRXJqTUlsWTR0aFBOOHpUZkFDc09mYkkxZzZPaTRrdGhNLWRpMHE1anlnaGxzWnJPNGZ3Tmc0YUlUUXNhVmJOb1FwN1BESHR1ZFZqWS1rbEhqdk5FZWxtYnJp?oc=5",
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlQ3SXhlZHBaMWxyNDYyM3pieGRUc18zSVlaWjEzZjRHX2lRZkgzWnNjQk83eHU3c2xORFNockE2OTlsMnc4QWxhOG5PXzUtUjM3ZmxSdmVHZVNoUW5Xd3BvaVBIc2c4bHNxa3dZZjBXNVBObFQtZnpUemxHX2NQQlk4c19ZTHBJN2JXZFZIV3gxajNVakpoOVlxSVlhMXZhVy0xTHlhOEp4ZmxScE90Nm5yZGNVaVV0ZGYwMy1iWmNzV1VPQWtz0gHHAUFVX3lxTE9aVDdJeGVkcFoxbHI0NjIzemJ4ZFRzXzNJWVpaMTNmNEdfaVFmSDNac2NCTzd4dTdzbE5EU2hyQTY5OWwydzhBbGE4bk9fNS1SMzdmbFJ2ZUdlU2hRbld3cG9pUEhzZzhsc3Frd1lmMFc1UE5sVC1melR6bEdfY1BCWThzX1lMcEk3YldkVkhXeDFqM1VqSmg5WXFJWWExdmFXLTFMeWE4SnhmbFJwT3Q2bnJkY1VpVXRkZjAzLWJaY3NXVU9Ba3M?oc=5",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWZFWVB2X1lLbXFtbkkzMXIwSnpkckhpdjBJSjFZLTg5V0ZGZmRES2N5Uy1uWUpWOXFybzZGdzlTa2tNYjdRWEJiZnItS2JORUNjOXVIeDlZZnZMSWQwUG4wVDRoVndJWmg5cE45Qmc3eGRDQktEZU5zdTN2NmFXeVViN0Q5TzdvbFJrOUFJSzN6b2dCNFVTekNJNTVDUFp0RGFneng5R2lzbWvSAbABQVVfeXFMUDFKQ1lJdzczSTY4SXd3dmxBcG5PNFhvUTcwVmNnaFh5RGVTQWRpMzZRM0dWRlNQelhucWlWWnRsYlYxU0JOcHYtY1ZIam02R2UxeW4zR3dBbS1YMlg4SXYyT1QtODNSVjVzMVlXbkdxLU50QVhUOEhOMEtKMXpFZ1lNdEpzbXg3dGRrVUpoLXkyMmhwNTRadWZEbV8xWWlJOVM4RG04NTZ1OEZza2tHUW8?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 272,
+    "propuesta": "2026-12-06T15:03:39.819797+00:00",
+    "aprobada": "2026-12-06T15:03:39.819813+00:00"
+  },
+  "ca29eea975": {
+    "publicable": true,
+    "motivo": "Tres medios distintos coinciden en el hecho principal, la recuperación de dos cuerpos de los siete migrantes que se lanzaron al agua rumbo a Gran Canaria, y es de interés general.",
+    "tipo": "noticia",
+    "titular": "Recuperan dos cuerpos de los siete migrantes que saltaron al agua",
+    "resumen": "Han sido recuperados los cuerpos de dos de los siete migrantes que se lanzaron al agua desde una lancha durante su travesía hacia Gran Canaria, según informaron los medios el 6 de diciembre.",
+    "isla": "Gran Canaria",
+    "fuente_principal": "Canarias7",
+    "texto_publicacion": "Han sido recuperados los cuerpos de dos de los siete migrantes que se lanzaron al agua durante su travesía hacia Gran Canaria. Según las informaciones publicadas este 6 de diciembre, el grupo saltó desde una lancha con la intención de llegar a nado a la costa. Por el momento, los medios informan de la recuperación de dos de ellos.\n\nFuente: Canarias7, Canal 4 Tenerife, El Mundo",
+    "hashtags": [
+      "Canarias",
+      "GranCanaria",
+      "Migración",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/ca29eea975.png",
+    "historia": "publicaciones/2026-12-06/ca29eea975-historia.png",
+    "reel": "publicaciones/2026-12-06/ca29eea975-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.canarias7.es/politica/recuperados-dos-cuerpos-siete-migrantes-saltaron-agua-20261206104724-nt.html",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODVSanU1dGEtNmNrR0xoWVE4NlVzdHdOb3VQLUVuVU96VExjY092aVBZUHdiaFBtQ3JEd1d5TEIzZUpkWmQ3SFF0R3BtOEZmRWJFb21lNi1BN1d3ajg0eGQ0NFE0SmduSjc2UlZxT2hkcHRFZHM0aHUtSEFHVENkdlZEVXpzWVVLTTcyMXlFRzU5TjYzQTRiVW9pM1d6Wm5SVlBTcmhjYmt2S0NRZjYxd1I4VHnSAbQBQVVfeXFMTzg1Ump1NXRhLTZja0dMaFlRODZVc3R3Tm91UC1FblVPelRMY2NPdmlQWVB3YmhQbUNyRHdXeUxCM2VKZFpkN0hRdEdwbThGZkViRW9tZTYtQTdXd2o4NHhkNDRRNEpnbko3NlJWcU9oZHB0RWRzNGh1LUhBR1RDZHZWRFV6c1lVS003MjF5RUc1OU42M0E0YlVvaTNXelpuUlZQU3JoY2JrdktDUWY2MXdSOFR5?oc=5",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc283SGJxM3dWcE1aTG5Fekw4NTBHUDA0LTdnakhHMWxDRzVoRVgyNl9UNjRlVHN5R0VfSmpkaWtVT19MZ1pOU2ZxclpHSVN4YTBNNUtibXp2V0FYR0FMRHR4a19CX0FCd2ZiQTUtRkw2VWR6Ym9YcjVGRFpodXlfbjhRYlhNWjdvT1czNnhKVjJtM2gtQ1Q0ajhSRHhuQnBfNk1QNWh2UXpvX1pNUDc0THItZ0JjUGd3eWkwOEZKenBTM0l4UG9RT0dfRk42N3c?oc=5",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODVSanU1dGEtNmNrR0xoWVE4NlVzdHdOb3VQLUVuVU96VExjY092aVBZUHdiaFBtQ3JEd1d5TEIzZUpkWmQ3SFF0R3BtOEZmRWJFb21lNi1BN1d3ajg0eGQ0NFE0SmduSjc2UlZxT2hkcHRFZHM0aHUtSEFHVENkdlZEVXpzWVVLTTcyMXlFRzU5TjYzQTRiVW9pM1d6Wm5SVlBTcmhjYmt2S0NRZjYxd1I4VHnSAbQBQVVfeXFMTzg1Ump1NXRhLTZja0dMaFlRODZVc3R3Tm91UC1FblVPelRMY2NPdmlQWVB3YmhQbUNyRHdXeUxCM2VKZFpkN0hRdEdwbThGZkViRW9tZTYtQTdXd2o4NHhkNDRRNEpnbko3NlJWcU9oZHB0RWRzNGh1LUhBR1RDZHZWRFV6c1lVS003MjF5RUc1OU42M0E0YlVvaTNXelpuUlZQU3JoY2JrdktDUWY2MXdSOFR5?oc=5",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDTllXOHVWajhmR0ZaX3RHalh0WExhcjdMVEthbS1BQUIwUkRNdjl0c3N2aXBwek00UmxmSUpRRUE5bFJvN1dHU1lpaTQybW13cGhhUjFPN2w2bUNxODExeG1xd2wzYmlYc3NNZWhONVZEb1lHY0xVdlp30gF6QVVfeXFMUENOWVc4dVZqOGZHRlpfdEdqWHRYTGFyN0xUS2FtLUFBQjBSRE12OXRzc3ZpcHB6TTRSbGZJSlFFQTlsUm83V0dTWWlpNDJtbXdwaGFSMU83bDZtQ3E4MTF4bXF3bDNiaVhzc01laE41VkRvWUdjTFV2Wnc?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 273,
+    "propuesta": "2026-12-06T15:03:40.702398+00:00",
+    "aprobada": "2026-12-06T15:03:40.702417+00:00"
+  },
+  "fd163d7932": {
+    "publicable": true,
+    "motivo": "Es una noticia científica de interés general sobre Tenerife, respaldada por dos medios que coinciden y por la divulgación de la Universidad de La Laguna.",
+    "tipo": "noticia",
+    "titular": "Estudio en el Teide asocia colmenares y cambios en una abeja endémica",
+    "resumen": "Un estudio en el Parque Nacional del Teide, divulgado por la Universidad de La Laguna, vincula la cercanía de colmenares con alteraciones en la abeja endémica Hylaeus canariensis.",
+    "isla": "Tenerife",
+    "fuente_principal": "Canarias Ahora",
+    "texto_publicacion": "Un estudio realizado en el Parque Nacional del Teide y divulgado por la Universidad de La Laguna concluye que la proximidad a los colmenares afecta a Hylaeus canariensis, una abeja solitaria endémica de Canarias. La investigación detecta un menor éxito reproductivo, cambios morfológicos y alteraciones en los perfiles de hidrocarburos cuticulares de esta abeja cerca de un asentamiento de más de 230 colmenas. El trabajo reabre el debate sobre el número de colmenas en el parque nacional.\n\nFuente: Canarias Ahora, elDiario.es",
+    "hashtags": [
+      "Tenerife",
+      "Teide",
+      "Canarias",
+      "Biodiversidad",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/fd163d7932.png",
+    "historia": "publicaciones/2026-12-06/fd163d7932-historia.png",
+    "reel": "publicaciones/2026-12-06/fd163d7932-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.eldiario.es/canariasahora/ciencia_y_medio_ambiente/estudio-teide-vincula-cercania-colmenares-alteraciones-abeja-endemica_1_13720257.html",
+      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmZsLUYzUHR5Z2p1alNNM0wzNi0zdkVTbTl6Y2ZwQk9jcmtaTDFBdUdSbGJuS1NhVnhDSWpaVWlEYk1TVWZOU3ltQUZ1Ulo3QzZWQURhVmJvOTQ4Nmc4RkswTTdYY3ZwQVdVTkxORzdiZm83ZzY1LS1aa0RHLXpaajlDbkQwamZ0cDRyV3RWeHA0aFNMSkdPNnZzYTY1ZzlRVDdqYlpjNG9UcGlVY0R3bDBxRXpEOWdFWmRBS3pwOHdSQUVLV2l3TUMwMmdfYzFmQ0plUDB3Sk8yb0llZUo4WFdn0gHnAUFVX3lxTFBxZ0Q4d1JqVlRDZnZkaVVvcnNCa293WmZJMWFDczFWQ2VUMGo1YTR6T091eUNUNTZ3TU5oeUtTR1djN1RfVWlVRHkyQVFXd0F4RF9wQTVseS1IVjdELTV5VTJmWjktdnBCNmVRNnJmMU84UkwzNUZYY3VFYWdHQkRfcDh3bV9qNmZXSzV0RDcyVGEyS1JJZllXYmxwLWRsOE90ZTJ5SnU2aVNCMTFpa190X2l6d0h0d2tQZXFvbS1Rd3cyS3BrTlhDN3ZLeWFVNEIzcU1INHNWb1piOHJqWUZLelV6RkJmYw?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 274,
+    "propuesta": "2026-12-06T15:03:41.611680+00:00",
+    "aprobada": "2026-12-06T15:03:41.611696+00:00"
+  },
+  "6c2a856958": {
+    "publicable": true,
+    "motivo": "Es una noticia cultural sobre la publicación de un libro de una autora canaria, respaldada por dos medios y sin datos contradictorios.",
+    "tipo": "noticia",
+    "titular": "Elisa Rodríguez Court publica un ensayo sobre Marguerite Duras",
+    "resumen": "La escritora canaria Elisa Rodríguez Court ha publicado 'La escritura salvaje del pájaro' (Ediciones Franz), un ensayo literario sobre la obra de Marguerite Duras.",
+    "isla": "Canarias",
+    "fuente_principal": "Canarias Ahora",
+    "texto_publicacion": "📚 La escritora canaria Elisa Rodríguez Court ha publicado 'La escritura salvaje del pájaro', editado por Ediciones Franz. Se trata de un ensayo literario que recorre la obra de la escritora francesa Marguerite Duras. El volumen recoge los ecos de Duras a través de las voces de sus personajes y se plantea como un viaje íntimo por su obra. Es el quinto libro de la autora.\n\nFuente: Canarias Ahora, elDiario.es",
+    "hashtags": [
+      "Canarias",
+      "Cultura",
+      "Literatura",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-06/6c2a856958.png",
+    "historia": "publicaciones/2026-12-06/6c2a856958-historia.png",
+    "reel": "publicaciones/2026-12-06/6c2a856958-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.eldiario.es/canariasahora/elisa-rodriguez-court-publica-escritura-salvaje-pajaro-viaje-literario-obra-marguerite-duras_1_13720123.html",
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaUc5eUdNVW15RjViQS1JTjR6SXI5dS0xcFh3QjBVYk1POUxsQlJvcUNDZ09jZC0xY3VBeGFGNzQ5MEl1ZjQ5T3drMDEyaDUwbjZoeUhrY3lSMlNLR2JtelBqU1cteWtWb2F4NkdqUVI2NGNqdV9JSVZKbUl2aEYzVGdrZnpMc3BVcEJBelhxY2VydlRzTWRqR3hqcVhJWGhhQV9SeE5PbGd3TE1YTkdvYk1xV0ROQThLRkNRa01BOThtVExsQ1dxa2toaUVUaDZsakdKZmR6a1luRkxxUFZj0gHkAUFVX3lxTE8tNXVXbnRpcXJSd3JVN1BPeWJ3cEdON0Y4QWpfQVhwb3hzT1hDdkxJMURBakMyd21WS1VjTVBOU1pxMG81WjIxdXpJOGxiaTNwTGYwWU12WFhwRk5WY2RFTDBVWlRfYWI5ZVRJdlk2YUx3M19Hczd0T2FrT3YyNkYyakdyenl6LTctZ2FUMExUakJKX1BOMGw2ckxOSXlkZkJlZ1VJVG9KS0VwbkRVZWJqUE13Nll6SFBsdXFuT3pMRVBoM0hna2djUVhFTFNTeWEySHVYU25TR1h5clpCTE1WVHdxOQ?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 275,
+    "propuesta": "2026-12-06T15:03:42.666755+00:00",
+    "aprobada": "2026-12-06T15:03:42.666772+00:00"
   }
 }
