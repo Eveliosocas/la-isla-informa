@@ -4542,7 +4542,7 @@
     "imagen": "publicaciones/2026-12-06/9d65ec2f91.png",
     "historia": "publicaciones/2026-12-06/9d65ec2f91-historia.png",
     "reel": "publicaciones/2026-12-06/9d65ec2f91-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/migraciones/salvamento-busca-siete-ocupantes-neumatica-lanzaron-mar-avistar-gran-canaria_1_13719398.html",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmtHdmc5b3lBZE5SLUN6QjZodXEzSFg0SGZRWWFBdlRvWkpnSzFfbW5zYkI1bmNPeUtrUHZBRUpDM1A0VUhZYTdsMHh2emE5RC1TRVdPN1JoMXBtZzUzdzZEQUl4VVdBRUk2UGZaazd6cWpoN2ZmRDlVYWRUcjFybHJjU3FmR1gtU0FzX0NKMjN3N1ZBeTJGaVpLUEM1LU5rN3lpNEJLUXA?oc=5",
@@ -4559,11 +4559,14 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1BMZ0FnekFZZ1hIUnBpbUFhUUNTQUJkZmdnNzQ0TEw2QmxXRENNUDA4NU1NMEZIRFJNZm5PUTlqbEpwU3h4b0RKbUhxQkZ2cDZFVXN1Yk4tbXJKdTFxN1NyZ0tqZ2dDNWdxLU04SUdxVkpUaEF5S2RZdjZWcGNJc1poLTFITjNhMkJSZ19RVDVFVktXaFVTcERiS254OE50UXdsS0lsTTV2NXBPM2Y4ZXBpazNNQkJiU2FVZ2l6S3o3eGlYbjBpRnE0TGhhM1JVZ2NJ?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclFLbGQwZWhuSnc4Y0hJTWZBdW80cDhLX2hvZDJBUjY2WmVuajBoVnlCS3kxeVEtaUNSdXhmZ3J0WXRqMm95c3pHdndqZ0VrNkh1Q3AyUGVmQ1FNcUxKUE9uNmxkTl9WbFRnaXVfdXpmdmJsRndXeHZMZHJCSmRubDU2RUxieEM3UzlxZ0trM3lQZFp1Q0ZRMnVQb1lDMjM1d2FGLUszMGxHVF9DOTktSkotVWNzZTBPQ2NwZG92clROd9IBxwFBVV95cUxQejdBZHpYR2poOS1OWU1sUTF6YnV2am50VzRZTEFNU3QtTUR5ejhDOTdCVmZpUTdpRkR4VEtldG1mQU9qUGhOS25UbnQ3NmFlUldLN2ViWl9CZm9iNExNZ3BrR1BMTnFfSEdORDk5ZXREXzFyaUs1V0xJS2pNUXI2c3NoclhaenBYQXVSbEVMeGVheHNSMFk4ZnVNYlVvamJlOVJsSDRpdGh2OVE5a2dlWEZjMnlHQkkyMF8tQ2VyMk5PQXBvT2hZ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 236,
     "propuesta": "2026-12-06T07:02:50.584275+00:00",
-    "aprobada": "2026-12-06T07:02:50.584294+00:00"
+    "aprobada": "2026-12-06T07:02:50.584294+00:00",
+    "publicada": "2026-12-06T18:39:41.337690+00:00",
+    "instagram_id": "18156594307557344",
+    "facebook_id": "1138525752119441"
   },
   "51a579cb09": {
     "publicable": true,
