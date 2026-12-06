@@ -3751,7 +3751,7 @@
     "imagen": "publicaciones/2026-12-05/c85ca7bde5.png",
     "historia": "publicaciones/2026-12-05/c85ca7bde5-historia.png",
     "reel": "publicaciones/2026-12-05/c85ca7bde5-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/aemet-activa-avisos-polvo-suspension-canarias-20261205070000-nt.html",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEVpYmdtUno4R2g1Q0xFYngwZ2FwNkZRbVhYZERJYk8wTGpUaG1RS2pua3JIdTNzMEpyYkZwMVl1RzNhUlprT0JCSTAzeXhRcms3M25yYlVEb1phOEpNaGljOUh6cXkzMWtLbHZuX092TDRQbzIwUEltV0VBYjZtTVBOOFBxaWxKWlNBek9BOUM3R1ZBMUdSMXpmc0hDd2JTcEhqatIBqgFBVV95cUxQcGRlczZiXzREcDRocXdDMzM2X1FwWnFvZG1ra0steElwempZUGVwWmNxNXVMUU53ejNGWXJ4MW1yek9WQTlSUTZpNThTeHBPUzV3Y0pmOGU3cmlzb054N3NDMFY5U0lCRFZ2NVNfU3hCOFVnUlRKdFhjVXYxVnBtVThJek5pbzNCQ19DV1lTTzItNzRCbjZtcmpxS2V3QVJSNTR2Z0M0ems4UQ?oc=5",
@@ -3776,11 +3776,14 @@
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWlyZ3JtSC1JajZqT2h3REV4eHJ0SWM3RmJNaWwyZTBIMTRDdzNONk1Mam44bkh0MFBOZlRZSkxDbmJXU29TVVdNamV2c0oxZ1pLcmxpR21seFJSNjRUOXBQSDBMQlJCYkJBcnpzOWFYWEI3T01VaHNGdDBJd1lCeWJxVjlSdm0yQmFKa1ZST1I2VEFLN0lv?oc=5",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHpSQm1HVDNhMWYwMDhZQVpkU2FNek9ReXVFTzhFNXB3a3BrUzNWWVVNZ2VjVVZGZ0FlZW00RHNIZ2xXcVdBR24zS3BBMExDaGQxQVhjSXEzSHFuRnp6bW9FUHllSVdvbXpJeDZkZklQbUpHeW1FRjFyZjRmYkJqV0tiVHF2b3JqMXVtbjZPcFhmSVQydUViQw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 199,
     "propuesta": "2026-12-05T11:03:21.256779+00:00",
-    "aprobada": "2026-12-05T11:03:21.256798+00:00"
+    "aprobada": "2026-12-05T11:03:21.256798+00:00",
+    "publicada": "2026-12-06T09:26:38.593395+00:00",
+    "instagram_id": "18461172814123098",
+    "facebook_id": "122097969903575456"
   },
   "e4c56ee4e9": {
     "publicable": true,
