@@ -3610,7 +3610,7 @@
     "imagen": "publicaciones/2026-12-05/d8e7538bdf.png",
     "historia": "publicaciones/2026-12-05/d8e7538bdf-historia.png",
     "reel": "publicaciones/2026-12-05/d8e7538bdf-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/salvamento-auxilia-380-migrantes-siete-embarcaciones-hierro-20261205084729-nt.html",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEpneml6MEwzRktMRWNrS1RuM2VncW5SeUhMek5QRUZ2MEFRWS1pQUFCcVNOeUpLMmtjS3lEVjczODQwZGVtbU5oZ2ZhQUdZdGNoVEl3MGJ3bHhxOURVNmdGTWpmTXR1QlFBTFNRMHV3WjlGN1ZPQ0ZyazgzVEVOb01jWDBudHMxZXZ3cENITmRUUGdOLUp1dDZMSHnSAZwBQVVfeXFMT0NySElSWlY3UzBSTHBIV0VwaGN0RGMzaWZ3MkxGcEUxSHQ4LXV5emdyWTZ4WlBSRWVWbDBIWnE0WWpNcFNRNmZONnB0S3UtWUgxNldIS3FZdWxwUTg0YkdiWVhIZnZXRm5XQWRESHBSZmJmaGw2SV8td0Y4TWpzWVZmUG5hVjRjRTc0a3MwRTRVRmtWVC1HajZsN241?oc=5",
@@ -3621,11 +3621,14 @@
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeG02QmY5S1FxYzk2a2NqdHBIN2M0eGhhMGVKdmRmRjBqaS1EY1BFaU1PMVhOTmM1RDB0U25yVkNPVnVpQktBellkU3B3bWl5WExGMzVVU1Z1Q1dMekNVTVZiUmdzQkc4Vng1RzJEV1JJMjM4VHhmR0htZHMtUjlBaEJFWUNwY2RZZldiU3hGZm52cFRpVWcyaDl6dUl5NUNYNHlESjJyUVlXRWxOQ3hTUlRZWmRHRTdx?oc=5",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDBwandoREIyLWFzV0hZajlDNHFQQzF4Z19Qcm1sRElieVVWR1NGb2daZHVpak9YYmdpVU00TGtpNkowVzZPZm1kZnhaY21kaW45S2U4VElUYjRfWmdlOVNTM0pxVHZxNFluOENOczNmUFJablJfNFZYOFB2a1I5OXAwby1WZWdoYXZsQndTYmJ3VFdGeUZ5NG11MDZTR2xETmdXVTlZaVBMQUZZ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 190,
     "propuesta": "2026-12-05T09:03:25.143573+00:00",
-    "aprobada": "2026-12-05T09:03:25.143591+00:00"
+    "aprobada": "2026-12-05T09:03:25.143591+00:00",
+    "publicada": "2026-12-06T08:23:34.974543+00:00",
+    "instagram_id": "18085964993370720",
+    "facebook_id": "1476586147937059"
   },
   "d562eceac2": {
     "publicable": true,
