@@ -4254,7 +4254,7 @@
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaXJXTFE2YU1TY3hNT054Q1FoWjBRdEVxcWtDTE9rLU5rcmprMUZRbjYyWDdSZng2UUliV3NUcDhZMlVUUnJsZnB3b1EwSVd5YVVINVh5R2ZRd0hSaGtXVjBTdS1BSjFodE9USUdIUll2bVNsSHEyNVlmamtYbGtRZ1hqX1pzd2F5OHhRa1pmRThXaVkxT1VJU2UxU3IzVFI0SlNUSXp3ZnFUQklwZTJselFac1VvQnhuQ0FRd2U1STU1bXZ0QmhseGVwTHhidXdzYUZyMA?oc=5",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS05pUUFiWWtLUjZfSnJfY1hMSk1UNVUxNU5QQ3RBT1V0M0RVdml3Y3lRRlFvV1RKX0VFNTE4MnJUb0FKc3oxRlVzWVFhNV91a1lYei0zYnI4dWF5cS1qTzBSU3JpYWNVejZDWVkzZEZVeGFqQVhVUWZYY1EwZXoxcENIOVZvMU1YZFd0Tm1FNzZTSDA2VFFJYnp2YWRpZVNTMHlqdWFQY004c3ItbzVqVDBpaVhFbXJ5WTdXVkVsdTVUUkxzRnQ0STdlMVdfUEdN0gHrAUFVX3lxTE1SREJ6Tk1uZldjamFlQ1duSWEyY0ZWb0NOYkF6NVJKQkhTMWJmQVlYOUdLUl9zd0hmVTBvZTFKa1dFRWh3bHd5NEw4VDI4MEJGai1HYk0wTGNwVy10RUtjM1BlSkpQeUNkb2hzX21ZNlZyMm5Db2dLMUNWUGRrSEQzRVB0bFNOSThtSm1la0w3ZXJBcWlVNDFHZnpUbkMxbVM0RE1tOW84cUFSaF9WRmtJS2tJR1RvZWJLd04tSXc3TTBfcmI0cVFMZUVrR1BWTThiZEJ2aFhnMHI2V2d3Y1ZKTXZFRldEQWFUWVk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 220,
     "propuesta": "2026-12-05T15:03:20.234593+00:00",
@@ -4287,7 +4287,7 @@
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDJxQnY2cUJPM0J0SHVmQUJXUUZGUGpfYWxIX053YXdxUGFjZVF6eGFLcjlIYkpxaDZTUWJ1UHlsck9Ed211eGpMMzRvdVpEQU1hMk5VSHgtTnA5amU5dkRHQXlSWXJxTUJvZWotTkZjVHpuaENlbHcxOTdIcHVnRjkyXzUwWmRCZVkzQ3V5b2tIb0o0d29vWnp0ZTRXUzFfWnBpUGwyRnhkbGk2UDk0WFFkWUloUENxOEJ4ZTlrRUZ1MWNpSUN5NHJXUzRJQQ?oc=5",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUZMQ0NWNG03Z0pza0Y1QmJ0VzdxbUoxY1ZLNzR4R2E1MG03OTdycEpIMlBxVTVySWxHTEpvdGU2RTdNTmNhZE9RYmtrZktyNHVibmpHTWVtSHNBS1RnX215ZktLQl9QNVVwR1I5UE5iTHlsY1V0VEVWZldJNWZQUlhQaEJXNUk2VkhBM2p1dUtubWtDOTdiZm4tOUJudlBYVkcyV0N1cDAtR1hZbThkaUJGbXV3amh4S05LMjZZdXk4Skh2eDl0azc2dU8zcGQ3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 221,
     "propuesta": "2026-12-05T15:03:20.926711+00:00",
@@ -4312,7 +4312,7 @@
     "imagen": "publicaciones/2026-12-05/211d54c3af.png",
     "historia": "publicaciones/2026-12-05/211d54c3af-historia.png",
     "reel": "publicaciones/2026-12-05/211d54c3af-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/herido-hombre-caer-barranco-de-tenerife/",
       "https://www3.gobiernodecanarias.org/noticias/rescatado-un-hombre-herido-tras-precipitarse-un-vehiculo-por-un-barranco-en-tenerife/",
@@ -4327,11 +4327,14 @@
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFhYZDk0V1BkYThtbHFITUI4SlQyYWJnVmZxdllGMEVhZWl0dW1SR01FT2VXUXZGUUQ2MmIyb0s3NjFSdUVCRUwxMVZTdnU2RlBZN3FDemtDNHJYRTdXbzA3MlhSYzJaMmJqMHpfUGlEWURYTzBZbks4UjQzZmdhblR1clJ0YTExWjA4aGtR0gGTAUFVX3lxTE5jTXpMZ3NTYmZ2OWFuN3JYc1ZvTjBIYllUd2dKX3FfTmZfTHk1d0hnU2l3NGIxYnJ4dExQUTIya19ROUNtUmIxWWtzQVBGTnBVT182U0xsN01jYmtzUjZObUtfdFYyN1pLV0VfeDVhbE9fWVhqejc1alQ1d1JhMi1tem9OYUJHSkZDU2RmODRIdDhXNA?oc=5",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE11ZjlZSDEyMGRJZGZwQ29SSUJycUk5M0V0aUtScGxUOXE5WVBmTEM4VlZqeGFhZmNudVBhZlZBVDREcEw0bkNuT3FJZ1p6LVBGZm1OMTk1Qkt0a0liM2dhb3FuSFZZWE9OeE13NjZmOEVib19VclA0Qg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 227,
     "propuesta": "2026-12-05T17:02:53.197190+00:00",
-    "aprobada": "2026-12-05T17:02:53.197207+00:00"
+    "aprobada": "2026-12-05T17:02:53.197207+00:00",
+    "publicada": "2026-12-06T15:04:03.112716+00:00",
+    "instagram_id": "17944461117166776",
+    "facebook_id": "122098214211575456"
   },
   "d7c0482bc9": {
     "publicable": true,
