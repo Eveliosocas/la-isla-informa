@@ -3847,7 +3847,7 @@
     "imagen": "publicaciones/2026-12-05/9dfb1505a5.png",
     "historia": "publicaciones/2026-12-05/9dfb1505a5-historia.png",
     "reel": "publicaciones/2026-12-05/9dfb1505a5-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-surfista-herido-de-caracter-moderado-en-la-costa-de-gran-canaria/",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEdVWmlMZTJndXYyZzg4RkthdVE0WXBTcEpFdDlzRzRDOHhZWnFjVy1SY3hQQnJhaWFIWDIxd1RmNE84c3QyWkJjbjdKeDVsQnJXbjIzaVZwYkZSb09lVmZGd1d3QU9HQWEwbzdvWFF6UkNiR0ZySHRSNWtsVkZveGIwVUJ5cTlLV3RhMnZPNUlSdUR2d3BSbFRxOXQ1QnJPSFhGdFhUbTV6THpFZU81di1YYkN6OF9ZWjkyWFo1UElWbHRqOU5aRGFmZkE2V0VQc1ZsWHJR?oc=5",
@@ -3857,11 +3857,14 @@
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0dLQTllY1ZBZlVSTGhfX0p5T0JrbXp5UjZOdk5VYmJpelc2VXNUaTB1MTk0eDExZXoyRi1FV21PUEtHc2xkTjVDQU9kRUxnRHNPdnpDekwtakgzYl9nYV9CQVFBNGdLbl9yVWdQbjEtUl9ia1JkVkJ4LXFkZ05vcUxDcDV2Tkxfb0hxem1jbEE5ZzVLbUlHRDVrTHBncF9OZVB2S0hQNzJkaVgyZF9QdGFkY083RkQxRER3?oc=5",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZVh3eGZkN2IzMjBYXzdQQWN3bjNNX2pIUF9iNlJ4YV9lSm8ydGFMb0l3emplbTVZOVY5Rkh5ZFVWV3VhS1NRYlY3TWcxSnRtNUk3cDBrX1pwVHVpZnA4WnEtUWZ2VklTR1hsZ0twUlNsLXFENVpfaW5Vc2tuNkwtN09CMV9ScWM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 201,
     "propuesta": "2026-12-05T11:03:22.868898+00:00",
-    "aprobada": "2026-12-05T11:03:22.868916+00:00"
+    "aprobada": "2026-12-05T11:03:22.868916+00:00",
+    "publicada": "2026-12-06T09:49:46.919836+00:00",
+    "instagram_id": "18188165953427356",
+    "facebook_id": "1465995438372527"
   },
   "f58bcf7b16": {
     "publicable": true,
