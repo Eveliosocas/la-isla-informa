@@ -5230,7 +5230,7 @@
     "imagen": "publicaciones/2026-12-06/9b6f50793b.png",
     "historia": "publicaciones/2026-12-06/9b6f50793b-historia.png",
     "reel": "publicaciones/2026-12-06/9b6f50793b-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://elpais.com/videos/2026-12-06/el-momento-del-saludo-entre-sanchez-y-feijoo-en-el-acto-del-dia-de-la-constitucion.html",
       "https://elpais.com/espana/elecciones-generales/2026-12-06/el-dia-de-la-constitucion-entre-bambalinas-del-saludo-de-sanchez-a-feijoo-al-avion-del-lider-del-pp-que-llego-tarde.html",
@@ -5239,11 +5239,14 @@
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlQ3SXhlZHBaMWxyNDYyM3pieGRUc18zSVlaWjEzZjRHX2lRZkgzWnNjQk83eHU3c2xORFNockE2OTlsMnc4QWxhOG5PXzUtUjM3ZmxSdmVHZVNoUW5Xd3BvaVBIc2c4bHNxa3dZZjBXNVBObFQtZnpUemxHX2NQQlk4c19ZTHBJN2JXZFZIV3gxajNVakpoOVlxSVlhMXZhVy0xTHlhOEp4ZmxScE90Nm5yZGNVaVV0ZGYwMy1iWmNzV1VPQWtz0gHHAUFVX3lxTE9aVDdJeGVkcFoxbHI0NjIzemJ4ZFRzXzNJWVpaMTNmNEdfaVFmSDNac2NCTzd4dTdzbE5EU2hyQTY5OWwydzhBbGE4bk9fNS1SMzdmbFJ2ZUdlU2hRbld3cG9pUEhzZzhsc3Frd1lmMFc1UE5sVC1melR6bEdfY1BCWThzX1lMcEk3YldkVkhXeDFqM1VqSmg5WXFJWWExdmFXLTFMeWE4SnhmbFJwT3Q2bnJkY1VpVXRkZjAzLWJaY3NXVU9Ba3M?oc=5",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWZFWVB2X1lLbXFtbkkzMXIwSnpkckhpdjBJSjFZLTg5V0ZGZmRES2N5Uy1uWUpWOXFybzZGdzlTa2tNYjdRWEJiZnItS2JORUNjOXVIeDlZZnZMSWQwUG4wVDRoVndJWmg5cE45Qmc3eGRDQktEZU5zdTN2NmFXeVViN0Q5TzdvbFJrOUFJSzN6b2dCNFVTekNJNTVDUFp0RGFneng5R2lzbWvSAbABQVVfeXFMUDFKQ1lJdzczSTY4SXd3dmxBcG5PNFhvUTcwVmNnaFh5RGVTQWRpMzZRM0dWRlNQelhucWlWWnRsYlYxU0JOcHYtY1ZIam02R2UxeW4zR3dBbS1YMlg4SXYyT1QtODNSVjVzMVlXbkdxLU50QVhUOEhOMEtKMXpFZ1lNdEpzbXg3dGRrVUpoLXkyMmhwNTRadWZEbV8xWWlJOVM4RG04NTZ1OEZza2tHUW8?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 272,
     "propuesta": "2026-12-06T15:03:39.819797+00:00",
-    "aprobada": "2026-12-06T15:03:39.819813+00:00"
+    "aprobada": "2026-12-06T15:03:39.819813+00:00",
+    "publicada": "2026-12-07T14:03:48.879912+00:00",
+    "instagram_id": "18084385004725588",
+    "facebook_id": "30270423069226629"
   },
   "ca29eea975": {
     "publicable": true,
