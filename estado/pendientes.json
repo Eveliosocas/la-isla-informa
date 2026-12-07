@@ -4697,7 +4697,7 @@
     "imagen": "publicaciones/2026-12-06/0118bd3620.png",
     "historia": "publicaciones/2026-12-06/0118bd3620-historia.png",
     "reel": "publicaciones/2026-12-06/0118bd3620-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/muere-hombre-anos-tras-sufrir-parada-cardiorrespiratoria-20261205193923-nt.html",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMC0zbXdRbkM1b3hOeFRVaGVHVkNHVXVTQ1ZMOUxoT1IxV1J4czVVZzRLWmoxYmh4UkxTQzdiTEZFT215d2N4Q19PVnA2R1lZQzl4aDlxVnBPNm14Q2VDR0RaU0RyWkpSMWF0YXduOU4xcE9CQ2RxbWp1MmFrSVVvRDBib1RmY2xlN2l5eUtDWUVEcTh3blJ2TGYtdE9HTVZncjctUFVMMUtaLTJWZG9UUHdSSmlmZGJEdnRhWGdR?oc=5",
@@ -4708,11 +4708,14 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZk9NQk5sbUtOcEFpZWczcTA4Z3hrSG5MOFJfRXNWMDlUTkRSWHVNUTNXdFVEaENqS1NmTVJtVThra2JLRXVwdU1FcEZadWowamJkS2RtUmFKWWl0UGRqSEx5ZkNLX3NIdVNnNEwwSXh6YldVMU1DUWF0dHBFUGZwUWQteDkyMWZKajRUaWlZbzRQcFdNU0gxak5qbjFnYVY4WVFlZ3dqOF9nOEZ6MFJURUpPNlNKX3V5M2U2QUhSV1RSUWxWdnhocXlGVF9SUmc0U3ZNYWdLalUzaU550gHcAUFVX3lxTE5mT01CTmxtS05wQWllZzNxMDhneGtIbkw4Ul9Fc1YwOVRORFJYdU1RM1d0VURoQ2pLU2ZNUm1VOGtrYktFdXB1TUVwRlp1ajBqYmRLZG1SYUpZaXRQZGpITHlmQ0tfc0h1U2c0TDBJeHpiV1UxTUNRYXR0cEVQZnBRZC14OTIxZkpqNFRpaVlvNFBwV01TSDFqTmpuMWdhVjhZUWVnd2o4X2c4RnowUlRFSk82U0pfdXkzZTZBSFJXVFJRbFZ2eGhxeUZUX1JSZzRTdk1hZ0tqVTNpTnk?oc=5",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWNSMGtQY2V5a1BhNUtydUJzak8zM25yU2YwR1hTSk1vRUZhWGwwd1pwcVU1VExiZkE5Ql9IaGNTMmRvVEt1eFUxTGVYSXRZcVFOckRoMXBUVDZLM2taT01vNW54S1Z6cDdpZGU2Uk9jWWJ4Y0VvTUVHZ0ZpbFJ0a1dIaGI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 243,
     "propuesta": "2026-12-06T09:04:05.685659+00:00",
-    "aprobada": "2026-12-06T09:04:05.685678+00:00"
+    "aprobada": "2026-12-06T09:04:05.685678+00:00",
+    "publicada": "2026-12-07T08:00:33.756650+00:00",
+    "instagram_id": "18120037697275976",
+    "facebook_id": "1485383013684012"
   },
   "5e52848284": {
     "publicable": true,
