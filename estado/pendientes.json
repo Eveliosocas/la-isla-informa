@@ -5193,7 +5193,7 @@
     "imagen": "publicaciones/2026-12-06/7e1c5fbe2a.png",
     "historia": "publicaciones/2026-12-06/7e1c5fbe2a-historia.png",
     "reel": "publicaciones/2026-12-06/7e1c5fbe2a-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/dos-cadaveres-canarias-cinco-migrantes-desaparecidos/",
       "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZE5tZ1ZxNXpsRTN4UHlNSWxOY3FmZjI2UGg2S1RnOHhJckMycS1SWmhjdVlqRm13U0NsVFRuNlhib2tjcHMwZG81bm1wTkRoZmFoV0FLenJpbVF5bURPMWpFdWJ3Z01xdXk1QWZuMTVhTVU4c0FoMjd4WXFjS3E2TFl5MjRYWkVTa3FMbUxaMlZyNEk2eUYzYTI0bk13ZjVCOEMwVUNIYVJuc0FZc1h0VDZiNUFOenp1eXV5NDJMMFZET2dVQzl6N05VS3dpVnRRU0tSem1XTmY3VFZ1S3BJdjNQNTItcU1feHo4aXhnVFlpdWVp0gGIAkFVX3lxTE56bk1Qamlubm5oSFVIYVhJRG1nUVFpTjZuZ0lrSC1uMDQtd2dKUEpPeEs2dWFfTElMblk5VFpsWUdVNElUaW1OLUtNdzd3T1pfZUs2VU5YejNabG9oYS05dEpsa3lqT1NFRnNRUUxMRWN1dzhNdk1EUEhEck9xWWxYMTlVbE5HMUduVjFFV2E4aUhTVTB2clg5REZLNmg4M0FwNXlOZFFBWnV0X2dXbEVPTnI2M2ViSW1uUkI1UnA3dFd0V2VMaEJiRy1NRnVwRkpUMDhKSVNXenFEbl9mbnQxSGtXdjhGZzZOVGRUX3NTQzBGV0p1UHFtSFpMTGJkY0c0cWR3TDFQSg?oc=5",
@@ -5203,11 +5203,14 @@
       "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZE5tZ1ZxNXpsRTN4UHlNSWxOY3FmZjI2UGg2S1RnOHhJckMycS1SWmhjdVlqRm13U0NsVFRuNlhib2tjcHMwZG81bm1wTkRoZmFoV0FLenJpbVF5bURPMWpFdWJ3Z01xdXk1QWZuMTVhTVU4c0FoMjd4WXFjS3E2TFl5MjRYWkVTa3FMbUxaMlZyNEk2eUYzYTI0bk13ZjVCOEMwVUNIYVJuc0FZc1h0VDZiNUFOenp1eXV5NDJMMFZET2dVQzl6N05VS3dpVnRRU0tSem1XTmY3VFZ1S3BJdjNQNTItcU1feHo4aXhnVFlpdWVp0gGIAkFVX3lxTE56bk1Qamlubm5oSFVIYVhJRG1nUVFpTjZuZ0lrSC1uMDQtd2dKUEpPeEs2dWFfTElMblk5VFpsWUdVNElUaW1OLUtNdzd3T1pfZUs2VU5YejNabG9oYS05dEpsa3lqT1NFRnNRUUxMRWN1dzhNdk1EUEhEck9xWWxYMTlVbE5HMUduVjFFV2E4aUhTVTB2clg5REZLNmg4M0FwNXlOZFFBWnV0X2dXbEVPTnI2M2ViSW1uUkI1UnA3dFd0V2VMaEJiRy1NRnVwRkpUMDhKSVNXenFEbl9mbnQxSGtXdjhGZzZOVGRUX3NTQzBGV0p1UHFtSFpMTGJkY0c0cWR3TDFQSg?oc=5",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUpqRk81NHppTkE1dzJoYXlva0pKWXI0R181eU4yZ25aZnl6ZnB3eHZKRVM3UHlNeEdueTlVazVSa0pQVUhOWUZwb05TV1VGZHlFeFg2MnJJWEhpc1VPS1ExeTd2YUlBY01ZQ2FjZWNYdjRROWNCY2xmdnVpbFpEUktLQmpyNEMySDRTZnNaUGxXTlE4dVc5dWJzLWxZMjk5amx6eNIBpAFBVV95cUxPaUpqRk81NHppTkE1dzJoYXlva0pKWXI0R181eU4yZ25aZnl6ZnB3eHZKRVM3UHlNeEdueTlVazVSa0pQVUhOWUZwb05TV1VGZHlFeFg2MnJJWEhpc1VPS1ExeTd2YUlBY01ZQ2FjZWNYdjRROWNCY2xmdnVpbFpEUktLQmpyNEMySDRTZnNaUGxXTlE4dVc5dWJzLWxZMjk5amx6eA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 271,
     "propuesta": "2026-12-06T15:03:38.825890+00:00",
-    "aprobada": "2026-12-06T15:03:38.825908+00:00"
+    "aprobada": "2026-12-06T15:03:38.825908+00:00",
+    "publicada": "2026-12-07T13:26:49.244543+00:00",
+    "instagram_id": "18039132008909393",
+    "facebook_id": "122099001081575456"
   },
   "9b6f50793b": {
     "publicable": true,
