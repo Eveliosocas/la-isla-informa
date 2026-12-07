@@ -5405,17 +5405,20 @@
     "imagen": "publicaciones/2026-12-06/cf3bbf20cc.png",
     "historia": "publicaciones/2026-12-06/cf3bbf20cc-historia.png",
     "reel": "publicaciones/2026-12-06/cf3bbf20cc-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/bola-de-fuego-cielo-canarias-2/",
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWUzLW40RGZlTkU2R3I0eGp1djU3MGIyb1hLa1BIMDhuVGFzU0ZSdDZRMjVhUHVsTXRDeWRYeXY2TTZsS1hpYnpwNjBBd1RnUW9oRGFWUU9URnREVXZNMGtJeHJZOGJKTzZyQmxZZUV3Sjc1U21RaW9sUG9vbU4xUEpB0gGHAUFVX3lxTE9EOFVsdzhfLU1xTGhoQ2VXQ0cwRFZqUldiVG9hM1hoRHBYb0ZSa2VmUUp2ZWhWckFoSDJjYTRpajh2aXJ6QmY2S0F2eEJ3elliYzQ3ZEpndEgxdjFzdG1GNTJScFU0SUVNdkdPRE9fdmU0cVRLOE42NENyM2xDZGR3US1mN2dNcw?oc=5",
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWUzLW40RGZlTkU2R3I0eGp1djU3MGIyb1hLa1BIMDhuVGFzU0ZSdDZRMjVhUHVsTXRDeWRYeXY2TTZsS1hpYnpwNjBBd1RnUW9oRGFWUU9URnREVXZNMGtJeHJZOGJKTzZyQmxZZUV3Sjc1U21RaW9sUG9vbU4xUEpB0gGHAUFVX3lxTE9EOFVsdzhfLU1xTGhoQ2VXQ0cwRFZqUldiVG9hM1hoRHBYb0ZSa2VmUUp2ZWhWckFoSDJjYTRpajh2aXJ6QmY2S0F2eEJ3elliYzQ3ZEpndEgxdjFzdG1GNTJScFU0SUVNdkdPRE9fdmU0cVRLOE42NENyM2xDZGR3US1mN2dNcw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 283,
     "propuesta": "2026-12-06T17:04:34.036219+00:00",
-    "aprobada": "2026-12-06T17:04:34.036237+00:00"
+    "aprobada": "2026-12-06T17:04:34.036237+00:00",
+    "publicada": "2026-12-07T15:47:30.102819+00:00",
+    "instagram_id": "18022592810803491",
+    "facebook_id": "1195520153055070"
   },
   "49a359906d": {
     "publicable": true,
