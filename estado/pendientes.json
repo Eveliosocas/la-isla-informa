@@ -5266,7 +5266,7 @@
     "imagen": "publicaciones/2026-12-06/ca29eea975.png",
     "historia": "publicaciones/2026-12-06/ca29eea975-historia.png",
     "reel": "publicaciones/2026-12-06/ca29eea975-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/recuperados-dos-cuerpos-siete-migrantes-saltaron-agua-20261206104724-nt.html",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODVSanU1dGEtNmNrR0xoWVE4NlVzdHdOb3VQLUVuVU96VExjY092aVBZUHdiaFBtQ3JEd1d5TEIzZUpkWmQ3SFF0R3BtOEZmRWJFb21lNi1BN1d3ajg0eGQ0NFE0SmduSjc2UlZxT2hkcHRFZHM0aHUtSEFHVENkdlZEVXpzWVVLTTcyMXlFRzU5TjYzQTRiVW9pM1d6Wm5SVlBTcmhjYmt2S0NRZjYxd1I4VHnSAbQBQVVfeXFMTzg1Ump1NXRhLTZja0dMaFlRODZVc3R3Tm91UC1FblVPelRMY2NPdmlQWVB3YmhQbUNyRHdXeUxCM2VKZFpkN0hRdEdwbThGZkViRW9tZTYtQTdXd2o4NHhkNDRRNEpnbko3NlJWcU9oZHB0RWRzNGh1LUhBR1RDZHZWRFV6c1lVS003MjF5RUc1OU42M0E0YlVvaTNXelpuUlZQU3JoY2JrdktDUWY2MXdSOFR5?oc=5",
@@ -5274,11 +5274,14 @@
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODVSanU1dGEtNmNrR0xoWVE4NlVzdHdOb3VQLUVuVU96VExjY092aVBZUHdiaFBtQ3JEd1d5TEIzZUpkWmQ3SFF0R3BtOEZmRWJFb21lNi1BN1d3ajg0eGQ0NFE0SmduSjc2UlZxT2hkcHRFZHM0aHUtSEFHVENkdlZEVXpzWVVLTTcyMXlFRzU5TjYzQTRiVW9pM1d6Wm5SVlBTcmhjYmt2S0NRZjYxd1I4VHnSAbQBQVVfeXFMTzg1Ump1NXRhLTZja0dMaFlRODZVc3R3Tm91UC1FblVPelRMY2NPdmlQWVB3YmhQbUNyRHdXeUxCM2VKZFpkN0hRdEdwbThGZkViRW9tZTYtQTdXd2o4NHhkNDRRNEpnbko3NlJWcU9oZHB0RWRzNGh1LUhBR1RDZHZWRFV6c1lVS003MjF5RUc1OU42M0E0YlVvaTNXelpuUlZQU3JoY2JrdktDUWY2MXdSOFR5?oc=5",
       "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDTllXOHVWajhmR0ZaX3RHalh0WExhcjdMVEthbS1BQUIwUkRNdjl0c3N2aXBwek00UmxmSUpRRUE5bFJvN1dHU1lpaTQybW13cGhhUjFPN2w2bUNxODExeG1xd2wzYmlYc3NNZWhONVZEb1lHY0xVdlp30gF6QVVfeXFMUENOWVc4dVZqOGZHRlpfdEdqWHRYTGFyN0xUS2FtLUFBQjBSRE12OXRzc3ZpcHB6TTRSbGZJSlFFQTlsUm83V0dTWWlpNDJtbXdwaGFSMU83bDZtQ3E4MTF4bXF3bDNiaVhzc01laE41VkRvWUdjTFV2Wnc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 273,
     "propuesta": "2026-12-06T15:03:40.702398+00:00",
-    "aprobada": "2026-12-06T15:03:40.702417+00:00"
+    "aprobada": "2026-12-06T15:03:40.702417+00:00",
+    "publicada": "2026-12-07T14:23:42.532317+00:00",
+    "instagram_id": "18139337440760842",
+    "facebook_id": "2193613824582831"
   },
   "fd163d7932": {
     "publicable": true,
