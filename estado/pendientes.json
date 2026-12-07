@@ -5057,7 +5057,7 @@
     "imagen": "publicaciones/2026-12-06/bae609ae36.png",
     "historia": "publicaciones/2026-12-06/bae609ae36-historia.png",
     "reel": "publicaciones/2026-12-06/bae609ae36-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/clavijo-crisis-migratoria-canarias-insostenible/",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVRRNmpMWXp3ZmlWTXh1Qkc3TE9wTjBQaWlwQXBybkxhbFdQcGxhbGZIbkVkajFGbFNDR2FUSjcxelZLdV8yQkNUT2NoeVpqclVNNndmYzB6alROMUJRZHJEUURackRVWmZqZ2pwVzI4VWVKdlZrVmUwOG91WlllMVpWb1pwV0hJN1NfVkFGWU84LUlDSDJuSNIBngFBVV95cUxQanFnTno2N0lQQ3NRWXlmY3IxbU1kN0V2RC0tWk4zdUhoX2N5QV9OZ0pXSFJWM2VCd083NWdHYThjTXhpanFSdGZpV0pFRFBlSUg5WlFWRjl6V1VOZkRUNXUwZ2VQUjJwVjVoMTNmTzlBanV0MFhicHpyOUdoWFRfMGdNSlFsOXZyNkJWVi1ETUpCQk9fVkZnRUEzREFoZw?oc=5",
@@ -5067,11 +5067,14 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHAweHlxQjhhM2ZONTFITEFCeGpRVnA3dlJVMjlzQmpEaGszN0JCWERZYWM5ZUNuaG83d2ZxcG1Ia21TbW50UU55cGRENjJxQ0NrTzUyQkx0b2dpekNoNl9PbEpmbzlGOVhUVzVLTGpMcm5LMThOaGJFX1k1ZzVMNl9ZTHlEZy1oVVphQUMwRlpEQWdUeHlJWGZpSEdWZGpkTjE0MElHbzBnX0FVX2NYTlJZcnoyaWk5bkE?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWFGQkZNbzlacl83N0xtMjdQd21yNW80a09kZHpTTzhTVGF4ZjcxdDFBQ01SY2E2eEdUaXRGU3NibjRBZklIZGZjMElxbklVZTFaX1pHUS1DVUxtclVzMFVnazUzWU5PeEtVZjU0eDBiWFVGY3hCVkpUNXpuSW55ck5LeEVmblc4b0c2bTV3b3lJOTVvbVhxbjhJVi1LV0hVelNZVDhEVlJGZEtDZVRQb2JBcXlKaG1tenFSTUJ1enZxUdIBwgFBVV95cUxPYWFGQkZNbzlacl83N0xtMjdQd21yNW80a09kZHpTTzhTVGF4ZjcxdDFBQ01SY2E2eEdUaXRGU3NibjRBZklIZGZjMElxbklVZTFaX1pHUS1DVUxtclVzMFVnazUzWU5PeEtVZjU0eDBiWFVGY3hCVkpUNXpuSW55ck5LeEVmblc4b0c2bTV3b3lJOTVvbVhxbjhJVi1LV0hVelNZVDhEVlJGZEtDZVRQb2JBcXlKaG1tenFSTUJ1enZxUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 261,
     "propuesta": "2026-12-06T13:02:54.812846+00:00",
-    "aprobada": "2026-12-06T13:02:54.812863+00:00"
+    "aprobada": "2026-12-06T13:02:54.812863+00:00",
+    "publicada": "2026-12-07T11:43:27.742015+00:00",
+    "instagram_id": "18030693356868495",
+    "facebook_id": "122098939443575456"
   },
   "8e60ade19f": {
     "publicable": true,
