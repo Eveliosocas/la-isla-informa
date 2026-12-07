@@ -5129,17 +5129,20 @@
     "imagen": "publicaciones/2026-12-06/b2e96f97ba.png",
     "historia": "publicaciones/2026-12-06/b2e96f97ba-historia.png",
     "reel": "publicaciones/2026-12-06/b2e96f97ba-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://elpais.com/espana/2026-12-06/recuperados-dos-cadaveres-de-los-siete-migrantes-desaparecidos-tras-lanzarse-desde-su-embarcacion-al-mar-para-llegar-a-la-costa.html",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnhCdnhvRi1pZkVLdlRvN3RlX3h2SDgwQktQMmZYeXM5VFNwSGwwZW0yVnREU2dtSEJuU0FWVm1OTldRS0R6bVRiNlBpbHJGVHJkWkp1bjBucldDWW56bm12NkRfQm16NG9OWHRVUl9tbHFkS0o4bEJNS3Fnb1Z6Uk1uRzhnbFNXdGtWRVVuaE5QMHVNTHh5OU15WWJENkxReFFqTjhCOHR6MDgxd1JLWGR4Y2J2UlZGQUNxUUh5Z2VBZElmN3YyeFRVMnBqVzFIZ2lORlRkUmVIWHpnNFlUatIB9AFBVV95cUxPNDBGNTVaZE5iQ3l4NzdWQUl2QlVteDhsUWM4bG5CdHd0UkNFVHZiYTUxMkhSX25fNmRBclJwZ3lzakdtZzRzX2tobUpQNFU0Sk41YmtMdzVENHVwOHBTaGhWUUc3SnNNNnAta1Y4N0NOR3VtS0xabUp6cDMtRHZXVGNiS3FXWWxvM1RSdldVWEtNRVRTcnd3bktwUFpCVUh0dVA0cDNXY0htN05JdkNXejNueFcwVkRGVGVZQ2trb3Vvdmt1UE0xNG9rNWlESUkzMEhpRDRVR1FMUk4zamZDdzQ4YnJpWTF3bjRzdVhsZk5LcmJo?oc=5",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnhCdnhvRi1pZkVLdlRvN3RlX3h2SDgwQktQMmZYeXM5VFNwSGwwZW0yVnREU2dtSEJuU0FWVm1OTldRS0R6bVRiNlBpbHJGVHJkWkp1bjBucldDWW56bm12NkRfQm16NG9OWHRVUl9tbHFkS0o4bEJNS3Fnb1Z6Uk1uRzhnbFNXdGtWRVVuaE5QMHVNTHh5OU15WWJENkxReFFqTjhCOHR6MDgxd1JLWGR4Y2J2UlZGQUNxUUh5Z2VBZElmN3YyeFRVMnBqVzFIZ2lORlRkUmVIWHpnNFlUatIB9AFBVV95cUxPNDBGNTVaZE5iQ3l4NzdWQUl2QlVteDhsUWM4bG5CdHd0UkNFVHZiYTUxMkhSX25fNmRBclJwZ3lzakdtZzRzX2tobUpQNFU0Sk41YmtMdzVENHVwOHBTaGhWUUc3SnNNNnAta1Y4N0NOR3VtS0xabUp6cDMtRHZXVGNiS3FXWWxvM1RSdldVWEtNRVRTcnd3bktwUFpCVUh0dVA0cDNXY0htN05JdkNXejNueFcwVkRGVGVZQ2trb3Vvdmt1UE0xNG9rNWlESUkzMEhpRDRVR1FMUk4zamZDdzQ4YnJpWTF3bjRzdVhsZk5LcmJo?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 263,
     "propuesta": "2026-12-06T13:02:56.620261+00:00",
-    "aprobada": "2026-12-06T13:02:56.620278+00:00"
+    "aprobada": "2026-12-06T13:02:56.620278+00:00",
+    "publicada": "2026-12-07T13:01:19.561775+00:00",
+    "instagram_id": "18080205395769793",
+    "facebook_id": "3040063576386833"
   },
   "ae69113520": {
     "publicable": true,
