@@ -4984,18 +4984,21 @@
     "imagen": "publicaciones/2026-12-06/36af457e3b.png",
     "historia": "publicaciones/2026-12-06/36af457e3b-historia.png",
     "reel": "publicaciones/2026-12-06/36af457e3b-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbkFqS01FM0lZYlBDbVNvMDhXMmhVY0RiR3ZrRnJqd1htdFEyMjhrVjhTVmZvZk52cnpiazhNLVc1b3Z3czlod3N0dWZjbVNneUNVQ2NmN1ViMVNveFNlSHBib2xTQi1wdFRqM2dUYlZsdC1Ic2hMdFQwV3FMV3I3VTVkVERvWVlJT0I4VER0dWlQUkpRXzJrMldRN2pUbGVkZ2RQblJSQnB0SHdka0JYMDdGVURhdEZobWtaLXg2NnIyYXJkU2lXekhwcEI2RlYzM1ljSFN6SXBJQ2l2OGY0b1JrWExhYXpsZVRBSE9GOEo?oc=5",
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbkFqS01FM0lZYlBDbVNvMDhXMmhVY0RiR3ZrRnJqd1htdFEyMjhrVjhTVmZvZk52cnpiazhNLVc1b3Z3czlod3N0dWZjbVNneUNVQ2NmN1ViMVNveFNlSHBib2xTQi1wdFRqM2dUYlZsdC1Ic2hMdFQwV3FMV3I3VTVkVERvWVlJT0I4VER0dWlQUkpRXzJrMldRN2pUbGVkZ2RQblJSQnB0SHdka0JYMDdGVURhdEZobWtaLXg2NnIyYXJkU2lXekhwcEI2RlYzM1ljSFN6SXBJQ2l2OGY0b1JrWExhYXpsZVRBSE9GOEo?oc=5",
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbkFqS01FM0lZYlBDbVNvMDhXMmhVY0RiR3ZrRnJqd1htdFEyMjhrVjhTVmZvZk52cnpiazhNLVc1b3Z3czlod3N0dWZjbVNneUNVQ2NmN1ViMVNveFNlSHBib2xTQi1wdFRqM2dUYlZsdC1Ic2hMdFQwV3FMV3I3VTVkVERvWVlJT0I4VER0dWlQUkpRXzJrMldRN2pUbGVkZ2RQblJSQnB0SHdka0JYMDdGVURhdEZobWtaLXg2NnIyYXJkU2lXekhwcEI2RlYzM1ljSFN6SXBJQ2l2OGY0b1JrWExhYXpsZVRBSE9GOEo?oc=5",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcFJFaEtZcFUtZnZEQmpnR2doM0hPSkYwajNBUWR4cFV4azBXRF84V1hpejVCSFB3ZG5pZm1ZeTNfOUh1RE1UOWFsc1c5a0RENk1FWFk4a3hlaGMtcjhyX3U0WHZkY0RhQ2hWR3luNFBJaEtub0NFckg1aVBZMFE1aU95OA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 257,
     "propuesta": "2026-12-06T11:03:49.961729+00:00",
-    "aprobada": "2026-12-06T11:03:49.961748+00:00"
+    "aprobada": "2026-12-06T11:03:49.961748+00:00",
+    "publicada": "2026-12-07T10:30:50.663016+00:00",
+    "instagram_id": "18020181794960793",
+    "facebook_id": "1910655720097426"
   },
   "3e2b4c4049": {
     "publicable": true,
