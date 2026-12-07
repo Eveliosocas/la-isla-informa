@@ -5095,18 +5095,21 @@
     "imagen": "publicaciones/2026-12-06/8e60ade19f.png",
     "historia": "publicaciones/2026-12-06/8e60ade19f-historia.png",
     "reel": "publicaciones/2026-12-06/8e60ade19f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/mujer-herida-moderada-volcar-turismo-palma-20261206122609-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/una-mujer-herida-caracter-moderado-tras-el-vuelco-de-un-vehiculo-en-la-palma/",
       "https://www3.gobiernodecanarias.org/noticias/una-persona-herida-de-caracter-moderado-en-un-atropello-en-tenerife/",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmNNdXVEMWZIM2p1ekJfb0NCUnlvbVVOLTFsaUpXUC16Y2tWUnVUdDdJQ2hPNy0zVnVBRUpzZGNHMURFbnNHclpXSkZGdnFrUmM2V1JPeEU2RGVoM09XeGFXT0xQdVZPaDc3dTllU0NuMGZMS1FTNTBURTFUS3hXUEpSRElsVzhGZGJjS0lvXzZXMTFEQ3VBbGpqYWlnZ2VjcTdTZjNuRFk1OUFpRzNYVmNHa0YxdGhHMUdSNNIBwgFBVV95cUxNdko2VWJaQ0pXYTJ0TkFOVkFpa1pqTm5GVy1yNTctS3hQTUZack93OTdraENGRmRNWDZ2WFljcHdOd1pnWGxnb0YzclJ6VlNMSUhBdE5oVkV6cVpyamppWlJJcEFiQjZUcFhCc09aRVpzak1raThOQUxPM2U1bmc1NXNOWF83R3BEWHVYX1FqVUZWMlZGUTNiVzVJcHRralpEV21ONFl1N2tVam8tUkVNSEFWSWdWZkVZNlR0UldjU0dfdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 262,
     "propuesta": "2026-12-06T13:02:55.704451+00:00",
-    "aprobada": "2026-12-06T13:02:55.704468+00:00"
+    "aprobada": "2026-12-06T13:02:55.704468+00:00",
+    "publicada": "2026-12-07T12:22:33.014534+00:00",
+    "instagram_id": "18136013188811928",
+    "facebook_id": "1865657251420065"
   },
   "b2e96f97ba": {
     "publicable": true,
