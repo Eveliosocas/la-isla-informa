@@ -17,6 +17,11 @@
               background: #F2B705; padding: 12px 26px; border-radius: 999px; }
   .mapa { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 40px 0;
           border-radius: 32px; background: #0F4A72; }
+  .mapa.con-foto { height: 640px; padding: 0; background-size: cover; background-position: center; position: relative; }
+  .mapa .credito { display: none; }
+  .mapa.con-foto > * { display: none; }
+  .mapa.con-foto .credito { display: block; position: absolute; right: 18px; bottom: 16px; font-size: 26px;
+                            background: rgba(11,58,91,0.75); padding: 6px 16px; border-radius: 999px; }
   .mapa .nombre { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; }
   .centro { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
   h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: {{TAM}}px; font-weight: 700;
@@ -37,9 +42,10 @@
     <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
     <span class="etiqueta">{{ETIQUETA}}</span>
   </div>
-  <div class="mapa {{CLASE_MAPA}}">
+  <div class="mapa {{CLASE_MAPA}} {{CLASE_FOTO}}" style="{{FOTO_ESTILO}}">
     {{MAPA}}
     <div class="nombre">{{ISLA}}</div>
+    <span class="credito">{{CREDITO}}</span>
   </div>
   <div class="centro">
     <h1 class="{{CLASE_TITULAR}}">{{TITULAR}}</h1>

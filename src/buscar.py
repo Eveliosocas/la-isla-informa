@@ -11,8 +11,9 @@ from datetime import datetime, timedelta
 from . import telegram
 from .agrupar import agrupar, seleccionar
 from .ajustes import MEDIOS_PARA_AUTOMATICA, TODO_AUTOMATICO, ULTIMA_HORA_AUTOMATICA
-from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, ahora, ahora_local, guardar_json, leer_json, requerido
+from .ajustes import CANDIDATAS_POR_BUSQUEDA, PUBLICACIONES, RAIZ, ahora, ahora_local, guardar_json, leer_json, requerido
 from .fuentes import recoger_todo
+from .fotos import buscar_foto
 from .imagenes import crear_imagenes, crear_verticales
 from .redactar import SinSaldo, redactar
 
@@ -64,6 +65,12 @@ def main() -> None:
             and (noticia.oficial or len(noticia.grupos) >= MEDIOS_PARA_AUTOMATICA)
             and not noticia.desmentida
         )
+        foto = imagen.with_name(f"{id_}-foto.jpg")
+        credito = buscar_foto(enlaces, foto) if publicacion["tipo"] == "noticia" else None
+        if credito:
+            publicacion["foto"] = foto.relative_to(RAIZ).as_posix()
+            publicacion["credito_foto"] = credito
+            publicacion["texto_publicacion"] += f"\nFoto: {credito}"
         redactadas.append((id_, publicacion, imagen, enlaces, automatica))
 
     crear_imagenes([(p, img) for _, p, img, _, _ in redactadas])

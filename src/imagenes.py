@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
+import base64
 import html
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from .ajustes import PLANTILLAS, ahora_local
+from .ajustes import PLANTILLAS, RAIZ, ahora_local
 
 # Las ocho islas del logo, de oeste a este: (nombre, x, y, radio).
 ISLAS = [
@@ -42,6 +43,19 @@ def logo(ancho: int, isla_destacada: str | None = None) -> str:
     )
 
 
+def _foto(publicacion: dict) -> dict:
+    """Valores de plantilla para la foto oficial, si la hay."""
+    ruta = RAIZ / publicacion["foto"] if publicacion.get("foto") else None
+    if not ruta or not ruta.exists():
+        return {"CLASE_FOTO": "", "FOTO_ESTILO": "", "CREDITO": ""}
+    datos = base64.b64encode(ruta.read_bytes()).decode()
+    return {
+        "CLASE_FOTO": "con-foto",
+        "FOTO_ESTILO": f"background-image: url('data:image/jpeg;base64,{datos}')",
+        "CREDITO": html.escape(f"Foto: {publicacion.get('credito_foto', '')}"),
+    }
+
+
 def _tam_titular(titular: str, base: int, minimo: int) -> int:
     # Titulares largos, letra más pequeña para que quepan.
     exceso = max(0, len(titular) - 45)
@@ -62,6 +76,7 @@ def rellenar(publicacion: dict) -> str:
         "MAPA": logo(620, publicacion["isla"]),
         "TAM_TITULAR": str(_tam_titular(titular, 62, 48)),
         "TAM_TITULAR_UH": str(_tam_titular(titular, 88, 64)),
+        **_foto(publicacion),
     }
     for clave, valor in valores.items():
         plantilla = plantilla.replace("{{" + clave + "}}", valor)
@@ -122,6 +137,7 @@ def rellenar_vertical(publicacion: dict, titular: bool = True, texto: str | None
         "CLASE_TITULAR": "" if titular else "oculto",
         "CLASE_TEXTO": "" if texto else "oculto",
         "CLASE_MAPA": "" if mapa else "oculto",
+        **_foto(publicacion),
     }
     for clave, valor in valores.items():
         plantilla = plantilla.replace("{{" + clave + "}}", valor)

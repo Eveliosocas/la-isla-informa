@@ -13,6 +13,11 @@
   .isla { font-size: 26px; font-weight: 600; color: #0B3A5B; background: #F2B705; padding: 10px 22px; border-radius: 999px; }
   .grafico { height: 520px; margin: 48px 64px 0; border-radius: 24px; background: #0F4A72; display: flex;
              flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+  .grafico.con-foto { background-size: cover; background-position: center; position: relative; }
+  .grafico .credito { display: none; }
+  .grafico.con-foto > * { display: none; }
+  .grafico.con-foto .credito { display: block; position: absolute; right: 16px; bottom: 14px; font-size: 20px;
+                               color: #FFFFFF; background: rgba(11,58,91,0.75); padding: 6px 14px; border-radius: 999px; }
   .grafico .nombre { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #FFFFFF; }
   .cuerpo { flex-grow: 1; display: flex; flex-direction: column; gap: 24px; padding: 44px 64px 0; }
   h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: {{TAM_TITULAR}}px; font-weight: 700;
@@ -31,9 +36,10 @@
     <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
     <span class="isla">{{ISLA}}</span>
   </div>
-  <div class="grafico">
+  <div class="grafico {{CLASE_FOTO}}" style="{{FOTO_ESTILO}}">
     {{MAPA}}
     <div class="nombre">{{ISLA}}</div>
+    <span class="credito">{{CREDITO}}</span>
   </div>
   <div class="cuerpo">
     <h1>{{TITULAR}}</h1>
