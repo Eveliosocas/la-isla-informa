@@ -5070,7 +5070,7 @@
     "imagen": "publicaciones/2026-12-09/8963ac0996.png",
     "historia": "publicaciones/2026-12-09/8963ac0996-historia.png",
     "reel": "publicaciones/2026-12-09/8963ac0996-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/educacion-destina-28-millones-de-euros-a-mejorar-las-instalaciones-deportivas-de-69-centros-educativos-de-canarias/",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWndYNFVZU2JNNU5TYng4eFpFS2VCTGJ4aDJ4RWdxZ2gwcDFoZDEwU20wbDZlcXV4N1hnR3hpcjA0TDRnell5dlhYaW5QcVFSTVQ2Y3Q2REJiQlM1T0F0Sk1idGhQaHhMN251Q18wOG1Oa2otWldhNE1kWTcwNVVzVEpYTGZxWHV6SXdFUGRNRHFHbmdpc09EcDNuMFZlWC1VOFNfYVVPcGpyU0xmUGZncDJGa1VFWTFfdGw1dE9kc3JxYTZOcG1zaXFpb9IB0AFBVV95cUxPU3FZWXgwck9jcG5uUkxxb3pyOGdaSGJ5QjUtR3g1d1RQWVdrRnl0VmVMYkp0WkE4UnZzVVZVclo4dG9XTVFBNU5waWhZQUhGbTNNUzhBbzI2S2RFbEpYYktxVHR3R1RXYmdYZjFhQ2pydlJBdHh5RHJiSjNndE1hcTJmVmVoYWU0QnJ2N2FXS3ZwVEZPRVlYN2VsQUhZWWQ2V0N4dGd5RE91RWxfaW14VWJNYkMzeTI1ajA3N0w5cFNTWUFMckpPckFqaFNVQ1Jq?oc=5",
@@ -5080,11 +5080,14 @@
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxOblROR1NxZzNLb1dVRDBwZ3dBVzlXa0dDOE4wU2xVN3pYQmpxV3hqb0ZUbXNReWpIb1dHSFlmSjhuRV9KWXFONWZMZ2p5d2pGWjRKc3Z4TmZhQ0hCZzFOTUZrVDFGendLcVA5ODFDYkRFZ0p1MXlkOEhISHVZLXRvOHl4TDB3QjV0TXhpSmgzT0xod3RqRFRnemdtZWQzMTZMS3pkRWQ0LXE1bEtSZHJrbkVUUzZpcVZIOGJPbEtodDVLMk90aWJ6SGRCTk9SUQ?oc=5",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWndYNFVZU2JNNU5TYng4eFpFS2VCTGJ4aDJ4RWdxZ2gwcDFoZDEwU20wbDZlcXV4N1hnR3hpcjA0TDRnell5dlhYaW5QcVFSTVQ2Y3Q2REJiQlM1T0F0Sk1idGhQaHhMN251Q18wOG1Oa2otWldhNE1kWTcwNVVzVEpYTGZxWHV6SXdFUGRNRHFHbmdpc09EcDNuMFZlWC1VOFNfYVVPcGpyU0xmUGZncDJGa1VFWTFfdGw1dE9kc3JxYTZOcG1zaXFpb9IB0AFBVV95cUxPU3FZWXgwck9jcG5uUkxxb3pyOGdaSGJ5QjUtR3g1d1RQWVdrRnl0VmVMYkp0WkE4UnZzVVZVclo4dG9XTVFBNU5waWhZQUhGbTNNUzhBbzI2S2RFbEpYYktxVHR3R1RXYmdYZjFhQ2pydlJBdHh5RHJiSjNndE1hcTJmVmVoYWU0QnJ2N2FXS3ZwVEZPRVlYN2VsQUhZWWQ2V0N4dGd5RE91RWxfaW14VWJNYkMzeTI1ajA3N0w5cFNTWUFMckpPckFqaFNVQ1Jq?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 328,
     "propuesta": "2026-12-09T13:03:33.519187+00:00",
-    "aprobada": "2026-12-09T13:03:33.519206+00:00"
+    "aprobada": "2026-12-09T13:03:33.519206+00:00",
+    "publicada": "2026-12-09T16:41:56.259736+00:00",
+    "instagram_id": "18135953167684503",
+    "facebook_id": "122100915057575456"
   },
   "833c3b8f00": {
     "publicable": true,
