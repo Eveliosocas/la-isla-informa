@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-09",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-09T20:00:24.417645+00:00",
   "portada": "publicaciones/2026-12-09/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Canarias aprueba 238 plazas de funcionario para 2026",
     "Herida moderada una menor de 17 años atropellada en La Laguna",
     "El foro Canary Islands Games celebra su tercera edición en diciembre"
-  ]
+  ],
+  "instagram_id": "18074526380505750",
+  "facebook_id": "1390198787520133_122101044603575456"
 }
