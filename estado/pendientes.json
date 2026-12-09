@@ -4989,7 +4989,7 @@
     "imagen": "publicaciones/2026-12-09/e8f3e9998d.png",
     "historia": "publicaciones/2026-12-09/e8f3e9998d-historia.png",
     "reel": "publicaciones/2026-12-09/e8f3e9998d-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sociedad/detenidos-drogar-mujeres-cambio-relaciones-sexuales-tenerife-20261209113322-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/detenidos-hombres-realejos-vender-cocaina-mujeres-cambio-relaciones-sexuales_1_13723758.html",
@@ -5002,11 +5002,14 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzNkQVJYcnJldkdsc1BnSlp2X2ZYVC05V1VSOEIwN0xSU1hJamxhRzFsUzZGcEpXMWo4WXJtUnpSZzNiQi04aGUyRkI5eTVDR28weGhwaUpjZ0Rkc05JTlM2endCM19QaGFhWEZ3aE5wRUJmdHFmRDVoUkJGSDZ1VDVmSnVWb1ZqSG1MTURiUjdBZ0pIcnMxRXpST0Y1RU9XYnI2TUNyNjdYSWZqWXFpdmcwMHNGWTJTS3AtdFRPb3k?oc=5",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX3JpWGU4U01FNXFVWnpGV3d2ckhEVnd3XzF5aHYzOVMyWkNfQWNzdVAzVXNOeS0tdEVzT2xoRG1OT0xXVTlpaXFXT19MNkF3dWV4RzBnNlZxaU5McWVKX1hpTmp0MnRicHJjNGh1MkdKek9VdjFLdGtESFRMZDlsQWZnSW1aYnd2a1RTZXlOb1dWNjEyb0VEREFmMTZ4NUpoNF9FTWI4eW9mZlZPMnJBX2J4VVV6a18zdG5KZGN4LThXT3dPaTRnRGwtdUpOZE9wT2YyRHhn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 326,
     "propuesta": "2026-12-09T13:03:31.413384+00:00",
-    "aprobada": "2026-12-09T13:03:31.413402+00:00"
+    "aprobada": "2026-12-09T13:03:31.413402+00:00",
+    "publicada": "2026-12-09T15:40:12.172602+00:00",
+    "instagram_id": "18104395172423220",
+    "facebook_id": "1177388255075626"
   },
   "fa9ce27bdb": {
     "publicable": true,
