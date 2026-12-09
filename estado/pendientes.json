@@ -4776,7 +4776,7 @@
     "imagen": "publicaciones/2026-12-09/2b525b14fd.png",
     "historia": "publicaciones/2026-12-09/2b525b14fd-historia.png",
     "reel": "publicaciones/2026-12-09/2b525b14fd-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-organiza-la-tercera-edicion-del-foro-canary-islands-games/",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY0lLM1lVaHBDWVgyM09MZXlfMVJIZE5Xckc4MEFtbVdhOUUyQUhUX3JaVU9PeFhwQlo2cml3NHF2X3d2WnE4SllqS3FLbzNfVXlrNjJRQXZSZDlzUDRVYjhsaGRidmhKeS1wQXJDUHFudXg5SEE?oc=5",
@@ -4798,11 +4798,14 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaW5QbHoxUmxZc0xkZnJUbFNPbkR3TWNwR1FNVVFSVjhLN2hxbVFKLTRNalNndUp4S1JBN0tIR0l2cElNX0dRN3hmXzUtNXd3UUQwN1NIMGZ2dFBmVS03dWlCcVR2VzJYMlZPN215bFBIRUlBcm5jMWUyQWNzWDYtT0hCLVVtV0ZyT1BZRFM4VjU2MTZkczRNdW1jZkZpVmJacDZBTmY1N2U5NlVRVl9xWU9LQUlGcURSOEFIZHBEb2JLY2ZxbV9OTUg1UjdibEVmeXR3?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEZvNnpiLV91YWFGNk8wWmROMWJxRnFaQmlaMlJkdXRSWi16emFEN3VUOEZ4QjJ3Rm9PWE5YNzdZYUF0WU9Kb0N3OFY5d0VtdDVHOTNjV3Q3TXcwVlFtVGVuWTliYTdQQmNYWHltRURldHVoYk9nZHVvVS1pczNRLUZCLWc0UC1zM0ItUnY5SkNzaVVQS0NWbkRfdjVNZ0RFRUJXa3dXUmNHckt6Z2FXSlV6WlNicEFoN1dzbjRTdE52UQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 320,
     "propuesta": "2026-12-09T12:33:27.980101+00:00",
-    "aprobada": "2026-12-09T12:33:27.980118+00:00"
+    "aprobada": "2026-12-09T12:33:27.980118+00:00",
+    "publicada": "2026-12-09T13:32:47.552597+00:00",
+    "instagram_id": "18140615512677000",
+    "facebook_id": "122100788523575456"
   },
   "117315319a": {
     "publicable": true,
