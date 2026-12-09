@@ -4995,7 +4995,7 @@
     "imagen": "publicaciones/2026-12-09/26b45188b4.png",
     "historia": "publicaciones/2026-12-09/26b45188b4-historia.png",
     "reel": "publicaciones/2026-12-09/26b45188b4-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/canarias-mantiene-emergencia-el-hierro-retirada-ume/",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekczV2JXLTdISXZ3dXZLTjNhMXoxQ3pFNkdmcDBaYi1XU1E0T2xHZGFjWnlCM0dacVh5Sldkb2dDb2ctTG5RWGtKMGlVazNpRVNLV3RTcnJ0S2VIV004OFdrZng0NGNkSFo4bUdmMzlWbXNlcTJMNDBhZXJ0NEM1S0VTbmsxeUY5VmVqSFdOMlFIM013a1lpN0t2N2xjVnJ0NnFfUGs0NFYyVndIa1dhWFhMdUt0Z9IBuwFBVV95cUxNNjBpZjJKUFpHZmdDMUN3eXZtNG9KTGhuc2hOVlNlNkdwdmJRbjBjWU4zMlQ4aUNxYmYwT0hxUzU5RXVfeUR4Wi1UdTRMYmRUSGs1WWt0MHBtQXFvMGp3bVlYSzdIN2lkOFlQeG9iSXV1NUxSR0tUeFhyVG5FTTdzNkw2X084YWRLRDVpWXVuemlVRWZzUG9tdXI0QnVRUE92NnlfX015Sktrck00bXU3WlJtVXNONlMtOHQw?oc=5",
@@ -5009,11 +5009,14 @@
       "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFJ2NVJ4Uno4VWxBTFNwSWdOcnE0NTlFVXUtTjNxRl9jNk96MnNjMWM5Q0JCSVJSOHpiZGMzT1RkZVpiNjBkV1BldG5ZOE5ISTdKMFFpdGoxeTZjdVNuODVjT0MyUzR2Zlhrem1HSTZWekdUYnZwUkcxZGs5bFRNNnhCWk9qUXg0bXZBbExodEkzb0diLVc5M1g1STBkZw?oc=5",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0FQTnc2cmxUUHFqWm9DZ3NfWjQyTUFsZVdkcnpndHFXUWg1aU5KSkd3NFQxeFNoYmhiX0lmcFFRc2g0UkVoTHZ1RWQ2ZXQ4eWlrRUNveG9UWlhHcWpueUJ0c3VsZ0FtMTl6Uk5BRGppNXdrS2FSTVRCQlZBWk5GZ05hQ1F2SGV4V2t3bFlFTEdOSXhvSXY1a2IySXdHcmFwT3pmNDdMa0xuWF9DTkVLSUNlMEk0UQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 335,
     "propuesta": "2026-12-09T15:03:09.970150+00:00",
-    "aprobada": "2026-12-09T15:03:09.970167+00:00"
+    "aprobada": "2026-12-09T15:03:09.970167+00:00",
+    "publicada": "2026-12-09T17:52:41.483800+00:00",
+    "instagram_id": "18102364982407711",
+    "facebook_id": "122100962415575456"
   },
   "2bab155433": {
     "publicable": true,
