@@ -4825,7 +4825,7 @@
     "imagen": "publicaciones/2026-12-09/117315319a.png",
     "historia": "publicaciones/2026-12-09/117315319a-historia.png",
     "reel": "publicaciones/2026-12-09/117315319a-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/tamaraceite-tendra-nuevo-centro-salud-unidad-salud-mental-tamaras_1_13723944.html",
       "https://www3.gobiernodecanarias.org/noticias/sanidad-destina-205-millones-a-obras-del-nuevo-centro-de-salud-y-la-unidad-de-salud-mental-de-tamaraceite/",
@@ -4836,11 +4836,14 @@
       "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc3A5cmFuTUE3U0NTVUhpMUI2QmFUaTFzMWxFR2lqQ1dpRl9yM1g2emw1MEdCaS1rVmVzUC0zYmF5cmNfQXBYdEJ0TFdHdjNsRi1mRlo1TkUtUlBGNlRVMm5NRVBVSmk4ei1yR3NxX2JYNUxteEZjTkZjV0kyTzhiVEdqZV83Z0FTajBVVTFwblVlNU95VnJMakxFbkl3NHJObk4zSHdVdzdkUElaSTlsR21ncUNyX01Kb0NsMFBrNTdQdUhBcmNVT1l4b24zSHhQQUcyeEFNVk5TcDdhOWh6VC1ZZ3piNExXRW9KdjVyNkdLUlNSSjc3RzBnM05Zc241NWR4WA?oc=5",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2hQTUVRR3lUc1puc01uUnA3TV9ZMTd6YmxmdldCNVBsZmpycTEtT09uaWF6cVZURktuVF94Sk1OODNnZWlPTTdteFc3REZVYXBqVDNoNXZYN0JVbVljekVNSGJtdVhtaklueWJtUEM0T3E3ZGtuOFJPWFl4amlJa0pyR3BCRkJ6ZHhKMmJFYUl3RXVHa2N5bEh3LW5Mcy1aZ0drSHFuUWFXUjZFLVR2VnZWZWgteEJGZnVDTHh4a29TS296TU5J0gHMAUFVX3lxTE1DTmhsX3FMM3FDTXJlV0pjemRTX1dNTkN5QXlXN0wxQ2V1X1ZOOE9IblNlWW5aZU9BNjVvU1d3Q2V6RzROYjBwTEhFTWxqRnBVQ1NfV0dDajVNSVBsY2xBN2tIc0lhZUU0NzhFTVFKV3JSZjhBRzVRV3BkTEFuakg0RlNKZG5pOXNEMnhBWWRhR25NNnduMGM3RDZmUERiRmRqRG5kZTVwTkJwd0JLS3FZazk4WG10WHVBdTJKWTVFenp4cVhsTVJDVi1oUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 321,
     "propuesta": "2026-12-09T12:33:28.782242+00:00",
-    "aprobada": "2026-12-09T12:33:28.782258+00:00"
+    "aprobada": "2026-12-09T12:33:28.782258+00:00",
+    "publicada": "2026-12-09T14:06:44.259278+00:00",
+    "instagram_id": "18106484411181600",
+    "facebook_id": "29231711376498796"
   },
   "d3f37d4c9f": {
     "publicable": true,
