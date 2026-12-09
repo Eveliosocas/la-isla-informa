@@ -4863,7 +4863,7 @@
     "imagen": "publicaciones/2026-12-09/d3f37d4c9f.png",
     "historia": "publicaciones/2026-12-09/d3f37d4c9f-historia.png",
     "reel": "publicaciones/2026-12-09/d3f37d4c9f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/gobierno-canario-crea-unidad-administrativa-reforzar-servicio-policia-autonomica_1_13723857.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-crea-una-unidad-administrativa-temporal-para-reforzar-el-servicio-de-la-policia-autonomica/",
@@ -4874,11 +4874,14 @@
       "https://news.google.com/rss/articles/CBMickFVX3lxTE9FY2FFbHk4V1RYZE1NejlVN0dPemhwVmc4Wll1NkJoQ09namIyNGhIUXVvNHVxc0h3cFZCOW90SkM5M0s1SGk0VFZVd1p4ajdmU1U3N2JPLUV4ZFNVcDdsTHhnNGZtMExaUEFGQWhPUVo3QQ?oc=5",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUEJoVmF0ZFdROEo5Z3J3YllvWHhWbWtuNjVrOHlIWEpNTUNocENPekl4ZWJHdUZPUktUMzJfbWxlYjl2d05FSG9VeWtzQWl2eWZUZWdITWhsRWFvTVVHRVpPeHFmWGg4d3ZRY1ZoRHNveERCckhnNXRfbV9FRXhpV3B0RDdnSzY1X0l6dmQwck5qdlFCeHJPSjRFY2RwanFZUWdmbzE1TmprU2J3cWxkTXlQcFliMFR5bXRNQmxzMzMtdGxrdGkwdTZjVHd5UDRMQ0tVWGYxNFYtN2gxQ25ZQWVRSnBaZV9tLXBHUw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 322,
     "propuesta": "2026-12-09T12:33:29.591087+00:00",
-    "aprobada": "2026-12-09T12:33:29.591104+00:00"
+    "aprobada": "2026-12-09T12:33:29.591104+00:00",
+    "publicada": "2026-12-09T14:30:41.454197+00:00",
+    "instagram_id": "17958979233324109",
+    "facebook_id": "1078515637981480"
   },
   "a298f32dbc": {
     "publicable": true,
