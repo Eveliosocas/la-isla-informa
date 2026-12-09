@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  body { margin: 0; }
+  .lienzo { width: 1080px; height: 1350px; box-sizing: border-box; display: flex; flex-direction: column;
+            background: #0B3A5B; font-family: Inter, sans-serif; color: #FFFFFF; padding: 64px; gap: 40px; }
+  .marca { display: flex; align-items: center; gap: 20px; font-family: 'Space Grotesk', sans-serif;
+           font-size: 40px; font-weight: 700; }
+  .firma { display: flex; flex-direction: column; line-height: 1.1; }
+  .firma small { font-family: Inter, sans-serif; font-size: 0.62em; font-weight: 500; opacity: 0.85; }
+  .titulo { display: flex; flex-direction: column; gap: 12px; }
+  .etiqueta { align-self: flex-start; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700;
+              letter-spacing: 2px; color: #0B3A5B; background: #F2B705; padding: 10px 24px; border-radius: 12px; }
+  h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 84px; font-weight: 700; letter-spacing: -2px; }
+  .fecha { font-size: 34px; color: #CFE0EC; }
+  ol { margin: 0; padding: 0; list-style: none; flex-grow: 1; display: flex; flex-direction: column;
+       justify-content: center; gap: 26px; counter-reset: n; }
+  li { counter-increment: n; display: flex; gap: 24px; align-items: flex-start; font-size: {{TAM}}px;
+       font-weight: 600; line-height: 1.25; }
+  li::before { content: counter(n); flex: 0 0 56px; height: 56px; border-radius: 50%; background: #F2B705;
+               color: #0B3A5B; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700;
+               display: flex; align-items: center; justify-content: center; }
+  .pie { display: flex; justify-content: space-between; align-items: center; padding-top: 28px;
+         border-top: 2px solid rgba(255,255,255,0.25); font-size: 28px; color: #CFE0EC; }
+  .desliza { font-weight: 600; color: #F2B705; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="marca">{{LOGO_PEQUENO}}<span class="firma">La Isla Informa<small>@laislainforma</small></span></div>
+  <div class="titulo">
+    <span class="etiqueta">RESUMEN DEL DÍA</span>
+    <h1>Lo más importante</h1>
+    <span class="fecha">{{FECHA}}</span>
+  </div>
+  <ol>{{LISTA}}</ol>
+  <div class="pie">
+    <span>✓ Noticias verificadas con su fuente</span>
+    <span class="desliza">Desliza →</span>
+  </div>
+</div>
+</body>
+</html>

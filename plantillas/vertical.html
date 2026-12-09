@@ -34,12 +34,14 @@
   .sello { display: flex; align-items: center; gap: 10px; font-weight: 600; color: #0B3A5B; background: #FFF3CC;
            padding: 10px 22px; border-radius: 999px; white-space: nowrap; }
   .oculto { display: none; }
+  .firma { display: flex; flex-direction: column; line-height: 1.1; }
+  .firma small { font-family: Inter, sans-serif; font-size: 0.62em; font-weight: 500; opacity: 0.85; }
 </style>
 </head>
 <body>
 <div class="lienzo">
   <div class="arriba">
-    <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
+    <div class="marca">{{LOGO_PEQUENO}}<span class="firma">La Isla Informa<small>@laislainforma</small></span></div>
     <span class="etiqueta">{{ETIQUETA}}</span>
   </div>
   <div class="mapa {{CLASE_MAPA}} {{CLASE_FOTO}}" style="{{FOTO_ESTILO}}">

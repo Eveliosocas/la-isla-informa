@@ -32,6 +32,7 @@ def main() -> None:
 
     pendientes: dict = leer_json("pendientes.json", {})
     redactadas = []
+    puntuaciones: dict[str, float] = {}
     for noticia in candidatas:
         if len(redactadas) >= CANDIDATAS_POR_BUSQUEDA:
             break
@@ -71,6 +72,7 @@ def main() -> None:
             publicacion["foto"] = foto.relative_to(RAIZ).as_posix()
             publicacion["credito_foto"] = credito
             publicacion["texto_publicacion"] += f"\nFoto: {credito}"
+        puntuaciones[id_] = noticia.puntuacion()
         redactadas.append((id_, publicacion, imagen, enlaces, automatica))
 
     crear_imagenes([(p, img) for _, p, img, _, _ in redactadas])
@@ -97,6 +99,7 @@ def main() -> None:
             "automatica": automatica,
             "telegram_mensaje": mensaje,
             "propuesta": ahora().isoformat(),
+            "puntuacion": round(puntuaciones[id_], 2),
         }
         if en_cola:
             pendientes[id_]["aprobada"] = ahora().isoformat()
