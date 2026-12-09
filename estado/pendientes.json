@@ -5031,7 +5031,7 @@
     "imagen": "publicaciones/2026-12-09/fa9ce27bdb.png",
     "historia": "publicaciones/2026-12-09/fa9ce27bdb-historia.png",
     "reel": "publicaciones/2026-12-09/fa9ce27bdb-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-hospital-universitario-de-la-palma-acoge-una-exposicion-de-arte-inclusivo/",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWbzdyc2NXb0tUS2hiOWQzaU9DWnB3MHFwWl9mbC1uZjRhN1FubnkzR1VLRm85VzhzX2V3N1J6T2Fpc0JyVzFpSWU1VWJoRERJM2xRSWtuY2NpY1RmQnA0c2NLcG5KMElVNzRrWGV4QzU0NEE?oc=5",
@@ -5041,11 +5041,14 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0Y3MUZPUkRZelNVdUMyMl9RNWxTXzd3c2NzbkcxZ1hta01tb1ZQX29KRHZMVV8tNlpqWjhEWmtodTNzMWlqQ0djWkRjUER3WnZUY3Q2Ui1rVklhcDNkN3NybjhRNUZkVlIzY2JsMjdldmVvZzEtclNQZDNCa3Q4WEZPYWNWY0tHeHZjaHVfRXlCY2xneHRSN0JCc04yV0l6R3BnenltbVE2NmVWTEUxbUZiRm82VGNsQll2NG9vQQ?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaU90NUNwenZROXdLRWNlZ2lMUkx0anJpNzczSlRWd1FpTFhTNXdTdmI0Q2prS0xublR6elRmZDBQOHJrOFRaeWZEWGJDUGhBOUF6TWZhbWlIVFlRazVTRHVBcGxPck1oNE5xMVd3Ujl2V3NuS0s1U2ZhNWhQRDcyTWFtRzN6Q050c3YxMUpydUVHUkVyamhIcXN4X2Vka1RWQ3NuTmtELUsyTXVkMVBZMjZ4OGozc2M?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 327,
     "propuesta": "2026-12-09T13:03:32.471484+00:00",
-    "aprobada": "2026-12-09T13:03:32.471501+00:00"
+    "aprobada": "2026-12-09T13:03:32.471501+00:00",
+    "publicada": "2026-12-09T16:14:12.502908+00:00",
+    "instagram_id": "18184706572428383",
+    "facebook_id": "1472825418344402"
   },
   "8963ac0996": {
     "publicable": true,
