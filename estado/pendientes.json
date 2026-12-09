@@ -4953,7 +4953,7 @@
     "imagen": "publicaciones/2026-12-09/833c3b8f00.png",
     "historia": "publicaciones/2026-12-09/833c3b8f00-historia.png",
     "reel": "publicaciones/2026-12-09/833c3b8f00-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-mantiene-la-emergencia-sanitaria-en-el-hierro-y-reclama-al-estado-que-cumpla-con-sus-competencias/",
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkpqbVcwWEk3LTFTeFlET2xmTndtTExiSHpmQk9PM3ZJaVRHcXYtTUtoS1lnZHZTenRRVGJoS3ZJbGhhakpZa0VXUUs2ZWx3b2s1akRTdm0xTjJpQXZjU1g0bnF3cHVwWjE1S3NOSHUtS0dIc1JKdUxHZFJ2aEFCVlcwQWpNNEQweFBKNGZhVVE5QQ?oc=5",
@@ -4970,7 +4970,8 @@
     "automatica": false,
     "telegram_mensaje": 334,
     "propuesta": "2026-12-09T15:03:09.327231+00:00",
-    "aprobada": "2026-12-09T15:03:09.327247+00:00"
+    "aprobada": "2026-12-09T15:03:09.327247+00:00",
+    "intentos": 1
   },
   "26b45188b4": {
     "publicable": true,
