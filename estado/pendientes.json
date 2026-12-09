@@ -4690,7 +4690,7 @@
     "imagen": "publicaciones/2026-12-09/feea128654.png",
     "historia": "publicaciones/2026-12-09/feea128654-historia.png",
     "reel": "publicaciones/2026-12-09/feea128654-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/canarias-plazas-funcionario-empleo-publico/",
       "https://www.eldiario.es/canariasahora/sociedad/canarias-aprueba-oferta-empleo-publico-2026-238-plazas-funcionario_1_13723771.html",
@@ -4709,11 +4709,14 @@
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWNBc3FET1dseEk1LU5JQ1d1Yk92MEE2WU00MW1hTW03dTRFaFdaTUdoeXN4QzRGTk9XeWFYa0JOeHJSbTY2ZUV3SUdDNzRBQnFCMWVYdzV5bnZob09GUUtNakROYkJUTVA3QkljeTIxakJDbEF2MGpJUnhuMWsyU0x6YUI?oc=5",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxPclkwRERGaTZhU3hnWWNoOEJIcWhxX2dQbDRfcy1DcXdqc1FKZEVnLUlFbFhSMVBha2hES05JY3NkLW15YVo0Y1dJdXlNQ2ZGWEVrZlBtOGV5cXlKLThudTRsUzVpT3ZJTWNOcmdYRjNuTnlRZkJScGh6SGJibnliRDlHWW0yc3dfdEdBM3Nrb1FMeFdUUTdKLU9rTlFMNzBtUVh3YnFB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 318,
     "propuesta": "2026-12-09T12:33:26.493118+00:00",
-    "aprobada": "2026-12-09T12:33:26.493135+00:00"
+    "aprobada": "2026-12-09T12:33:26.493135+00:00",
+    "publicada": "2026-12-09T12:33:54.744618+00:00",
+    "instagram_id": "18127970038729045",
+    "facebook_id": "122100747021575456"
   },
   "4f1cce6b80": {
     "publicable": true,
