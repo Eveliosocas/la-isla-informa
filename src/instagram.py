@@ -77,6 +77,26 @@ def publicar_imagen(url_imagen: str, texto: str) -> str:
     return _publicar(contenedor, token, usuario)
 
 
+def publicar_carrusel(urls: list[str], texto: str) -> str:
+    """Publica un carrusel de imágenes (de 2 a 10) y devuelve el id de la publicación."""
+    token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")
+    hijos = []
+    for url in urls[:10]:
+        hijo = _comprobar(requests.post(
+            f"{base()}/{usuario}/media",
+            data={"image_url": url, "is_carousel_item": "true", "access_token": token},
+            timeout=60,
+        ))["id"]
+        _esperar(hijo, token)
+        hijos.append(hijo)
+    contenedor = _comprobar(requests.post(
+        f"{base()}/{usuario}/media",
+        data={"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto, "access_token": token},
+        timeout=60,
+    ))["id"]
+    return _publicar(contenedor, token, usuario)
+
+
 def publicar_historia(url_imagen: str) -> str:
     """Publica una imagen vertical como historia."""
     token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")

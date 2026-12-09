@@ -8,6 +8,7 @@ se omite sin afectar a Instagram.
 
 from __future__ import annotations
 
+import json
 import os
 from functools import lru_cache
 from pathlib import Path
@@ -59,6 +60,18 @@ def publicar_imagen(url_imagen: str, texto: str) -> str:
     return _comprobar(requests.post(f"{BASE}/{id_}/photos",
                                     data={"url": url_imagen, "message": texto, "access_token": token},
                                     timeout=120))["id"]
+
+
+def publicar_album(urls: list[str], texto: str) -> str:
+    """Publica varias fotos juntas en una sola publicación de la página."""
+    id_, token = pagina()
+    fotos = [_comprobar(requests.post(f"{BASE}/{id_}/photos",
+                                      data={"url": u, "published": "false", "access_token": token},
+                                      timeout=120))["id"] for u in urls]
+    datos = {"message": texto, "access_token": token}
+    for i, foto in enumerate(fotos):
+        datos[f"attached_media[{i}]"] = json.dumps({"media_fbid": foto})
+    return _comprobar(requests.post(f"{BASE}/{id_}/feed", data=datos, timeout=120))["id"]
 
 
 def publicar_video(video: Path, texto: str) -> str:

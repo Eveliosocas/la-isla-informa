@@ -5,14 +5,21 @@ Se ejecuta cada 20 minutos durante el día (flujo «revisar»).
 
 from __future__ import annotations
 
+import os
 import random
 from datetime import datetime, timedelta
 
-from . import facebook, instagram, telegram
+from . import facebook, instagram, resumen, telegram
 from .ajustes import (
     HORA_FIN, HORA_INICIO, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
 )
+from .textos import pie
+
+# Horas en que más gente mira el móvil: ahí salen las noticias más importantes (cada pico dura 1 h).
+HORAS_PICO = [int(h) for h in os.environ.get("HORAS_PICO", "8,13,19").split(",") if h.strip()]
+RESERVA_HORAS = 2  # se guardan las mejores para el pico si llega en menos de 2 h
+RESERVADAS = 2
 
 CADUCIDAD_HORAS = 12  # una propuesta sin respuesta en 12 h ya no es actualidad
 CADUCIDAD_APROBADA_HORAS = 24  # una aprobada que no salió por la noche aún puede salir por la mañana
@@ -82,17 +89,30 @@ def elegir_formato(pendientes: dict, p: dict) -> str:
     return "reel"
 
 
+def ordenar(aprobadas: list[dict]) -> list[dict]:
+    """Última hora primero. En hora pico, la más importante; fuera de ella, por orden de llegada,
+    guardando las 2 mejores si el siguiente pico está cerca (nunca se retiene la última hora)."""
+    urgentes = sorted((p for p in aprobadas if p["tipo"] == "ultima_hora"), key=lambda p: p["aprobada"])
+    resto = [p for p in aprobadas if p["tipo"] != "ultima_hora"]
+    local = ahora_local()
+    if local.hour in HORAS_PICO:
+        return urgentes + sorted(resto, key=lambda p: (-p.get("puntuacion", 0), p["aprobada"]))
+    resto.sort(key=lambda p: p["aprobada"])
+    minutos = [(h - local.hour) * 60 - local.minute for h in HORAS_PICO if h > local.hour]
+    if minutos and min(minutos) <= RESERVA_HORAS * 60 and len(resto) > RESERVADAS:
+        mejores = sorted(resto, key=lambda p: -p.get("puntuacion", 0))[:RESERVADAS]
+        resto = [p for p in resto if p not in mejores] + mejores
+    return urgentes + resto
+
+
 def publicar(pendientes: dict) -> None:
-    aprobadas = sorted(
-        (p for p in pendientes.values() if p["estado"] == "aprobada"),
-        key=lambda p: (p["tipo"] != "ultima_hora", p["aprobada"]),
-    )
+    aprobadas = ordenar([p for p in pendientes.values() if p["estado"] == "aprobada"])
     for p in aprobadas:
         if not toca_publicar(pendientes, p["tipo"] == "ultima_hora"):
             break
         if p.get("formato") == "auto":
             p["formato"] = elegir_formato(pendientes, p)
-        texto = f"{p['texto_publicacion']}\n\n{' '.join('#' + h for h in p['hashtags'])}"
+        texto = pie(p, "instagram")
         try:
             if p.get("formato") == "reel":
                 ig_id = instagram.publicar_reel(RAIZ / p["reel"], texto)
@@ -120,9 +140,9 @@ def publicar(pendientes: dict) -> None:
         try:
             if facebook.activo():
                 if p.get("formato") == "reel":
-                    p["facebook_id"] = facebook.publicar_video(RAIZ / p["reel"], texto)
+                    p["facebook_id"] = facebook.publicar_video(RAIZ / p["reel"], pie(p, "facebook"))
                 else:
-                    p["facebook_id"] = facebook.publicar_imagen(url_publica(RAIZ / p["imagen"]), texto)
+                    p["facebook_id"] = facebook.publicar_imagen(url_publica(RAIZ / p["imagen"]), pie(p, "facebook"))
                 aviso += " Y en Facebook."
         except Exception as error:
             print(f"No se pudo publicar en Facebook: {error}")
@@ -139,6 +159,10 @@ def main() -> None:
                 p.update(estado="aprobada", aprobada=ahora().isoformat(), formato="auto")
     caducar(pendientes)
     publicar(pendientes)
+    try:
+        resumen.main(pendientes)
+    except Exception as error:  # el resumen nunca debe frenar las publicaciones normales
+        print(f"No se pudo hacer el resumen del día: {error}")
     # Se guarda solo lo de los últimos 7 días para que el archivo no crezca sin fin.
     limite = ahora() - timedelta(days=7)
     pendientes = {k: v for k, v in pendientes.items() if datetime.fromisoformat(v["propuesta"]) >= limite}

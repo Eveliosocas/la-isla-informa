@@ -18,6 +18,8 @@
          border-top: 2px solid rgba(255,255,255,0.25); }
   .marca { display: flex; align-items: center; gap: 18px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; }
   .fuente { font-size: 24px; color: #CFE0EC; text-align: right; }
+  .firma { display: flex; flex-direction: column; line-height: 1.1; }
+  .firma small { font-family: Inter, sans-serif; font-size: 0.62em; font-weight: 500; opacity: 0.85; }
 </style>
 </head>
 <body>
@@ -29,7 +31,7 @@
   <h1>{{TITULAR}}</h1>
   <p>{{RESUMEN}}</p>
   <div class="pie">
-    <div class="marca">{{LOGO_PEQUENO}}<span>La Isla Informa</span></div>
+    <div class="marca">{{LOGO_PEQUENO}}<span class="firma">La Isla Informa<small>@laislainforma</small></span></div>
     <span class="fuente">Fuente: {{FUENTE}}</span>
   </div>
 </div>

@@ -30,7 +30,11 @@ Formato:
 - fuente_principal: el nombre exacto del medio u organismo que mejor respalda la noticia (de la lista recibida).
 - texto_publicacion: el pie de foto de Instagram. Un párrafo de 2 a 4 frases ampliando el resumen, una línea \
 en blanco y «Fuente: <medios>». Máximo 900 caracteres. Sin emojis salvo, como mucho, uno al principio.
-- hashtags: de 3 a 5, sin el símbolo #, por ejemplo Canarias, Tenerife, LaIslaInforma.
+- hashtags: exactamente 5, sin el símbolo # y sin espacios ni tildes raras, en este orden: \
+NoticiasCanarias (o NoticiasEspaña si el hecho es fuera de Canarias), la isla (Tenerife, GranCanaria, \
+Lanzarote…) o la comunidad, el municipio si consta en los artículos (si no, Canarias o España), el tema en \
+una palabra (Sanidad, Tráfico, Empleo, Educación, Vivienda…) y LaIslaInforma. Usa los nombres tal y como los \
+busca la gente.
 - motivo: una frase explicando por qué se puede o no se puede publicar."""
 
 ESQUEMA = {
