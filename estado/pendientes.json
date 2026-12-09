@@ -5109,7 +5109,7 @@
     "imagen": "publicaciones/2026-12-09/4a7c51016c.png",
     "historia": "publicaciones/2026-12-09/4a7c51016c-historia.png",
     "reel": "publicaciones/2026-12-09/4a7c51016c-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/economia/puente-compras-navidenas-palmas-gran-canaria-20261208174807-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/palmas-gran-canaria-suma-2-472-vecinos-2026-alcanza-record-historico-384-340-habitantes_1_13724381.html",
@@ -5119,11 +5119,14 @@
       "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzVjUzFFb2pXdUMtZ1dUQjVjaUZGNEJZLUROWHREY25IMVlBdlUxR1R3czFHd19qUGxLU0J0RUdfREwtaGpCQmYwdE1xWVV2WVdRRm5vdERBTV9JWTUteHdDNURZQ2VuMmtHZjdtNGVsQTByOHlzQ01KX2tWVG1UdWNaaDBMRERkM3Q1X3FHRUtpQkNTTkIwcDFDWTlGcEpIejVFQmNQeE9DemlXNzJSQ0xxVDZtM1R0bnRsS25STTJWbUY4MWpEQS15SjVFRXU1emdyeGR1WEVUQ3pxR3BFZ0wwVmpfamdkNTRSdFZuRjZEZUZFdkFBWnh4NnAyMm9rSDk4?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR19seTladnRfRlNoNFVHOUN5TXRUQl9jdGluaXJKY3pYY1R6NTQzXy1DYlkxVHlMTzZVdGZ0eEtPN01PYmRsM05JampvX0ptdXFoU3RlTkNsMlY3cTl4T3M2TDVOZFFQNFU3Rmx2T1o3OC1HSjF4QWItVlRtQVhMQTM0N1oxM19WY0hBR3prRmY0OGpQYlNDQzdtczZaOUR6ck8zMWZ2dTI2R1pOM2lmODFrWndacEHSAbwBQVVfeXFMUFlyaFNpLTQwU1kzT3dNcDN6eVJlbW51b182ZUFodjdCRXV0Vkt4Tk81TFJ4NlcwZ3o2dk5kcVhJSXMtS1dFUkUtN1Ftc0NIaWI5MHAzUTgtRGZBWm5VTjhjREpSV242c1JpcEw5WkpCZXlRb1hmV2VuMTdHbGhNbTRZUEtCR1JQdE9kSmZtdnZrR2hhU1NjM0ROMFA3c3p1d3kxejI3Ull0dW1OekJXaHJPSTZfWk5XRDBvOWE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 338,
     "propuesta": "2026-12-09T15:03:12.379242+00:00",
-    "aprobada": "2026-12-09T15:03:12.379259+00:00"
+    "aprobada": "2026-12-09T15:03:12.379259+00:00",
+    "publicada": "2026-12-09T18:29:01.193742+00:00",
+    "instagram_id": "18102148676554283",
+    "facebook_id": "1132432469792239"
   },
   "f3f2d6ee97": {
     "publicable": true,
