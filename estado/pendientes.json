@@ -5201,7 +5201,7 @@
     "imagen": "publicaciones/2026-12-09/506aed8b58.png",
     "historia": "publicaciones/2026-12-09/506aed8b58-historia.png",
     "reel": "publicaciones/2026-12-09/506aed8b58-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/fallece-hombre-anos-tras-rescatado-agua-playa-20261209143403-nt.html",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZEpySWlfNGdhT2E1R2NuczI0RzlFSGtleFBpMTFLeExHZlhtSmVtcEd6bmhoNWZ3WDRYbFpTcTY5d3lBdS1GNzJBS0hQMDdzbVBnTjVtRjMybXhGckRtbmVtTjlmZU03MlpiWEVpUGF3Z25xVDNNRXh2OGxmVUZZX3l1cGpyNVg2N3haUDRWenZfS01hTjVwX0dzWGFPSXlqTHJEUTd0RE90em1FZ19UNW1Dd1NRSnlCbEt0SHhyS3FqdjFCZ2tqNF8wd1V6SW9xbmx4M9IB1AFBVV95cUxQZEpySWlfNGdhT2E1R2NuczI0RzlFSGtleFBpMTFLeExHZlhtSmVtcEd6bmhoNWZ3WDRYbFpTcTY5d3lBdS1GNzJBS0hQMDdzbVBnTjVtRjMybXhGckRtbmVtTjlmZU03MlpiWEVpUGF3Z25xVDNNRXh2OGxmVUZZX3l1cGpyNVg2N3haUDRWenZfS01hTjVwX0dzWGFPSXlqTHJEUTd0RE90em1FZ19UNW1Dd1NRSnlCbEt0SHhyS3FqdjFCZ2tqNF8wd1V6SW9xbmx4Mw?oc=5",
@@ -5222,11 +5222,14 @@
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThpOXBKSTRhRk01TTktUnNXcjNuLXNqZkI4ZEJXajFnNVIzTVBTVVZtTnhRTXhEZDVsdzN4dDdvZUg2cTRZQ01KZEVFTENMa3NUTWV6RDExWkJFODFDZW50cl9iYU5Ncm1aUFg5Q0hpYVNYdEt2Wm1TM3hPZTd3OUdMU19UZzJfQmM2azI0NUhHY0R6SUsxZThmR1kwbVFHODJDNWxNQjR5QnNqSFZZRTlhdWc?oc=5",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdURGN2xqSDN6WlNJZEZ1SEY4Skg3NTRQMUU1VzFGOXRQRkZ4Tjd6MXo5OHRRVmdCLUlJYmEtUDg3NUpVRDNYYlV4cHJSNnBJZUNob2R4VXBqYnoxZEVOaVFzLTZkc0NXVVNGaHRJdUhYajBYUWZhSlVDWUdRQW1tbW5qbnQxWlk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 344,
     "propuesta": "2026-12-09T17:03:03.467822+00:00",
-    "aprobada": "2026-12-09T17:03:03.467839+00:00"
+    "aprobada": "2026-12-09T17:03:03.467839+00:00",
+    "publicada": "2026-12-09T18:51:58.197047+00:00",
+    "instagram_id": "18157277248553536",
+    "facebook_id": "1459762909560727"
   },
   "9b9b722e07": {
     "publicable": true,
