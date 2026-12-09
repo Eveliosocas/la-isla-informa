@@ -5037,7 +5037,7 @@
     "imagen": "publicaciones/2026-12-09/2bab155433.png",
     "historia": "publicaciones/2026-12-09/2bab155433-historia.png",
     "reel": "publicaciones/2026-12-09/2bab155433-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/sociedad/preaviso-huelga-insostenible-situacion-servicio-recogida-residuos-palma_1_13724013.html",
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmFzVkx1OUc0OGl5M1VMeTljWkFDRElDWWlwY0NmSUJscnl1UkpFOWZrcXB3bVNrMnhPUUhhV2FTLVRFdXgzVzdxdWtHeHZCRnNQS0NzTHhrRDV2eEdLNm5EY0FJUlZkMm84c3N4LVhEMi0zaTlDb2dKejBRNGNvdTh5NWdxZkhV?oc=5",
@@ -5049,11 +5049,14 @@
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeWtTUzYwZFh6djhHdWF4aUhNalo3akU5cUR2OHZCVHEzQjViRFlwRE8yUFZUaGxjMzE3dEdqMGFMdDZyN0FqbE9BUmg0cGNWVmtMQ0hGdm5JZW5IUk94M1pNdEhXNUJmcHI0djVhZ0stM21URk5Zc1lKZjNlV2NhLXR4SHVnZFFQYjJuTWV3RHk3NXI5Vi1NbWlxNVVsOF9GWDJORUtCS0ZySnFUb3R0WlItOHVwSnl1dTZzLS1HdnRsblZodTVxR3VZNUdBSk5NRFFpZWRXSkNkZWpoYk5ketIB5gFBVV95cUxPOXh3bkFzcU14TVVQLThkNjJIYWFXenpwZnQ5X3RXb0lxSkdtbEx3RUZqS09jZVdpX01NYVJfbFZ2dzJGcnhJSGZzWFFlbXp1ODM4RWRWWTM5Z082VTIxaFRjTUxxTGhTY2JxbFRCWjBwUWN6bkRxTHVLanRCSmQwRWNaV0Z2ckRQQkhJNHRrRm9GVUh6VWViS2piWUVVbV93Q2gwcTFFOHhKSExCcVZVa2tiX18zZjlFM3lXRk9qWnUwbV9vNXR3a3htYVhiTTExd0RCcEJXZEJ6WV83SWlKbU1kN3JHUQ?oc=5",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeWtTUzYwZFh6djhHdWF4aUhNalo3akU5cUR2OHZCVHEzQjViRFlwRE8yUFZUaGxjMzE3dEdqMGFMdDZyN0FqbE9BUmg0cGNWVmtMQ0hGdm5JZW5IUk94M1pNdEhXNUJmcHI0djVhZ0stM21URk5Zc1lKZjNlV2NhLXR4SHVnZFFQYjJuTWV3RHk3NXI5Vi1NbWlxNVVsOF9GWDJORUtCS0ZySnFUb3R0WlItOHVwSnl1dTZzLS1HdnRsblZodTVxR3VZNUdBSk5NRFFpZWRXSkNkZWpoYk5ketIB5gFBVV95cUxPOXh3bkFzcU14TVVQLThkNjJIYWFXenpwZnQ5X3RXb0lxSkdtbEx3RUZqS09jZVdpX01NYVJfbFZ2dzJGcnhJSGZzWFFlbXp1ODM4RWRWWTM5Z082VTIxaFRjTUxxTGhTY2JxbFRCWjBwUWN6bkRxTHVLanRCSmQwRWNaV0Z2ckRQQkhJNHRrRm9GVUh6VWViS2piWUVVbV93Q2gwcTFFOHhKSExCcVZVa2tiX18zZjlFM3lXRk9qWnUwbV9vNXR3a3htYVhiTTExd0RCcEJXZEJ6WV83SWlKbU1kN3JHUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 336,
     "propuesta": "2026-12-09T15:03:10.645474+00:00",
-    "aprobada": "2026-12-09T15:03:10.645492+00:00"
+    "aprobada": "2026-12-09T15:03:10.645492+00:00",
+    "publicada": "2026-12-09T19:34:49.026951+00:00",
+    "instagram_id": "18082346120757133",
+    "facebook_id": "122101030935575456"
   },
   "39483ad78d": {
     "publicable": true,
