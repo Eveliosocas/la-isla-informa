@@ -4736,7 +4736,7 @@
     "imagen": "publicaciones/2026-12-09/4f1cce6b80.png",
     "historia": "publicaciones/2026-12-09/4f1cce6b80-historia.png",
     "reel": "publicaciones/2026-12-09/4f1cce6b80-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/atropello-adolescente-la-laguna/",
       "https://www.eldiario.es/canariasahora/sucesos/menor-17-anos-herida-moderada-sufrir-atropello-inmediaciones-huc_1_13723357.html",
@@ -4748,11 +4748,14 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU1MMXJycUVqS0phMGZCSXdfaGNHS1NNMzNXT0x3bnF1N1NqbzUxVjNqX1Nyb2RfT085dTRHa0NFUjJPVzBjbHRvM1JSTUdfQzBXR18zNEZzSHVCS0VsM2kyWDYwTEM4eWhzRTloVFdGbmZnOEdncnZGaTZsN2RCbEM5eTI4VHlCb2JRUVFSNzNKdWtJVzhSb3pEaGhQS0thUktPYmVqbUFYZ3pxWmoyVzhwbWtrYVZBOXpQTkJPakVFMU5xRzRNTVd6QQ?oc=5",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMklIVEItck1aa0lvOUlMOTBpZ1FmSDB2WE9tVDJmeEo3R3loNC0wRlgxZlJpbVpMeXJNcG9IZlFDUlZxZEFBR24tZWZKYXVkX3Focl9IQVdzSk1wMHkzUG9WRkc0WnJ2RkZzbzFfSVN4YVJtX3oyZ3loMVVBbWVLcNIBhgFBVV95cUxQcTNaMWZ6a2o2ckp6N3FpTmY3ZnQxWDZGeTBKRVFidzFPdlNQMy14Q0tsWkY3bzNlLURvNUw0elVjejJvRlVRdGhyb0llN0dMdmxJX2JoZ2RWcF9zU3lGZnhQLS05SHNTeDRrRXlrSTRaYTNIWjM3M2NYQkE4Y3JNUGdHSThmZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 319,
     "propuesta": "2026-12-09T12:33:27.252905+00:00",
-    "aprobada": "2026-12-09T12:33:27.252921+00:00"
+    "aprobada": "2026-12-09T12:33:27.252921+00:00",
+    "publicada": "2026-12-09T13:16:06.421182+00:00",
+    "instagram_id": "18117980372601266",
+    "facebook_id": "1311459097820777"
   },
   "2b525b14fd": {
     "publicable": true,
