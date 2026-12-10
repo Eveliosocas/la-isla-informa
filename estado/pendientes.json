@@ -4789,7 +4789,7 @@
     "imagen": "publicaciones/2026-12-10/f4eee8948f.png",
     "historia": "publicaciones/2026-12-10/f4eee8948f-historia.png",
     "reel": "publicaciones/2026-12-10/f4eee8948f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-ejecutivo-ha-invertido-mas-de-35-millones-de-euros-en-vivienda-publica-en-lanzarote-durante-esta-legislatura/",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakR3WnBTVkFURXBmMEVLQzVSZlVxVlhvem5PaVV4a2tHOEVHUW4zY0lVbEZWNkNOR2FMbzlBSmkxTnhEY1NldlJvMHpKYk5mZEM3V0hEOWhNd0VTcE5IUWlhUG9WdklhOS1iOG9tdnhpZmVjZ3lTcTdtQjhpdmIzeVlUVWV3Q0tTVmtsVUNFckZXYjVBaWNSSGpZbW1Rc2VvcndsQ3VVbE5ONm9YOWc0dXZEdjRfQnhHbS1aWHFTZmFhQkdSNGtIcUNiVTRiVmoyNHpIUHAtLTB0Zks5RTAyOQ?oc=5",
@@ -4799,12 +4799,15 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUDBtSHo3MnpuY0s0eUh3SHAwTHF5ZGNrWmxEWUg0bnY3bmRJTlhINWplVjl6S20taTBNTDIwRWZfZ1R4ZU16WTJhQTRjMElmeWV3b1NaV3p3d0FUU3JOOWJmeFdmVFdaY0dLOEY4bjJmN2FsYU55MGFZd3l4d1hMVzFiV3BFQXg2enQ4b2d2alBVZkxCM3l3eUZNRUdDUkxyTzdtUE5BVFJWMk95U01wQUcycU14Vm5POC1hN0xWdjBuQmlMY2IzRjI2a3c0VkhRRWVjRlRGelRUMkt1amMxdHNEUXZ4UQ?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkszSV9kN3Y3Y2NSUS1ZTklha0FkQjlEcnVNZFk0RHE1ejlVOVhyX21UTDNYT0pYaHhicXBWQWxsbGFxMWxoNzJkaF9KSmNpaVpNTGJnSFozV2JLQ282OVFQN3g1eGtwTkxJZ1lKUWxsTTkyc3I4V21oRmcyTVBMTzFFV3NPRmVCaVdSRGNxSzhDSjlSNzBCbmtCaS02T2xFV0ZBMDhiOHRZekVFM1c0S01mMDFOTDFoUlZz?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 371,
     "propuesta": "2026-12-10T11:02:57.330685+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-10T11:02:57.330709+00:00"
+    "aprobada": "2026-12-10T11:02:57.330709+00:00",
+    "publicada": "2026-12-10T15:55:29.037149+00:00",
+    "instagram_id": "18105763178372240",
+    "facebook_id": "2275005326393144"
   },
   "4e7d71dd1d": {
     "publicable": true,
