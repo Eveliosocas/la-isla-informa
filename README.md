@@ -80,6 +80,15 @@ En **Actions**, abre «Buscar noticias» o «Revisar aprobaciones y publicar» y
 - Carreteras, guaguas, vuelos y barcos: búsquedas propias en `config/fuentes.yaml`, y las noticias de
   servicio puntúan más para salir antes. Siguen la verificación normal (oficial o dos medios).
 
+## Encuesta semanal
+
+El domingo a las 12:00, la IA (una sola llamada a la semana) elige un tema ligero de las noticias de la
+semana y prepara una pregunta neutral con 2 a 4 opciones. Nunca política, sucesos, migración ni religión;
+si no hay tema adecuado, esa semana no hay encuesta. Instagram solo admite encuestas por API en el muro,
+así que va como publicación con encuesta (dura 3 días) y también en historias para invitar a votar. En
+Facebook se pide la respuesta en comentarios. Se quita con `ENCUESTA_SEMANAL=no`; el día y la hora se
+cambian con `ENCUESTA_DIA` (0 lunes … 6 domingo) y `ENCUESTA_HORA`.
+
 ## Cambiar ajustes
 
 - Fuentes: `config/fuentes.yaml`.

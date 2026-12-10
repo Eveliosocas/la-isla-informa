@@ -9,7 +9,7 @@ import os
 import random
 from datetime import datetime, timedelta
 
-from . import facebook, instagram, resumen, telegram
+from . import encuesta, facebook, instagram, resumen, telegram
 from .ajustes import (
     HORA_FIN, HORA_INICIO, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
@@ -185,6 +185,10 @@ def main() -> None:
     except Exception as error:  # nunca deben frenar las publicaciones normales
         print(f"No se pudieron hacer los carruseles: {error}")
     publicar(pendientes)
+    try:
+        encuesta.main(pendientes)
+    except Exception as error:  # la encuesta nunca debe frenar las publicaciones normales
+        print(f"No se pudo hacer la encuesta semanal: {error}")
     # Se guarda solo lo de los últimos 7 días para que el archivo no crezca sin fin.
     limite = ahora() - timedelta(days=7)
     pendientes = {k: v for k, v in pendientes.items() if datetime.fromisoformat(v["propuesta"]) >= limite}
