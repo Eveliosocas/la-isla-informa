@@ -5136,7 +5136,7 @@
     "imagen": "publicaciones/2026-12-10/00adb47856.png",
     "historia": "publicaciones/2026-12-10/00adb47856-historia.png",
     "reel": "publicaciones/2026-12-10/00adb47856-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/ume-empieza-repliegue-hierro-clavijo-reclama-medios-estables-gestion-migratoria_1_13724623.html",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTRBNDc4Sm4zal9QcmcyWUlGUnNXNDA0SUwwUmZBU0FiTUJPSjREcWZQLVFSdnBaYTdOOE5qS1BhN3FFelFHY0ltckhWckF5ZmhKM0djZkY0d3NWMk5tYzk4RW5GNjNqT25BMEF0OE15aVNwd1FyRTBEOFIwTFB1X1RCUEdFYS1UOFRJMHZxcng1VFlJVTZXd3NySmV4SXo1dThEX2ktcXRRckp5d2R5VV9aQ0Fma2ItcVNRbGxmLXhfM1ZPVktsdFJJMTkwSXg0bTJpeGtaOGtod9IB3wFBVV95cUxPLWpMY2NaNFlId1J0c3N2R2R1THZ0Q18zV2R0TE5tYVhjOVJmUDdfZ19kb2R1R3VhZXhPOGJSd0NxV0l1VERER3pESDNoM2cwb041YnVSME53M0V6TnFLa3dlQWVQekwyNGhfRk5jbjJwM0tiM3hwN2VJOXp4X1N4M3I4NkxOemczSWJZM3JjSFJPX05xSUtCU0VpUzZvREotanJaZ2YtY3lpYklLSnNlXzZ3N19IOUVFc1JLS3dXdV8xV2NBb1p6WC1WS0hUa1pxUlBqek1ISEJYeWtQNW13?oc=5",
@@ -5146,12 +5146,15 @@
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WWS1hbjBvb1JZZjByMHJyQjIwREU4bjk4bmtBSDBJbV8zOWF4bVh2R1UxbzdSTEVKaDFCa0JvUTBmd3A1RkcyNjZyOFQtQ0ZVdURRU3JYTmdYX1phbzVabnhzcFE5cjZKQlU3SHZaeXNxSXJYUW9HcElpRXpVZw?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVXJuczhza2d6dXRSRVJ1Ujg0RDFmblgwQnJCM0QzVEg3bmJVaDNLQmNYY3pFUC0zLUc2WVlBekhQWXlLV1BuTUJMdU5zSjJnTXh6MEl5V1NFUzhyN1VXaldIRm1JQWFad0hHRUNubzMzTlVQVVdFSk1QaEZpbVVWUmdJaTZOWjRWUFNwdExkQk1BbHlRVjBlQWFLbVhyU2ptMzAtSFNuOFd2TUJSVWpRU1NPUktUUGhDV0V6RzE0ZXgySWEzRURvemJlb3BZcHFBR1ctTVo2RngtSU3SAeABQVVfeXFMTXlScHZqTEpFQ3c3WkFaVVBJejhVbVlKaXh2SmNBVlVXaUJIZnpSbHM4WDVVOHBVeXdhczBLblFNS1MyTElJWEFON3BBdm5RX1dMcWpHUllwUlhYS1QzNUZVSTEyN0c2ZG9YbjBfbUt5VVJleWdGRjJ2Q3JZeVhZaGo1dmNxalJMdlBIenhnaVhNSUVuRmpZRmxlbDdDY3o0cm00amEwakFlRUZURkhHYzZVRG9lVDJiT0V2a3dzWHp5cXpYZHQ2MGVLUjlUTHpkbGc3QUR3SjZNSmtmVjM2LVI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 365,
     "propuesta": "2026-12-10T09:03:14.692697+00:00",
     "puntuacion": 22.5,
-    "aprobada": "2026-12-10T09:03:14.692720+00:00"
+    "aprobada": "2026-12-10T09:03:14.692720+00:00",
+    "publicada": "2026-12-10T12:33:25.092322+00:00",
+    "instagram_id": "18190338436421497",
+    "facebook_id": "122101575069575456"
   },
   "f4eee8948f": {
     "publicable": true,
