@@ -5058,7 +5058,7 @@
     "imagen": "publicaciones/2026-12-10/530e0441b2.png",
     "historia": "publicaciones/2026-12-10/530e0441b2-historia.png",
     "reel": "publicaciones/2026-12-10/530e0441b2-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/gmr-canarias-incrementa-en-mas-de-un-35-las-ventas-de-productos-canarios-fuera-del-archipielago-en-2026/",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUk1ZM0JMR0hROFFHVnBCUmxvT0ZlQVFCcmVjTE1qTmQxN0M3d1plb1JNcW1CTnBxd0hNaVZEWlpJejlEbjloZmVnT0VTdW9mZXJVSXV6MG5KT284TVRRQ19nN3UtWTN0clpDSkZvSVZXaWZ2aWtIcFhJUHRlWnVQU3p1MGxROE9MZzZFNndtOEJpRVRqejZtTXZCZjdUMzI2R2FOdDZWaFY0T2NMLUlyelFld3BfZzVuRTZ6VkQzcVhpZ0pj?oc=5",
@@ -5067,12 +5067,15 @@
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGpheFdWMFluMDJrdUpjamRwaW9kMnRZbVBDWWg4dzJYY0tzME5yY1NDOWpKSy0zMzFGNUc4cGN3bWhsWmFpdHBGbDRnMWNuOTlFOG4ydHdoUmU0cXEzNElGVGk5UTcwc19JSGowd19vSDNnT3BscExXZ2ZXY1BjODNTYXJSM0x5ZTdQZ3BvNzYyLWIwMjdVZUsyNFRWckdZd0lVSUJn?oc=5",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUk1ZM0JMR0hROFFHVnBCUmxvT0ZlQVFCcmVjTE1qTmQxN0M3d1plb1JNcW1CTnBxd0hNaVZEWlpJejlEbjloZmVnT0VTdW9mZXJVSXV6MG5KT284TVRRQ19nN3UtWTN0clpDSkZvSVZXaWZ2aWtIcFhJUHRlWnVQU3p1MGxROE9MZzZFNndtOEJpRVRqejZtTXZCZjdUMzI2R2FOdDZWaFY0T2NMLUlyelFld3BfZzVuRTZ6VkQzcVhpZ0pj?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 356,
     "propuesta": "2026-12-10T07:04:23.884603+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-10T07:04:23.884628+00:00"
+    "aprobada": "2026-12-10T07:04:23.884628+00:00",
+    "publicada": "2026-12-10T10:57:53.351885+00:00",
+    "instagram_id": "18112128944192762",
+    "facebook_id": "29966000086419038"
   },
   "15dec50739": {
     "publicable": true,
