@@ -4893,7 +4893,7 @@
     "imagen": "publicaciones/2026-12-09/c1c7f5ddc3.png",
     "historia": "publicaciones/2026-12-09/c1c7f5ddc3-historia.png",
     "reel": "publicaciones/2026-12-09/c1c7f5ddc3-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/clavijo-reclama-vox-aclare-dejara-migrantes-canarias-20261209122133-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/clavijo-vox-traslados-migrantes-canarias-peninsula/",
@@ -4906,11 +4906,14 @@
       "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTbjVBT1NIblBtUHhPQm1OWUVvVERZemZPbFZERjl4ZVVyVmRNckJhWDZUbk96Y3ltTUJXSkdfWllFRGNkRjZOLVotcE1kVWRkamloSXU0SnlHNy1MaW9YNk4xOG4tczNZUXdBUEFSTE55eUtiRkpMeA?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHhneDZaaDlCRDkwY3RBNk55WnF2RmFMWGh2WDFXQVZyeGEwQzVURk1ZMW1Qd1RDNUNYbEVKSFFzTVQzNXU5RW9XTkF6S1BrTy1CNkppTE4wN0xFaHctclhQVmlIV25NTEJjTV9DcWN6WGJ3RmRscThmcjF3a28tR2czdjlNNVBnb01GSkNReHFYdUsyVWQ3YWJxbTHSAaIBQVVfeXFMUFNkUGRQQXprN1FKalpnQWN5bS1yYWprbmVzOUdjMlVDY3doeC1XRFNWamZEMjd5T1IwbTEyaXRFbzZIcHlkandDcmo1TnNkZFlhNlhBVWgxY1FtZFRwVE02eUJJQ1lmZUhRZFZVODl5TDlqUFFNVWR5VDB1VzV2MEdLSUlvZV9qUUVFT1Y5aDBjNWc5UDJGcnlkMXh6OWkzWWZn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 346,
     "propuesta": "2026-12-09T17:03:05.085437+00:00",
-    "aprobada": "2026-12-09T17:03:05.085455+00:00"
+    "aprobada": "2026-12-09T17:03:05.085455+00:00",
+    "publicada": "2026-12-10T09:52:29.422279+00:00",
+    "instagram_id": "18135871606883149",
+    "facebook_id": "2286795258845893"
   },
   "5b85b776f7": {
     "publicable": true,
