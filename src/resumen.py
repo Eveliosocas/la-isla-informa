@@ -84,6 +84,8 @@ class Edicion:
     entrada: str
     cierre: str
     hashtags: str
+    pie_izq: str = "✓ Noticias verificadas con su fuente"
+    pie_der: str = "Desliza →"
 
 
 MANANA = Edicion(
@@ -102,19 +104,21 @@ NOCHE = Edicion(
 )
 
 
-def portada(elegidas: list[dict], dia, destino, edicion: Edicion = NOCHE) -> None:
+def portada(elegidas: list[dict], dia, destino, edicion: Edicion = NOCHE, fecha: str | None = None) -> None:
     from .imagenes import logo
     from playwright.sync_api import sync_playwright
 
     largo = sum(len(p["titular"]) for p in elegidas)
     tam = 38 if largo < 260 else 34 if largo < 320 else 30
     contenido = (PLANTILLAS / "resumen.html").read_text(encoding="utf-8")
-    titulo_tam = "84" if len(edicion.titulo) < 22 else "64"
+    titulo_tam = "84" if len(edicion.titulo) < 22 else "64" if len(edicion.titulo) < 50 else "54"
     for clave, valor in {
         "LOGO_PEQUENO": logo(120),
         "ETIQUETA": html.escape(edicion.etiqueta),
-        "TITULO": f'<span style="font-size:{titulo_tam}px">{html.escape(edicion.titulo)}</span>',
-        "FECHA": _fecha(dia),
+        "TITULO": f'<span style="display:block; font-size:{titulo_tam}px; line-height:1.1">{html.escape(edicion.titulo)}</span>',
+        "PIE_IZQ": html.escape(edicion.pie_izq),
+        "PIE_DER": html.escape(edicion.pie_der),
+        "FECHA": html.escape(fecha) if fecha else _fecha(dia),
         "LISTA": "".join(f"<li>{html.escape(p['titular'])}</li>" for p in elegidas),
         "TAM": str(tam),
     }.items():

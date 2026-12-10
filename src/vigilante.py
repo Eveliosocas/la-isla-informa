@@ -12,7 +12,7 @@ import subprocess
 import time
 from datetime import datetime, timedelta
 
-from . import buscar, revisar
+from . import alertas, buscar, revisar
 from .ajustes import ZONA, ahora, ahora_local, guardar_json, leer_json
 
 HORAS_BUSQUEDA = [int(h) for h in os.environ.get("HORAS_BUSQUEDA", "7,9,11,13,15,17").split(",")]
@@ -65,6 +65,9 @@ def main() -> None:
                 guardar_json("busquedas.json", {"ultima": ahora().isoformat()})
                 buscar.main()
                 guardar("Búsqueda")
+            if alertas.toca():  # avisos de AEMET (se suben antes de publicarlos)
+                alertas.main()
+                guardar("Alertas")
             revisar.main()
             guardar("Revisión")
         except (Exception, SystemExit) as error:  # una vuelta fallida no para el sistema

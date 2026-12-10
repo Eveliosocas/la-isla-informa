@@ -69,6 +69,34 @@ Sin `GH_PAT`, te avisa por Telegram para que generes uno nuevo como en «Conecta
 
 En **Actions**, abre «Buscar noticias» o «Revisar aprobaciones y publicar» y pulsa **Run workflow**.
 
+## Avisos por isla y alertas útiles
+
+- Cada noticia de una isla empieza con «📍 Isla» y lleva siempre su etiqueta (#Tenerife, #GranCanaria…).
+  Fuera de las horas pico, si una isla aún no ha salido en el día, su noticia pasa delante.
+- **Avisos de AEMET** (`src/alertas.py`): cada 30 minutos se lee el RSS oficial de avisos para Canarias.
+  Cada aviso nuevo sale una vez, con la etiqueta en el color de su nivel y sin gastar IA. El amarillo
+  entra en la cola; el naranja y el rojo salen como última hora. Si AEMET lo amplía o lo sube de nivel,
+  sale de nuevo. Un aviso que ya terminó no se publica. Se quita con la variable `ALERTAS_AEMET=no`.
+- Carreteras, guaguas, vuelos y barcos: búsquedas propias en `config/fuentes.yaml`, y las noticias de
+  servicio puntúan más para salir antes. Siguen la verificación normal (oficial o dos medios).
+
+## Encuesta semanal
+
+El domingo a las 12:00, la IA (una sola llamada a la semana) elige un tema ligero de las noticias de la
+semana y prepara una pregunta neutral con 2 a 4 opciones. Nunca política, sucesos, migración ni religión;
+si no hay tema adecuado, esa semana no hay encuesta. Instagram solo admite encuestas por API en el muro,
+así que va como publicación con encuesta (dura 3 días) y también en historias para invitar a votar. En
+Facebook se pide la respuesta en comentarios. Se quita con `ENCUESTA_SEMANAL=no`; el día y la hora se
+cambian con `ENCUESTA_DIA` (0 lunes … 6 domingo) y `ENCUESTA_HORA`.
+
+## Informe semanal
+
+El lunes a las 9:00 te llega por Telegram un informe de la semana en Instagram: seguidores ganados,
+publicaciones por formato (Reels, imágenes, carruseles), las 5 que mejor funcionaron con su enlace, la
+media por isla y los temas que más gustan. Sirve para ajustar los temas. No gasta IA. Para alcance,
+guardados y compartidos, el token necesita el permiso `instagram_manage_insights`; sin él cuenta solo
+«me gusta» y comentarios. Se quita con `INFORME_SEMANAL=no`.
+
 ## Cambiar ajustes
 
 - Fuentes: `config/fuentes.yaml`.

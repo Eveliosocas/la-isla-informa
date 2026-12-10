@@ -66,12 +66,14 @@ def _publicar(contenedor: str, token: str, usuario: str) -> str:
     ))["id"]
 
 
-def publicar_imagen(url_imagen: str, texto: str) -> str:
-    """Publica una imagen en el perfil y devuelve el id de la publicación."""
+def publicar_imagen(url_imagen: str, texto: str, extra: dict | None = None) -> str:
+    """Publica una imagen en el perfil y devuelve el id de la publicación.
+
+    `extra` añade parámetros de la API, como la encuesta (`poll_attachment`)."""
     token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")
     contenedor = _comprobar(requests.post(
         f"{base()}/{usuario}/media",
-        data={"image_url": url_imagen, "caption": texto, "access_token": token},
+        data={"image_url": url_imagen, "caption": texto, "access_token": token, **(extra or {})},
         timeout=60,
     ))["id"]
     return _publicar(contenedor, token, usuario)
