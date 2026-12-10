@@ -5157,7 +5157,7 @@
     "imagen": "publicaciones/2026-12-10/1ecf7da8f2.png",
     "historia": "publicaciones/2026-12-10/1ecf7da8f2-historia.png",
     "reel": "publicaciones/2026-12-10/1ecf7da8f2-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-anima-a-los-jovenes-a-quitarse-la-espinita-y-consumir-mas-pescado-local/",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjAzR3lQSDNFeDVRb2Nfd0hOaWM0UzJPTzFFX29xam5SR2c0YlU2b2dmekZpbFBsbWRKcUVwd1NaOGZ0QTZ1QzF0dmRSOC1VX1F5VDdXVXVNUGFIaEdWZTJ5NlY0eUU1dkZjZ1hicjVPaGt2dmE0bmNKcW1USXFpSU4yTDZSRDlqcTRYNTNUb3lNY2dUTk9RQXJfTjdqZw?oc=5",
@@ -5167,12 +5167,15 @@
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVZobFJ5NnJUMC1xWlJnbEdmZVZJNXFIbnNZT205RDhyMzhjU0hRUUpiWWdjblJiYUtfYXl2ZXhNb1VQOGJrYXNOUkl2Rlh0dWVfVk5UUVdiZTJyUGlGV3dtakNESlhSRzRJVDJNVE56elYxb3gyNzdaTGRwUmEzQkRMdnlvZGtoUnBnM2VLR2YydklVbDF6bXBnUQ?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2FfbUFnOFkxckY3WFB6SW9LbDVRNkpQUEw5d3NSUExXWk1lZWhVWTBjb1BaWFpzWURQZXdra2ZhVWEtMkdHSUl4Si1CQW83Wmkwb1BhdXBUZGJFQ2pTLVBVZ1J2OV9Qakg1YlBKQlM4MzFhM09fMW1MWXJuUXZQSmd2b0pTc2t4bWh6T3BucGVTVEZtNWNYVFl5Uk1jY0E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 354,
     "propuesta": "2026-12-10T07:04:22.000588+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-10T07:04:22.000613+00:00"
+    "aprobada": "2026-12-10T07:04:22.000613+00:00",
+    "publicada": "2026-12-10T08:01:32.809136+00:00",
+    "instagram_id": "18125700439977672",
+    "facebook_id": "1303321525327104"
   },
   "80c8bc2d6f": {
     "publicable": true,
