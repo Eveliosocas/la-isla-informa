@@ -89,6 +89,14 @@ así que va como publicación con encuesta (dura 3 días) y también en historia
 Facebook se pide la respuesta en comentarios. Se quita con `ENCUESTA_SEMANAL=no`; el día y la hora se
 cambian con `ENCUESTA_DIA` (0 lunes … 6 domingo) y `ENCUESTA_HORA`.
 
+## Informe semanal
+
+El lunes a las 9:00 te llega por Telegram un informe de la semana en Instagram: seguidores ganados,
+publicaciones por formato (Reels, imágenes, carruseles), las 5 que mejor funcionaron con su enlace, la
+media por isla y los temas que más gustan. Sirve para ajustar los temas. No gasta IA. Para alcance,
+guardados y compartidos, el token necesita el permiso `instagram_manage_insights`; sin él cuenta solo
+«me gusta» y comentarios. Se quita con `INFORME_SEMANAL=no`.
+
 ## Cambiar ajustes
 
 - Fuentes: `config/fuentes.yaml`.
