@@ -4934,7 +4934,7 @@
     "imagen": "publicaciones/2026-12-09/5b85b776f7.png",
     "historia": "publicaciones/2026-12-09/5b85b776f7-historia.png",
     "reel": "publicaciones/2026-12-09/5b85b776f7-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-habilita-mas-de-12-me-para-acometer-la-mejora-de-la-depuracion-en-playa-blanca-lanzarote/",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM3FhVHhRenZGWXVlMGNRQmRROEZ2cWo4MVFhWHBvSjJzOWcwUXlnUjV0bG1wVGdJaTRNOXdOMEhnVlpmLW95SzM2cjFOcHBiYmk2bHZxVVF2VHNQNzFXWGpYOXNTSklMYkRNY19Qc0hjUEdjcTVQTGpWZkFlOU5xUFJ6WlR1NU5qOXBfeXN0OFdURTNVZUg4YjZySUJnTEV3LUxqSjIwR1YxS2xqMWQ2OGg5TVVrUWR0dDNr?oc=5",
@@ -4945,11 +4945,14 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVpnZmRVWEZkbnE2Z1MxT19tVElGR1hha2x4TFVLOTVXdHBPVVdHYUVLdFNyMV9FRE4weTEtV0dqcDRVVWZwc0YwV3N4Sm1DUDFFTkoyRTE1UjMwMUQxZGdvNHVpcml6SEx6SFdNa0dDd2ZMLXprNkpYWGZJV2xLVnlTY0lySmpGZ09BenpzNFFRTkdQVHlPTTFkX0dKY1VBV2YzQUs3X2MtdmZsWkZUaFpnTlU0cDJJejZNQnV3NA?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXRIcWRESzlVQWtDMzRuTUhUOFIxallsVVpyQ1RpMFFJV0pRcm8xMVprWXBhSWk3RmlERUdUSDI2UmRmNHJlOG4tUEhFdm13bDU2UEtYUXViRlZnMDNWU3RJWjZMZldWcGlmdzE4NjJ4SFBsUWNldzd2UGdubGRUQUtXZFZ0TWhFRmd4RnVPcXFSbXN4UURCeDQyMko0WVYtQ2d4QkMtb0Z4UmcweHdXNk1DQnlrTGkxemdnN2lWQjNHMEZtWXhESQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 347,
     "propuesta": "2026-12-09T17:03:05.725711+00:00",
-    "aprobada": "2026-12-09T17:03:05.725729+00:00"
+    "aprobada": "2026-12-09T17:03:05.725729+00:00",
+    "publicada": "2026-12-10T10:32:23.853514+00:00",
+    "instagram_id": "17920564572519963",
+    "facebook_id": "122101502991575456"
   },
   "1ecf7da8f2": {
     "publicable": true,
