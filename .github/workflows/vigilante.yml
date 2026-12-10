@@ -39,6 +39,8 @@ jobs:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           MODELO_IA: ${{ vars.MODELO_IA || 'claude-opus-5-5' }}
           ULTIMA_HORA_AUTOMATICA: ${{ vars.ULTIMA_HORA_AUTOMATICA || 'si' }}
+          CARRUSEL_MANANA: ${{ vars.CARRUSEL_MANANA || 'si' }}
+          RESUMEN_DIARIO: ${{ vars.RESUMEN_DIARIO || 'si' }}
         run: |
           git config user.name "La Isla Informa"
           git config user.email "actions@users.noreply.github.com"
