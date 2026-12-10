@@ -5196,7 +5196,7 @@
     "imagen": "publicaciones/2026-12-10/80c8bc2d6f.png",
     "historia": "publicaciones/2026-12-10/80c8bc2d6f-historia.png",
     "reel": "publicaciones/2026-12-10/80c8bc2d6f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/accidente-cuatro-vehiculos-implicados-provoca-largas-retenciones-20261209151130-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/accidente-multiple-colapsa-gc-1-largas-retenciones-sentido-norte_1_13725071.html",
@@ -5209,12 +5209,15 @@
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcENvcl8tblZTSVllVm02RGlkNVNKNW9LRUVPTFkzVjdURnBjZ2NwSlgtY0hEM3R4UjRNaHd6RDdkR3FqOXdkbERrQXN2bUxqS2tkcEtnZEVQc0V1dUhhOG9kTzFXVTZZdHljWUo5Rl9Vb0VobzNVem1rYzl2SV9Pb0J3SHA1OWVLZzBSbWFUQ0c2S1c5cDBpcVlocHNTbjZtdEYybQ?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUtvZjRURUlSY2R4bnktZkRoai11eDhva3o3Qkl0Y2kwdTEzbm9hWDhyd2J4cm9TTGNDUDhxSG5fczc4aXBxMHk4blFWelZCTXNWeTV0aFRXNFIyUWhRTGxEcEdrSTVBOF9wNk9qeDBMVWdHQkN1YUZJUUs5azlkcnF6ZVRYbFRPYncwX1RwT0pGWEtRTFNPZjdpdTBPYU96MmdCUHlDa3g1TWdacWFfT1lSbm9xMHBxN1Z2NdIBwgFBVV95cUxOY2xhRkZDd1NKdjdTTWZ4ZjU5MjUyMDZfUERKNUUyM0Z3Q3dwc2JvZUI4WmNZdU9ITnQwem1sVTY0OHdKeGQ1RmY5N1NGTWZtVFkyN0ZpbGlvSVJjSlBpb0pvVTE3TE1jUmgtVkhnUW8tZEx0czBlTnZfdk0tOWx2LUVYUjBra0lxaDFXYkJWNHR4d3RqWG1yRDV4ME5qbmxWSTU4VFVzWm5PRTFsNFVucW16REZxYW5JR0FYcGVQVmJwUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 355,
     "propuesta": "2026-12-10T07:04:22.741552+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-10T07:04:22.741577+00:00"
+    "aprobada": "2026-12-10T07:04:22.741577+00:00",
+    "publicada": "2026-12-10T08:32:36.848231+00:00",
+    "instagram_id": "18021320012967909",
+    "facebook_id": "1184549937365162"
   },
   "530e0441b2": {
     "publicable": true,
