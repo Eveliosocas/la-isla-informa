@@ -69,6 +69,17 @@ Sin `GH_PAT`, te avisa por Telegram para que generes uno nuevo como en «Conecta
 
 En **Actions**, abre «Buscar noticias» o «Revisar aprobaciones y publicar» y pulsa **Run workflow**.
 
+## Avisos por isla y alertas útiles
+
+- Cada noticia de una isla empieza con «📍 Isla» y lleva siempre su etiqueta (#Tenerife, #GranCanaria…).
+  Fuera de las horas pico, si una isla aún no ha salido en el día, su noticia pasa delante.
+- **Avisos de AEMET** (`src/alertas.py`): cada 30 minutos se lee el RSS oficial de avisos para Canarias.
+  Cada aviso nuevo sale una vez, con la etiqueta en el color de su nivel y sin gastar IA. El amarillo
+  entra en la cola; el naranja y el rojo salen como última hora. Si AEMET lo amplía o lo sube de nivel,
+  sale de nuevo. Un aviso que ya terminó no se publica. Se quita con la variable `ALERTAS_AEMET=no`.
+- Carreteras, guaguas, vuelos y barcos: búsquedas propias en `config/fuentes.yaml`, y las noticias de
+  servicio puntúan más para salir antes. Siguen la verificación normal (oficial o dos medios).
+
 ## Cambiar ajustes
 
 - Fuentes: `config/fuentes.yaml`.

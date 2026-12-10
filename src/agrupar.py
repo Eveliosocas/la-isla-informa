@@ -55,6 +55,15 @@ def parecido(a: set[str], b: set[str]) -> float:
     return len(a & b) / min(len(a), len(b))
 
 
+SERVICIO = re.compile(
+    r"\b(carreteras?|cortad[ao]s?|cortes? de (tráfico|carretera|agua|luz)|(TF|GC|LZ|FV|LP|LG|HI)-\d+|"
+    r"atascos?|retenciones|guaguas?|titsa|tranvía|vuelos?|aeropuertos?|binter|"
+    r"cancelad[oa]s?|desviad[oa]s?|retrasos?|barcos?|naviera|fred\.? olsen|naviera armas|trasmediterránea|"
+    r"aemet|avisos?|prealertas?|alertas?|112)\b",
+    re.I,
+)
+
+
 @dataclass
 class Noticia:
     articulos: list[Articulo] = field(default_factory=list)
@@ -116,7 +125,12 @@ class Noticia:
             + (3 if self.oficial else 0)
             + (6 if self.de_canarias else 0)  # la cuenta es, ante todo, de Canarias
             + reciente
+            + (5 if self.de_servicio() else 0)  # lo útil (carreteras, guaguas, vuelos, avisos) se comparte mucho
         )
+
+    def de_servicio(self) -> bool:
+        """Noticias útiles para el día a día: cortes de carretera, guaguas, vuelos, barcos y avisos."""
+        return any(SERVICIO.search(a.titulo) for a in self.articulos)
 
     def clave(self) -> str:
         return " ".join(sorted(self._palabras))[:200]

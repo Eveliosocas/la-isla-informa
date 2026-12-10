@@ -61,6 +61,11 @@ busquedas_google_news:
   - El Hierro
   - Gobierno de Canarias
   - 112 Canarias
+  # Alertas útiles: carreteras, guaguas, vuelos y barcos (lo que más se comparte).
+  - carretera cortada Canarias
+  - guaguas Canarias
+  - vuelos Canarias aeropuerto
+  - barcos Canarias naviera
 
 # Medios que aparecen en Google Noticias y su grupo empresarial.
 # Un medio que no esté aquí cuenta como su propio grupo.
@@ -91,6 +96,11 @@ medios_oficiales:
   - Cabildo de La Gomera
   - Cabildo de El Hierro
   - 112 Canarias
+  # Alertas útiles: carreteras, guaguas, vuelos y barcos (lo que más se comparte).
+  - carretera cortada Canarias
+  - guaguas Canarias
+  - vuelos Canarias aeropuerto
+  - barcos Canarias naviera
   - AEMET
   - Parlamento de Canarias
   - La Moncloa

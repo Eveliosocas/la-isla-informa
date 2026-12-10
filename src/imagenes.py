@@ -9,6 +9,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 from .ajustes import PLANTILLAS, RAIZ, ahora_local
+from .textos import islas_de
 
 # Las ocho islas del logo, de oeste a este: (nombre, x, y, radio).
 ISLAS = [
@@ -29,12 +30,13 @@ NOMBRES = {n for n, *_ in ISLAS}
 def logo(ancho: int, isla_destacada: str | None = None) -> str:
     alto = round(ancho * 200 / 420)
     puntos = []
+    destacadas = set(islas_de(isla_destacada))  # puede haber varias («Gran Canaria y Lanzarote»)
     for nombre, x, y, r in ISLAS:
-        if isla_destacada and nombre == isla_destacada:
+        if nombre in destacadas:
             puntos.append(f'<circle cx="{x}" cy="{y}" r="{r + 4}" fill="#FFFFFF" stroke="{AMARILLO}" stroke-width="5"/>')
         else:
             # Con una isla destacada, las demás van en un azul claro para que resalte.
-            color = "#5C86A8" if isla_destacada in NOMBRES else AMARILLO
+            color = "#5C86A8" if destacadas else AMARILLO
             puntos.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{color}"/>')
     return (
         f'<svg width="{ancho}" height="{alto}" viewBox="0 0 420 200" aria-hidden="true">'
@@ -56,6 +58,17 @@ def _foto(publicacion: dict) -> dict:
     }
 
 
+def _etiqueta(publicacion: dict, defecto: str = "ÚLTIMA HORA") -> dict:
+    """Texto y color de la etiqueta de arriba (los avisos de AEMET llevan el color de su nivel)."""
+    if publicacion.get("etiqueta"):
+        texto = html.escape(publicacion["etiqueta"])
+    else:
+        texto = "ÚLTIMA HORA" if publicacion.get("tipo") == "ultima_hora" else defecto
+    fondo = publicacion.get("color_etiqueta")
+    letra = publicacion.get("color_texto_etiqueta", "#0B3A5B")
+    return {"ETIQUETA": texto, "ESTILO_ETIQUETA": f"background: {fondo}; color: {letra}" if fondo else ""}
+
+
 def _tam_titular(titular: str, base: int, minimo: int) -> int:
     # Titulares largos, letra más pequeña para que quepan.
     exceso = max(0, len(titular) - 45)
@@ -63,7 +76,7 @@ def _tam_titular(titular: str, base: int, minimo: int) -> int:
 
 
 def rellenar(publicacion: dict) -> str:
-    tipo = publicacion.get("tipo", "noticia")
+    tipo = publicacion.get("plantilla") or publicacion.get("tipo", "noticia")
     plantilla = (PLANTILLAS / f"{tipo}.html").read_text(encoding="utf-8")
     titular = publicacion["titular"]
     valores = {
@@ -76,6 +89,7 @@ def rellenar(publicacion: dict) -> str:
         "MAPA": logo(620, publicacion["isla"]),
         "TAM_TITULAR": str(_tam_titular(titular, 62, 48)),
         "TAM_TITULAR_UH": str(_tam_titular(titular, 88, 64)),
+        **_etiqueta(publicacion),
         **_foto(publicacion),
     }
     for clave, valor in valores.items():
@@ -129,7 +143,7 @@ def rellenar_vertical(publicacion: dict, titular: bool = True, texto: str | None
         "TEXTO": html.escape(texto),
         "FUENTE": html.escape(publicacion["fuente_principal"]),
         "ISLA": html.escape(publicacion["isla"]),
-        "ETIQUETA": "ÚLTIMA HORA" if publicacion.get("tipo") == "ultima_hora" else html.escape(publicacion["isla"]),
+        **_etiqueta(publicacion, html.escape(publicacion["isla"])),
         "LOGO_PEQUENO": logo(130),
         "MAPA": logo(560, publicacion["isla"]),
         "TAM": str(_tam_titular(t, 92, 68)),

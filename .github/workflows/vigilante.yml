@@ -41,6 +41,7 @@ jobs:
           ULTIMA_HORA_AUTOMATICA: ${{ vars.ULTIMA_HORA_AUTOMATICA || 'si' }}
           CARRUSEL_MANANA: ${{ vars.CARRUSEL_MANANA || 'si' }}
           RESUMEN_DIARIO: ${{ vars.RESUMEN_DIARIO || 'si' }}
+          ALERTAS_AEMET: ${{ vars.ALERTAS_AEMET || 'si' }}
         run: |
           git config user.name "La Isla Informa"
           git config user.email "actions@users.noreply.github.com"

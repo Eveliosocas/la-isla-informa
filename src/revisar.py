@@ -49,7 +49,10 @@ def recoger(pendientes: dict) -> None:
 def caducar(pendientes: dict) -> None:
     for p in pendientes.values():
         horas = CADUCIDAD_APROBADA_HORAS if p["estado"] == "aprobada" else CADUCIDAD_HORAS
-        if p["estado"] in ("esperando", "aprobada") and datetime.fromisoformat(p["propuesta"]) < ahora() - timedelta(hours=horas):
+        fin_alerta = p.get("fin_alerta")  # un aviso de AEMET ya terminado no se publica
+        if p["estado"] in ("esperando", "aprobada") and (
+                datetime.fromisoformat(p["propuesta"]) < ahora() - timedelta(hours=horas)
+                or (fin_alerta and datetime.fromisoformat(fin_alerta) <= ahora())):
             p["estado"] = "caducada"
             telegram.marcar(p["telegram_mensaje"], "⌛ Caducada sin publicar: ya no es actualidad.")
 
