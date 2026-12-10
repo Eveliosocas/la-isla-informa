@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-10",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-10T20:00:59.511993+00:00",
   "portada": "publicaciones/2026-12-10/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Canarias eleva a 2,5 millones la ayuda al aparcamiento de Corralejo",
     "Desarticulada en Canarias una red de venta de productos falsificados",
     "Lanzarote presenta sus vinos y su gastronomía en Madrid"
-  ]
+  ],
+  "instagram_id": "18096125066239292",
+  "facebook_id": "1390198787520133_122101863753575456"
 }
