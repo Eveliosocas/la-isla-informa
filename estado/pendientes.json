@@ -5171,7 +5171,7 @@
     "imagen": "publicaciones/2026-12-10/f72ef4c8a9.png",
     "historia": "publicaciones/2026-12-10/f72ef4c8a9-historia.png",
     "reel": "publicaciones/2026-12-10/f72ef4c8a9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/fuerteventura-celebra-seis-conciertos-del-43o-festival-internacional-de-musica-de-canarias/",
       "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMWxMQjJPMnY3VXNvTmhhRml6WjQ3ckNBQzNBTFBmS19NR1R3WnNTZWxBZGh2Q01Yamh3TlQyQ0M4Ulk2bXp1V21HMGp3V1hmUWxfVkpwc1VtTjBrVDNFMFFScjN6czRIZlAtaXpncDc?oc=5",
@@ -5190,12 +5190,15 @@
       "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMWxMQjJPMnY3VXNvTmhhRml6WjQ3ckNBQzNBTFBmS19NR1R3WnNTZWxBZGh2Q01Yamh3TlQyQ0M4Ulk2bXp1V21HMGp3V1hmUWxfVkpwc1VtTjBrVDNFMFFScjN6czRIZlAtaXpncDc?oc=5",
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSGZPcWppSE5mS2FDbDVPRTI0RmZ1aEJlV0dNWTA2SUpaT1dUSkVYWTVjd0NZaXB1dnBtMzAxU3RTNGJEd2wzMzJ2Q3I1MHNrMFdDUE5YQ2NOaF9XT3VwMHdFeTI2VDF3anlXVXpjWDVmUEpYT2lIU2ZDTld0cWJQLTFlcFB3SFhycVdqVGpCVXpzb1REUXFvZTg5MlZnbVZYY1EwaWY1Vm9Xc2pGd1l3VzQ4clZCZ2hjeXdwN0EtZFdsTGYzVERsQXUxVi1sSU9ZRTk4YnlVLUNWVWZBTy1rV2s5Mnk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 398,
     "propuesta": "2026-12-10T17:04:43.733423+00:00",
     "puntuacion": 44.0,
-    "aprobada": "2026-12-10T17:04:43.733444+00:00"
+    "aprobada": "2026-12-10T17:04:43.733444+00:00",
+    "publicada": "2026-12-10T19:21:40.444659+00:00",
+    "instagram_id": "17967483177235810",
+    "facebook_id": "1125639107190842"
   },
   "c13e0d264c": {
     "publicable": true,
