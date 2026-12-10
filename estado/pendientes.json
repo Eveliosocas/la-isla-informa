@@ -4868,7 +4868,7 @@
     "imagen": "publicaciones/2026-12-10/18b6fbc586.png",
     "historia": "publicaciones/2026-12-10/18b6fbc586-historia.png",
     "reel": "publicaciones/2026-12-10/18b6fbc586-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/lanzarote-despliega-su-potencial-gastronomico-y-enologico-en-madrid-ante-un-centenar-de-profesionales-del-sector/",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWXFPbGVOcG13Qk5Kd1VMQ1hGSll5cURQT3prdHhIUDFueWFGSDZTQ0hFRm96SzhoazhXNVgzZHVvTmFBQVU4cmF6SHRHSTR5NkxHeDRLaTIyRWJOYTNoMXBlRnJhU0dFUGdZOFlhWG9OcnlNSjlCa3RqY19ad003eFlzVmptd3lrenVqc1czZGFkRTR5Q0hGSEt0TG10SkR1TlV3OVhzVDA0QVEzWHN3RGdHakZZcHllZFpyOUcwYjVBbno1Zy1NY0NjenZjOXpo?oc=5",
@@ -4879,12 +4879,15 @@
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmpJNnJHdjF2QUhIWkdfRFR5dUoyRkdsN3BER3J0cTY4TWxWRmV6VzlFb3B1dXhXMndncTdtSHV0VW9zODh1SnM3TTh3YUpWYjlkTG5ZaUZoRDlxYjdXSnpxOFdyZXZBN3dTYkszVzRlYVZqY0tBbmlwSlZWemd4S3JJN2N3azh2Nllkag?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTl5VUlSdm02YWczNmNUVU9hMk9FQlBIamxTby1TaFgxclVPMTJxdTFyM2RmckdWa3JjWHlrTTk1ekp6VzE2MGhuTjdXbThTQjExYTJQTkMzbzNfb0RNZGEtZklDUGNjTDdYYWIyLUVoU0RIcmFKZzZyVTJWVVkwRi1LWkd0UjNydXlGUjNmbkhITldOODhBbDJuNUEteEI0ZkszMGdZM0dUT3IzdWRsTzEyRHM2VXU0cUpCUEpGNnhkdzA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 383,
     "propuesta": "2026-12-10T13:03:37.312343+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-10T13:03:37.312367+00:00"
+    "aprobada": "2026-12-10T13:03:37.312367+00:00",
+    "publicada": "2026-12-10T18:43:39.349912+00:00",
+    "instagram_id": "17918363472556152",
+    "facebook_id": "1159660540250631"
   },
   "cdd852b1f2": {
     "publicable": true,
