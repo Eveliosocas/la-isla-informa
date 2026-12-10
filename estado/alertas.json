@@ -1,0 +1,60 @@
+{
+  "vistos": {
+    "polvo en suspensión|202612120000|202612122359": {
+      "rango": 0,
+      "zonas": [
+        "Norte de Gran Canaria",
+        "Cumbres de Gran Canaria",
+        "Este, sur y oeste de Gran Canaria",
+        "Lanzarote",
+        "Fuerteventura",
+        "Cumbres de La Palma",
+        "Este de La Palma",
+        "Oeste de La Palma",
+        "La Gomera",
+        "El Hierro",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-12T23:59:00+00:00"
+    },
+    "polvo en suspensión|202612101000|202612112359": {
+      "rango": 0,
+      "zonas": [
+        "Norte de Gran Canaria",
+        "Cumbres de Gran Canaria",
+        "Este, sur y oeste de Gran Canaria",
+        "La Gomera",
+        "El Hierro",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-11T23:59:00+00:00"
+    },
+    "polvo en suspensión|202612110000|202612112359": {
+      "rango": 0,
+      "zonas": [
+        "Lanzarote",
+        "Fuerteventura",
+        "Cumbres de La Palma",
+        "Este de La Palma",
+        "Oeste de La Palma"
+      ],
+      "fin": "2026-12-11T23:59:00+00:00"
+    },
+    "costeros|202612101000|202612102359": {
+      "rango": 0,
+      "zonas": [
+        "Oeste de La Palma",
+        "La Gomera",
+        "El Hierro",
+        "Norte de Tenerife",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-10T23:59:00+00:00"
+    }
+  },
+  "ultima_comprobacion": "2026-12-10T22:03:52.973892+00:00"
+}
