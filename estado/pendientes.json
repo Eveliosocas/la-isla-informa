@@ -4789,7 +4789,7 @@
     "imagen": "publicaciones/2026-12-10/524e26f09d.png",
     "historia": "publicaciones/2026-12-10/524e26f09d-historia.png",
     "reel": "publicaciones/2026-12-10/524e26f09d-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQXpKQlpJYW8xM1lpU3VNR3hXeEVwT3c3aks0akR5NldGY1AxNVZoR1RWYVk0ZTFYLWNMU21aQThHclpyam0ybVd0LXo0MkppZ3VnR0M1c3NaSmFzVVNKbE5iYmFtOEdCendPZg?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMklJUkxnLUlnZUZial9QcFdUUkxMRFJSY1lxenRDYzJUSy00VUNQSGhvSmt2NzhfUlZ0VnJyUl9BQks5TVVMdEJMSE1hSG9kT2ZGZDIwenNRTEhBNE5xblJiSEZydkVLRUtLU0t0YjFuNnBSQUprQklKT0J0V0VNR0xYc1BqSm1GSk1jRm1pVXJrSFdVSm96Vy1icVRUQTNtX0JBQmM4WWx4NEhJd1RKQ1FXY1pNUUNRMGZMbFFPd29wYW81ZmRiZg?oc=5",
@@ -4799,12 +4799,15 @@
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWdWLUtyT2d4alpya25SbDFURWU0SEZ6WGZ1OG9ONUs4TjVTRGVHWDEyN2Y5SXJUZE84Z1FmeFhnOHdkV05qOGw4YjRvWDRKVHlOZ0dPSExhLXhwc3h4cjJYVEliaG5rbE5nZExicUpudE53VlhwREtzUDh0ZF83X05BUEkwQ3dMZ2Nz?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnRZZHVPUUVuRDhoQ0FwenVNanZxTkxzd2pmMkRwQUZHMkw0MnJ5ZWtheDZPSnpzd0x1QlhrYkczdXg1RGJLcGR5M0RaTmZGQlJzVml5Zk1RWXI3dkEyejVnY0JYQnY1SHlRcXRrRmJ6X3VTcFBfSVZrd2cwSFlKMkJGWV9aYmlTRVBicnNuSk82S1g0cXRSZFhvZ3V5NG9ERXgwSHZWX1ZRQ01ZYy1DX0s5Vjh0dnkzRlE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 361,
     "propuesta": "2026-12-10T09:03:11.004065+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-10T09:03:11.004093+00:00"
+    "aprobada": "2026-12-10T09:03:11.004093+00:00",
+    "publicada": "2026-12-10T14:38:16.365788+00:00",
+    "instagram_id": "18130142161918382",
+    "facebook_id": "122101655397575456"
   },
   "fe6ce1945a": {
     "publicable": true,
