@@ -14,7 +14,7 @@ from .ajustes import (
     HORA_FIN, HORA_INICIO, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
 )
-from .textos import pie
+from .textos import islas_de, pie
 
 # Horas en que más gente mira el móvil: ahí salen las noticias más importantes (cada pico dura 1 h).
 HORAS_PICO = [int(h) for h in os.environ.get("HORAS_PICO", "8,13,19").split(",") if h.strip()]
@@ -91,7 +91,23 @@ def elegir_formato(pendientes: dict, p: dict) -> str:
     return "reel"
 
 
-def ordenar(aprobadas: list[dict]) -> list[dict]:
+def islas_hoy(pendientes: dict) -> set[str]:
+    hoy = ahora_local().date()
+    return {i for p in pendientes.values()
+            if p["estado"] == "publicada" and datetime.fromisoformat(p["publicada"]).astimezone(ZONA).date() == hoy
+            for i in islas_de(p.get("isla"))}
+
+
+def repartir_islas(resto: list[dict], ya_salieron: set[str]) -> list[dict]:
+    """Para que cada isla tenga su noticia: la más antigua de una isla que aún no ha salido hoy pasa delante."""
+    for p in resto:
+        islas = islas_de(p.get("isla"))
+        if islas and not set(islas) & ya_salieron:
+            return [p] + [x for x in resto if x is not p]
+    return resto
+
+
+def ordenar(aprobadas: list[dict], ya_salieron: set[str] | None = None) -> list[dict]:
     """Última hora primero. En hora pico, la más importante; fuera de ella, por orden de llegada,
     guardando las 2 mejores si el siguiente pico está cerca (nunca se retiene la última hora)."""
     urgentes = sorted((p for p in aprobadas if p["tipo"] == "ultima_hora"), key=lambda p: p["aprobada"])
@@ -100,6 +116,7 @@ def ordenar(aprobadas: list[dict]) -> list[dict]:
     if local.hour in HORAS_PICO:
         return urgentes + sorted(resto, key=lambda p: (-p.get("puntuacion", 0), p["aprobada"]))
     resto.sort(key=lambda p: p["aprobada"])
+    resto = repartir_islas(resto, ya_salieron or set())
     minutos = [(h - local.hour) * 60 - local.minute for h in HORAS_PICO if h > local.hour]
     if minutos and min(minutos) <= RESERVA_HORAS * 60 and len(resto) > RESERVADAS:
         mejores = sorted(resto, key=lambda p: -p.get("puntuacion", 0))[:RESERVADAS]
@@ -108,7 +125,7 @@ def ordenar(aprobadas: list[dict]) -> list[dict]:
 
 
 def publicar(pendientes: dict) -> None:
-    aprobadas = ordenar([p for p in pendientes.values() if p["estado"] == "aprobada"])
+    aprobadas = ordenar([p for p in pendientes.values() if p["estado"] == "aprobada"], islas_hoy(pendientes))
     for p in aprobadas:
         if not toca_publicar(pendientes, p["tipo"] == "ultima_hora"):
             break
