@@ -21,6 +21,10 @@ HORAS_PICO = [int(h) for h in os.environ.get("HORAS_PICO", "8,13,19").split(",")
 RESERVA_HORAS = 2  # se guardan las mejores para el pico si llega en menos de 2 h
 RESERVADAS = 2
 
+# Reparto del volumen: solo las más importantes van al muro (sin contar carruseles ni última hora);
+# el resto sale solo en historias, para no cansar a los seguidores.
+MAX_MURO_DIA = int(os.environ.get("MAX_MURO_DIA", "12"))
+
 CADUCIDAD_HORAS = 12  # una propuesta sin respuesta en 12 h ya no es actualidad
 CADUCIDAD_APROBADA_HORAS = 24  # una aprobada que no salió por la noche aún puede salir por la mañana
 
@@ -127,11 +131,67 @@ def ordenar(aprobadas: list[dict], ya_salieron: set[str] | None = None) -> list[
     return urgentes + resto
 
 
+def muro_hoy(pendientes: dict) -> int:
+    hoy = ahora_local().date()
+    return sum(1 for p in pendientes.values()
+               if p["estado"] == "publicada" and p.get("formato") in ("imagen", "reel") and p["tipo"] != "ultima_hora"
+               and datetime.fromisoformat(p["publicada"]).astimezone(ZONA).date() == hoy)
+
+
+def va_al_muro(pendientes: dict, p: dict, cola: list[dict]) -> bool:
+    """La última hora y los avisos graves, siempre al muro. El resto, solo si es de las más importantes
+    de la cola (o es hora pico) y queda cupo, repartido a lo largo del día para no gastarlo pronto."""
+    if p["tipo"] == "ultima_hora" or not p.get("historia"):
+        return True
+    hechas = muro_hoy(pendientes)
+    if hechas >= MAX_MURO_DIA:
+        return False
+    local = ahora_local()
+    transcurrido = max(0.0, (local.hour + local.minute / 60 - HORA_INICIO) / max(1, HORA_FIN - HORA_INICIO))
+    if hechas >= MAX_MURO_DIA * transcurrido + 1:
+        return False  # va por delante del ritmo: esta a historias
+    if local.hour in HORAS_PICO:
+        return True
+    puntos = sorted((x.get("puntuacion", 0) for x in cola), reverse=True)
+    mediana = puntos[len(puntos) // 2] if puntos else 0
+    return p.get("puntuacion", 0) >= mediana
+
+
+def publicar_solo_historia(p: dict) -> None:
+    """Noticia menos importante: sale solo en historias de Instagram (y de Facebook si se puede)."""
+    url = url_publica(RAIZ / p["historia"])
+    try:
+        p["instagram_id"] = instagram.publicar_historia(url)
+    except Exception as error:
+        print(f"No se pudo publicar la historia de «{p['titular']}»: {error}")
+        p["intentos"] = p.get("intentos", 0) + 1
+        if p["intentos"] >= 3:
+            p["estado"] = "error"
+            telegram.marcar(p["telegram_mensaje"], f"⚠️ No se pudo publicar en historias: {error}")
+        return
+    p.update(estado="publicada", publicada=ahora().isoformat(), formato="historia")
+    fijar_proxima()
+    aviso = "📲 Publicada solo en historias de Instagram (el muro queda para las más importantes)."
+    try:
+        if facebook.activo():
+            p["facebook_id"] = facebook.publicar_historia(url)
+            aviso += " También en historias de Facebook."
+    except Exception as error:
+        print(f"No se pudo publicar la historia en Facebook: {error}")
+    telegram.marcar(p["telegram_mensaje"], aviso)
+    print(f"Publicada en historias: {p['titular']}")
+
+
 def publicar(pendientes: dict) -> None:
     aprobadas = ordenar([p for p in pendientes.values() if p["estado"] == "aprobada"], islas_hoy(pendientes))
     for p in aprobadas:
         if not toca_publicar(pendientes, p["tipo"] == "ultima_hora"):
             break
+        if p.get("formato") in ("auto", "imagen", "reel") and not va_al_muro(pendientes, p, aprobadas):
+            publicar_solo_historia(p)
+            if p["estado"] != "publicada":
+                break  # falló: se reintenta en la próxima vuelta
+            continue
         if p.get("formato") == "auto":
             p["formato"] = elegir_formato(pendientes, p)
         texto = pie(p, "instagram")

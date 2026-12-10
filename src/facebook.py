@@ -74,6 +74,16 @@ def publicar_album(urls: list[str], texto: str) -> str:
     return _comprobar(requests.post(f"{BASE}/{id_}/feed", data=datos, timeout=120))["id"]
 
 
+def publicar_historia(url_imagen: str) -> str:
+    """Historia de la página: se sube la foto sin publicar y se usa como historia."""
+    id_, token = pagina()
+    foto = _comprobar(requests.post(f"{BASE}/{id_}/photos",
+                                    data={"url": url_imagen, "published": "false", "access_token": token},
+                                    timeout=120))["id"]
+    return _comprobar(requests.post(f"{BASE}/{id_}/photo_stories",
+                                    data={"photo_id": foto, "access_token": token}, timeout=120)).get("post_id", foto)
+
+
 def publicar_video(video: Path, texto: str) -> str:
     id_, token = pagina()
     with video.open("rb") as v:
