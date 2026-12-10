@@ -4984,7 +4984,7 @@
     "imagen": "publicaciones/2026-12-10/a1831806c8.png",
     "historia": "publicaciones/2026-12-10/a1831806c8-historia.png",
     "reel": "publicaciones/2026-12-10/a1831806c8-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/economia/gobierno-autoriza-canarias-operaciones-deuda-735-millones-euros_1_13725644.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-eleva-hasta-los-25-millones-de-euros-la-financiacion-del-aparcamiento-modular-de-corralejo/",
@@ -4998,12 +4998,15 @@
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVJ3VE45ZHRPYkZjVnJXS3JpeVlsYzdKQUowUGVoeE9TY0pXYVdtY0tsMTlsM2lUTW8yUzFjZXFveENNN0tkSzJ5ZEtnU0lpVWJmSERhZ21XdGpSWXB0VFcwX2h4NXRVc043eW45ZVFudkNNVnhLVnVzOXBsYzc2b2dIWnBrdlZiS180XzFCU2s4LXdoMDlkUGFkU1JnVWp4b04yOG5GYUt0RWxEUThfM1pfZDlvYjNKNE1YckpwNFBQZ3RiOG9odmdELVJIcUpr?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRUo4bDdYSG5YOGZVTUY5T0FCbF9hNmo3akFqVWRaSF8zbXVqODlJVDlMNTVpbkp0Z0NhNmQ5NWdFMXdFdzdUaXhRNjBUTDhDeTVaZ2FKZDZrcWFoeFRBc09XRktybl8xeHRTVGhlME9fb1Q0U1hkbC1Mb2E4RHU2cjJtVjlsSEFlV19hd0R0cHZ2LTBQTjFkU1JzQVJCQVJTUy1LaDY0Z1J6UG9OSzJCVDZlSnYyN3VRT0RWWWFBUTFjbGFSSTlRRFZUUXl3d2Nwb2pINzVxT1BpOFE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 389,
     "propuesta": "2026-12-10T15:03:41.911495+00:00",
     "puntuacion": 36.5,
-    "aprobada": "2026-12-10T15:03:41.911518+00:00"
+    "aprobada": "2026-12-10T15:03:41.911518+00:00",
+    "publicada": "2026-12-10T19:49:30.901187+00:00",
+    "instagram_id": "18098730428179287",
+    "facebook_id": "122101857225575456"
   },
   "fe35aa2f21": {
     "publicable": true,
