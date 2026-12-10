@@ -5157,7 +5157,7 @@
     "imagen": "publicaciones/2026-12-10/21fcc1c6f9.png",
     "historia": "publicaciones/2026-12-10/21fcc1c6f9-historia.png",
     "reel": "publicaciones/2026-12-10/21fcc1c6f9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-reclama-al-estado-y-a-la-ue-una-respuesta-permanente-ante-la-presion-migratoria-que-soporta-el-hierro/",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGJZWkh5WG44R1RnRkdWaWtLOWV5eDFhbnlET3l4anl1dWNGTmpyOXQyOUxhTWxKMzJObG1VTHhBc0lXTlFZcENQb2tjTkJVRXJBZnNNakxlam5oYWZPcEt5UDM5dEVTRkgteDNmNk1PNFJieWNYMVY3VlJzbG1pdHhXM3pyZFdwVW1iUUp3ZXljZE1OLVF5dHRRQUJnRElMV3BNSVc2VGFfX3PSAbABQVVfeXFMTjRPOHlGbEJnWXNtTlpRUmhwaDRMVEppMWVVTTBQN01tbmJ4RFR4RW12bm9hM2FNTS13aEcwOHBFcElLTmt2YmR6UXFFNklpX21TTFBZQzAwNXBhdjFQR2RTcUxMWm5GWjI4cTM3Y2NVWGQ3TkRMMGt2U1JFVUpYc0VFd3lESE5jUldqRTlMVnRqMGdnakkxRmo1MXpldmIzNlRkYnQ0Ym9wVlBnUnE3Mmc?oc=5",
@@ -5176,12 +5176,15 @@
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcW5XWFVFOXlESDFHTVVFWU9YZUhnZHFGTjlMOVd6TjRmVFVfMjhrWWJhNE02b3VpQU94U1I3RDM2ZGRULVNYX1lnSnctcmZqVzNaTmloT041TGhLYW5lUVlfWHBzR2djOFNDTEpUeWtYMkpfZzBXYllrWUlWRkl6NUxOUVJ2enR5VzB1VlJGVzlpSF9pSlR3R1EwejFXRW9oLWpzTzJhdFdRYkJFUXdmSFdXY3dSQ2RkTjE3Ql9OOEFSeGFSbGNacGVPVS1fNmFweUVYOTBwZFlTdDFGTFJ5Sg?oc=5",
       "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXOXRPOENpZks3bEIwandBcW1MbWtlTHQ3Z2FmYjR3VlBORTVBQ1V6LW5JS0J6czl3aGdfUmFPdFloN0lsRkRwOHZ3cDNld0tSWmhBN1lpZGhpMEVhM0ZBRlNWUXhwa3RPQ1ozVmE4UQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 381,
     "propuesta": "2026-12-10T13:03:35.740518+00:00",
     "puntuacion": 39.0,
-    "aprobada": "2026-12-10T13:03:35.740542+00:00"
+    "aprobada": "2026-12-10T13:03:35.740542+00:00",
+    "publicada": "2026-12-10T13:11:19.063564+00:00",
+    "instagram_id": "18339386989262951",
+    "facebook_id": "1149291554484503"
   },
   "edd4e995d3": {
     "publicable": true,
