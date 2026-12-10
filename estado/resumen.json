@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-09",
-  "estado": "publicado",
-  "preparado": "2026-12-09T20:00:24.417645+00:00",
-  "portada": "publicaciones/2026-12-09/resumen.png",
+  "fecha": "2026-12-10",
+  "estado": "preparado",
+  "preparado": "2026-12-10T20:00:59.511993+00:00",
+  "portada": "publicaciones/2026-12-10/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-09/c3874e18d9.png",
-    "publicaciones/2026-12-09/f3f2d6ee97.png",
-    "publicaciones/2026-12-09/feea128654.png",
-    "publicaciones/2026-12-09/4f1cce6b80.png",
-    "publicaciones/2026-12-09/2b525b14fd.png"
+    "publicaciones/2026-12-10/f72ef4c8a9.png",
+    "publicaciones/2026-12-10/21fcc1c6f9.png",
+    "publicaciones/2026-12-10/a1831806c8.png",
+    "publicaciones/2026-12-10/edd4e995d3.png",
+    "publicaciones/2026-12-10/18b6fbc586.png"
   ],
   "titulares": [
-    "Prealerta por calima en todas las islas, también en Lanzarote",
-    "Prealerta por fenómenos costeros en islas occidentales y Gran Canaria",
-    "Canarias aprueba 238 plazas de funcionario para 2026",
-    "Herida moderada una menor de 17 años atropellada en La Laguna",
-    "El foro Canary Islands Games celebra su tercera edición en diciembre"
-  ],
-  "instagram_id": "18074526380505750",
-  "facebook_id": "1390198787520133_122101044603575456"
+    "Fuerteventura acogerá seis conciertos del Festival de Música de Canarias",
+    "Canarias pide al Estado y la UE respuesta permanente en El Hierro",
+    "Canarias eleva a 2,5 millones la ayuda al aparcamiento de Corralejo",
+    "Desarticulada en Canarias una red de venta de productos falsificados",
+    "Lanzarote presenta sus vinos y su gastronomía en Madrid"
+  ]
 }
