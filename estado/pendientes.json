@@ -4738,19 +4738,22 @@
     "imagen": "publicaciones/2026-12-10/69a7c696d6.png",
     "historia": "publicaciones/2026-12-10/69a7c696d6-historia.png",
     "reel": "publicaciones/2026-12-10/69a7c696d6-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/jessica-de-leon-defiende-una-normativa-que-defina-el-modelo-turistico-para-los-proximos-treinta-anos/",
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYlVJdHM1QmZjeXlPODkyUmNDdHlraDBQNG9uYXZMUUp2YU5BUFdCOWlBT2h5N1dmbk92a3VqM3c4bm5wV2c0SHJfWG50M1cwNmxxYWJoYTVsSk1JQWlmYXFNU2dBWGFCLTBWQ2lkcnZYbkRzNHZPSkpnRkpBWkNtcUFFbHNsalpnZ1d5Rm1pTDUwTk1VaEdROTBsYjRfdE00TFdXdktadDFfT21iVmY3OWppTDNoNV9nZVNrWDdKMkd4aFh1TUdWOEZtQ3JaaEthMFlNVWJMUk1WNXBIUXFyTS1aRkxjdEHSAewBQVVfeXFMTUhyNEE1MkpiQnEtUm9CeWd3SVEwcFJWQkhKRGh6WHRwTWZZRnlLQUZJZzd0T1dIOGpKTkZUbzFIa3ZIRnlkQVZFdlgtZFNpaVJKRnl1YmQ1Tl9QUExrUm4ya05EVkZBRWIwci14a1FhRFFSVDBBTFlIZ1lHQVU1M2F0cEVPU183QUJTR2d6bDZTLXgxaE4zbW10VWhQd2R1NXBLeC1qZEVGcFFYcU5JLXZWbEpuV25YMkI1dnQ2NnVheURoZ3JKZVcyVFBFNTlKN2hxWkdKQnIzZlY1clZ0Vk4xanNsRHNsV2xwWlg?oc=5",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMlVhQ0pha0gxdFRubmxYck9wTXZkZjhBTFAyNTlkQUNoMUk0elpYT1dMazZRRnZXeXdPN2ZtXzBnYVlrZGJvcmxYaXY1VTM3SmlBRFdSNE9mRmxwU2IxUk1YM0ZPclZnWjFtZlItYTMwTEQ5V0dXaVIxSDgxa0dNMVl2Z2FDR0pmVWZNVG1lTzJkY2NwTG45SzhOejhFeEFRRjYxS0EzNmhta0VlUUdSelExRVZ5WDVuazQxeWtNTmRvU3htay1EMzlJeHF6djV1dmc5SDRmTG9scEs0aGc?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qbDRuVWFhUUJNTjNhVjlQQmNZakRzM09QLTJnQ0gtaGFhSzNGZ3Z5WW1EZG5uUnYzemJ1c3FPdGdtOFNSSWNoYVhNZVFZWmxsekR3SUNodnZwWFBybjlTZEJldXo1YW04bVNpSTEwdV9oa0hQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 375,
     "propuesta": "2026-12-10T11:03:02.657145+00:00",
     "puntuacion": 21.0,
-    "aprobada": "2026-12-10T11:03:02.657170+00:00"
+    "aprobada": "2026-12-10T11:03:02.657170+00:00",
+    "publicada": "2026-12-10T17:58:31.363066+00:00",
+    "instagram_id": "17990972730081558",
+    "facebook_id": "122101785753575456"
   },
   "21fcc1c6f9": {
     "publicable": true,
