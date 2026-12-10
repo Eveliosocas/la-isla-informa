@@ -64,6 +64,8 @@ def toca_publicar(pendientes: dict, urgente: bool) -> bool:
     ]
     if urgente:
         return True  # la última hora no espera turno
+    if resumen.matinal_pendiente():
+        return False  # la primera publicación del día es el carrusel de la mañana
     if len(hoy) >= MAX_PUBLICACIONES_DIA:
         return False
     proxima = leer_json("ritmo.json", {}).get("proxima")
@@ -158,11 +160,11 @@ def main() -> None:
             if p["estado"] == "esperando" and datetime.fromisoformat(p["propuesta"]) > ahora() - timedelta(hours=6):
                 p.update(estado="aprobada", aprobada=ahora().isoformat(), formato="auto")
     caducar(pendientes)
-    publicar(pendientes)
-    try:
+    try:  # carruseles de la mañana y de la noche (antes, para que el de la mañana sea el primero)
         resumen.main(pendientes)
-    except Exception as error:  # el resumen nunca debe frenar las publicaciones normales
-        print(f"No se pudo hacer el resumen del día: {error}")
+    except Exception as error:  # nunca deben frenar las publicaciones normales
+        print(f"No se pudieron hacer los carruseles: {error}")
+    publicar(pendientes)
     # Se guarda solo lo de los últimos 7 días para que el archivo no crezca sin fin.
     limite = ahora() - timedelta(days=7)
     pendientes = {k: v for k, v in pendientes.items() if datetime.fromisoformat(v["propuesta"]) >= limite}
