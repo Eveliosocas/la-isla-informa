@@ -4870,7 +4870,7 @@
     "imagen": "publicaciones/2026-12-10/48071e8483.png",
     "historia": "publicaciones/2026-12-10/48071e8483-historia.png",
     "reel": "publicaciones/2026-12-10/48071e8483-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-alcanza-casi-30-000-resoluciones-de-discapacidad-en-lo-que-va-de-ano-un-75-mas-que-en-el-ano-anterior/",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3MtTHpVWlFwZW5oRF9KZGFnVm1vcFFMUDM3UmhCempXMV9TRjkzRXV5V29aZHQ4Qmp3RFlubkhLQzViUGZRWk02ME8zMUIwR3JPb2JfN3doUkNUQUlJcE5lSXB2NXJ6Z090eUUyWXVTV2hGR0t2ZVpGVXZNdE0xNVJoUnB2czAxSTMyNFVzLWM3dzV2Mm9mMmVMTVEzR0Vja0ZxQ3RHNHlyQ2c?oc=5",
@@ -4878,12 +4878,15 @@
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdC1TZHYwdVR0U2xKZ0stVlJhY3M1YThNMnNUemZMWU5MQzk4OVQ5aDBONktSMEZUeGhyM25YLVZhelhUT2hYeTJFNmZ0RlZ1M2s3SkExX2dpc29BREtuajVSakhUQV9oMW02UjN1b0VkeDdoLUVzYlZyVS1yUFVESURYOVF3eTh1ZElCVUJSUzNzWFRodkdDc2JaazFuOE5MS0dTejA1ZTRUcTZkR1ptU2lkcnVlZF9ZVENnVk9UWVA4SDM5M3JFbQ?oc=5",
       "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZU5Hdy1XUE9LM29SZWNQak5RNU9nMnpydGVZYS0zb184UUxiZTh3MmZSM3cyUjFteHVwejVaVmU3cDlFR3RMRWJPWE5rLVcwRGhWcVQ1THAyN2p6Um9wc3VVLVJxMmxzUFB1OWJvVnlMS29sMFZYdVh5ZTVHTmhUZWplNjk2c1NLaUN6d1FYYlVwMGJtMzAzNjg2OHZSQnZIYTlhVUtlVF9XS0NDbHRFdzdreG1WYkJvX2xOM1lBejg4bHFVTS1GZG5xVTFMQlBXM1RzUmRoc3ZfX3lybWdzUEFuc041cFNKcHl5bTN3bThzYllKVFAxSDI1NTJQNU1lRE01WWhKRTg5dWhnLXQ0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 373,
     "propuesta": "2026-12-10T11:03:01.212089+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-10T11:03:01.212113+00:00"
+    "aprobada": "2026-12-10T11:03:01.212113+00:00",
+    "publicada": "2026-12-10T16:45:21.082705+00:00",
+    "instagram_id": "18126667139471899",
+    "facebook_id": "1701354271522020"
   },
   "af9ff8691f": {
     "publicable": true,
