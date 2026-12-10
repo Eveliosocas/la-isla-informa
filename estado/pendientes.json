@@ -4636,7 +4636,7 @@
     "imagen": "publicaciones/2026-12-10/fe6ce1945a.png",
     "historia": "publicaciones/2026-12-10/fe6ce1945a-historia.png",
     "reel": "publicaciones/2026-12-10/fe6ce1945a-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/educacion-destina-28-millones-de-euros-a-mejorar-las-instalaciones-deportivas-de-69-centros-educativos-de-canarias/",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNU1CSEZBOHFFS2taSENKeWhGSVVWTkxBaHN0azEzd3RFNXNtMnd2UWNQLVFNWHoxVXFqbWR2Qy16Mk5jOUZKRmVZT3RGRlB2ZzUtNnVtcDdzREhKalIwMUNpRWVFLVYybW5wUDdqQlZaSlh3WDZwT3lTeE1MMnVrZGdtYldWTGkwWDRiTzVmSnNHdVhmUG5BXzNoVlBRTExtZnBOeHVzTWtiMmRfOEJYb1Y4NE1VSndPai1QMlBaTy1fajAtdTQ1TTFJRndxMzRsVzVNZ1hrd1FnZWVxMGc?oc=5",
@@ -4645,12 +4645,15 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWcxNlVqeThCaFdFS3d3OGhMU1U2djZQRTNZbmJ1djA4UUN1cWpjVkNtRFE3bFBkLVV1Z1NGbmhjZlRpQmhPZ3NQS2lDMWFXWXpPYnlDcmJFZ09hd0phSDhoOU1VUFRiT0hZM09CYnNpRFBDMXRPT082YndCVmxBTWI5ZndiTHFlZHQ2cTRqSlh1M1dBQTRWSUdtemUybFJ1dF9sWjBwYWFpVGRCWld6eDFPbnJSMzVBYURveUJxR3o?oc=5",
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ2ZyODRGaVdWSU9ETExJeHhZMC1jMHc2SFpOVWVSVGpRNWpKb18tQlNjd25LMElBbHF3VjcwSi0wTlJZaThrR21iOWczWXRzMks2QkhWaWFPQ18xTV9DNFVZTVdjOFZUckwta3UyUjFSLWZfYnBQZy15MC1zWGtaRF9WRzZoTGRrbHhSOGpjV1dyX1JWeV9YUC1YT29Hbmh3T0c0c1hDOVh5SFJ3bVVFQXRyeTZEVjBIcUs0QldORnN3RzYxT2NrMmphLUJ1b1QxYXh2WmYza25EVUowN3pUMzdMbGptcXlqdlJDUFRuN3g?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 362,
     "propuesta": "2026-12-10T09:03:12.303329+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-10T09:03:12.303353+00:00"
+    "aprobada": "2026-12-10T09:03:12.303353+00:00",
+    "publicada": "2026-12-10T15:15:24.393197+00:00",
+    "instagram_id": "18103723859406277",
+    "facebook_id": "1468082682122978"
   },
   "8664d28de3": {
     "publicable": true,
