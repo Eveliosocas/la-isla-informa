@@ -5205,7 +5205,7 @@
     "imagen": "publicaciones/2026-12-10/edd4e995d3.png",
     "historia": "publicaciones/2026-12-10/edd4e995d3-historia.png",
     "reel": "publicaciones/2026-12-10/edd4e995d3-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/desarticulada-organizacion-criminal-dedicada-comercializacion-productos-falsificados-20261210115506-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/desarticulada-red-productos-falsificaciones-canarias/",
@@ -5218,12 +5218,15 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFBONzBnOWpnMEdKbmh5SVExSmdlWi1HT2VDNEF1V2xzOUF3VzJUSnBmQXU4Z2RjRUY0MHNoM1BoUHRWYlNFV0I5bmZxNC0yTDdNeDBFZ1FrM25Hd2E1RXJpVUlqcWpNbk5sR3ozLWpCX2NFVXVJTWVpSDR2bzV5Sk9tblhqSEdja1FYMFo4OHlBNVpKMzhSbnhNYXo1dzZEbVZyWmR4U2V6VUJvZFVFTGhjSEZPV19qdFZjb2xMZExibWhWUnJ2NDB1c9IB0AFBVV95cUxPdEZ2eTBLTHlCSXpBYkF2cmw5RTlQdHBsOVhuSzBTa2gzSV9CRmgyOU5ZMkRYRzJLc1J1aDNsMkZRTmdRLUpjdEt4VGJuX0xVbEdvMzkwU0dTa1pkT0xjaWNQRE0zY0ZDdGFVYkRtb1I4SmktaHZYZ0trMkYtbDFaQnJCU281STV1NWJnUk1LQmtKbW16Z0tTT2F5N1g2VnZNamxyTXdwN2lvSl9EZTN1ZHpRZjZ6QkJLaDBkMEQxa1ozUjhpSWFPdWhKWFJUYk1N?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDNDVnFrV3duVjJMVXFLNTdGUW9GTUVRQWYxS3htdVNFZEFxU01QUi1OTWdGd19nYUdLNXNXNlNrUjVHa2xVX3lDSEtwMUdwN011STk0SXlZWDFLMDcxd2FRazJxRXo5LU1HajgxdjdKV1M3T1NISmtMNTlaTGN0dFRkRXdLVjZKT2hjd2dCYlJndE5lWnlRTzVzRk04TkHSAaQBQVVfeXFMTmkzNVU1ZVhRVVhBdXA0LU5EYkM0RVlhbVV6dDJUVnIyZGp0c1hqV1pnWmJDeWk5NDhxWnpMNzgyZUlJay1OaXd5dElFTGZ1OGltX0NKVDdlbmhudFQyTTVPQVp3dDFRN0tDczc0NXB0eWpDM2FmanRENVlRWThNaFFHakxmN0Jtb0tmR1FxdmlQa3ltMXBjMGpMbHRUWnZSV0pWYmM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 382,
     "propuesta": "2026-12-10T13:03:36.463340+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-10T13:03:36.463364+00:00"
+    "aprobada": "2026-12-10T13:03:36.463364+00:00",
+    "publicada": "2026-12-10T13:55:23.253413+00:00",
+    "instagram_id": "17935661250167363",
+    "facebook_id": "1814743462959011"
   },
   "18b6fbc586": {
     "publicable": true,
