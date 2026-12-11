@@ -4447,7 +4447,7 @@
     "imagen": "publicaciones/2026-12-10/aemet56bab8d6.png",
     "historia": "publicaciones/2026-12-10/aemet56bab8d6-historia.png",
     "reel": "publicaciones/2026-12-10/aemet56bab8d6-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
@@ -4457,7 +4457,8 @@
     "propuesta": "2026-12-10T22:04:43.864524+00:00",
     "aprobada": "2026-12-10T22:04:43.864560+00:00",
     "puntuacion": 30.0,
-    "fin_alerta": "2026-12-11T23:59:00+00:00"
+    "fin_alerta": "2026-12-11T23:59:00+00:00",
+    "intentos": 1
   },
   "aemetad287389": {
     "publicable": true,
