@@ -5471,7 +5471,7 @@
     "imagen": "publicaciones/2026-12-11/ade92c246d.png",
     "historia": "publicaciones/2026-12-11/ade92c246d-historia.png",
     "reel": "publicaciones/2026-12-11/ade92c246d-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/transicion-ecologica-cabildo-y-valle-gran-rey-avanzan-en-el-plan-de-recuperacion-del-lagarto-gigante-de-la-gomera/",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZFVzZjUUp3RkttZUwyS2pua011UUpGZWduV0Q1VlRxVTdXZThiWG5aZl93dWJYU1pId2FpUjNlX0Fmdm5GcG5LSFJvMTJ4NjBDZ0lkYVBsa2tBVkpmUmpielNUd2I0QlIyLUk1SFhzSkNKOXFDZlFpd0Y1UHdHRVN0QWRUUmR6VGJJZk9UNUFDRC1x?oc=5",
@@ -5484,12 +5484,15 @@
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZFVzZjUUp3RkttZUwyS2pua011UUpGZWduV0Q1VlRxVTdXZThiWG5aZl93dWJYU1pId2FpUjNlX0Fmdm5GcG5LSFJvMTJ4NjBDZ0lkYVBsa2tBVkpmUmpielNUd2I0QlIyLUk1SFhzSkNKOXFDZlFpd0Y1UHdHRVN0QWRUUmR6VGJJZk9UNUFDRC1x?oc=5",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1b0U3OFhrSjFyNG1IYXpMWDBXZVh1NjJkWG1SR29tQnBub3hqOHVqbmYtc1NuV25aeXV2YWE4UmpGVV81YmR1a1VuN3Fib1BhcmY5d0Z1RDVPV19DWkVzeGhfSDBuYXItZHZrLThQaFJRd1huNzJVUm1VWUREdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 435,
     "propuesta": "2026-12-11T11:04:15.424617+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-11T11:04:15.424639+00:00"
+    "aprobada": "2026-12-11T11:04:15.424639+00:00",
+    "publicada": "2026-12-11T11:08:29.269284+00:00",
+    "instagram_id": "17915497473669105",
+    "facebook_id": "1510843080900841"
   },
   "35fcdda0c5": {
     "publicable": true,
