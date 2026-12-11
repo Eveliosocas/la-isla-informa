@@ -4685,19 +4685,22 @@
     "imagen": "publicaciones/2026-12-10/298377c479.png",
     "historia": "publicaciones/2026-12-10/298377c479-historia.png",
     "reel": "publicaciones/2026-12-10/298377c479-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/eldiario-agricola/agricultura/narvay-quintero-entra-consejo-administracion-tragsa-representante-canarias_1_13728071.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-se-incorpora-al-consejo-de-administracion-de-tragsa-con-narvay-quintero-como-representante/",
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbm5JendzYkY4eFpXTmp6RnVfdmNaZjBIN05KT091cG9ablY1Ykhla0s0VnVydEc0dV9WYWhsclExbklVTXBaSnduMnUxN0tHcTN6eDJCLWhmWGNDYm5SeHFhTHQ5SHZ6TzhjTm9vbE8yUFMwZFlPWGs5by1mcXYtY2dmNE9Xa0FIQVI2eVdORHoyNmpqUUdYVkxnZWw4WVhzVlhfb1pqTHY3TnRrNWVlb2tGNjBmY3VxQUZCX1BkSzh3NXZDMEQ2TW43ZndRUlNtQWRlczZoNWdzbjlwSVUzeGpFMXd6Y081MzY2Sk10c9IB9AFBVV95cUxQMl9HQ2QyZjN0YnF1dUl6cW11cDZPel9ySEdjMDVqNFV2OUs1UERGSDJiRlZEM1Y3WXNadnFzamtyTG1kaEdMWkRxQmo0UkJNeVg5VUo2dDZPYUdzUFAzTkVsSWV1QmdXbTJRdjdvRWNkTXd1clRsY21vSDB0by1XMEJzWDljYzh5S3NYa2o0dkhFT1VqNldQRE0yQnc4N2Rzc2NYTHVyT1I4SkZ4cGkxLWd3TFRvRXZPS05OYnFhUS0xR3lyZ3JzSEktRHhCQ1owQWlhWGdDT3JBOG5tLWI2SG9yM1pYbVY4M3BMaENXbjZ6WFdN?oc=5",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE12ZndYUkdKWFlJVVVvLWxRRTBXcUpUalFGRlhxU3N2Z3ZkLTN0Z2NKYWp5bjQ0amtzSUxhR1lTM2xVSUJFTURnTWdRVWZDQUNoQ0ZFR3RITDhXemxJN3dLTGtVWXd2Q2ZDMi1lY2VTb1luTGs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 400,
     "propuesta": "2026-12-10T17:04:45.397063+00:00",
     "puntuacion": 23.0,
-    "aprobada": "2026-12-10T17:04:45.397083+00:00"
+    "aprobada": "2026-12-10T17:04:45.397083+00:00",
+    "instagram_id": "17999986374023614",
+    "publicada": "2026-12-11T12:16:18.370921+00:00",
+    "facebook_id": "1142118485290757"
   },
   "b599001470": {
     "publicable": true,
