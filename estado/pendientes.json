@@ -5340,7 +5340,7 @@
     "imagen": "publicaciones/2026-12-11/9b0706144f.png",
     "historia": "publicaciones/2026-12-11/9b0706144f-historia.png",
     "reel": "publicaciones/2026-12-11/9b0706144f-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/vuelo-gran-canariaviena-aterriza-malaga-posible-humo-20261210202136-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/vuelo-gran-canaria-viena-aterriza-malaga-posible-humo-cabina_1_13728658.html",
@@ -5354,12 +5354,15 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0pWcGc2NmlQeTc3N19UWE1mVk90OGhBenU2aUkxX1lEOVFZV3lvQkZHc1dPdGltWWhBSmQ1VVRQZ2gzSGU1RENoNjUzTlpwWW5xanNhR2ZPLVFSQ21pbUpBSXNYYmtPQnhjdVd1dFJfT2FGY213bzF2ZDlsbWJReWtDaWJrOVRlczlxZnJEUVVBM2tTYUhyYUVHQlA0N1hUVlNQV3JscEY3RXNrWUHSAbMBQVVfeXFMUElCb29xQjNGRzVMRnB3OFVsZGdULWc0X1lZdEhYcjN6VkZhRU5aRUVpVW55RTAxUzZzUVY4b2FTRk1wSDFocHlLNFpIRXRYWXdqTDFQaXZwa0FoM2h0dlJqZ3JvVjVKbXV3eW44ek4zVnh3a19Xa1Bxc0FWUU5zSmExa0FpcWFYOUF4V3pNdHBtdGhUQVRFT240WkNZMEFrckV4MC10U25XNkRacWxpbzJNOVk?oc=5",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQTVHZnBfNERVVlFMcG5pamVCSDRYakVPeWF3Vk00MDdhSFVRampxMXliU2kyNzRtOUxCVmdNT3QxU2cwa2otMVdBNzNVUzVvOHF2cFJmbjBMOERyb3FEbWtqT2U0VTRBZjNQdUM1WmJ2bGVVTUs0NGJWY3pFb0hVaUdwcHpDLWFiZWdDOTVKSnVoaDVIdnJJVVZ3bC1qV0swN3pLV3ZoUUE1U0pPc05rX1g3cGRaN0ozUm8yNFhTdklCRk5Vd0VWYjJNSWRIbXhudWkwOW5nQXNkamxWYVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 414,
     "propuesta": "2026-12-11T07:03:38.229222+00:00",
     "puntuacion": 37.5,
-    "aprobada": "2026-12-11T07:03:38.229243+00:00"
+    "aprobada": "2026-12-11T07:03:38.229243+00:00",
+    "publicada": "2026-12-11T08:04:21.205652+00:00",
+    "instagram_id": "18123417754763164",
+    "facebook_id": "122102254575575456"
   },
   "185ee68f25": {
     "publicable": true,
