@@ -4503,7 +4503,7 @@
     "imagen": "publicaciones/2026-12-10/cdd852b1f2.png",
     "historia": "publicaciones/2026-12-10/cdd852b1f2-historia.png",
     "reel": "publicaciones/2026-12-10/cdd852b1f2-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/guardia-civil-rescata-aves-autoctonas-canarias/",
       "https://www.eldiario.es/canariasahora/sociedad/guardia-civil-intercepta-santa-cruz-tenerife-23-aves-silvestres-enjauladas-asientos-traseros-coche_1_13727098.html",
@@ -4514,12 +4514,15 @@
       "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc2lLb3Q2M25mZDBWOEpOdVJCb2IzMnFMdF91eGpZdEFuQV9PRGxsWTJCdzRCZ09RYWVYeUUwaHRJMFpxd0FJbUdDQVNZTUQxdzlrQmExZ19udVUzb2MtMXhrUnlqZzA0UnZxLWd2Qmg3YVBTVnZCMEJRZXhpdHZFRWFTcjdXbUNRS09vVWlDR2NTMmYzcjlaVWIzOU1GMldBRWxJYXJZSWFMU2VXdDhySDlGSldYclh1NGVKRXc1cXYzaDdPZmZjV0RSbHZ5bHJrTGZ0a1haQXd5ZGJvdkJPWjFfV09wMDI0VDBvVXFXYTkzbk3SAfgBQVVfeXFMTnhvT3VjNHZWOWpHbmNNMVJTd0toLVNqNXV3eXdlSzJ0Tm9KeHRxdEdtYl9POVdYOVNzdTVfc2h4NzZBb09uZW00R0Fhb3lJbVh0dVJWMVFWaEowTVYwRXZOZXpjTTdpZ2V3ZjYzMWdiUVhBX3pVUW1yRTJkVjc2WW9CWWR3TlFONE1MNXlwQW44bWh1cThmOTJUTFI2UFcwaTh1NzRQTG40N3N1ZjQ5VFNBZkJkcXVINUxGQWdER19uUjhVaS16alA1NDVDU2lldFpZbDJpR1p2ZFVnR0pKZXlWMkJtdjltWWg1TE5WNTBKMHRtbklyYUE?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTGI0Q2xTbVdRUVhpb1EwdEVIbFY0Ny13LVpYSVRRSmhqS1htYjNkTWJTbEV4aUtUWjRWd0lzUmZZVjdSNTZLTXpBNGdkeS1oQ3doZ1JkMVMzblBXTFcwdlhmX29aanIyRlA2SENha0hxRmRfQ21qNS1lMG5fWWNKVXp4S2k0ODlwRTJzT2YtUmJXVUg2c0QxRFpFdGRUZzd3X01CTFQtLVN0dFVoaW1mNUx6V0hEdW5XZFo2dVJhSEpBSXJJWW5WLWJjQmtDVUpVa3diYkhtdHNHWjA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 384,
     "propuesta": "2026-12-10T13:03:37.950213+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-10T13:03:37.950237+00:00"
+    "aprobada": "2026-12-10T13:03:37.950237+00:00",
+    "publicada": "2026-12-11T09:16:07.021483+00:00",
+    "instagram_id": "18143698276628509",
+    "facebook_id": "1690997142504678"
   },
   "eeb953ffa9": {
     "publicable": true,
