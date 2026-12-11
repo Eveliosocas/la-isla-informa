@@ -4940,7 +4940,7 @@
     "imagen": "publicaciones/2026-12-11/af118acccd.png",
     "historia": "publicaciones/2026-12-11/af118acccd-historia.png",
     "reel": "publicaciones/2026-12-11/af118acccd-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/calima-queda-canarias-aemet-advierte-lluvia-barro-20261211070000-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/aemet-calima-en-canarias-2/",
@@ -4957,12 +4957,15 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ScWNJUlFReVZWMzFUZzdpSi1QLTZ5WFZOeDM3ZjVZak5GcGVFTXBzRjRJeXFRR0FOUF8tZlJORVBLcmFFbXdfU3BwT1A5dGhaSHBPNFh6R2J0QjMxWnJMOXJ3YXdQSE1ldjNJV0NBTnkwc2daZnNJZVZn?oc=5",
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ScWNJUlFReVZWMzFUZzdpSi1QLTZ5WFZOeDM3ZjVZak5GcGVFTXBzRjRJeXFRR0FOUF8tZlJORVBLcmFFbXdfU3BwT1A5dGhaSHBPNFh6R2J0QjMxWnJMOXJ3YXdQSE1ldjNJV0NBTnkwc2daZnNJZVZn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 422,
     "propuesta": "2026-12-11T09:03:47.555320+00:00",
     "puntuacion": 45.0,
-    "aprobada": "2026-12-11T09:03:47.555341+00:00"
+    "aprobada": "2026-12-11T09:03:47.555341+00:00",
+    "publicada": "2026-12-11T13:32:55.342169+00:00",
+    "instagram_id": "18406200967161054",
+    "facebook_id": "2195759964642967"
   },
   "5ad67ab83e": {
     "publicable": true,
