@@ -4480,7 +4480,7 @@
     "imagen": "publicaciones/2026-12-10/9a58b9503e.png",
     "historia": "publicaciones/2026-12-10/9a58b9503e-historia.png",
     "reel": "publicaciones/2026-12-10/9a58b9503e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/educacion-amplia-con-187-nuevas-plazas-la-oferta-publica-del-primer-ciclo-de-educacion-infantil-en-canarias/",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y1pJYmhQM1hBYUMyT1dJVlVHcnAtNFNZM3UydTIzSFRFeWhFalhBNlJ5V19LaUQ0V3hmbERvel9GbWRjeDhHdlZDUUdINFlDenBHUl9MNmdTN1NyWTFQcTAzc2ktdGpxUWRQbFY2aDJZc3Aw?oc=5",
@@ -4489,12 +4489,15 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y1pJYmhQM1hBYUMyT1dJVlVHcnAtNFNZM3UydTIzSFRFeWhFalhBNlJ5V19LaUQ0V3hmbERvel9GbWRjeDhHdlZDUUdINFlDenBHUl9MNmdTN1NyWTFQcTAzc2ktdGpxUWRQbFY2aDJZc3Aw?oc=5",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaWR0cV9tMjBDSWZKaGVfeHViVFFSVHpJVlRqc1BxRHE0bF9LcTFpdTBlUjZWMlA0YWI0bTc3cUV6aXVWZDJwaEcwYjZjcFZ4RTNCV21jcjgtaDJ4cW9FN0dVVTdIODdmMVpneHppdFVHbWQwa0FfYk4ta1JoeUJGalVwZzFNdkxYWUNtZDFwbF95QnZoc1lZY0pqZ01UZ1hBd3g2dlUwaw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 391,
     "propuesta": "2026-12-10T15:03:43.450124+00:00",
     "puntuacion": 25.0,
-    "aprobada": "2026-12-10T15:03:43.450148+00:00"
+    "aprobada": "2026-12-10T15:03:43.450148+00:00",
+    "instagram_id": "17948241933364020",
+    "publicada": "2026-12-11T11:38:18.143008+00:00",
+    "facebook_id": "1915109956503709"
   },
   "9b638b085e": {
     "publicable": true,
