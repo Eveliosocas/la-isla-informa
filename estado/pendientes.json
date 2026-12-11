@@ -4615,7 +4615,7 @@
     "imagen": "publicaciones/2026-12-11/5ad67ab83e.png",
     "historia": "publicaciones/2026-12-11/5ad67ab83e-historia.png",
     "reel": "publicaciones/2026-12-11/5ad67ab83e-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/hombre-anos-grave-tras-chocar-mediana-farola-20261210213830-nt.html",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGpqbmQ4Z0c3d05pR2JLbnlUNi1tVDVSWG1sd1c5aXJIYzFwTDE3dGdYSTY4T0ZCcFpfcDlxenpma29peUpkTE5JTHkwUkhnWnNMWnMyNFZzc1liX2JNcHo4bDlQXzRaN1dQemg2V2c5b215VkpmbHAyVDU0eGg4aEFOblFNZ2hEaUtfT05aUkFpVDcxcXN3?oc=5",
@@ -4628,12 +4628,15 @@
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUkwNWM0cnhBNEZnV0JDOXRVa0V3WFlHbFdLZmgxU0Z5YlRqekNJQmx6ZlFHQl91T0hfWlVPSHl2SnNlYjZ6X0ZnS2lGMTY0em0yYUg5amVETDJlOEd5X0xyb0Z3dURNalNHXzBJTWk1NXRaZFRtbUYyTGY5bktaYlZkRlFqUkFkZTBZVkJ4bERxQdIBlwFBVV95cUxQRjBfb1RodjhxMThDdk9yazg5V1dudkRRejkwYTZhTXZqOC1sOUVSNzZBN3VnUDVwWk81OVZGa2hmaWE1dFcyLTJFTWpRUFBiQ0pmeF8tb2RRLUZsUm45ZkxDb2lWYWlDeWRiOTJiS2pOcUV0Z3l5TVQtNWtWTzNYZDQtZmdxcWlhcWtqam9hV3VtNTdkMXo0?oc=5",
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmRHcDdsSkVrcnZrMXAyRFhkaFJWYzE1SmtfZzhLQkxkTENSaVZJNG5WaUZGNzR2RXdjZnF1ei1oM2o4RjRuN2kwb0NGeFdCdTZOa25scUJ5QmNlM19pZ2pxMkpiUm1ERzJxVGdCNjRoV2J2amExM3FJV3pIaF8wYVZrUEZtcGZW?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 423,
     "propuesta": "2026-12-11T09:03:48.243646+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-11T09:03:48.243668+00:00"
+    "aprobada": "2026-12-11T09:03:48.243668+00:00",
+    "publicada": "2026-12-11T17:07:13.571382+00:00",
+    "instagram_id": "18144508111724145",
+    "facebook_id": "1156827537085307"
   },
   "187b0535d8": {
     "publicable": true,
