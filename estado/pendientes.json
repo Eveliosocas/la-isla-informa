@@ -4643,7 +4643,7 @@
     "imagen": "publicaciones/2026-12-11/185ee68f25.png",
     "historia": "publicaciones/2026-12-11/185ee68f25-historia.png",
     "reel": "publicaciones/2026-12-11/185ee68f25-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-hombre-herido-tras-una-salida-de-via-en-gran-canaria/",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2xOejlIbHNYT3hlOVJvdWNZQW56VlZBc3dRcDBfaEduTHR4UDhJakNhQW9odGVMYjB2VlJLaGh6V1VvUUhabVY2anF2Wkk4UHp4TEswOGtsU202SHVNT0U1dGxXQnJ5N1NLSThiQnJZcFJKV1UyOVViUXFLQ1p3SGlpV01jM3RzTVNWWFFUWHB3ZEZHbGl2ZDFqbm5qQ0Z6Q21waVI1UDhsWlJ5UjEtbjFB?oc=5",
@@ -4651,12 +4651,15 @@
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFZMVUt3eWluTTdOM0c2THoxR2puZW5kQUF2WGV5T1dmZ3F0VDlTN2NKaUFucVF2Wmh2R0lNaVJVd3hVcFJJYzJlcVRvQlpWLVFTa1hTcmwwZHE4WUFpYjQzMngxZ2pkdEoyRFU3d0x2bkRnUnJnSFJZQ1hudnJxLXN3TlJjX2pFdDBwX25vb1Q4VEpNRGNNR3ZTWnc?oc=5",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2xOejlIbHNYT3hlOVJvdWNZQW56VlZBc3dRcDBfaEduTHR4UDhJakNhQW9odGVMYjB2VlJLaGh6V1VvUUhabVY2anF2Wkk4UHp4TEswOGtsU202SHVNT0U1dGxXQnJ5N1NLSThiQnJZcFJKV1UyOVViUXFLQ1p3SGlpV01jM3RzTVNWWFFUWHB3ZEZHbGl2ZDFqbm5qQ0Z6Q21waVI1UDhsWlJ5UjEtbjFB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 415,
     "propuesta": "2026-12-11T07:03:38.847884+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-11T07:03:38.847927+00:00"
+    "aprobada": "2026-12-11T07:03:38.847927+00:00",
+    "publicada": "2026-12-11T16:11:13.522519+00:00",
+    "instagram_id": "17935792599162253",
+    "facebook_id": "1136519832719920"
   },
   "0c5ccba5e5": {
     "publicable": true,
