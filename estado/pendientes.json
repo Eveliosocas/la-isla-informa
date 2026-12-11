@@ -4816,7 +4816,7 @@
     "imagen": "publicaciones/2026-12-10/fe35aa2f21.png",
     "historia": "publicaciones/2026-12-10/fe35aa2f21-historia.png",
     "reel": "publicaciones/2026-12-10/fe35aa2f21-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/alquiler-vacacional-canarias-nuevos-requisitos-plazos/",
       "https://www.eldiario.es/canariasahora/sociedad/gobierno-canario-vuelve-modificar-ley-viviendas-vacacionales-amplia-plazos-cumplir-requisitos_1_13727629.html",
@@ -4830,12 +4830,15 @@
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRG9zb2U2amx2N2paN25xMnhGSUlNaHJRTFlhdm1JVWxLZUwwTjRnNDV3UDRXSDJUUWl2bHZicFpOMzJqSVBWRjJ3blhaalZNSFB0SVhSV19URWJPbkZ1X0JGQ2U0TG1lV0ttVVNZc2dWODNuaHlYZUdJdG9zT0tFdXBiV0dmNDAzMjN0NFBOZEZsREFTc21BaE5KUUsyTlFrUlVwS1kyLUxlcnphbGlONDZzdVktRGFhWVFteXJLLVRER2ZRYnpyU0U4SU5HX3ZwLWg1a2lqcTFhSE9DU3FRc3JNUzVya1VMdEhyRA?oc=5",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjdfMzNaRWdFS2ExVThMQ3RVMG15eVZZYXBiQ1M0bUVfdUNaU21TSHE5V3pMV05tUTB2VHphSGVxZHg0MGo1dzJrNnhzYnJyOVVhQ0JwQlNweHl1d19kU0lRRWhYYW5KNURRWUVBQU0wakdKQ0tJeE9tY0RrN3Z3Yg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 390,
     "propuesta": "2026-12-10T15:03:42.479233+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-10T15:03:42.479256+00:00"
+    "aprobada": "2026-12-10T15:03:42.479256+00:00",
+    "publicada": "2026-12-11T08:46:29.080780+00:00",
+    "instagram_id": "18217936960315342",
+    "facebook_id": "1172881688792624"
   },
   "9a58b9503e": {
     "publicable": true,
