@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-12-11",
+  "estado": "preparado",
+  "preparado": "2026-12-11T08:00:18.152353+00:00",
+  "portada": "publicaciones/2026-12-11/matinal.png",
+  "imagenes": [
+    "publicaciones/2026-12-11/8ff49742f4.png",
+    "publicaciones/2026-12-11/9b0706144f.png",
+    "publicaciones/2026-12-10/fe35aa2f21.png",
+    "publicaciones/2026-12-10/c13e0d264c.png",
+    "publicaciones/2026-12-10/aemet56bab8d6.png"
+  ],
+  "titulares": [
+    "Aviso amarillo por calima en Canarias este viernes y sábado",
+    "Un vuelo Gran Canaria-Viena se desvía a Málaga por posible humo",
+    "Canarias amplía los plazos de la ley de viviendas vacacionales",
+    "Canarias mantiene la emergencia sanitaria de nivel 2 en El Hierro",
+    "Aviso amarillo por calima en El Hierro, La Gomera, Tenerife y Gran Canaria"
+  ]
+}
