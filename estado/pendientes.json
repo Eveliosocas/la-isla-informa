@@ -4723,19 +4723,22 @@
     "imagen": "publicaciones/2026-12-10/b599001470.png",
     "historia": "publicaciones/2026-12-10/b599001470-historia.png",
     "reel": "publicaciones/2026-12-10/b599001470-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sucesos/teleasistencia-enfermero-suc-logra-reanimar-nina-ano-atraganto-durante-convulsion-febril-adeje_1_13727727.html",
       "https://www3.gobiernodecanarias.org/noticias/la-teleasistencia-de-un-enfermero-del-suc-resuelve-el-atragantamiento-de-una-nina-britanica-de-un-ano-de-edad/",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTNIRms0dzd1bDZ5UVk1MWRwbXRSRW9BYUZibkIwSk5aaGZ0cEl5eVZRNnJWWjRCakdrNzJCamdYN3ZWLWtDYUh3WkJuZTVVS2pHRHI5ckVfWGdtd1NOckoyOHpqSFBWN0ZQV1Z0ZEcyZDEwSElGc2NaVDluQUd2RXgzRVRTV3JPWV8wc2hpQzhmMG1RT056NnJZbF9TVzhjZWlfWjlIckxnQ01PT2fSAbMBQVVfeXFMTV9WNC0wVElVM0trdHgwb0YyR3oySi1YN0EyM28ta1lwbUxvbWl1b1BHbVo2SjM0djRSMTJwamk5VXo3VzdYLUpmSk05eG5GUnUza1NmQ3VaQk9EU0VWTGZsSXNjVWlrVFo2ckJHWUxMX3pid2Fnb21TMTI1enloMEhuWHloZ2FTWHA5N0lVaXdXMmpzWkpjLThkTHFxaE9kV3huNXV6YU9OLWRQRTRKMXRCWEU?oc=5",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzlrOUJtaFNfX3dGTnZ2cGRDVWh1S3R0MGZqUnM0alFwakVFVlQ3eTRObGlSS1ZfNGUxenZ6Z2JVdUFJbEFRcUtDWnJmUmRLLXhsWUlWUHVOT2RhZmZSbzQ0bWFfY08xUkpNdWxLV1A0VUM1VnpLSGQ0WW03dnprUmtxZ3FGck1qZEt5NVowQXUyQ2FYN1d6am9yZGE4alZwZDFvQl9iMTdmamZvM0UyYnFiX3g4VldHQ3h2T1lnejJxUzlIdElVQ1VlbzXSAcwBQVVfeXFMTUs5azlCbWhTX193Rk52dnBkQ1VodUt0dDBmalJzNGpRcGpFRVZUN3k0TmxpUktWXzRlMXp2emdiVXVBSWxBUXFLQ1pyZlJkSy14bFlJVlB1Tk9kYWZmUm80NG1hX2NPMVJKTXVsS1dQNFVDNVZ6S0hkNFltN3Z6a1JrcWdxRnJNamRLeTVaMEF1MkNhWDdXempvcmRhOGpWcGQxb0JfYjE3ZmpmbzNFMmJxYl94OFZXR0N4dk9ZZ3oycVM5SHRJVUNVZW81?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 401,
     "propuesta": "2026-12-10T17:04:46.330680+00:00",
     "puntuacion": 23.0,
-    "aprobada": "2026-12-10T17:04:46.330700+00:00"
+    "aprobada": "2026-12-10T17:04:46.330700+00:00",
+    "instagram_id": "18113746033911798",
+    "publicada": "2026-12-11T12:55:56.872611+00:00",
+    "facebook_id": "1032027063280784"
   },
   "12d0967f8c": {
     "publicable": true,
