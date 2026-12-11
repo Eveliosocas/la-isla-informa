@@ -4719,7 +4719,7 @@
     "imagen": "publicaciones/2026-12-11/889c570121.png",
     "historia": "publicaciones/2026-12-11/889c570121-historia.png",
     "reel": "publicaciones/2026-12-11/889c570121-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-suma-cerca-de-13-millones-de-euros-en-ayudas-para-impulsar-la-transicion-verde-en-sectores-estrategicos/",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFdMaFZQbUMxSTlCblpRV29XLW9TNzVIMnBtc3hwNGRfb2JZci1sbllEWm96MnhkR0lWYVVjWnZkdkpMeVlLZWF6d0hnS3liNkg5aVhpYzRMV2hIS1pfZkpOVURqald2aHZxLWEzcnB0SWx5WHRhVXdpZDRLQnFQdlEzSkRTQmF1Z0JpV1JKT1IxWmVha25VVEFKczBfQVM4X21OVWtLRElsMDlRUG5kTGcwT29nRUg0S0U5OWtn?oc=5",
@@ -4729,12 +4729,15 @@
       "https://news.google.com/rss/articles/CBMingFBVV95cUxPczZLM0pOdmpVVkFfN0pBc2xmamtPOWU0VVhDQmptbnVhd3ZRRk9MN2xEVjlBcHNaR1JBdEVSLVB4eTZPblVrZk5hYnFhMTk2TGo2QjB1NXF0MzFkdjFrck9QeHNOMFBlTDdNbTVCd2NIa0MwU1gtUDNwWXl3c1NxVU5hTGhmYkoxR3pHaW9ub1pGZkpEb0Iyamx0WjlpZw?oc=5",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFdMaFZQbUMxSTlCblpRV29XLW9TNzVIMnBtc3hwNGRfb2JZci1sbllEWm96MnhkR0lWYVVjWnZkdkpMeVlLZWF6d0hnS3liNkg5aVhpYzRMV2hIS1pfZkpOVURqald2aHZxLWEzcnB0SWx5WHRhVXdpZDRLQnFQdlEzSkRTQmF1Z0JpV1JKT1IxWmVha25VVEFKczBfQVM4X21OVWtLRElsMDlRUG5kTGcwT29nRUg0S0U5OWtn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 417,
     "propuesta": "2026-12-11T07:03:40.802649+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-11T07:03:40.802671+00:00"
+    "aprobada": "2026-12-11T07:03:40.802671+00:00",
+    "instagram_id": "18646629448001945",
+    "publicada": "2026-12-11T16:51:06.471596+00:00",
+    "facebook_id": "3525130467690623"
   },
   "af118acccd": {
     "publicable": true,
