@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-11",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-11T20:00:30.810545+00:00",
   "portada": "publicaciones/2026-12-11/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Un vuelo Gran Canaria-Viena se desvía a Málaga por posible humo",
     "Herido grave un hombre de 53 años en un accidente en la GC-23",
     "Avanza el plan de recuperación del lagarto gigante de La Gomera"
-  ]
+  ],
+  "instagram_id": "17922842079544113",
+  "facebook_id": "1390198787520133_122102763291575456"
 }
