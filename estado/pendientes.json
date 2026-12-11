@@ -4657,7 +4657,7 @@
     "imagen": "publicaciones/2026-12-11/187b0535d8.png",
     "historia": "publicaciones/2026-12-11/187b0535d8-historia.png",
     "reel": "publicaciones/2026-12-11/187b0535d8-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzFOa3RRclp5Z1gxNlVxcGtESUZyLW5tZ3dscHpha2lYM1hzUTJGNXEtZVlCWkFGdjdaMHRDMUJrVlZVMjVVdWxpWEI0NUx0ZlFOemxMdWM4TzlzanlpZm5YRUFPYmR5cDBlWG9fQkozcmZ6RExNSVRCVF91Sk9jS09tRjhUMl9iTFBScVV1dnQ2VEpRX2JzU0lQWEpRMTdG?oc=5",
       "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbzkySWRvZ1FCNUllRnowU2ZuVjdLdzVnRTN4enUtb2RNd1NISHp3eXV5dG1nT2duQ0VJdmpBNHRPOTkzSXBEUVk5dVpDM2hjdFJCX3F6RlphaGx4TFhVeUczZ3FTVHQzd19HcWJRSVk0UzRfdnlSUWZwSFVMNjVCS1Q3bEZlcVItcGw2eTFyMG5zUTQwalhaNWU2bU4zcGF4c1BzNVZaMjBfTzcta3YzRnZzLVpSMlloX0g2R21FZFozUHRYTlFRa3liYVJRSFVJd3B3bncwRUstYVg3VkhnQ3RwUV9wcVczeEkzWU0wOGx2SllranozVmpISldSdWtPelE?oc=5",
@@ -4666,12 +4666,15 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcVVERmNWR01rRlNCZ3ZuNXdsQnJNdWVrdFBwZERzZWVGU0JkYllXTkNkc1pwUWQxX1ZXZ1hzTFk0MXRrQVZfR0dUWXdXZ01hU0RCWVdwVkRrOEZlU2NEY0FDVTBhRG9wNzBkbXY5WXRRT2Rrbm5majdKUTRGbW1NajhCY19rajBXcW1SWlQwRi1SN1BjYVlGZUp6UUFOeHdQUXp1NWhJYk85RUEtbDdIQzJrYmJobHBrX1Z4NmZJTTAwWC1KeXROTGxXUkNJejg?oc=5",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFIzRlFReGpmdF9DLTg0WmlBWjF6UXh1MUZVNUYzajJ0a2hxVlBjLW10cHpHWnhBQnRES2tzcGhISVBEdVJKUW4yVVBrM2tMWUZsMF9lNXl0UDJiMDBlRHFUU1NYX1hoZ25ZZlZQVE9tMTdtQW5vMVVURkN1SFFpVXNlNHpWN3E4WDJFeDZscjIxU3QweVZnQXh5UTd6SXFnLXBRa0M5aEZXQTJNREVkLXBhMDN5MTZDNE1kYU4wVjlURjl2bU1ETXdPQVBzcUU2Zk1DZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 424,
     "propuesta": "2026-12-11T09:03:50.072502+00:00",
     "puntuacion": 29.0,
-    "aprobada": "2026-12-11T09:03:50.072526+00:00"
+    "aprobada": "2026-12-11T09:03:50.072526+00:00",
+    "instagram_id": "18654576880050291",
+    "publicada": "2026-12-11T17:50:09.938101+00:00",
+    "facebook_id": "2029308074411895"
   },
   "011ce8bd52": {
     "publicable": true,
