@@ -4451,14 +4451,17 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 409,
     "propuesta": "2026-12-10T22:04:43.864524+00:00",
     "aprobada": "2026-12-10T22:04:43.864560+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-11T23:59:00+00:00",
-    "intentos": 1
+    "intentos": 1,
+    "publicada": "2026-12-11T15:23:33.412844+00:00",
+    "instagram_id": "18119922311022936",
+    "facebook_id": "2718696585212870"
   },
   "aemetad287389": {
     "publicable": true,
