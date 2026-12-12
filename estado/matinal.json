@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-11",
-  "estado": "publicado",
-  "preparado": "2026-12-11T08:00:18.152353+00:00",
-  "portada": "publicaciones/2026-12-11/matinal.png",
+  "fecha": "2026-12-12",
+  "estado": "preparado",
+  "preparado": "2026-12-12T08:00:38.406654+00:00",
+  "portada": "publicaciones/2026-12-12/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-11/8ff49742f4.png",
-    "publicaciones/2026-12-11/9b0706144f.png",
-    "publicaciones/2026-12-10/fe35aa2f21.png",
-    "publicaciones/2026-12-10/c13e0d264c.png",
-    "publicaciones/2026-12-10/aemet56bab8d6.png"
+    "publicaciones/2026-12-12/f303f98890.png",
+    "publicaciones/2026-12-11/4ed04197d9.png",
+    "publicaciones/2026-12-11/c4cc7f406d.png",
+    "publicaciones/2026-12-11/b006bff2ed.png",
+    "publicaciones/2026-12-11/80991d02af.png"
   ],
   "titulares": [
-    "Aviso amarillo por calima en Canarias este viernes y sábado",
-    "Un vuelo Gran Canaria-Viena se desvía a Málaga por posible humo",
-    "Canarias amplía los plazos de la ley de viviendas vacacionales",
-    "Canarias mantiene la emergencia sanitaria de nivel 2 en El Hierro",
-    "Aviso amarillo por calima en El Hierro, La Gomera, Tenerife y Gran Canaria"
-  ],
-  "instagram_id": "18001299498110550",
-  "facebook_id": "1390198787520133_122102253957575456"
+    "Heridos leves en un choque entre una guagua y el tranvía en Santa Cruz",
+    "Santa Cruz de La Palma tendrá 55 viviendas de alquiler para jóvenes",
+    "La Palma recibirá 952.279 euros para 17 proyectos de transición verde",
+    "El TSJC rechaza suspender el traslado de una menor migrante a La Rioja",
+    "Herido grave un hombre tras salirse de la vía en la GC-23"
+  ]
 }
