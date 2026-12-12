@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-12",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-12T08:00:38.406654+00:00",
   "portada": "publicaciones/2026-12-12/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "La Palma recibirá 952.279 euros para 17 proyectos de transición verde",
     "El TSJC rechaza suspender el traslado de una menor migrante a La Rioja",
     "Herido grave un hombre tras salirse de la vía en la GC-23"
-  ]
+  ],
+  "instagram_id": "18102703934425860",
+  "facebook_id": "1390198787520133_122103155235575456"
 }

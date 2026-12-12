@@ -5369,7 +5369,7 @@
     "imagen": "publicaciones/2026-12-12/f303f98890.png",
     "historia": "publicaciones/2026-12-12/f303f98890-historia.png",
     "reel": "publicaciones/2026-12-12/f303f98890-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/heridos-accidente-guagua-tranvia-tenerife/",
       "https://diariodeavisos.elespanol.com/2026/12/accidente-guagua-tranvia-santa-cruz-tenerife/",
@@ -5391,12 +5391,15 @@
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2Z1V1pTQXlnRWpEVHFNRUEwaWgwWUhFZmRuREg2Q0RQWER2ZHNfTl85LXp3M1N5blJCLUJXbFdEZk1zZ2FLVjFGclRhYVRzMURZUTlmU0EzdWFzY3ExS0k3NzVQOGdYTW9DQWJ5Y0JmUUl4YTVQSVBETXh3TGVVVzNR?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUotMlprQ0Z6WmNwSFZmMkFReXJwXzd2bUJiLTRzRW9vQXRGV2VfQkdkR3ZTV1REVS13RlltbHFjSUdxZndiQ01WRnVRaW1EeFpaamFTSFBaaDBLUndxdERremxuX3d5NWtJRVcydDVWVnpkMV9nbjN4bkxFY0FvYlEzeXJTTlFESmV0ZHNsRdIBlAFBVV95cUxNdm1hZVotRTh6aElVQTd3cHg5UUdFczFYT2FxdlVDOG5mQ3F6R0VDT19kajFvMXBhamhFdkI1SVlaY2FUdXpuZEhOVkVSSWR4TzlvQUNGaUloOXVmdXBwd1dNUnF0OXFUYTY4UTYyRlRVdHBBNDRLNnlLU2VSSmNzMWwteXFPZ0trV1B0Vy1wVDZxRDBI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 468,
     "propuesta": "2026-12-12T07:04:26.260558+00:00",
     "puntuacion": 44.5,
-    "aprobada": "2026-12-12T07:04:26.260580+00:00"
+    "aprobada": "2026-12-12T07:04:26.260580+00:00",
+    "publicada": "2026-12-12T08:04:28.065171+00:00",
+    "instagram_id": "18406680739200941",
+    "facebook_id": "2307764286828409"
   },
   "05d77da147": {
     "publicable": true,
