@@ -4655,7 +4655,7 @@
     "imagen": "publicaciones/2026-12-12/f21fedd439.png",
     "historia": "publicaciones/2026-12-12/f21fedd439-historia.png",
     "reel": "publicaciones/2026-12-12/f21fedd439-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/angel-victor-torres-senador-designacion-autonomica-sustitucion-20261211184637-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/torres-senador-canarias/",
@@ -4670,12 +4670,15 @@
       "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUVFUbVZkOE5yUndBdndSVjluaGtXdExuXzVEX1pWRFRLWnRDOFpWX0RnM09tVFNRQ0hzTS1EckUxVFQzekJ1Mk9aQi1qcEtsUmZFdlJnUWFsT3RORVNNcF9TN010MnNUUW9Qek44WlUxWkRWYXhOblRSRlBhOFVEOHlGMVNDWDRHZ04xU3AzcXloRENnZ2FxUEttVUx0RTJXNGEwTVpha3J3TjRHM2RMb0JIb1habzA1WnFsbXAyNDd3WlRqeG9ldVY5cXBXTUlLbzdpUU9FWUV4b2xJUDVxWUNYWmVwc3BwSUNFVVJHeFltZlBTVmpsMEJ30gGEAkFVX3lxTE9WTnZYZTlFdXQySmxrZVJybURwUmRRN2Ftd1UtMTVmdm9JTlBGUGdLTnI5WjdZeVMxUWhpQW1NMm5OZVNBT0VEUkkyakpXU25BVUtOOGlTNDhORVFiaGtCdEpsN0FjOFR6MWpTdEh1NXNQS3lQRUpfaG42akQ3b3FqeVU2WjZYSlZOQ1d5TnVJM1JRa2RVSkw2VVk0MmFHR1JSREtqdmhDX3ZNSmJIYm43Tkg2VElHZUxxdFQ1S3I2RnlPY0UyVWhSMFpQUHJLRm9wUEkyc2U2YmxsVUNfN1oyZ2t0TDZJeXJpNk00YXZnR19lYmduTmVHU2dXZk5wc0dzVmtu?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaEI2dHpaU2xUYk92aGY3NjA4Q0VKUUViZ2hjVGdyZ09Yc011YjRBekhqQkJ0bWRLOWpwNXhXaURFUFRGU0RXeVBRNWVMSzlVUmNPN2Q4TGlFeE9IaXN2ZXpKSF9kc3ZlS3UxaHRrWlN3VXV5VDdEQ0xjUWIxY1BRaWZobkNSbEROUnF6ZURkakhhZk9EMHlZWG0yY0FKa1JWR0lKWV9OTEQ2dS1kSVhuSDNkajFmV2dIekoxSjdhYXNWd9IBxwFBVV95cUxPSnpnaGdwWVcyYm81ZVF5aFJXQVFRcGFfd1BEZnRDZzNfblUydW4wRlhUQUp3d0xIcWlraDh3WjhDWW9GTVloZGNsY1V2SDFpelAydmFNWms0MTRZanNPOEFIVEpkaFNUbFNZNXZFVFdhUkYyUjZub25LZGdUaF9iLWNUYXp2Y0VuWnRQUFRJWWlfMlA1djA4QVY1UV9zWlJPbHJwX3BUS3RlclpXTERXeWxaUnNfeVBmRVhXa0gtY1lHeFlpelpV?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 472,
     "propuesta": "2026-12-12T07:04:28.696450+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-12T07:04:28.696470+00:00"
+    "aprobada": "2026-12-12T07:04:28.696470+00:00",
+    "publicada": "2026-12-12T17:10:24.128111+00:00",
+    "instagram_id": "18112920590211057",
+    "facebook_id": "3279608038915460"
   },
   "0082770277": {
     "publicable": true,
