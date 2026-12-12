@@ -4504,7 +4504,7 @@
     "imagen": "publicaciones/2026-12-11/6e4b2e20bb.png",
     "historia": "publicaciones/2026-12-11/6e4b2e20bb-historia.png",
     "reel": "publicaciones/2026-12-11/6e4b2e20bb-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/accidente-guagua-tranvia-santa-cruz-tenerife/",
       "https://diariodeavisos.elespanol.com/2026/12/belen-municipal-santa-cruz-tenerife-navidad-2026/",
@@ -4519,12 +4519,15 @@
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDhqbGU1N2ZOR245eUZ6RXJkNlNWQ09xRlFpUWJYd09KN3FIQnhHamp1RVdUckVUOWtMY1dtbVlWekZEU0tCbHpuTnRIYVY2LW52UGYzQUNudGUyY3htTkJqV3p2ekNXTHZaeGI5QS1kR0VRai1BX3Blb2N0WE5tUVVrUUg2R3hfeTBQZlpTYklsV1l5VWtnN0tFUWNQMVZ1Y2NIbTVPRzdrMFnSAbABQVVfeXFMUEpyT0hjWi0wVzAyTVQ3c0dsUmY2bV94RXYxSFcxdHM5NG05WUxxc0tQcE5pUkJjU012dWRRQmVVOE80VW5NenpWY2QwelFHR3dGUmFWaHVyYUljNUpBejB1VWZ4NmZuWDFaemZ0SmxqWU40VDBfNkVrcHVfOVNmSXdRMHFPM0ZRLWdHdF9WRm5aS1l5ZnV0UVhMb01NRURCWEdiNFJ1c0ZBT0VFMHFzaEE?oc=5",
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2Z1V1pTQXlnRWpEVHFNRUEwaWgwWUhFZmRuREg2Q0RQWER2ZHNfTl85LXp3M1N5blJCLUJXbFdEZk1zZ2FLVjFGclRhYVRzMURZUTlmU0EzdWFzY3ExS0k3NzVQOGdYTW9DQWJ5Y0JmUUl4YTVQSVBETXh3TGVVVzNR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 461,
     "propuesta": "2026-12-11T17:03:33.786795+00:00",
     "puntuacion": 35.0,
-    "aprobada": "2026-12-11T17:03:33.786814+00:00"
+    "aprobada": "2026-12-11T17:03:33.786814+00:00",
+    "publicada": "2026-12-12T15:15:38.095338+00:00",
+    "instagram_id": "18423940639086793",
+    "facebook_id": "29444196025238064"
   },
   "6d42555eae": {
     "publicable": true,
