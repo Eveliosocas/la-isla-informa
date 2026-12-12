@@ -4859,19 +4859,22 @@
     "imagen": "publicaciones/2026-12-12/02b3bcebb7.png",
     "historia": "publicaciones/2026-12-12/02b3bcebb7-historia.png",
     "reel": "publicaciones/2026-12-12/02b3bcebb7-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/educacion-logra-situar-el-abandono-temprano-en-las-islas-por-debajo-de-la-media-estatal/",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0VXRmlEUzVYdWZqZTNDMllJTzZ3VUxwSFJQYUZFQTV4RG5QY2JuRnNjSWJIU3Z2RGJnTUlnSXlWeDRURS1XWEctZ0xaLVFSVVpVS0RrcjR6aWxMU2xWRy1hYUQwT04tSE43Mmh2UlZJUnU0Y2txdkJPSmhHUjlmWGV3NjN5WGFJSzVDYnpqNkU3bkVMRk1ITkU4RXhWNVF5MzNrVXJ1a0dfQWsxS1dUUEQxazlDOVo0c1htcUhNX0xqQTTSAcgBQVVfeXFMUENGYkcyWVFuOVJpX3VjRFdmbDVLdGRnN2VzTVdvM3RyV2F1dlYxcVpaLTNfZEwxN0NxMzFZT0dmS0ZMVUlnbERiRkxHU1c0YVAzNlZkZjRUbUJ6YVBaSFFMMWtQSi13MHBBZWNkYU14S3VFVm1WNFNhRF9VUktWY3JiU1Q0emZWTWRFMkppaG9fQWhPb21saXhmWHB4RTB4alpsV3NudmNQdThXYnZGQmI3UjduVVdCbnNMeFNUOEREaUVDUFBENW4?oc=5",
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVkFUVXNBTnBBN0pEd1FpSjJEV3d4aVNub01KSmFHVHhHVlV3MVhjYklHOUV6UTFuRDAxYnVxeEppRzhpamFCcHVjb2dEMGUzcFU3cEJ5YzFrODlkbVpfOHlKUXE2cXphSlhuS2p3OVN3M3NxUU53aWttRmhEYjRGTGpMdkZBNTJBVzFKMGNic1Q1UnNQNVFjZmotYXNHQ3ExQUFwSnQ0MGRsWjNBajFxZWVidVlyQ1IyNU1hU1NGX2VxUnpsbTZVQ21aOHJON3EwN1BvMEptLVU5dmJtdkthdXhyOWg?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFRoYzlRVkVlNEF2c2tydmdCZjI0R0VHb0tFYzRHX0lsb3lpeXhKZXpiYmVwRFZvejcySzNQYTlYSHQ0MUJEN1ZKVGJWTjk0S05XR005RHVjd1hkM0pRZ0JqWHVoWV8zVzNlVWhRU2NvMy1HVm5SZjlVMkx6S0Q1R3hvcFFHWXk5N1NxWUcxZGJGRHRUY2ZaejdWY3F0UU5rNV9ndnl5U1pqOEhkQ1dEOUxBQThxa3Z6MUHSAb8BQVVfeXFMT1YwVEFkWG11dERyNTZSemNuWkVLMy10VnlfeW9rQ09ZdXdXYzlfUW5OZmR3VVphRU44cmlsb3E4V0dMRjF3SGZwU3pzLWZHMThibXgzdkduaGt2TUNJbGlDX0poa01UMkdCTzdjUFU0ekNVcTlmYTc5M0xuVFRSSVlnbmwxazBCbDBVZFlYenY0aUdRZUpna3FFdHRDb0RsZWRKNVdBelFyVW8waFpUblAzdjBsYUxSM0gxMzkxcVk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 480,
     "propuesta": "2026-12-12T09:03:47.476524+00:00",
     "puntuacion": 21.0,
-    "aprobada": "2026-12-12T09:03:47.476549+00:00"
+    "aprobada": "2026-12-12T09:03:47.476549+00:00",
+    "instagram_id": "18184458532439565",
+    "publicada": "2026-12-12T18:36:07.855347+00:00",
+    "facebook_id": "1918425572860134"
   },
   "aemet1b040428": {
     "publicable": true,
