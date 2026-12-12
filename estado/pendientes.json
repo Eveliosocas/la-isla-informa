@@ -4972,7 +4972,7 @@
     "imagen": "publicaciones/2026-12-11/4ed04197d9.png",
     "historia": "publicaciones/2026-12-11/4ed04197d9-historia.png",
     "reel": "publicaciones/2026-12-11/4ed04197d9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/viviendas-alquiler-asequible-jovenes-la-palma/",
       "https://www3.gobiernodecanarias.org/noticias/manuel-dominguez-presenta-el-proyecto-para-construir-55-viviendas-industrializadas-en-santa-cruz-de-la-palma/",
@@ -4992,12 +4992,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTHZMSEN1dTA0ejhhQnBhSi1KeFZ0Rm5SZmtDVzBfOEY1UWdjU21JVDlSOWRwWmdoQ2psMEVCOHFSY3VwVHUxQVVNMTE2WlpRV3VpQ3BrdUwwQUtSdnRoTWJfUm14dFd3SmJ2d3F4QUdBc2N1QnhEV0RIOC12eUw4YU91Q0hmMmdUU2s2NW9ieUNsdTJZS2lGa0k5MW1Ga2oyNUZ3Mk1wZzFPc19EbVBia3NyUG1jMHpYTGhJbmFUVlRua3dHekxsMHJvYnB4RTJVcjN2czZQWkJLZnJJUnNUNGc3QXM?oc=5",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iRncwTDZhTEVxenZEbndSVWR1dndoY0VMNjN2RmhGMU9TUXQ1MXNlMklOVEVTczU4dWZ3YkQyYlUwLWR0Q19McEMtOXBDMEhiVmdsVjBKaVd2bHVFOXA0N1lQbXpYV0hTcGR2Y0oyalc5ZFBGT0Zv?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 451,
     "propuesta": "2026-12-11T15:04:10.587862+00:00",
     "puntuacion": 43.5,
-    "aprobada": "2026-12-11T15:04:10.587883+00:00"
+    "aprobada": "2026-12-11T15:04:10.587883+00:00",
+    "publicada": "2026-12-12T08:33:32.690368+00:00",
+    "instagram_id": "18136606030776362",
+    "facebook_id": "1732045648592362"
   },
   "c4cc7f406d": {
     "publicable": true,
