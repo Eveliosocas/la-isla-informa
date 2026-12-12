@@ -4550,7 +4550,7 @@
     "imagen": "publicaciones/2026-12-11/6d42555eae.png",
     "historia": "publicaciones/2026-12-11/6d42555eae-historia.png",
     "reel": "publicaciones/2026-12-11/6d42555eae-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/economia/canarias-relevo-capital-economia-social-2027_1_13730802.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-asume-el-relevo-como-capital-espanola-de-la-economia-social-para-el-ano-2027/",
@@ -4560,12 +4560,15 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE55UHNiekk4d05zb3dDN21HVU5LOUpTSlZQdXNFS0lLM05QQjZZd2JKaUVNS3NWZEVfaTdUUm1TZDF4M0NVZEl2OC1kbFFVemhZNE44QmtRTnpCSTAxSmNnX3FlZDMteGFBcUJVaUx3cHRHM1JkTzRUZnZR?oc=5",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONEVUa3Y3MmRfaG8yU0VtUEhXRWVSQVFyQXNweXRqeHVpWTQ1VVVieFNQLS1tdzBHVExlYXBna3ozOHNhaWZQcmdxZDJsaDBPYk43R3FQRjVsb05nZzNGRDd6RjBwbDU1enBpbk9IQkI1VTBEOE9YcEtGcnY1b05vcXM0ZjJLak04MEl0Qkt5T2t2cHRrX2cyS0xyYkMyTXU4NDVKLVpiRG1PMDjSAbABQVVfeXFMTlg5N0N3Y2tHU29xQUM1ek1HSUNLWFB2ejl3bkZ3RHg4NmRaS2N1WXNoWUNNb3JhbFdubUU0ZFFlX2tjSjM0Z2xOYVZ3blVlNmdmNGM4c1lXX3lqbGNkbERFZHg1aldtVVhFVEpoZDk3amdUZFdxVzl6dExwRTAxSHFsNWI1YjZqV0RwSXNJZHpsYzRBQXpUU0J2RGJyclZjUFVpOWtKQ19XYU5BdTFLN1Y?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 462,
     "propuesta": "2026-12-11T17:03:34.716510+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-11T17:03:34.716530+00:00"
+    "aprobada": "2026-12-11T17:03:34.716530+00:00",
+    "publicada": "2026-12-12T16:00:24.884867+00:00",
+    "instagram_id": "17983389450153116",
+    "facebook_id": "122103525171575456"
   },
   "6abb2ea5cf": {
     "publicable": true,
