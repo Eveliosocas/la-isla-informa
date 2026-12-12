@@ -4819,7 +4819,7 @@
     "imagen": "publicaciones/2026-12-12/f0a4d14262.png",
     "historia": "publicaciones/2026-12-12/f0a4d14262-historia.png",
     "reel": "publicaciones/2026-12-12/f0a4d14262-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-scs-celebra-celebra-manana-un-maraton-solidario-de-donacion-de-sangre-en-gran-canaria-y-tenerife/",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVFrcFM0VXBIOEJHcTYyVWNTR0JDRUJfMXlWdklyQXdzX0ZSY1FLN3Q4WGpJRXhiNmtlc2l1Sm8xM1g0ZGZER2dvMUZJWm51ZEw0Z3IxRTNWOWNYMUotWFA3RXBMekNvV0M3QlQxWC1XbU9UQXpEVWpSZkY5eWhYY3p3OVpEM2JMcWtkRF9B?oc=5",
@@ -4828,12 +4828,15 @@
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVFrcFM0VXBIOEJHcTYyVWNTR0JDRUJfMXlWdklyQXdzX0ZSY1FLN3Q4WGpJRXhiNmtlc2l1Sm8xM1g0ZGZER2dvMUZJWm51ZEw0Z3IxRTNWOWNYMUotWFA3RXBMekNvV0M3QlQxWC1XbU9UQXpEVWpSZkY5eWhYY3p3OVpEM2JMcWtkRF9B?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSl9ZRWg5U3FQcU1fRXlyQldkcVlMU1FoblJNRFFxM0gwRm1zNkIwdFpkUHlnUml1c1pveUpoaXJFYUY1bm4zU2dXYUJydm52dXM5bE1Idi1wSGd2dWR5QnRGekE4QTNuRzlPd1FfdjAxaXpndXRqNV92dTR1UzQ5NHF4eUFlN0Z4TG44OHItNG9ITVBGaDMyN1dWYl9nM1MyVFoyRFl5eks5UUdvb0lXVUZJMk9nQXR5Y2M00gHAAUFVX3lxTFB5RHJ0cFo3Y2NXYzA4bHpwbVhreUtQQTJnMUdEeG5TU0Zma1RtSU5FRU13UkhYUjlmaG5xZTl4OE54LVF2SkxzY0ppUnJJNi1nX2ZyLW9OaERfb3Fubk5ZVE5pRlZQdEw5cnI4ajZSSFZxNHVaTUtsMEFaZ0tJNTUwSUdaWGVTVzFHOU5LYWhZMTZrZXNQOFFsZjg4a2FIcDhRVEZFTTRWV3lDSHp0X3NVOFNyU3FOeGhPbEhxOUVVeQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 479,
     "propuesta": "2026-12-12T09:03:46.475096+00:00",
     "puntuacion": 22.0,
-    "aprobada": "2026-12-12T09:03:46.475120+00:00"
+    "aprobada": "2026-12-12T09:03:46.475120+00:00",
+    "instagram_id": "18111577229576155",
+    "publicada": "2026-12-12T18:10:13.100178+00:00",
+    "facebook_id": "1167285315658938"
   },
   "02b3bcebb7": {
     "publicable": true,
