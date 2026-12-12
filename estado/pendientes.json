@@ -5023,7 +5023,7 @@
     "imagen": "publicaciones/2026-12-11/c4cc7f406d.png",
     "historia": "publicaciones/2026-12-11/c4cc7f406d-historia.png",
     "reel": "publicaciones/2026-12-11/c4cc7f406d-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-palma-contara-con-casi-1-m-de-euros-en-ayudas-para-las-administraciones-que-impulsaran-la-transicion-verde/",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhWnFLVHFVN09vVnBJN3dtNkFMUnR6M2NzTDlGWUFCN0dlREphQTBFTGdDcDcyMHM2Um9DblRmaVU1OWJQX0pQZ191RDdaZW84b2NrRFRYLVpub1FBSDd1QjFMZVlIdnkyMS00Z1RBVklxT0E?oc=5",
@@ -5038,12 +5038,15 @@
       "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcVBBZVhfNGIxYXE3dFdNZ0plSnRScy1ka2p2dVRSV0VJcEJXdHRYTW1tOGZPZ3FjYXZPVVdRcWlBeFR4UjFzMHJwX0RRWi1sZThqTUtIcm1MTEpHeVZLNk9MdE1HeGhQZnRKSm1UT1ZhR1Q0UVlYclduNDhjMFRNalZpT29xc2hDb0VxTXZKcFM0dHdKRXV2QkFsMEtjWS1OR01Ga2VmakU0QW55T2lGUXFseFA1WGU5NkpIRGhoWURtUC1DMXZCd1pMLVhOcndrOUxZYTBCSUNrR3IwMWRBTWFmZjhBMVVoVXRvTWVHSUFQVFd3TUHSAfsBQVVfeXFMUEt1cDdIbmx1aEdHWGQyOXNrZUoxTm5YRE5FaVNPYkY3eEROTnlsTEpqeTBjVFFMUnBYUEdBZ3BRMVVhNFhyVkdIZEY4X3NRWGdYOXFlYU9pQjV6ZVFBYklpSWZWTVVjSWxkX1BKREdKTG4xblJuOW91V2xmamxXUGpxLTRPMUcyMkdPQ0lDTlI5UFUxaWxJb2pzcTBfa2FlU1huLUZuSVFGMFpWeklDajg0Y2dNSjRqOXlnYzV5M25SOWQxTXBCa21VOGloNm1SUkVidEVvVDJVRDBYT3cyR2lkVFhBYm1vYmJRWlNVSk5JdlhKQUlpTEkwMXM?oc=5",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeS1fNk9JT1I2NzFpMzBUZ0c1ZEVqYmh4SzRmZmJVbFVfMFc3NVJ3VEpGNXpFVmZHNWxwZ19iY2x6LVh2MVFIYWVnTEdLT1cwczRoRmZFeW1VREY0cF9YbU5yUDdkSXdFMDBDQzU3dlM1VFU3b0FDNVh2QTFIbXFYdTczQUhwSXpyVlI5YXNkdGlheHRVXzI0R2NwZk5Eall3WXFUaEhIOWxhRk1RM09heV9KTmNXYlY5QVE0OFRYZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 452,
     "propuesta": "2026-12-11T15:04:11.727368+00:00",
     "puntuacion": 40.0,
-    "aprobada": "2026-12-11T15:04:11.727388+00:00"
+    "aprobada": "2026-12-11T15:04:11.727388+00:00",
+    "instagram_id": "18143396974725291",
+    "publicada": "2026-12-12T08:58:14.287030+00:00",
+    "facebook_id": "1858500498723430"
   },
   "d8d8d9886b": {
     "publicable": true,
