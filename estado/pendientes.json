@@ -4781,7 +4781,7 @@
     "imagen": "publicaciones/2026-12-12/af2639ac03.png",
     "historia": "publicaciones/2026-12-12/af2639ac03-historia.png",
     "reel": "publicaciones/2026-12-12/af2639ac03-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/casi-mil-pacientes-se-han-incorporado-al-programa-de-prescripcion-de-actividad-y-ejercicio-fisico-actividate/",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHFXSHRrZ1hxbHo5MmdqZEQ4OEhTREJkOG5COE5iZGVNT3hEeF8wcGQ3QlRCdW8zUEYxSjN3YmE1ZlBKeDVsUjVXa1JDa3NqaE5jdUx1UlRsQW04U1lGYVhRdlo4elhQTXRFTnBodFdzUDh6aEVqeGxBU3Z4ekxLVDhicU5PWDg?oc=5",
@@ -4789,13 +4789,16 @@
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2ZhZC1hcnhyaGtEeTQwQXBYSk9RZTVONzdfS08zMThvYnVXNHlVZlZmTmZ6WnJHSlM3NzJDeU5iYjRfc3h1c05RT2k2YWtsQnNzaDFNUUFwZWZDX0RveEhlbldoOGRTSF9DQzYyaEh3ZmtxUXZEdXZPNjZUNV9FYWRCTC1sajN2dm9fV2RHVnhTOEhETnE1NXNrLUE?oc=5",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHFXSHRrZ1hxbHo5MmdqZEQ4OEhTREJkOG5COE5iZGVNT3hEeF8wcGQ3QlRCdW8zUEYxSjN3YmE1ZlBKeDVsUjVXa1JDa3NqaE5jdUx1UlRsQW04U1lGYVhRdlo4elhQTXRFTnBodFdzUDh6aEVqeGxBU3Z4ekxLVDhicU5PWDg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 478,
     "propuesta": "2026-12-12T09:03:45.776042+00:00",
     "puntuacion": 23.5,
     "aprobada": "2026-12-12T09:03:45.776065+00:00",
-    "intentos": 1
+    "intentos": 1,
+    "instagram_id": "18121533224113531",
+    "publicada": "2026-12-12T17:50:42.420588+00:00",
+    "facebook_id": "1193188713274213"
   },
   "f0a4d14262": {
     "publicable": true,
