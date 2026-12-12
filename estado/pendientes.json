@@ -4794,7 +4794,8 @@
     "telegram_mensaje": 478,
     "propuesta": "2026-12-12T09:03:45.776042+00:00",
     "puntuacion": 23.5,
-    "aprobada": "2026-12-12T09:03:45.776065+00:00"
+    "aprobada": "2026-12-12T09:03:45.776065+00:00",
+    "intentos": 1
   },
   "f0a4d14262": {
     "publicable": true,
