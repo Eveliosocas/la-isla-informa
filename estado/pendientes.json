@@ -5573,5 +5573,77 @@
     "propuesta": "2026-12-12T09:03:47.476524+00:00",
     "puntuacion": 21.0,
     "aprobada": "2026-12-12T09:03:47.476549+00:00"
+  },
+  "aemet1b040428": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por lluvia en La Palma",
+    "resumen": "AEMET activa el aviso amarillo por lluvia (lluvias) el domingo 13 de 12:00 a medianoche.",
+    "isla": "La Palma",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por lluvia (lluvias) el domingo 13 de 12:00 a medianoche. Zonas afectadas: Cumbres de La Palma, Este de La Palma y Oeste de La Palma. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaPalma",
+      "AEMET",
+      "Lluvia",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-12/aemet1b040428.png",
+    "historia": "publicaciones/2026-12-12/aemet1b040428-historia.png",
+    "reel": "publicaciones/2026-12-12/aemet1b040428-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 484,
+    "propuesta": "2026-12-12T10:29:11.111418+00:00",
+    "aprobada": "2026-12-12T10:29:11.111436+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-13T23:59:00+00:00"
+  },
+  "aemetde6e37f3": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en Canarias",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el sábado 12 de 10:00 a medianoche.",
+    "isla": "Canarias",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el sábado 12 de 10:00 a medianoche. Zonas afectadas: Norte de Gran Canaria, Cumbres de Gran Canaria, Este, sur y oeste de Gran Canaria, Lanzarote, Fuerteventura, Cumbres de La Palma, Este de La Palma, Oeste de La Palma, La Gomera, El Hierro, Norte de Tenerife, Área metropolitana de Tenerife y Este, sur y oeste de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "ElHierro",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-12/aemetde6e37f3.png",
+    "historia": "publicaciones/2026-12-12/aemetde6e37f3-historia.png",
+    "reel": "publicaciones/2026-12-12/aemetde6e37f3-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 485,
+    "propuesta": "2026-12-12T10:29:11.771117+00:00",
+    "aprobada": "2026-12-12T10:29:11.771133+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-12T23:59:00+00:00"
   }
 }

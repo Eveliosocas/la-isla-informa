@@ -62,7 +62,35 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-12T23:59:00+00:00"
+    },
+    "lluvias|202612131200|202612132359": {
+      "rango": 0,
+      "zonas": [
+        "Cumbres de La Palma",
+        "Este de La Palma",
+        "Oeste de La Palma"
+      ],
+      "fin": "2026-12-13T23:59:00+00:00"
+    },
+    "polvo en suspensión|202612121000|202612122359": {
+      "rango": 0,
+      "zonas": [
+        "Norte de Gran Canaria",
+        "Cumbres de Gran Canaria",
+        "Este, sur y oeste de Gran Canaria",
+        "Lanzarote",
+        "Fuerteventura",
+        "Cumbres de La Palma",
+        "Este de La Palma",
+        "Oeste de La Palma",
+        "La Gomera",
+        "El Hierro",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-12T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-12T09:58:05.928928+00:00"
+  "ultima_comprobacion": "2026-12-12T10:28:48.456256+00:00"
 }
