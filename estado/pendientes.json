@@ -4454,7 +4454,7 @@
     "imagen": "publicaciones/2026-12-11/8f347b5caa.png",
     "historia": "publicaciones/2026-12-11/8f347b5caa-historia.png",
     "reel": "publicaciones/2026-12-11/8f347b5caa-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/economia/cabildo-logra-recuperar-33-hectareas-superficie-agricola-2024-2026-palma_1_13729528.html",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxObzA2YzA0SnFZOFdhbFlULVQzcXA0c3J2Ti1yX2NHanpBd2lvX21qUE5FeW85UE9nVWR1UXFJWS1XZC1qZzdUSVdQSVBCQ1NLZ0kzamJTYWZxTVBPR3lVamp6ZDlfM0h0ZTFBTV9idmc2RzNUQVR1NjVaNVU1LTRnanNVcFMwTTFPb211WWhVYmo5MmxlSy1rcTFaNHVtdw?oc=5",
@@ -4464,12 +4464,15 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTlNPQXl6VkdSNFQxbmttV2dFRmR3OTA4SUNIWERkREVRR21NQWN4NDhNZHVVZE5WdXFIRk1FVUVXQ0hHMzJNUG05WndrT3p5cWpQNUdUS0J3WVJ1MENQSGNlRG56TnhXbWh3WGJFbFJwaUduQUF5UFNSSHhHY1lKc1NrMU5Ed09jSXNLaGg1enc1c0ZkTUt4bG96LVZZaTZEdFVKMUVJMmx3aGRvdkJIajZfOGxIaU15SjFmUlhuMU5FWVVkUHJPMEt0cFpOdEgwbXFJdHRaM1RRYTF2UF9HVzlMNkpQQQ?oc=5",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOE1qanZOZXJweGZNUnBMNmhrdkF2UmxLUzRHeXhNNllweUdnQ1M2UjNnblgwS2VLbkR4NDNmTk5ZeHhzR0dwQ3I4bG1hcjRzT2dqY2RzZXRCTy13UzhLczA3OGNFSG4ydmRKcFh4N0RFdGRMS2ZFU1hVU0Z6cEVjYmc4c01JMVpfbzFHaG5vMTBGOVA1QzBSQncyTVljei10WnNheElkbzdCZS1VcC11eXhTWlJZenBJdjFKY2xBTTd5cndQZWtRVWsxbmhCVEJCbTVZTk5PZFJ2NUdNWjVEYm130gHnAUFVX3lxTE9Tek16NldXT3JtWHRIdUJPVEo3dnNibWstdGFrYk0wb2FYNXdId0RWM241RVNyQXdEWl9vbG1JNVZ2c2ZrNndiS2tDdlo5clhCX3ZnaWRibnRNM3ItY1U2UjcxSFZjUHd5ZmFqdW5UajA5Y21HZTZXRWRCN0pNcF9qN1prczhnbTFCMk5iQzJKeUROb1pSZjRxUVFJdkRiUFVBdUhzdFdqcnRBaFdNWnpocWN4eDNJdzFKS1Z0Q0hLMTBRQ01zU0cwakYyVG5Ub2ZlYVVwU0ZJdWlIZE1WSHBLWS1SSWtEUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 444,
     "propuesta": "2026-12-11T13:03:03.816817+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-11T13:03:03.816837+00:00"
+    "aprobada": "2026-12-11T13:03:03.816837+00:00",
+    "instagram_id": "18654454120017881",
+    "publicada": "2026-12-12T12:00:05.904695+00:00",
+    "facebook_id": "1819938532596847"
   },
   "182c56c0ab": {
     "publicable": true,
