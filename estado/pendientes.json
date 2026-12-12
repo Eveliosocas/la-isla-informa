@@ -4573,7 +4573,7 @@
     "imagen": "publicaciones/2026-12-12/2a3ce5377f.png",
     "historia": "publicaciones/2026-12-12/2a3ce5377f-historia.png",
     "reel": "publicaciones/2026-12-12/2a3ce5377f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/pp-recursos-reparto-menores-migrantes-canarias/",
       "https://www.eldiario.es/canariasahora/tribunales/tribunales-canarios-recursos-comunidades-autonomas-traslados-menores-migrantes_1_13730055.html",
@@ -4588,12 +4588,15 @@
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa29OS0VFYzVMS0RXTmREM1BmSVIwRG1STk5qVG5yOTZKcWQxVXZ4TWd6UGhCSnBPU3FSdTQ3dW9yeHdDT1o4UWNnSWlLQ3VPTzVDZXR5a0p2eDlOSlp2UmVRcFM0VkdRVEhScFZoMUg4VEg1ZDBzWmV1eWd0Y1JxbGpvQ2dxd3VIYkVfYTZCMGhXYTFxM1RxVF9hcmN1R2R4QXhiUDlhZjJTSFJvUWl1YzQ4YWNPNnBPQmQxYVRtX0o5UnM?oc=5",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLTdfRG1vSnVWMUxnTXNjSl81UzFzNHBLVHhjVE9MVUdnZnU5bUw4LUg2VFVTdlE2SEV6MGlrSmRFSnl5cGI1T2JZbUtlRUp0bC1oNXMwZ1g2cjBWYmFHRTFMLUJ2ZS1jNDRMalVwdDhlZGhua1cwSjdSLVdfeEE5U09NN2ZXQUFFLXlMSFdlZE9VSGlRb3pZQ2g0V0xNOXZlMWRZNjQ2c3LSAagBQVVfeXFMTS03X0Rtb0p1VjFMZ01zY0pfNVMxczRwS1R4Y1RPTFVHZ2Z1OW1MOC1INlRVU3ZRNkhFejBpa0pkRUp5eXBiNU9iWW1LZUVKdGwtaDVzMGdYNnIwVmJhR0UxTC1CdmUtYzQ0TGpVcHQ4ZWRobmtXMEo3Ui1XX3hBOVNPTTdmV0FBRS15TEhXZWRPVUhpUW96WUNoNFdMTTl2ZTFkWTY0NnNy?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 470,
     "propuesta": "2026-12-12T07:04:27.469358+00:00",
     "puntuacion": 35.0,
-    "aprobada": "2026-12-12T07:04:27.469376+00:00"
+    "aprobada": "2026-12-12T07:04:27.469376+00:00",
+    "publicada": "2026-12-12T19:07:55.435309+00:00",
+    "instagram_id": "18112068743354623",
+    "facebook_id": "1891682628637549"
   },
   "04facec7ae": {
     "publicable": true,
