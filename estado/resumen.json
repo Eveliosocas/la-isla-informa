@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-11",
-  "estado": "publicado",
-  "preparado": "2026-12-11T20:00:30.810545+00:00",
-  "portada": "publicaciones/2026-12-11/resumen.png",
+  "fecha": "2026-12-12",
+  "estado": "preparado",
+  "preparado": "2026-12-12T20:00:26.107270+00:00",
+  "portada": "publicaciones/2026-12-12/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-11/af118acccd.png",
-    "publicaciones/2026-12-11/8ff49742f4.png",
-    "publicaciones/2026-12-11/9b0706144f.png",
-    "publicaciones/2026-12-11/5ad67ab83e.png",
-    "publicaciones/2026-12-11/ade92c246d.png"
+    "publicaciones/2026-12-12/215ff24204.png",
+    "publicaciones/2026-12-12/f303f98890.png",
+    "publicaciones/2026-12-11/4ed04197d9.png",
+    "publicaciones/2026-12-11/c4cc7f406d.png",
+    "publicaciones/2026-12-11/80991d02af.png"
   ],
   "titulares": [
-    "La calima se extiende por Canarias y las temperaturas suben este viernes",
-    "Aviso amarillo por calima en Canarias este viernes y sábado",
-    "Un vuelo Gran Canaria-Viena se desvía a Málaga por posible humo",
-    "Herido grave un hombre de 53 años en un accidente en la GC-23",
-    "Avanza el plan de recuperación del lagarto gigante de La Gomera"
-  ],
-  "instagram_id": "17922842079544113",
-  "facebook_id": "1390198787520133_122102763291575456"
+    "Prealerta por lluvias en La Palma desde el mediodía del domingo",
+    "Heridos leves en un choque entre una guagua y el tranvía en Santa Cruz",
+    "Santa Cruz de La Palma tendrá 55 viviendas de alquiler para jóvenes",
+    "La Palma recibirá 952.279 euros para 17 proyectos de transición verde",
+    "Herido grave un hombre tras salirse de la vía en la GC-23"
+  ]
 }
