@@ -4617,7 +4617,7 @@
     "imagen": "publicaciones/2026-12-12/04facec7ae.png",
     "historia": "publicaciones/2026-12-12/04facec7ae-historia.png",
     "reel": "publicaciones/2026-12-12/04facec7ae-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/politica/cabildo-palma-recurrira-constitucional-multa-tuberia-fajana-tajogaite_1_13730240.html",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGEtYjJ2NjJlU000RWc1aHFac1RWMGE2Qmxjb3NabnVtSU9aNl9lM1pXaEdsR2RfMldmbkNSLWZaTzFlemZnSUV3eWVvR0xCelJ5OUNnQkZISEt4QUhyUlBNUmw3d2tHaC1ldUV4YWwwYVl3eVNHOXd1Mnl4bXFubGFHNzB5cjdSSDVtbXpEYjhxaUM1N0pjNlJmLXNWTFdLempQNktoRzl1NkdtSzRya2dMZlQ2S3dnR3NMYmJ3dDZHdEQ0M2hfZjVKaTU?oc=5",
@@ -4632,12 +4632,15 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTGFCQ1JaaTA4S0FCeW0tWG9zaWtXeVZGRmVBc1N3QWNsYWpiN0dnT2JCUW44cmhyVVhsS0E2RUZ2amJNdk5pa1pidUY2Ty03bGRaNlBrLU1vUHBLeUlGeDBKYXZraDFteFRfZFFha3BtdURqQ29uT1R1M3ZiQ3NQbzRvbTNQNUhhYXl5S3h0SXBscG1ZZm5HWllfeExZMkFoU1BRanFzVlVMWVRTSUptWXpIdGVFdno5elppLXo3UVMwOGxwdzRIRzk0YzJfaHByMzRIVlpIV28yZUF4OEHSAeMBQVVfeXFMTWx5ZjZzSXk0Wk9pSG5wQmdRZjBtbG11T3NvazA4UV9FdkJyQ0E3OXlXWWNaTTBLNGlnWG1CNTdXcG5GSnZzNk1najh2UFZzREo3b0U5aE5Ua2lxQzRVTWI2aXRzR29MN1MxWWRmOTNfOTBsSWRTU2xvTy13SV9sZEQ2SXhYc01qbkZRRG9HbDNuTndZYkFOTUViQTlwYVpCamptSGJhY1FaVGVDUS05cHhDdEJ0M3FaXzJxeUZ6X0M5aEhsaXN3VGtoRXliV1VINjNORlVBcG9ub0tiWHFkOU1YM2c?oc=5",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGEtYjJ2NjJlU000RWc1aHFac1RWMGE2Qmxjb3NabnVtSU9aNl9lM1pXaEdsR2RfMldmbkNSLWZaTzFlemZnSUV3eWVvR0xCelJ5OUNnQkZISEt4QUhyUlBNUmw3d2tHaC1ldUV4YWwwYVl3eVNHOXd1Mnl4bXFubGFHNzB5cjdSSDVtbXpEYjhxaUM1N0pjNlJmLXNWTFdLempQNktoRzl1NkdtSzRya2dMZlQ2S3dnR3NMYmJ3dDZHdEQ0M2hfZjVKaTU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 471,
     "propuesta": "2026-12-12T07:04:28.059349+00:00",
     "puntuacion": 34.0,
-    "aprobada": "2026-12-12T07:04:28.059370+00:00"
+    "aprobada": "2026-12-12T07:04:28.059370+00:00",
+    "publicada": "2026-12-12T19:52:01.226290+00:00",
+    "instagram_id": "17898224346684155",
+    "facebook_id": "1676816064176176"
   },
   "f21fedd439": {
     "publicable": true,
