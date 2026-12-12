@@ -4591,7 +4591,7 @@
     "imagen": "publicaciones/2026-12-11/6abb2ea5cf.png",
     "historia": "publicaciones/2026-12-11/6abb2ea5cf-historia.png",
     "reel": "publicaciones/2026-12-11/6abb2ea5cf-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/manuel-dominguez-apuesta-por-el-talento-joven-para-impulsar-el-futuro-del-comercio-en-canarias/",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNE5rdGl6MVltek1iQjhZUENDWmZ0YldZX21rQ3NYQXdVZy1FR3NGUXRlNGJtNElMSGlUWW4ydEIzbV80RzBQY2pESVJ1N0FWVkdab2k5RE5Za3hyeHB2ZUxjVGdjcTZuMUNPenp6WDVRNmFNMnotdE91RU14UUJhTmFsTzAxaW9hVDFiNzg0YWI5SFcxS3VrNDdDOW1WVVZhNWt4eEJ3Ylg3d1NuVkpRcVVFWDdCcU1KMDN2TGlkY0xnOXRFcEQtajlUZGlWVmpod0lpSE5B?oc=5",
@@ -4601,12 +4601,15 @@
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbUlCSnFnblpGZzY2dzdxZTM5NUc1aDd5U2pDaTFpWGhxNFpjQTBTOU56dmprWHVHVTZod1dHamVTY1I4N1VmelJqT3hYNkw2b2JHTFQxNnloRVdzY3dHc0dqVVpuU1Q2clJ2LWduS0h3VEFPYjI3ZVNFOGhfV2NQZmFDOFRxdFozakx5VExVdDE2OTlxdWdiYkh2UVU5VU1CbXM4dmhRNmZIel90S0JWcDAyaFlNZTliT1RSV1l1TW9CX3ZjaGJLZUc5OHUxQ3VTbGlwRXMzVkNTWFgyOEN0cEMybDRJeUVjbmfSAe8BQVVfeXFMTWhxQ1VVc3ZYSnZCZFdkUFI3U1VDQmRPVUdsOGd2WjdObzg2cnpVZGtwcEtLQnUwTVJUd1N2WjVtNm9RZ2hqdEsyaE5VU0x6U2t0MFM3MDNIbGFaejVjYndveVlxVTdZcXRmMDNrNHh1WWVYVFRMZG1XaThfLVA1S0M5Z1dlQldCY3RHWmxUN2F5YmgzMUtVdWpPaGJjLTdnZDV6aFdkZXI4Z2xFczZUTUJ2VkR1TExEd3NlWGl1QnRlRXpRZ1R2UERnRzFBYTBKYTVJRHBhVFI5NExPZE5nZm1oNl9aVmNmdFhkdG1EOGs?oc=5",
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbUlCSnFnblpGZzY2dzdxZTM5NUc1aDd5U2pDaTFpWGhxNFpjQTBTOU56dmprWHVHVTZod1dHamVTY1I4N1VmelJqT3hYNkw2b2JHTFQxNnloRVdzY3dHc0dqVVpuU1Q2clJ2LWduS0h3VEFPYjI3ZVNFOGhfV2NQZmFDOFRxdFozakx5VExVdDE2OTlxdWdiYkh2UVU5VU1CbXM4dmhRNmZIel90S0JWcDAyaFlNZTliT1RSV1l1TW9CX3ZjaGJLZUc5OHUxQ3VTbGlwRXMzVkNTWFgyOEN0cEMybDRJeUVjbmfSAe8BQVVfeXFMTWhxQ1VVc3ZYSnZCZFdkUFI3U1VDQmRPVUdsOGd2WjdObzg2cnpVZGtwcEtLQnUwTVJUd1N2WjVtNm9RZ2hqdEsyaE5VU0x6U2t0MFM3MDNIbGFaejVjYndveVlxVTdZcXRmMDNrNHh1WWVYVFRMZG1XaThfLVA1S0M5Z1dlQldCY3RHWmxUN2F5YmgzMUtVdWpPaGJjLTdnZDV6aFdkZXI4Z2xFczZUTUJ2VkR1TExEd3NlWGl1QnRlRXpRZ1R2UERnRzFBYTBKYTVJRHBhVFI5NExPZE5nZm1oNl9aVmNmdFhkdG1EOGs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 463,
     "propuesta": "2026-12-11T17:03:36.148365+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-11T17:03:36.148385+00:00"
+    "aprobada": "2026-12-11T17:03:36.148385+00:00",
+    "publicada": "2026-12-12T16:44:36.600198+00:00",
+    "instagram_id": "18157999168539938",
+    "facebook_id": "2583820018782290"
   },
   "762564d3fd": {
     "publicable": true,
