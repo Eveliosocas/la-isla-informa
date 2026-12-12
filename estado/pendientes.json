@@ -4883,7 +4883,7 @@
     "imagen": "publicaciones/2026-12-12/05d77da147.png",
     "historia": "publicaciones/2026-12-12/05d77da147-historia.png",
     "reel": "publicaciones/2026-12-12/05d77da147-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/fuerteventuraahora/acto-vandalico-conjunto-hornos-cal-guirra-bic-fuerteventura_1_13730937.html",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qYlpwRmpSNXpDd1VaTmU3LUhVRUJfZTJfR1ZUWnJCdjdJSVhmQ0k2ekt5SUdjUUVxeFAwSHpVSll2Q3ItU2pkRGpHVkJwb1NweVV2WVljVDk0RVlhblVVRDRtN1NKNlluckgxRkhPOHI5X1Z5eTJv?oc=5",
@@ -4896,12 +4896,15 @@
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd01sNjdmZXBYSzhnejV3TXZ3UjZ6LVNIeW0zbGcxWENLc1NaZ3FZZGkzTWdrVmhxakl2Y3M0SlkyQTRYOGxzUFJtQkFpZVdhamdMdUVOaTBGQUh2WHVjeEZSR29aSm1yb3BCb1ZpT3llb1pNemhWTWc3UjBmbEFxak5oRlVYcXRHYkk0WXhBUXNZZ1NOb2dTWFIwV2FMd1Q1YnpHNnAyMDdlZGJGc2VBWTVJc0hhckpjTjFSc2hmaFBEUGVP0gHKAUFVX3lxTE53aGRBNmZrME1TX3Y2TkR6X0pPX3hYRUx0VkpVRjI1MFZjYjBfelZFZG9WU3U2UFI2S0t4djVvVUdqMUpWLW9KZlVfVjVycGQxb3lMa3A5ekJxSmpRcmFoa1pfc1VtZ29pa3U5WmowRzdRWVNITnNNMUN5V0dhR21kbjhxMzFFdUNQam5NSWRyZmxvcUNsMGMzclRGZHAxNXBQaFJQdjZEaHdocGhueE00dlJkUlIxRnhkUHBLM1MzNk9yVWZ6b1ZaV3c?oc=5",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSkFvYUpmWGMwbnQ0M3VybXBoNjIwLVdHNVFFM3J5V2h2dFcwODUtTk54emR6VE95eW1GUzR2OUVCeHZVNk5UdWh1WWFhLThUc2NPM012cjNjOExoWDJfMUxvNUNZTEZ3OEgteTZhOWNaUUJmYTlkV0xKRGlCd1ZKV2UwaGdDeTRiTllqRkdHR2IxQW5MaGpsTUZTRk9kYW1Tb1hKVEpvVVA3aVlJWHNONFJ4VUpEalJGM1phbEYxekc1blpuMHUtOHFDNTN3dGtjREVaRE9ZTGxlRHFjeWlTRUFn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 469,
     "propuesta": "2026-12-12T07:04:26.892147+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-12T07:04:26.892169+00:00"
+    "aprobada": "2026-12-12T07:04:26.892169+00:00",
+    "publicada": "2026-12-12T13:53:44.902132+00:00",
+    "instagram_id": "18095461259304345",
+    "facebook_id": "1221244603805568"
   },
   "2a3ce5377f": {
     "publicable": true,
