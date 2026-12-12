@@ -4495,7 +4495,7 @@
     "imagen": "publicaciones/2026-12-11/e862d51012.png",
     "historia": "publicaciones/2026-12-11/e862d51012-historia.png",
     "reel": "publicaciones/2026-12-11/e862d51012-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/carmen-acosta-rosa-nueva-concejala-ayuntamiento-palmas-gran-canaria_1_13729529.html",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmFtRWJCOURiaFJPRjBhMzdrRk1tRUctYUZwUkZhdUFQLUczUXdXdEZMdld6ako0ZzlRZHBraVEzZThiSHlZdkFYd2EyTlBILVBCLXZlc2lTMGpYZGxuVHZzYVFvQ1U5V0dTWHlyTV95cTNDeG5hVU54MXd0Y0FlMzN5Ul9pRWQ2TndtZXVNRWlNbXh1UHBLUmRXRnFjeV84eXI1eW9WeVpmU0ZLTU02VnBRckZlb29OXzNIbXFDUU1mTVFSd2xkQ2hzbHpZdHlj?oc=5",
@@ -4508,12 +4508,15 @@
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmFtRWJCOURiaFJPRjBhMzdrRk1tRUctYUZwUkZhdUFQLUczUXdXdEZMdld6ako0ZzlRZHBraVEzZThiSHlZdkFYd2EyTlBILVBCLXZlc2lTMGpYZGxuVHZzYVFvQ1U5V0dTWHlyTV95cTNDeG5hVU54MXd0Y0FlMzN5Ul9pRWQ2TndtZXVNRWlNbXh1UHBLUmRXRnFjeV84eXI1eW9WeVpmU0ZLTU02VnBRckZlb29OXzNIbXFDUU1mTVFSd2xkQ2hzbHpZdHlj?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjd0WXM2a2JnQ0xlbmRZMXZzNE1lTFNvanNvTFZWNldISko1TlpGQVVqMG9KUzJQbV94Z2lMX3czci1wVVJHUzVlR0pLd1F1TnE2bGpEZEkwT1RyVHRPaTJNRTlGZ1poOUpBNUxXb2kxN1FPRFpHTFJvSGRleExGeEFZVzZxX1BjdllHeF9SMEZqOFYyN091TVA3Q283V1U0WUJBWjljODk5Qm0zY2E0YXh5RzVwUlVFUUFKSmZ2X0hzczF6X3EyZkV30gHPAUFVX3lxTE1lM09COXlIZF9odjR5ZmhuaFNlU3ktRWFQZ2VpYUxNdUppbDRIVXdHcFJRdnVQS01vRExqS2doLUR1cVQwS1VxSGJkU1JJTDNSQlk0WmR6OUdaU2xTRWJFMHYtUXpPYkdlZHFCNlhjVjcyWktFTkVQRVJrS0JmN0lxZjV0TnZvdkdpcDVUamNPWnJndVdfbm9tLTJYVm5vaVU1UndsZGVUQ3R4OGUwdEdHTjhsMk12TEluZWZLeEYycXhUUVNqN08yanhKb2xXbw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 434,
     "propuesta": "2026-12-11T11:04:14.497495+00:00",
     "puntuacion": 34.0,
-    "aprobada": "2026-12-11T11:04:14.497517+00:00"
+    "aprobada": "2026-12-11T11:04:14.497517+00:00",
+    "publicada": "2026-12-12T09:39:40.253773+00:00",
+    "instagram_id": "18047221802637172",
+    "facebook_id": "1850970196161267"
   },
   "ade92c246d": {
     "publicable": true,
