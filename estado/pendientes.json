@@ -4521,7 +4521,7 @@
     "imagen": "publicaciones/2026-12-11/d8d8d9886b.png",
     "historia": "publicaciones/2026-12-11/d8d8d9886b-historia.png",
     "reel": "publicaciones/2026-12-11/d8d8d9886b-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/audiencia-nacional-paraliza-retirada-monumento-a-franco-santa-cruz/",
       "https://www.eldiario.es/canariasahora/tribunales/audiencia-nacional-paraliza-cautelarmente-retirada-monumento-franco-santa-cruz-tenerife_1_13730407.html",
@@ -4533,12 +4533,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUkhwa01ia1RNWFIzWkhzRDRvMkdkN2FZMTBYRnNBbmhpM3dGQk5WZVlkdzRlN1ZXWVlYRC1HSF9sZXluWE5QLVljOEdPWHEtT3djTHY1dHBfeWFzc3AyY3pqanZ5U3RQOVAxRkpfenk1THUxYWF0d3dkV25lTU5vX3VtM2JwYmNfdFBnQlRoUS1MVVNncVRDUWpvZk5RTDRaTUw2bFA5dl9sSjFTdUo0RFB3dFh6MkhyX0dhZjVibTRfSG5kNnBSbGxlaGEyNlVqc1J4YmVvOXN4a2lZ?oc=5",
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV2RkVTl2UEJDajBSbFZlZk9JOUQtNFgtcFZVOVRyTV9zNnRLSHE2V0xrNUQ1c3NqTjdTdUhmb1ZLSmpQQzgxeGZqbV9ZM1AydFljOEk0Q0poX2ZWRmJaWmMweTVjOU1LWEhJQVVxN1NXaWpmTXZ2Y010ZW54QVVKQUdHNkZLUXNmbW5ELTgyU0NiZEl3LWU4TmUwS1BVQnVacFYwaHVocXMxQ1lyRVhOSzIwanY2OC1GQThYTHNrdDdlVmZqZW9PelF4aE4yRV9DVmQxSG9oaDIzRXI4blZwTGNOV0xqZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 453,
     "propuesta": "2026-12-11T15:04:12.446264+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-11T15:04:12.446286+00:00"
+    "aprobada": "2026-12-11T15:04:12.446286+00:00",
+    "publicada": "2026-12-12T14:31:48.267008+00:00",
+    "instagram_id": "17935639179424315",
+    "facebook_id": "122103455583575456"
   },
   "cdd1d70022": {
     "publicable": true,
