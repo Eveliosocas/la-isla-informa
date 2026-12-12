@@ -4530,7 +4530,7 @@
     "imagen": "publicaciones/2026-12-11/2219524cbf.png",
     "historia": "publicaciones/2026-12-11/2219524cbf-historia.png",
     "reel": "publicaciones/2026-12-11/2219524cbf-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/psoe-tenerife-cese-eulalia-garcia-tranvia/",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjVhc0U2NFdNOWMtd29ZTWt3Znl1cmJHUV9UdWpMU3dHRzFZS1dBcEFLXzluek9fOVJLcGNaVlFXQU5RMVpoQUs0OXpjdUozTF9LS1J6aFh1dTJRTm54QjZPNkNiejR2R3dVOTdCZlFoMm9ZcWFMS3RWOXExQTNVeWJuc1g5NC1nRGUzZDR6Y1pvUVlWS0R1dW85ZmtYTU54ZTJWZkVYREdRTk10Ym5XaXN5MTZ4VTNa?oc=5",
@@ -4538,12 +4538,15 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CMFo4aHhYcVRBdjRNb0N4MWRSdmlCQUVTenZJWWUtY1RDMlk4czh4b25aVGpmLXY0MlEtV2dIemhiRGVTMDNkVWVOV0ZRUkVuSTJUYUszMEFHRG1iamJ2eFhQQnY3dXg0MXUwSE54YkROa2tuMDBhWkNB?oc=5",
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeXQySzBpd21BNm10dHNwN0F0aUROZE1BWTBwZzZKX0gya3piWTBuVGJJUl9yV1dNQTNoc3hmUWY2OXJyMmZ3VllQYkk2dmRTMEF2RGIxc0l1Z25yeUNVT2t0WTlFdHc5dkRDN2w4TDRNTVhNZkNBS0R4RXEwSVFfUUkxdV9WTmh1dVJLdnl3QlJoX0oyNy1lOTlUS1pfN3dfZm92eE1hMHNLOGJwN0VQTFJYZ0h2Qng1dE9JUzVnbVg4VERRMmlMZUQ3dGZ5QW9vdnp2ZWRidTA1d2p3YWY0N3IyWWMxaGVBQ1JVODRR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 446,
     "propuesta": "2026-12-11T13:03:05.087494+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-11T13:03:05.087516+00:00"
+    "aprobada": "2026-12-11T13:03:05.087516+00:00",
+    "instagram_id": "18120047831012241",
+    "publicada": "2026-12-12T12:55:57.151179+00:00",
+    "facebook_id": "3101471123549980"
   },
   "0806c3239f": {
     "publicable": true,
