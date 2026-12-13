@@ -4737,7 +4737,7 @@
     "imagen": "publicaciones/2026-12-12/56c50e90c0.png",
     "historia": "publicaciones/2026-12-12/56c50e90c0-historia.png",
     "reel": "publicaciones/2026-12-12/56c50e90c0-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sucesos/hunde-levemente-calzada-lanzarote-atrapa-guagua-20261212144846-nt.html",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXZKMVZBdWwxSllnOW5tQ3dtWllaRGhZQXN2S2dwR25aVXl3RmFtcTFaWjN5bkI3bzNsbHRPOUk1d0lMUVBUM2tJU0pjMmxnbFN2a3hDQ2tuU3FRb0tzTmVsa0R4TlRZUzVITWVUNmEtZVprNkdadVdPQnFtZ09Lck51OWliQ1ozWUs3M09DVlNqbUNCRXZLRGFNLW1hYllKYXRtQlln0gGrAUFVX3lxTE4zNWFpYjFJY1Fhd0lIMUpjYV9VMzNMT3hJV05VLXZrV3hlZTFMMTdmMVRyNU5DMl92U2F4a0ZhQ05EZTRQS2RxV2h5bGdUQVh0TkJmOG1zWEhWam0xLUJhMmZqaEJuSklNOVk3NU5ZVFVGVGJMNy1BeTk5NV9jN0hYT0JUZ1E4VngwbEZ2RHd2WlEwT05Ca0ZqR2N6SzRILXZxZVJqOGNJUllTUQ?oc=5",
@@ -4745,12 +4745,15 @@
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJQdTNXeHdmNExNbkRRUHZoODJzYXViYmRjT3RKQmRiU2E2WWFWamFRQk50a3JuaTBpWUc3NU9KVm1HSjQ2dHE0elNVWkhuaFQwWFY2TV9LdzlHWWlLU0J0Zm9IRldsX29UWTBqa2RCWXRCd1lEXzNKeFhrdFNCeE9ST1B4dWMwUTJtenJLRFhCbWhUSm55TUNwSEVZRlVPajRuMHZ4dW9nbTVBM3RQd2w4U1BCeHd5M3pkUnJGZmxHd1dIc044N1NOZUY3cjFDYnF3cXRWTnJrQlhwaU43TzZkc9IB6AFBVV95cUxPUW9ZNTJWOThRY2ZoSHIxckw5ZHhweDdRTTQwRzlNb2RQRjdNWUJOa1JTbXFqYW9KS1BXUkhWOUczanVibFN6N0c3cTB2UjZHazlBNVY4ZDJWVzNIRFlwajdwY3BXcG40Y19TRjUzQWVXQVNmdHR4M3VoMkE5b3V2QnM1Mmp1SWI1RlQzQ25IZW9obFB0R2JTR0NIZlgyclVBTjQxWUlKRTI5VUhPcnFQY05KaV9uODN6SGR6RGZfX1dOTjE0emQtSlhnSlFpclE0VHhNMXFNeVc0NHY4RlZaTmtndi0tUjVD?oc=5",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWl9McnYtU0JLNHlYd3Jsa1JZblVYdUtGYlhvcDBEYVk1SUZMb0R4aFlOMmZWMTZuT24yTzloM1gxamk1Z1VZUzRlcUhzN3FYMGtZY3M0NVU2cGRzM0xwWjdWenpUenZOSkVlOUtoRnVjNGpGODQzTDZ0N3JVc3JMZ1pJTzhDTXB0UHIwQk9fZWllSGE0V2k3M1RXc2ZUOGtMOUpNQg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 519,
     "propuesta": "2026-12-12T17:04:40.986610+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-12T17:04:40.986622+00:00"
+    "aprobada": "2026-12-12T17:04:40.986622+00:00",
+    "publicada": "2026-12-13T16:07:53.675289+00:00",
+    "instagram_id": "18108219479639527",
+    "facebook_id": "122104413243575456"
   },
   "ffa22366c0": {
     "publicable": true,
