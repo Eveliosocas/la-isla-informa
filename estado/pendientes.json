@@ -4787,7 +4787,7 @@
     "imagen": "publicaciones/2026-12-12/7c2415f50f.png",
     "historia": "publicaciones/2026-12-12/7c2415f50f-historia.png",
     "reel": "publicaciones/2026-12-12/7c2415f50f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/aemet-advierte-calima-continuara-sabado-canarias-senala-20261212070000-nt.html",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXBCdE1PS0s3dWtvMEptcXdycklocmlyOEczbHdsa21qQ3lwLWlzcjQ2LXhpQVc3cTNiMHpNQlJDbmdCemVKM2JfV2ljYlhxQnVXTTI0b185WnVndzU1b094aWZaRnRRSjJWZTRXdXA4VVk4UzdIX0l0MXZMQnphRFlzOHNVUF9uWmVVM3kwdWpTeFJFQk5wckYtdGhCNnRfdFk5am1JemtRNG1sT1NYc2dR0gG3AUFVX3lxTE9BZklPVUg4NHNhYmhEaVlCVl9mSHlCRTVmWVRZWVZxVThPYTdzbm9POFU3WXpjR1V6bjBvdXptWmotemZILXlPMUZxVVZmaHJjUkd3T0UtdVVxZG9Zd002NVFjS3RIckZjb09adm1HX2pOZnh1SnVVVUtSUGczX1d5R2hXVlNFVEpWTkloOG1jREo0LVoxNUFVQmltNHRCQkluQW1xbGM4dlQ1RnhaNnhaLWRaV3lacw?oc=5",
@@ -4797,12 +4797,15 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXBCdE1PS0s3dWtvMEptcXdycklocmlyOEczbHdsa21qQ3lwLWlzcjQ2LXhpQVc3cTNiMHpNQlJDbmdCemVKM2JfV2ljYlhxQnVXTTI0b185WnVndzU1b094aWZaRnRRSjJWZTRXdXA4VVk4UzdIX0l0MXZMQnphRFlzOHNVUF9uWmVVM3kwdWpTeFJFQk5wckYtdGhCNnRfdFk5am1JemtRNG1sT1NYc2dR0gG3AUFVX3lxTE9BZklPVUg4NHNhYmhEaVlCVl9mSHlCRTVmWVRZWVZxVThPYTdzbm9POFU3WXpjR1V6bjBvdXptWmotemZILXlPMUZxVVZmaHJjUkd3T0UtdVVxZG9Zd002NVFjS3RIckZjb09adm1HX2pOZnh1SnVVVUtSUGczX1d5R2hXVlNFVEpWTkloOG1jREo0LVoxNUFVQmltNHRCQkluQW1xbGM4dlQ1RnhaNnhaLWRaV3lacw?oc=5",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXBCdE1PS0s3dWtvMEptcXdycklocmlyOEczbHdsa21qQ3lwLWlzcjQ2LXhpQVc3cTNiMHpNQlJDbmdCemVKM2JfV2ljYlhxQnVXTTI0b185WnVndzU1b094aWZaRnRRSjJWZTRXdXA4VVk4UzdIX0l0MXZMQnphRFlzOHNVUF9uWmVVM3kwdWpTeFJFQk5wckYtdGhCNnRfdFk5am1JemtRNG1sT1NYc2dR0gG3AUFVX3lxTE9BZklPVUg4NHNhYmhEaVlCVl9mSHlCRTVmWVRZWVZxVThPYTdzbm9POFU3WXpjR1V6bjBvdXptWmotemZILXlPMUZxVVZmaHJjUkd3T0UtdVVxZG9Zd002NVFjS3RIckZjb09adm1HX2pOZnh1SnVVVUtSUGczX1d5R2hXVlNFVEpWTkloOG1jREo0LVoxNUFVQmltNHRCQkluQW1xbGM4dlQ1RnhaNnhaLWRaV3lacw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 510,
     "propuesta": "2026-12-12T15:03:00.418961+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-12T15:03:00.418979+00:00"
+    "aprobada": "2026-12-12T15:03:00.418979+00:00",
+    "publicada": "2026-12-13T15:00:31.027910+00:00",
+    "instagram_id": "17996527944040591",
+    "facebook_id": "1563340058937483"
   },
   "a928d5015a": {
     "publicable": true,
