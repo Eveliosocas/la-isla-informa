@@ -4947,19 +4947,22 @@
     "imagen": "publicaciones/2026-12-13/d72206af79.png",
     "historia": "publicaciones/2026-12-13/d72206af79-historia.png",
     "reel": "publicaciones/2026-12-13/d72206af79-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/dos-menores-heridos-tras-ser-atropellados-en-lanzarote/",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGkyNXFBaXlNZjlJTzM4akZFNTk4Tm1uSFRnT1pldk10UXZRdVpBa3VidEVub1NXQk5oSE1PNU9veUN4Rkg3YmpDbm9PYW02SU43UHRvTHdjUUY5U2daMGhUZzlvcjVER3JpMHoyUW9QMnNCZW5FVTB5b1JjUThaXy1takp5bUlCaloxbGQ1N1NTRGpuTmstYk9fLVJtN05UVjZOQS1pejRtWFg2MzJmWWpVV1pGNnZY0gG-AUFVX3lxTE9zU01xSTFwTjNXX0VfWGpqSFd2aEg3SHJYWE1EZHZQYUxKTDR5b0laQWxQem03dWE2UmxoZDh3LWN5QmFlX050b2VWX2ZkYUoxbnQ5OGFqelIzbS1Bclk2MXk2OHJ6amtKVFNmMEV3cFJvMWJad0txOUZiLVdLNl9hZ2gtVE1MNmZXUkpYczVENHVBb2JBOFlHc0VSaWZtemY2SER2R09zUUZnTkltZnpjb0dzd3o4a0ZlN3FIRkE?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWFxR2JnSzZOYmE2TWxJSkJMWEMybjNadlR1eFM1NDZPeGM2c1dGUEVXRVdERkFvVW5Uang2YllGV08xUWM4M08yNnk2Rm9PNGpIQjZuTHN6eW5mVThvRnBaMFF3cHJLQXMwaXRoWExiaV92TG5vcjh3ZkVVU003VkJZQzB0SWtLSFBiTmViMFYxbGN0VGFYb0x3?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWFxR2JnSzZOYmE2TWxJSkJMWEMybjNadlR1eFM1NDZPeGM2c1dGUEVXRVdERkFvVW5Uang2YllGV08xUWM4M08yNnk2Rm9PNGpIQjZuTHN6eW5mVThvRnBaMFF3cHJLQXMwaXRoWExiaV92TG5vcjh3ZkVVU003VkJZQzB0SWtLSFBiTmViMFYxbGN0VGFYb0x3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 537,
     "propuesta": "2026-12-13T07:03:43.226405+00:00",
     "puntuacion": 20.0,
-    "aprobada": "2026-12-13T07:03:43.226426+00:00"
+    "aprobada": "2026-12-13T07:03:43.226426+00:00",
+    "instagram_id": "18122487740021510",
+    "publicada": "2026-12-13T18:27:06.185772+00:00",
+    "facebook_id": "1785277799831476"
   },
   "55378ddecb": {
     "publicable": true,
