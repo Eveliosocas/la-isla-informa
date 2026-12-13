@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-12",
-  "estado": "publicado",
-  "preparado": "2026-12-12T20:00:26.107270+00:00",
-  "portada": "publicaciones/2026-12-12/resumen.png",
+  "fecha": "2026-12-13",
+  "estado": "preparado",
+  "preparado": "2026-12-13T20:00:47.284419+00:00",
+  "portada": "publicaciones/2026-12-13/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-12/215ff24204.png",
-    "publicaciones/2026-12-12/f303f98890.png",
-    "publicaciones/2026-12-11/4ed04197d9.png",
-    "publicaciones/2026-12-11/c4cc7f406d.png",
-    "publicaciones/2026-12-11/80991d02af.png"
+    "publicaciones/2026-12-13/2f50692ace.png",
+    "publicaciones/2026-12-13/dfad7263d6.png",
+    "publicaciones/2026-12-13/55378ddecb.png",
+    "publicaciones/2026-12-12/2bd5cb5a94.png",
+    "publicaciones/2026-12-12/2dd345f2b0.png"
   ],
   "titulares": [
-    "Prealerta por lluvias en La Palma desde el mediodía del domingo",
-    "Heridos leves en un choque entre una guagua y el tranvía en Santa Cruz",
-    "Santa Cruz de La Palma tendrá 55 viviendas de alquiler para jóvenes",
-    "La Palma recibirá 952.279 euros para 17 proyectos de transición verde",
-    "Herido grave un hombre tras salirse de la vía en la GC-23"
-  ],
-  "instagram_id": "18117675785464690",
-  "facebook_id": "1390198787520133_122103674865575456"
+    "Muere un motorista tras salirse de la vía en la TF-24, en La Laguna",
+    "Rescatan en helicóptero a un hombre herido en la playa de Tamadite",
+    "Los Premios Canarias a las Ciencias de la Salud distinguen a sanitarios",
+    "Evacuado un bebé de un crucero a 22 millas de Fuerteventura",
+    "Herido grave un trabajador al caer de un andamio en Teguise"
+  ]
 }
