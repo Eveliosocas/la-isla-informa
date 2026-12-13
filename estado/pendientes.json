@@ -4745,7 +4745,7 @@
     "imagen": "publicaciones/2026-12-12/0281a1dd28.png",
     "historia": "publicaciones/2026-12-12/0281a1dd28-historia.png",
     "reel": "publicaciones/2026-12-12/0281a1dd28-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/concierto-graciosa-siete-lanzarote-festival-musica-canarias-20261212070700-nt.html",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa20zRnoyQUc0TmdQUEdWN0JjbWlZNFNDeDFUR2NXMDAtT2VqRU9LeTR3RElRd2VZMW83X1YwYVltYWw2dkpkeEMxNExtS0Z5MVE2WTFNOTZ6T0RtbGN0QVNpb3FGaHMyQl80V1M5NGVuUk5hbUxMV3J1b05PY1hGNjU2ZkxXM2hneURZS0ttdWhJV3NMSElKeE4zdmp2dVFvcGZhamhaZmxiaERnMWJub2J0cEVPSjJvaExFY3FtdUY2UEdJZ2d0dVVfMHpjR2s?oc=5",
@@ -4758,12 +4758,15 @@
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxPel9iSzBjUUpHc1JXSncySy1UYm1RcThNV1dHVHlDQ3IwZkxpam1CVFR1TGtXZmlMNUpONHhfSEN0aVhUaExrSm1RS19VS19laDVPSzc0TE12SHp2WEw5aXplRFZxNnJLb0pCaEZ3YmpvQUZ2bFhURm9WOU9kYWhqYWF2cTNUcVVNV3RuOXRiakVpU0g0YWJzSHF5aGhjVW5lV292QzRwS09ad3VCb0M2Ti12RU1RZGI0SENacW5NQXcxUjVv?oc=5",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT3RyUkxacUhvQVpyWjZsbmdSZmF5QW5XNzVfTGdJajZhNHBNTW1PZWRNMXhfODFQQW9EWU5tT0U3bjZBYkttcVd4S1lkOXhlanlwdEg0U1N3akF2OTg4MTV6Q28yOE44VlBzT1pZaXh6R1F5bk0zb0N6dm9KZ21lT01JdnpaRENieHYtdF8xc2wzaG5JdHlaV2t4UXJMbk1ITzVUUzJzMy11RXFKNWNlZHZKNXBNZ1M3X2VyMzRJRW9IYkNtMEE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 509,
     "propuesta": "2026-12-12T15:02:59.760892+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-12T15:02:59.760913+00:00"
+    "aprobada": "2026-12-12T15:02:59.760913+00:00",
+    "publicada": "2026-12-13T14:39:19.019503+00:00",
+    "instagram_id": "18014341370779463",
+    "facebook_id": "122104348221575456"
   },
   "7c2415f50f": {
     "publicable": true,
