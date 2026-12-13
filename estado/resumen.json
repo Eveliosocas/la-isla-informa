@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-13",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-13T20:00:47.284419+00:00",
   "portada": "publicaciones/2026-12-13/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Los Premios Canarias a las Ciencias de la Salud distinguen a sanitarios",
     "Evacuado un bebé de un crucero a 22 millas de Fuerteventura",
     "Herido grave un trabajador al caer de un andamio en Teguise"
-  ]
+  ],
+  "instagram_id": "18123068569971980",
+  "facebook_id": "1390198787520133_122104603311575456"
 }
