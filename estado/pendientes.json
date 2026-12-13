@@ -4786,7 +4786,7 @@
     "imagen": "publicaciones/2026-12-12/5797b5ade9.png",
     "historia": "publicaciones/2026-12-12/5797b5ade9-historia.png",
     "reel": "publicaciones/2026-12-12/5797b5ade9-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0Z1UlgyclZidmxsSnpxQXVZdVV2VnhZTVZzQzU0eW1GSVd2d2R0OExwbmNZQmxQbkhBbXg0Uk5NVkI1NlBTSlhueGhLUnRFOHFId3ZZdmxXbUthdGU3TTItcl9nakFTOHM0OGptbWpVVlFIYWU3SEU5Smg2RHBvWm9yd2VBUTdGSzZ5SjVOTQ?oc=5",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVm8wX3hWNGN4bEg0Z05ibmtYUy1Xc1NVWnlLWGZESWo1VDk4TFRMV1lUZGNRel9jRXV4aThTcHFQRWlUaGxvdzhtekpMVmpGVzhhSWhhTkotVlNvOEJ0RUk5N1FWckNLcXlRQlFUMl9HWFV2ODFHX3JPLXBrcGtyQkV2em1SeC10M1lGNFJtOFFQX2d0V01JaHNyaVRmUElXVV9jaURabDRhQzZTQkxTQ0FhNG1HanpCZDJxTm9sNHFfcVUwREY5RVJFRQ?oc=5",
@@ -4795,12 +4795,15 @@
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0ZpZF90MUtoWHp6cFFNaGZhS21xVGd5QkFHeXh4UjExVlQ4SmRYZnFWYW5IOGs0dE81bHdPMm0xT0NUQ3gzcXdnODRRcUM4VGtweHBhRVotSzAzVzJhcE5wdWkzSWtBT3FnUVlqdjdpZVpxUk9ZQUx5ZFF3QXpqMjhwMEZ3RUdyaDV2TW90LVY4YTQ0TUcwSm4tR1JIXzNu0gGmAUFVX3lxTE5tMUN2QU5QR3VwRXFuRVRjbnhoNExvZWNkblNCeTVEaV9QUkNiSnRJYnpOYk5MQ29XMF9uYUpZaDBONWJQUjlxT2dFcGtLRkNBcE55alVXTzFmdmEzdGF1SnI4NllyUzh1Mmg4MlNPcm5pZmxWcDZkOTFJVUJBeVlaVHpNWHo4cVZXQ1hkOTlaYWRyOW9NTG96c0F2emZsMGppQlVSZ2c?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0Z1UlgyclZidmxsSnpxQXVZdVV2VnhZTVZzQzU0eW1GSVd2d2R0OExwbmNZQmxQbkhBbXg0Uk5NVkI1NlBTSlhueGhLUnRFOHFId3ZZdmxXbUthdGU3TTItcl9nakFTOHM0OGptbWpVVlFIYWU3SEU5Smg2RHBvWm9yd2VBUTdGSzZ5SjVOTQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 502,
     "propuesta": "2026-12-12T13:02:57.749780+00:00",
     "puntuacion": 21.0,
-    "aprobada": "2026-12-12T13:02:57.749806+00:00"
+    "aprobada": "2026-12-12T13:02:57.749806+00:00",
+    "instagram_id": "18097667405679428",
+    "publicada": "2026-12-13T12:55:32.443287+00:00",
+    "facebook_id": "2246016246010246"
   },
   "215ff24204": {
     "publicable": true,
