@@ -4695,7 +4695,7 @@
     "imagen": "publicaciones/2026-12-12/2dd345f2b0.png",
     "historia": "publicaciones/2026-12-12/2dd345f2b0-historia.png",
     "reel": "publicaciones/2026-12-12/2dd345f2b0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sucesos/herido-trabajador-caer-andamio-teguise_1_13732215.html",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT01tRk5YZDZRSlJhNFN6bW9kZXpMMGxyZ3pfQ0tVbEM1cGowWmlqemthWGtuclBvUUNkS2swbGlLVkU5aEpxUmd0V1paRWZwS3FLU3dzTGtvbTVDLVNuZU90LVNLcTE5dkE1SDNJb05OcE5QcnVXWHAzcWNoOGpFNk5LSUotOFFWZC1xUFBHdGVhdDNEQlpwbDh1SkQ0XzRDTG01eG9TTHZKLVlvX0x4YXN2eUx6cHc?oc=5",
@@ -4708,12 +4708,15 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTNUcW9qQmRnSjFCV09yNmRlUUFZeDlsZE1xczRoYVppQWp6ZlBCYThzTV85QWVwbkFDUmxQM3pCaUo5MlFxWlU3dGRGTEN6dnZfUjJLZDF5Ty04SUVkaEdjTjZ1XzNxS1BIOHA2dGRVVHYtamdIbmxiZGduUFJ6NTRkeFdZZU9oMEZGSU1lZkpOOHhtNWZObzY5N2dnZ1FtMExYaXRhV1VlckNVcnBtNzYtOWlzWGNEVHlOUlRpM2FqVmFHZDYzamdTMNIB0AFBVV95cUxPUmRuMkVETDY2b0U1SkhlT09KdTQ0WUtsQWJKWlAxS0V2c2lhQW83RGd6T0w0OUl0LXBTY01ISmRDRElBb3BTdzdteF9tTWF0ZFBwcjFnREdyZGROWWVrb3U3cVdua18weEpMdkxLUTNhcHJxQXFXRzl6M1YyMklRV0dfb00yajMza1h0OU1Xa2VqV0x3MDQ4VjRNalRpQWt0YWlRWmFIOWp5V1RLR2R3cmY2UEdGZzRMcE9TcUdvUnRraTh2V3JrMG01RWFIZTNz?oc=5",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeTh5UUk4U3hZaVNEMDczQXMyVXFhVTJJVVJtZlJDYThYNU16d29Idkd2Tmh2cUJqSFlRYy1DNFBfZTRIeFdQandDNThCNUY4MWh5azk0eG9jbWZlS2twQ1EtYU0zWXI2aDJtX0JMMERGU2N5WmIwOU8yYVFPWS0za0tNQVA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 518,
     "propuesta": "2026-12-12T17:04:40.224137+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-12T17:04:40.224156+00:00"
+    "aprobada": "2026-12-12T17:04:40.224156+00:00",
+    "publicada": "2026-12-13T15:24:54.938566+00:00",
+    "instagram_id": "18127167032292432",
+    "facebook_id": "2989682054719276"
   },
   "56c50e90c0": {
     "publicable": true,
