@@ -5459,7 +5459,7 @@
     "imagen": "publicaciones/2026-12-13/a17a4cbd25.png",
     "historia": "publicaciones/2026-12-13/a17a4cbd25-historia.png",
     "reel": "publicaciones/2026-12-13/a17a4cbd25-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/coalicion-canaria-crea-gestora-gomera-presidira-david-perez-dionis-director-proyectos-estrategicos-gobierno-canario_1_13732255.html",
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd1FvQ0JIUGVVTnhkUWtPN0xwcldCYzA0TnJnQnhyUm9XTlYwZ1A0Q1I5NG0tWk5vYXdFY1F5d1JtNGJxNFpYNC1UNE93bkVDUXlQdkt6WXhpZWFfeUp1SWVWVGt2Y0toZGt3MWxYV2JZaDB0VTZZNDlCeTlJVFh0SmNzQ0hHenREV1hicVdEVGFLemZISXoxbTVpNjdDLXdQ?oc=5",
@@ -5472,12 +5472,15 @@
       "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnpwV3luZkpObGs0LUVmVU5PQ0ZLSnI5MTBoUFBIR3VVdHpBREh6SDlZX3hCQkhpLXJnRm15Z0U5MnM0aEFJZE4wajM0dzBWSkVnb2hBaDZpUUV5b3ZSVUNrSU5GMzZYbi1UdmdnRzFzbUxLT3Nsdm4tZm1wWkZ2RTRWbVh1RlRkbEJ6R2pFUm1xcFI3VFRlME9Wd05mV1dpY0hSYXAwVkZpU2F3emc2OU5JUW9FLWN6aEt2WHhpNEt0anRPTDE2QmJreUtXakJJQ3MzUFJOV2FiZ05TR3ZwamxCWkE1NU42VDBiMTJTM2F3QWRLNnNxX1BLMkwxMjVnT0xWd3ZVUUJQUdIBjwJBVV95cUxPeFpSN2tHMHd0clB0ck02RTY0Mm1tWTMtUjQwUkxocW8xckpxQ0VHSk8ybXR1TFJsd0VTUnV6NGRJcFI1amhjNXE0OHBfS1ZoMUtjQ25vY2FwMUszZEJ0MWp5MVZxNjBLMnBvQXE0YWFkbHdqZ3R5WmM0SXREdFV2Z3FtZV9iamtya2xLOVc3Qk5sNGh4cWxzdEtKRS1TQVFNa0N2NzZpcUFkR3JJbXphMmRzU2tKeXY5TFVLeXlTenRybEJ2dmFmeDBHWTVURGVMMlV5bXVFaGhEeDF3UWFQVUljZnFxV0ZTQTdnYldCdEppOHU2QmxNY3ZCbC1NWl9PbzZzc1prSHlzZzBzY2ZN?oc=5",
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2RCS1d0eVFnZHg1akNWNWJRbjg1VmRFUVhHMFM1Qno1RlpBemc3SHRaTUViQ2ZQUXJNejdnVUszNVd3cmdUTzFUeWZCUmxoZ3N0a3RTU2plZ25ZSkFFdldXODhva3NsVktsSUdYcGNoWUpZMlZqRlh3UzM5M0Zmd0lJODk4SDBCU1VieWZRaHJzb2RHZ1JWWC1aSVU2ZWV2YWI4OUdRVjFQcWN2LU1sSlJISDNsTnBOTW5wSjhJSTl5bkJXTjJ6a0tSSGQ5ekNsa2tv0gHYAUFVX3lxTFBjYVNuTXFjaGV6NkVFdUJCWEVxVERVU3NMM3RxUVJQd1hRYUJMakRmTGhGN3JhaUtvajl2Z3F3MmNPNGJJVXpFRlRxQmhVZlREOWVRR0Q0d2NYdjROaW8tUEk2aVJyelNzVmNXYUM2VU9zTEJjc1FwblBYODRmS09scmp5cU9qTHVvbTkyNHN0Uk91UjM3VTA0OEdmZmU2R05xc1NmclhmWC1FWVUyMnl4c1loc0ZaeUlCZk1xZldleFE3UlFQeHpuR1N0bEhHWVllaEFsTTBnUA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 535,
     "propuesta": "2026-12-13T07:03:41.931444+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-13T07:03:41.931465+00:00"
+    "aprobada": "2026-12-13T07:03:41.931465+00:00",
+    "publicada": "2026-12-13T10:16:56.895811+00:00",
+    "instagram_id": "18003610889824611",
+    "facebook_id": "1693835372138267"
   },
   "a1af70d5d9": {
     "publicable": true,
