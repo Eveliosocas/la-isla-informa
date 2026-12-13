@@ -4640,7 +4640,7 @@
     "imagen": "publicaciones/2026-12-12/4957384371.png",
     "historia": "publicaciones/2026-12-12/4957384371-historia.png",
     "reel": "publicaciones/2026-12-12/4957384371-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-motorista-herido-tras-sufrir-una-caida-en-gran-canaria-14/",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd19tMjNEbklGajRyRmE5QndKRXRBVF8wR0Y0RlpabDlNc0RTblBGUVVjZnZRaVFUSFM0dDlGYTRaU0hiR1dXWVZVdEJDRUtHUUZwUHo5R241SjB2bGlEWTVyN1d4TmpiRkJQMWFZdjZGcWVXVjlzT0JjQ2kxTF9UaFFTbXpvNFlrZWdrYXVmNVlGNFZKcGl4OXhLVHhZZS1PRjgxcFdxRWVCbFdnWk5kZkhvQlhmSWJMYVdUM0Rzb0JyRkU5V0g5S2J6WXRldw?oc=5",
@@ -4648,12 +4648,15 @@
       "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IYndSS2J0VmhJbUhXYkx1UXJZbDV1WlZyYlhwN1B0MHRqSS11WXFsbXBJcHBvWUloY3JkSVdLZGZwSlNKblkweDhMZldJaDY5WU9FRzU5R2lIQTFndXN1WQ?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd19tMjNEbklGajRyRmE5QndKRXRBVF8wR0Y0RlpabDlNc0RTblBGUVVjZnZRaVFUSFM0dDlGYTRaU0hiR1dXWVZVdEJDRUtHUUZwUHo5R241SjB2bGlEWTVyN1d4TmpiRkJQMWFZdjZGcWVXVjlzT0JjQ2kxTF9UaFFTbXpvNFlrZWdrYXVmNVlGNFZKcGl4OXhLVHhZZS1PRjgxcFdxRWVCbFdnWk5kZkhvQlhmSWJMYVdUM0Rzb0JyRkU5V0g5S2J6WXRldw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 489,
     "propuesta": "2026-12-12T11:03:59.949221+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-12T11:03:59.949247+00:00"
+    "aprobada": "2026-12-12T11:03:59.949247+00:00",
+    "instagram_id": "18368862076218396",
+    "publicada": "2026-12-13T09:35:36.240071+00:00",
+    "facebook_id": "1505143381497791"
   },
   "8754368917": {
     "publicable": true,
