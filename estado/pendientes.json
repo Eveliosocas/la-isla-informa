@@ -4748,7 +4748,7 @@
     "imagen": "publicaciones/2026-12-12/ae7e35e399.png",
     "historia": "publicaciones/2026-12-12/ae7e35e399-historia.png",
     "reel": "publicaciones/2026-12-12/ae7e35e399-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/municipios-mas-ricos-pobres-canarias/",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcUExWWY4SktPT1QyUG9sS1ozdF93ckxDMEVIbGwzTlhqR2lnMGtscmlUQTBwdDE0N0xRU3dMSTQzSnVsdTNwaEVqLW84c0VISm5HWHluanctOXk4VGNYbVRmRUMzZldxVkpWLWFWRkVCb21VbWFkM0U3cTBkNnZTck5HdndoLXA2WEHSAY8BQVVfeXFMTkFLTjVsWGNBVmlhWDg0ZkZ5UUc4V2VabDUtaUxyVHpNLXRRZXh5TTNZVUF0d052RWlDRXFScHdIWjc1Rkw5Z2hjTXRWQjZUN0gyeTc2X0xMbmR6UWFFXzNiZGE1dlFHNmNoVVFXUEV2RFBNcFl1TGVXdGdNRWt3OXpHOE53bVc0Z0ZaSWVyOE0?oc=5",
@@ -4757,12 +4757,15 @@
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbndNQWo1SEFiNl9raXF4dmRwaGR0SjQ5VDZwMDNqN3hlbnZDOExaVlRXZHBIQ3plcHNRVW5ob3hfcGZtLTBwZzk2WnpPLUFtN1dmM0ptTXlybUJLSnJGZ2J0RFRQR1BJR0FFMDI2a3lHYWhLM0tIRFVRNmRWOGV5cVJ4bzA2X2JjQWJ1Z3RKVDVaWkh3Z2dqeHZMS3FWZlpDSlZxTGVYRFhYZjNKNDNPZUR0aXdIQmFLVmtaWm02RW9CYzJXUHpUX19iaTTSAdIBQVVfeXFMTVBTTkozbGI5cDhYUlZYamdLb29FRjVCd0VyRW8xaHY2d2MyNjRucVNwMXFLeXVCSU1Pb2lNY3BiTEw1ZUwwdEpJSmlJckFqczBjRXVTN0c0NG1laXpsNDQyakczVDA0cmUyNFZHRTEyNnNwRWtETkhvSEJBTUhZLXJkVUJkWDJsNjZ1M2l6UGt3TFp5dHJ5TktVUFcweGRjSWxaYVIzUlo4d3JjUFpPMW5fU1Y3OVZNNzJ5bDNMN3dtMGo0bjBJdzFOUm83WWhObGJR?oc=5",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcUExWWY4SktPT1QyUG9sS1ozdF93ckxDMEVIbGwzTlhqR2lnMGtscmlUQTBwdDE0N0xRU3dMSTQzSnVsdTNwaEVqLW84c0VISm5HWHluanctOXk4VGNYbVRmRUMzZldxVkpWLWFWRkVCb21VbWFkM0U3cTBkNnZTck5HdndoLXA2WEHSAY8BQVVfeXFMTkFLTjVsWGNBVmlhWDg0ZkZ5UUc4V2VabDUtaUxyVHpNLXRRZXh5TTNZVUF0d052RWlDRXFScHdIWjc1Rkw5Z2hjTXRWQjZUN0gyeTc2X0xMbmR6UWFFXzNiZGE1dlFHNmNoVVFXUEV2RFBNcFl1TGVXdGdNRWt3OXpHOE53bVc0Z0ZaSWVyOE0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 501,
     "propuesta": "2026-12-12T13:02:57.079304+00:00",
     "puntuacion": 21.0,
-    "aprobada": "2026-12-12T13:02:57.079326+00:00"
+    "aprobada": "2026-12-12T13:02:57.079326+00:00",
+    "instagram_id": "17916497040561457",
+    "publicada": "2026-12-13T12:24:57.296163+00:00",
+    "facebook_id": "1898522727855422"
   },
   "5797b5ade9": {
     "publicable": true,
