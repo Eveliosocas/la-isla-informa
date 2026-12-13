@@ -65,7 +65,14 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-12T23:59:00+00:00"
+    },
+    "lluvias|202612130000|202612132359": {
+      "rango": 0,
+      "zonas": [
+        "Este de La Palma"
+      ],
+      "fin": "2026-12-13T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-13T00:41:56.235284+00:00"
+  "ultima_comprobacion": "2026-12-13T01:12:11.326613+00:00"
 }
