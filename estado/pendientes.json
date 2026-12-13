@@ -5617,7 +5617,7 @@
     "imagen": "publicaciones/2026-12-13/2f50692ace.png",
     "historia": "publicaciones/2026-12-13/2f50692ace-historia.png",
     "reel": "publicaciones/2026-12-13/2f50692ace-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/motorista-fallecido-la-laguna-tenerife/",
       "https://www.eldiario.es/canariasahora/sucesos/muere-motorista-salirse-via-tf-24-laguna_1_13733010.html",
@@ -5642,12 +5642,15 @@
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSjhLSjR0Nm5iWW9oWExyUVIxVlBzbWpmd3p2Y0ZReDdMaGw4ZkEwc0tfNXJDaHZuV0tSSG1xREEzWlhMa2p0dW5ZbGxNUWZrVE8xd3pxMzl4bkpOWXhaTml4b1B1X3J6MkwxbXhMRmtyRlZJcS03YVp2blo1X0cxLTV0dHRJMHJsR2RFU00xZU9WX3FyQkw0WnNpZzcxS3IzVzh0ejAwU1N3QjdWanFZbVpUUmNOSlBOXzA3U1Q0U1hOcXhIc1hvT1F0NFZaTVY4?oc=5",
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHVNUkZNR3ZBZEtfSkIzNk4zdENhNEo2VlY2YVBpcHFmZTRPWUVWM2RqRWMyTzdWMTBJY0VZcUNQSDh0aFpUaDBzZHdsVmRpRmJlQ1puWWtZLWNWUmZsemNCWHRIdkRXalpCY2NzaWhkZ0k3MDRDSDFtemRvVnRkWmdPTlh1TFAxemIyQ3BubnNJczBlX3ExSnBrakIxcS1BeTZiekVUcnNwaURILUpGelVwMGdzVUk4MFpmYW1fU2NGSkgtS2pHQ1NBUFpMUjF4YVh6TUdheHB4ZnNjOEdaWWFZU18?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 562,
     "propuesta": "2026-12-13T13:03:51.947291+00:00",
     "puntuacion": 56.0,
-    "aprobada": "2026-12-13T13:03:51.947312+00:00"
+    "aprobada": "2026-12-13T13:03:51.947312+00:00",
+    "publicada": "2026-12-13T13:30:57.196951+00:00",
+    "instagram_id": "18093871604267275",
+    "facebook_id": "1880010023420658"
   },
   "2c1b91d5f9": {
     "publicable": true,
