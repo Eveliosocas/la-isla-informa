@@ -4604,7 +4604,7 @@
     "imagen": "publicaciones/2026-12-12/36a02a7f92.png",
     "historia": "publicaciones/2026-12-12/36a02a7f92-historia.png",
     "reel": "publicaciones/2026-12-12/36a02a7f92-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/los-iii-premios-canarias-a-las-ciencias-de-la-salud-e-investigacion-biomedica-reconocen-la-excelencia-de-la-sanidad/",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUVldmx2R2N1Zm5yWlZHTHg3SE9lbHR3ZHV1bGNRUXhGUTRkM1pxNXNySHRfb19zeC1aR3pvaDBNczRiR0xvRWFOWmtRbUtIR18yMERVUkxqMmFjSndHbTZtT3NkOC1kcVE1Nl82S0VLU2laTE9FVnNKQXNCeS1lbjFHWXJ6bzVnbEk1XzN6a0dGanBfRjRBU3FueHBzZDBweHhhNTE3UzZ2TzhuQkQxMFU0Y3UxODZrVmJYbS1CZmRKNURMQXc?oc=5",
@@ -4614,12 +4614,15 @@
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbUJxa1ZwTHZOajlhUEdNcFphUEo2Mkl0VGREc2MtMmRQT2gyZ01MSGpCWXAzTDAxdVhWOG1lakpaRkV5QlJ3TGtpU1pQR0oxZll4VTZKVlBwbkhkRlFRV0NOcGtsSm5SUkhUNktKS29RRmdMVktob004bFBGMVpiZi0wSmpZUUR4TXp3QjkwSWVEbExrcXJraUtjOTNtNG1WR29MTmdzdThTdVM4M0VLN250MWNjU2x5ZWlKZ0JaN3Q5QjZpVHJV?oc=5",
       "https://news.google.com/rss/articles/CBMipgJBVV95cUxQMl8tY3J5Z3BkRFBraEVJdVBRR2J2WGprNzRzSE1qeVFlNTlmb2RkUy1kMHhOa2J5T0dqV0RpaG5mdWJZSlA0WW9CT0dpM1hCUzI5SWVwUklJanh1NlhjZG9hWm9xcHl5TUVCVWowOFVSdGlJeENwMzNvTW5nVDNiWGllMC1NS1JfUHJuLUJERzIwQ2MyMlhVMVp2S2VOcGlXeU44WXdFVzJGdVdFWFVFUGxIWDNkYVBId2lsaHN0S2xPTzk1RmlEOWlwY2d1VkFhS1FwVE5XcC1QakprZTlHdVQyZWkyY3VPdTZMbzU4TkFybWNOVG1GX1J5d19QOUl1Rm5UQlFLTFczcy02aGUteE4zaV9kQk1ILVhocVNXS0pON3ZNc3fSAasCQVVfeXFMT1hyZzVJdWhheGNoNjFWQkZyYVRBTXk1TzFVMFRXZWtRb1Fja0hPd3h2OGV2NnRseDZYZTlrV0liZER4SXR3b0lXZFYwQXZXVmozZ1RhOUNPRzJXSldfOEtGUGxCaVdPdlhvZm4xMG5DT0xVNmVGRFdmMG5rWXE3a2ZCMWJEQkpkbU9YYXFOMEZDYUZ0c0ZtdlBiTlh1LVl2TWZHd0E2NzdOQk9lUkNpNlZqaHdDdHUzempyMF95OHNqc2NoQ2h6VDhwNk9Ga3N2dWJZTTc3aWVMYjd3Z2hrUEpNSmFId20ydUloSl9UOWpDR1BreWFCdXk4Sjd3U000ek9zR3lha3dvNm9oMVdCLVppdm1kR0xjd2RjV09zMUZQVC0ydEdoRkdZWXM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 488,
     "propuesta": "2026-12-12T11:03:59.261730+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-12T11:03:59.261771+00:00"
+    "aprobada": "2026-12-12T11:03:59.261771+00:00",
+    "instagram_id": "18133833205882737",
+    "publicada": "2026-12-13T11:00:03.986862+00:00",
+    "facebook_id": "1853653535875054"
   },
   "4957384371": {
     "publicable": true,
