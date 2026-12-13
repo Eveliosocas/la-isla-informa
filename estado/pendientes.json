@@ -5727,5 +5727,41 @@
     "propuesta": "2026-12-13T09:03:19.102512+00:00",
     "puntuacion": 17.5,
     "aprobada": "2026-12-13T09:03:19.102532+00:00"
+  },
+  "aemetcc476cf1": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por lluvia en La Palma",
+    "resumen": "AEMET activa el aviso amarillo por lluvia (lluvias) desde el domingo 13 a las 10:00 hasta el lunes 14 a las 17:59.",
+    "isla": "La Palma",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por lluvia (lluvias) desde el domingo 13 a las 10:00 hasta el lunes 14 a las 17:59. Zonas afectadas: Este de La Palma. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaPalma",
+      "AEMET",
+      "Lluvia",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-13/aemetcc476cf1.png",
+    "historia": "publicaciones/2026-12-13/aemetcc476cf1-historia.png",
+    "reel": "publicaciones/2026-12-13/aemetcc476cf1-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 549,
+    "propuesta": "2026-12-13T10:48:42.377656+00:00",
+    "aprobada": "2026-12-13T10:48:42.377669+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-14T17:59:00+00:00"
   }
 }
