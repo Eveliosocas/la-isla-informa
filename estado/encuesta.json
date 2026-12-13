@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-13",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-13T12:01:00.993005+00:00",
   "imagen": "publicaciones/2026-12-13/encuesta.png",
   "apta": true,
@@ -12,5 +12,8 @@
     "Nunca",
     "No me he fijado"
   ],
-  "contexto": "Un bólido fue captado sobrevolando el cielo de Canarias durante la madrugada del domingo."
+  "contexto": "Un bólido fue captado sobrevolando el cielo de Canarias durante la madrugada del domingo.",
+  "instagram_id": "18116708561207234",
+  "con_encuesta": true,
+  "facebook_id": "122104215387575456"
 }
