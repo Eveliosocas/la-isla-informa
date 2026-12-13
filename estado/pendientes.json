@@ -4944,7 +4944,7 @@
     "imagen": "publicaciones/2026-12-12/2bd5cb5a94.png",
     "historia": "publicaciones/2026-12-12/2bd5cb5a94-historia.png",
     "reel": "publicaciones/2026-12-12/2bd5cb5a94-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/evacuado-bebe-enfermo-crucero-navegaba-cerca-fuerteventura-20261212102434-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/evacuado-urgencia-bebe-bordo-crucero-22-millas-costa-fuerteventura_1_13731956.html",
@@ -4958,12 +4958,15 @@
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRlNoa3MzeDEwQTJDY2p5WU9iVHFKdnVBdEh0UGZiNDFhc2xQSGRtby1BV3Z0UWtlcF85bGRBSm12WFp2c1M4UFRGUHM5d1BERmFBbWRlSWRCNG1vZ3FrVGhtS2FWeEVVN2JMNVktZ3VLSjdVR0s1N1djQS1fQ3NoMlNUQ2pMZGtnRC1NcWhvNTlTMFh5cVc5TlJlT2RkeU1lRC1vVkFxcDU1RGhPSkFFYXdLR3dIWGg5Nm56aXVOUEtSbURHRVE?oc=5",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcldHNWFubDdTeGFmSEY5Yk9RREw1cXZGbFR6VnJNLW9aNVhPWDc1bHRTWE1hRFBLNThjaHA1V0tlLXpaeGplUnNlSDVFM0VCbm5mMWYwMmYzWGI3NTV6UURwVXVFcDhqNk1BYUNDMnEwczlUMGVJbnFRcnhmVkpYN1RfbEluTnEwQm9vdXN1T2F2TW8yczVyRjRRZ3BiY3BtUFlWUXJSZk42T2J5Rk5SbWVYOW56d2lZajNjOXpRX2x5MUlHRWRHbmw3RTdfSXR4?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 498,
     "propuesta": "2026-12-12T13:02:55.155294+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-12T13:02:55.155317+00:00"
+    "aprobada": "2026-12-12T13:02:55.155317+00:00",
+    "publicada": "2026-12-13T08:29:50.953559+00:00",
+    "instagram_id": "18116450543625331",
+    "facebook_id": "1076296305483390"
   },
   "522021c015": {
     "publicable": true,
