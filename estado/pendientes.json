@@ -4906,7 +4906,7 @@
     "imagen": "publicaciones/2026-12-13/a1af70d5d9.png",
     "historia": "publicaciones/2026-12-13/a1af70d5d9-historia.png",
     "reel": "publicaciones/2026-12-13/a1af70d5d9-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/viviendas-vacacionales-riesgo-santa-cruz-tenerife/",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY05mUFJLUU82SFYxekFGUFhqZnBLTE9YSW5QdmttQjgxWGduOV9GLXQ4bXE4M2JJa3NaMlYtcWhnWWF6RDFIWDAxZFVBZ0VNVW1FMzdoNVE4cmNNUzBxMVZRY0ZWYXRLcDRVWXpCRm9qczBiU2h2OUFqcktLVTJOeWs1Ync1T0hFb3o1REJUbWZ3Vk1wdDQzbTZHbVBMOEd0bUs3eXRpQV9xUVHSAbABQVVfeXFMTkRidW1weVZ2T19IVGIxbVR4Zk04SmEtbkhWdmN4UUg2eUlnODI4MlAydGNWUG1xT3Z4ZXh5bElYa0x2RGFYcTcxdHhBWW50V0c3TnJUM192TF9lRkVxMDRPVUFFdXdnVDNWakEyMTBaUVhEVnJydUdPVmJvVEd4N1JZV1BfaWVNOXB2R3VHUHRRYTlxQUZ2YnFQaWNLRS1meWJxT2FGTGNsYzBrY0RNTEY?oc=5",
@@ -4918,12 +4918,15 @@
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX18zNWFjM0xtT2ZFU3lUaU1FYmJvUmRCSFFid29xNUdYdnF4VGEyRVJpSnMybWlZZVFuWThRLXdlN0NqaTJyN3E2TXhyLUlaRFNEX3VoWHlUWXc2OThBOHZjTWZlQ1pJYzdXN2kwVENqaC1GSzdwQ3M1ZlFTWHVIYndpYXJVNzV6Zko1dzhhMFc2VzRpS0xSaEFSWdIBoAFBVV95cUxONFliLThyR1NoV3MwQzA3bVdtNkdxZ2NhY3U5X2Jua2JCRE5kanM5RE05eFpacWVYTGxkY2JDOVB1UnVYbTJzbXlLNE81bnZibXhOUzBTWU9HWEFlelZlN2U2Z1gyZ1pIcmxzSlJXVzNRSHFjd2VmRFYzbl96SjM3QlNzWGhEVDhvMjBQMGstNmotOUxSSjh2bTlmU2RlWHJi?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GT1lqcktqVGowU1FiRTFMTHBNMG4zcHNBeEdwSnl4a1Q4MlhoajIwdFkza2gwUElvVS1CNzNDc0hTTzEwVEV1TWQtSnQwa3QyWWFmZjY4cm1zWEJfSjlmUmxjTWlNT0N0a1BrV3lvNTFIdE90?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 536,
     "propuesta": "2026-12-13T07:03:42.593925+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-13T07:03:42.593947+00:00"
+    "aprobada": "2026-12-13T07:03:42.593947+00:00",
+    "instagram_id": "17997473898120465",
+    "publicada": "2026-12-13T17:50:20.206506+00:00",
+    "facebook_id": "3652317541606969"
   },
   "d72206af79": {
     "publicable": true,
