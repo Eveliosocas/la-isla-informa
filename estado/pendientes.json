@@ -4985,7 +4985,7 @@
     "imagen": "publicaciones/2026-12-13/55378ddecb.png",
     "historia": "publicaciones/2026-12-13/55378ddecb-historia.png",
     "reel": "publicaciones/2026-12-13/55378ddecb-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/los-iii-premios-canarias-a-las-ciencias-de-la-salud-e-investigacion-biomedica-reconocen-la-excelencia-de-la-sanidad/",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3VTSnZTZ0ozckljNEdjR2dPaVZYV1ZUZFdBMW54bVh2UERBMUxsdGtqTXptcF9iVTdhU1VDMmp3Vzg4R2V3Sy1IdnJjN1FkOFlvSnBHY1dXSUZfOUJVY2IyVzlJYWd0LVZGZlQySHpGLUlRX3d2Y3JnVkg0aUlyWVhISWJFWkpUenVJemo1b01ZUzBEakhNTnI2WkxkV3ZhQTl3NkxPV1lmSVRpcmVwdWhmQ3RFaGVQcjhFaFFoeXg?oc=5",
@@ -4999,12 +4999,15 @@
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUVldmx2R2N1Zm5yWlZHTHg3SE9lbHR3ZHV1bGNRUXhGUTRkM1pxNXNySHRfb19zeC1aR3pvaDBNczRiR0xvRWFOWmtRbUtIR18yMERVUkxqMmFjSndHbTZtT3NkOC1kcVE1Nl82S0VLU2laTE9FVnNKQXNCeS1lbjFHWXJ6bzVnbEk1XzN6a0dGanBfRjRBU3FueHBzZDBweHhhNTE3UzZ2TzhuQkQxMFU0Y3UxODZrVmJYbS1CZmRKNURMQXc?oc=5",
       "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRmlzMGxkT1NQVlNRVVJNZEpmY0lJTi1lSXVRZ2VCdW15WlYyVWpwUXpWQ2hvcm1iMTFQZXJJejlFSDBxdVJlaU1WbHA5bm5QSE05a04zTE85ZlRpbjNSQVFabTRUbURqa2VjenM1YW1YRDFKUXNzbmhzQ0lYUEgtNjhkUVVveXBxc3FCY0duN2NGTDR0R2l6RlJZdGI3SmhQbUVGZ3NqcGZHQXM3M2xvZXlBNW53cFlpY1A1UV9fWFZjMDNKNUJLMm9NTnVraEpTQ00ycFpSUzdsSXBCSW9QQzBSZ3h2N3EwSFd1Z2d0SXlSX2xJckNScjI0a0pNYkk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 540,
     "propuesta": "2026-12-13T09:03:16.371911+00:00",
     "puntuacion": 34.5,
-    "aprobada": "2026-12-13T09:03:16.371930+00:00"
+    "aprobada": "2026-12-13T09:03:16.371930+00:00",
+    "instagram_id": "18084310190383626",
+    "publicada": "2026-12-13T19:19:49.604791+00:00",
+    "facebook_id": "1480825744222943"
   },
   "f74ff8768e": {
     "publicable": true,
