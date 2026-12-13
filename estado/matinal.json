@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-13",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-13T08:00:12.310190+00:00",
   "portada": "publicaciones/2026-12-13/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Herido grave un trabajador al caer de un andamio en Teguise",
     "Más de 34.000 aspirantes se examinan para una plaza fija en el SCS",
     "Aviso amarillo por lluvia en La Palma"
-  ]
+  ],
+  "instagram_id": "18040988549663635",
+  "facebook_id": "1390198787520133_122104059729575456"
 }
