@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-12-13",
+  "estado": "preparado",
+  "preparado": "2026-12-13T12:01:00.993005+00:00",
+  "imagen": "publicaciones/2026-12-13/encuesta.png",
+  "apta": true,
+  "titular_elegido": "Captan un bólido sobrevolando Canarias en la madrugada del domingo",
+  "pregunta": "¿Alguna vez has visto un bólido o estrella fugaz en el cielo de Canarias?",
+  "opciones": [
+    "Sí, varias veces",
+    "Sí, una vez",
+    "Nunca",
+    "No me he fijado"
+  ],
+  "contexto": "Un bólido fue captado sobrevolando el cielo de Canarias durante la madrugada del domingo."
+}
