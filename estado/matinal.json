@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-12",
-  "estado": "publicado",
-  "preparado": "2026-12-12T08:00:38.406654+00:00",
-  "portada": "publicaciones/2026-12-12/matinal.png",
+  "fecha": "2026-12-13",
+  "estado": "preparado",
+  "preparado": "2026-12-13T08:00:12.310190+00:00",
+  "portada": "publicaciones/2026-12-13/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-12/f303f98890.png",
-    "publicaciones/2026-12-11/4ed04197d9.png",
-    "publicaciones/2026-12-11/c4cc7f406d.png",
-    "publicaciones/2026-12-11/b006bff2ed.png",
-    "publicaciones/2026-12-11/80991d02af.png"
+    "publicaciones/2026-12-13/dfad7263d6.png",
+    "publicaciones/2026-12-12/2bd5cb5a94.png",
+    "publicaciones/2026-12-12/2dd345f2b0.png",
+    "publicaciones/2026-12-12/dc15815260.png",
+    "publicaciones/2026-12-12/aemet1b040428.png"
   ],
   "titulares": [
-    "Heridos leves en un choque entre una guagua y el tranvía en Santa Cruz",
-    "Santa Cruz de La Palma tendrá 55 viviendas de alquiler para jóvenes",
-    "La Palma recibirá 952.279 euros para 17 proyectos de transición verde",
-    "El TSJC rechaza suspender el traslado de una menor migrante a La Rioja",
-    "Herido grave un hombre tras salirse de la vía en la GC-23"
-  ],
-  "instagram_id": "18102703934425860",
-  "facebook_id": "1390198787520133_122103155235575456"
+    "Rescatan en helicóptero a un hombre herido en la playa de Tamadite",
+    "Evacuado un bebé de un crucero a 22 millas de Fuerteventura",
+    "Herido grave un trabajador al caer de un andamio en Teguise",
+    "Más de 34.000 aspirantes se examinan para una plaza fija en el SCS",
+    "Aviso amarillo por lluvia en La Palma"
+  ]
 }
