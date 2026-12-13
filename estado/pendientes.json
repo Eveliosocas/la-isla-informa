@@ -4712,19 +4712,22 @@
     "imagen": "publicaciones/2026-12-12/9ccf01cf11.png",
     "historia": "publicaciones/2026-12-12/9ccf01cf11-historia.png",
     "reel": "publicaciones/2026-12-12/9ccf01cf11-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/quiosco-alameda-colon-palmas-gran-canaria-reabre-puertas_1_13730553.html",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTZ3RF9vclRPQXRhMmk3Z1N4Q0dIS3RBRjUtWGtEZFVtUmZDUEhJRXJTaFpGNDVMZjVyc3lGN1pzdDFvTWxMaldKQ1M1YXlpTUpjZ1pGWVExQ1ZOd05kdXhRcjdXY0xxN0kxNUdTRGlmRWlqV2t1aDJtWFlpTUVkTnE1R21xaXBnQlhSTkxMcERzd1RlMDFqWFlTWmRkMmRhZVJhRWxCZ2lPNUNwWnc?oc=5",
       "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNDM5Tm83Rjd5bkZ0bFRraFplZG9RZV8taVhrM2tDaEhvNTFrYUlzQ0Jja3BBdl9iRnQ1N0RYV1hNcUNueFFUb2pMdEFkTW5uSFRBSHFRczNJNUMyRV9hVDgybWRtZ3pwWjl0Nk84ZzB0MjdzQmd3QUh3QU9pdWtMak1xaHRkYnNfVHFoZ2tCcnZka0I3MGJ3U25nbWNzYW83bE1hTmdaMW5oY0dhZWpWZW9SNzFFNlVHclNiU2NUVEJBLWNWOG5COFhwb1NDSEFxSThWa2J5TTREUHBJX2NDMnNJNnJEbU1WMDgtNUMyV21UUHZfVGlBT3pGdTd6dUNaZmE3MzgtQjdqUnBHT1hGWk5iYU1ic2syZ3h3VE1JQTNBZw?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVA5WmxuX1Z0a3RnX3hpLWJtVEQ0ejEwbXRCMFF5VlpfWjJCeFRGTmtNUUhOaFZ3S3JvZ19yZ2g3UDBacDFFMGhzOGJQak1tYjRIX0lrYXZiVWFCNGE4R1JoWlpiclJhVXpRRmVTdktVdG5YdUhDWWlpM1lkUlRqTGE4aHZoTHFiNEg4UkRuNkttZTVwNUtPeVRUUnIwMWRiU0c1YWdSVk5wSHZLV3Z3MjNJdnpsbXRqelJr0gHAAUFVX3lxTFBkVjZFbEdDTVRoMXYwYnpkaTBSdTEzQlVlTVFRNjhQUEZ0Zm1DZkRoYjI5U3Frck1CcWZMTXhPX0RMR3hEYXpLbUFOb3B3N0tTdF9EMWlTMjJ0Z2p0anlZSjhpVkw5dWxVeVBIV293VEM5eV9xVWtwbjhiYjNkWm51Y3hKSlN0S3RKdjNFQ29LekxmSXFBWWE2REo0akR0UkpFdE1KZ1AyQmxKeV9valBGRWZmN2J3MmdfUE1XdXF4SQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 500,
     "propuesta": "2026-12-12T13:02:56.428193+00:00",
     "puntuacion": 22.0,
-    "aprobada": "2026-12-12T13:02:56.428218+00:00"
+    "aprobada": "2026-12-12T13:02:56.428218+00:00",
+    "instagram_id": "18662162092007555",
+    "publicada": "2026-12-13T11:41:36.580133+00:00",
+    "facebook_id": "2231289647803272"
   },
   "ae7e35e399": {
     "publicable": true,
