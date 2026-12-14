@@ -5286,7 +5286,7 @@
     "imagen": "publicaciones/2026-12-13/5b19b7808d.png",
     "historia": "publicaciones/2026-12-13/5b19b7808d-historia.png",
     "reel": "publicaciones/2026-12-13/5b19b7808d-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-scs-celebra-nuevos-examenes-del-proceso-de-estabilizacion-con-34-938-aspirantes-convocados/",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGgxR1JsVElzd21WTS04MGUwS1RoWHdrMHdtcnNPZ2ZqVWp6SlNTVF85RVFpejljblUxbW9VQXpXaEpLR3dJemNPUG0yUXJ5akZOUVJDdWxHS2xzczQzZU5OYUQxUmd6TFBqYmMybE9TYUgwTTd5R1ZHa2gtcE5fV1FSQmRMVG50R19hSm9tWTRHeEFGZVBNNmRJT3JCdjd0cTBwQ251QWJOVURWNHNF?oc=5",
@@ -5294,12 +5294,15 @@
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQckxRTHJNYnN5X3hzNmZfbHZ2Smg1QUFfQjlTV05HVS1JSDlMdE9rWWFSR3hmRWVqa3N5ai1jejltZzc1dDgtN2wzMnVvdWhtdndIeEVKWFFFOFVJeWpKeWRLaktDa3RuSm03N0pOMjU0ZW13ZUJCR0NEZHpaa2lpWmRheGowaDNZckE5WTVNQS1iRktRZUQ1b2FRTHpjQ1BXa2t2M2U5SkNmald4WGs2NzNpR2t3ek5lWm01OWFNTTg1T1VHaGZhV3lqa1RGTkhCT2fSAdcBQVVfeXFMTTQzYVF0Y1VkYWdwUFl6TDJOd2prUHRSMjhJMFhFYWlEb1cxSEQtUElTaXRiOVJKZWl0Z3N3V1JKSl80cVZSMHpSWmJiNDZMZEtqVmROd1RsMHRzWjk0bTloT3lXU1VQUV9SMkF5dVlTcjRFNVVHV0FGcDZVQzFyQWJCYzZFOFdlYWkzU0FzSmd0SkQ5VG8wSE9uaUlzaHp4V0o4ejJ0X2ZBbmlRd1pRSkV4UTlTZ0FXaG1WcWc4b3JVU2k0bElqeFpOQWpIY2gzTlE4LVp0NnM?oc=5",
       "https://news.google.com/rss/articles/CBMibEFVX3lxTE10VkUwd3FQcUQ3MUh5LWlPODdTdkY3TV9xVDlLMWRiV25BV0loUU1oblcxSUE0eWJMQXkzVkpUNmwxUUhmSThac3VVSG5mSWFFbFNWRkdOa0lHX0JCNWRVSk1PdjByUnpZa2V1Nw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 553,
     "propuesta": "2026-12-13T11:05:05.094427+00:00",
     "puntuacion": 19.5,
-    "aprobada": "2026-12-13T11:05:05.094447+00:00"
+    "aprobada": "2026-12-13T11:05:05.094447+00:00",
+    "instagram_id": "18201362083391832",
+    "publicada": "2026-12-14T10:48:40.242018+00:00",
+    "facebook_id": "2571484640000890"
   },
   "b12b0ff755": {
     "publicable": true,
