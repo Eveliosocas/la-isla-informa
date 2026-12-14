@@ -6352,7 +6352,7 @@
     "imagen": "publicaciones/2026-12-14/653f9cf164.png",
     "historia": "publicaciones/2026-12-14/653f9cf164-historia.png",
     "reel": "publicaciones/2026-12-14/653f9cf164-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/cultura/musica/quevedo-desata-locura-lanzarote-concierto-sorpresa-balcon-20261213000508-nt.html",
       "https://www.eldiario.es/canariasahora/cultura/quevedo-confirma-concierto-sorpresa-fuerteventura_1_13735574.html",
@@ -6384,12 +6384,15 @@
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcktjWWZPNjVXU1NiUFZ2SjRZX0hxNDI3dnNuMVBHSkVINGQ5Y2ZoczdLTC1fZHZiQmZ1d3MtQU9oMUFsVlY2c0drOWFDaVFxSU9NaV91SGYtb2tIQ0p5WU85Y0ZPU1BpUXV1YmdBMzJ1aWlCbHloMmdSVnozd0t5Qlo4elIzY0tqUDc3OE5WV2FxeUw2NU4zN0ROM3Joci1GdUhRUUxaSGdjSFJJbTVhTNIBtgFBVV95cUxOSi1RZzZUYkF4aHlMMjk2eDAyVGxEZ2poRUdFbU9rM21HdjQxV00yc1EtNGFuWGZiY1c2SlBERFZ3Zmx6Q2hwcEUydDhBTnNGeEVBOE5sXzhLN3F1U0xLNlk5RzRlTUZXZHFmRGpTQlJMY09rR2NSWWRDaHVTTVZ5RkdzbHZqMEZ2dTF1ZEVQU3ltYjFCbElEV3RfSzhna09DczRvaHVuT2MyeXJJTlRweW5IQ3cxQQ?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbGhoT0hER1JmaHFJMmVrdkdiN0gzSkZDenpYY0ZveHVGZTRQSF9FcGpySDlNajBEbk9kV21ZeWZ4R3VQa0Q0OU1fZVF2eTVMUTJ0aF82ejcyVUNGMU1vMGo1U28tLXh5ZjNlZTdUTmpFem9xeWpNMS0xMEgzVUJjN0ZOZFFwQ0kzZm5DakhLenJMOTA5ck1KT29iMUVCVE5weHN2ZGJIYU1MeHFSbEMzWEI2ZzljWXF1VDgxajE5bnhpVDhySS05cVh3b2VJUlpfb2xob2Y2Q29jVXM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 636,
     "propuesta": "2026-12-14T17:03:44.050210+00:00",
     "puntuacion": 59.0,
-    "aprobada": "2026-12-14T17:03:44.050231+00:00"
+    "aprobada": "2026-12-14T17:03:44.050231+00:00",
+    "publicada": "2026-12-14T19:36:52.456667+00:00",
+    "instagram_id": "18258920251308280",
+    "facebook_id": "963440893382084"
   },
   "6c1b9e11ad": {
     "publicable": true,
