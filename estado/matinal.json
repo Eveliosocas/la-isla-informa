@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-14",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-14T08:00:19.241406+00:00",
   "portada": "publicaciones/2026-12-14/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Aviso amarillo por lluvia en La Palma",
     "Dos motoristas heridos en un accidente en la TF-28, en El Rosario",
     "Rescatan a 73 migrantes en una neumática en aguas de Lanzarote"
-  ]
+  ],
+  "instagram_id": "18094276133252795",
+  "facebook_id": "1390198787520133_122105103897575456"
 }
