@@ -6208,7 +6208,7 @@
     "imagen": "publicaciones/2026-12-14/7b9b21c428.png",
     "historia": "publicaciones/2026-12-14/7b9b21c428-historia.png",
     "reel": "publicaciones/2026-12-14/7b9b21c428-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/justicia-anula-articulo-reglamento-taxi-san-bartolome-lanzarote_1_13735002.html",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclhYTjJZU1BpRjdnY1h6dnZ1LS1FTDdyOUhPZExFWjJsaDFWV2FDQTQ0S1A3ZmdDS3gzaERfSkpBc1dtX0lIZXhGUjFEZGxodS1OS3lCRG1xSDNFZjBaMHRCMkhxeHpoU3hSU2g4dDlRZFh5SDhwSzJ5Ykd1aVZ5dm5pX0lkWmc4cEJGMW5ZY1Z2bi1QZU16Mk5MWHNaeGRLWl9SdjNBdURlejZleV9oMWNOSEVaTVB6U3QtQzVhSTVlZDl3ZjFCajlEUEtjUdIB0wFBVV95cUxOaC05YkNMM1A2WG1YQ080ekp3M2NuN0ttUzRPczl5RVJFejZySVJSRDJVd1FON0tELVBiSUFzS09YcVZadW1pekloQ2I3eEZjVkh6NjJGMFFuVVJ4QnB2MWJ0VDlxc0JEODFQcDk0WGVhbUZrZ3U0NnRteGYyM2VtRkhwdGtHcXBBV2ZCVXY4dkNBRWxEaC0zTFV0VWo3M3M5Mk1CdXQyM2RqU2FWOXZKUWlMSml0RnBUMlBpbklaU1QxRkZzSE9naVlQMzZ4TVItRV9N?oc=5",
@@ -6217,12 +6217,15 @@
       "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FU3I2Zm5UWjBxYks5R3BjQnNsZENjaXBYcHg2ZjRoYzdhb0hKNTNpdERFUm1TVm9HOUVrYUM0TERvWkFKb3d2VUI0c3U0RDRvUnlXTHJXV1Q5R0xhNE1oN2M3VDNsNWozOWFFV1hJMmJpdW55OGhiSlNaLW4?oc=5",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQakNRMTJaZnUxc3BrMW04dWtsSmRETkwtcjZOR2FQeWxOVmlselVpbkkxNlVRdHdTX0E4YkwzVDIwYmlhVWZwMUVyVERHcmhhVWlLNDVfZjRSeXNCVGVnQks3dloxbXZwTTREYzVpdm9fMUx0S1VFbGJQZzExLTFVMVh1cEhlVzVRZ3UzY05ucERHc1QtdERSNXczRmNwVHViVzVVY2RZVWp0NTNaNUhYYjRhNlV6dU1Dc0tEa18tY3Njd1BWSkNBaTJ2RzJYd2lRNVhjNHBHbVYtUi1ia0E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 627,
     "propuesta": "2026-12-14T15:04:30.189613+00:00",
     "puntuacion": 25.0,
-    "aprobada": "2026-12-14T15:04:30.189634+00:00"
+    "aprobada": "2026-12-14T15:04:30.189634+00:00",
+    "publicada": "2026-12-14T18:24:11.996199+00:00",
+    "instagram_id": "18021981308974180",
+    "facebook_id": "1982640336046163"
   },
   "e0389a4f8e": {
     "publicable": true,
