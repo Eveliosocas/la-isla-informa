@@ -6246,7 +6246,7 @@
     "imagen": "publicaciones/2026-12-14/e0389a4f8e.png",
     "historia": "publicaciones/2026-12-14/e0389a4f8e-historia.png",
     "reel": "publicaciones/2026-12-14/e0389a4f8e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/canarias-eleva-consejo-consultivo-ayuda-economica-victimas-20261214135539-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/canarias-garantiza-ayudas-economicas-a-las-victimas-de-violencias-sexuales/",
@@ -6255,12 +6255,15 @@
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGl1UjJDWnkzd3piWlhrTlY5cTQ5QjFBYVBsN1ZrSzhlUFM1eGhsRFhOS25WS0cxX0dZN1Z2c1RlcnpydlR1d0Nmal9famVObTg3b2puNzRCUVpEZ1B2Xy1tdzh2SzRrQ0RZeWo3azBlZmxHMjFXRnRHMjBobUdIakc5WjRpT0FqWVF0Qk9kdXd5ZXc?oc=5",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGl1UjJDWnkzd3piWlhrTlY5cTQ5QjFBYVBsN1ZrSzhlUFM1eGhsRFhOS25WS0cxX0dZN1Z2c1RlcnpydlR1d0Nmal9famVObTg3b2puNzRCUVpEZ1B2Xy1tdzh2SzRrQ0RZeWo3azBlZmxHMjFXRnRHMjBobUdIakc5WjRpT0FqWVF0Qk9kdXd5ZXc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 628,
     "propuesta": "2026-12-14T15:04:30.846524+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-14T15:04:30.846544+00:00"
+    "aprobada": "2026-12-14T15:04:30.846544+00:00",
+    "instagram_id": "18392498464300257",
+    "publicada": "2026-12-14T18:55:54.778986+00:00",
+    "facebook_id": "2614964328983789"
   },
   "30f36657f5": {
     "publicable": true,
