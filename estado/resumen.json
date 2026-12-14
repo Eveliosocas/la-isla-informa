@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-14",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-14T20:00:24.247744+00:00",
   "portada": "publicaciones/2026-12-14/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "La Palma, en prealerta por fuertes lluvias",
     "Tres menores y dos adultos, afectados por un incendio en Santa Cruz",
     "Aviso amarillo por lluvia en La Palma"
-  ]
+  ],
+  "instagram_id": "18109611427992563",
+  "facebook_id": "1390198787520133_122105769033575456"
 }
