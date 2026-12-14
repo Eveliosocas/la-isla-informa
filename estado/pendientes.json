@@ -5873,7 +5873,7 @@
     "imagen": "publicaciones/2026-12-14/043d3723af.png",
     "historia": "publicaciones/2026-12-14/043d3723af-historia.png",
     "reel": "publicaciones/2026-12-14/043d3723af-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-motorista-herido-tras-sufrir-una-caida-en-la-palma-3/",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0VXQkN0TEY5emxUUlp3aEkySXkwYjFqUzRXT2MzY2xVWDctTm5QQmpuWExBS1dYOFJZdmEwUVpTTWNQRWhTbVBUSmljMEZMWnpqSlJsYnViU1pTLWJvYVhRQnU5aDJBQ0dDRnNXR25ZZllEWDFSOHNhVmZsM0pKQkczVEQ3bkQyd0tab0hydVh3QzRVTHZHeXk2MkJvWE1nT0RXNFZRaGpRR28?oc=5",
@@ -5882,12 +5882,15 @@
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0VXQkN0TEY5emxUUlp3aEkySXkwYjFqUzRXT2MzY2xVWDctTm5QQmpuWExBS1dYOFJZdmEwUVpTTWNQRWhTbVBUSmljMEZMWnpqSlJsYnViU1pTLWJvYVhRQnU5aDJBQ0dDRnNXR25ZZllEWDFSOHNhVmZsM0pKQkczVEQ3bkQyd0tab0hydVh3QzRVTHZHeXk2MkJvWE1nT0RXNFZRaGpRR28?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWW0wQkZLMVZ2X1hzd19BY0pyVm5CNU50bTFxMkdzRkNSeXBDdUxVU2ZfaXdzdnU0ZEw4X3g1UXBmZFZHUW9QVEkxajNoT2tSdEJrLXZQd2FweDk3OFNYalJ3NTg5ajVaVnhaNVY1MVZTWXpJb3F5eE9BSDRTSnRKaFpEVU9Udmwwc2FZUndCYndBemQ3RFQwQXhrQ1AwcUM4Nk5RTUFJNXo3TUdwZW9wZVFwdjBCNW9STDVQOTMweU9xalNuOVI5Wmp30gHPAUFVX3lxTFBaYkwtUm5FYnd4WHctZXJQNnY5aHVzaGRuNmVveEtjRGJSbEtnNk1FUmQwelIxZndnd0lORlBES3lMdU1FSXlCUjBMUmp2SFVfdXJXVlAwU2JjWjBCU3B4aVBJNGxtcXpEdW92TDVlSm9TTWo1SVNmb3NTck5CdGJSbkRsanJscFd0Vk5DQXE3cXJiTTc4cGY3RkRlbllqeUJ6bjc1djBpUlFFMUsxclNRNGhGbmZ4LTcwN2FRenRPS3F4M0hlX3lwa3I2ZTZGMA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 594,
     "propuesta": "2026-12-14T07:04:35.644630+00:00",
     "puntuacion": 23.0,
-    "aprobada": "2026-12-14T07:04:35.644652+00:00"
+    "aprobada": "2026-12-14T07:04:35.644652+00:00",
+    "instagram_id": "18114661811245383",
+    "publicada": "2026-12-14T15:38:16.558974+00:00",
+    "facebook_id": "1719806539679903"
   },
   "8f437a143a": {
     "publicable": true,
