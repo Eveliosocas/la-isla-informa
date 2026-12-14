@@ -5937,7 +5937,7 @@
     "imagen": "publicaciones/2026-12-14/acab55a270.png",
     "historia": "publicaciones/2026-12-14/acab55a270-historia.png",
     "reel": "publicaciones/2026-12-14/acab55a270-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/fallece-trabajador-recogida-residuos-atropellado-propio-camion-20261214095610-nt.html",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLUFPWGtrYWdFNjNVZ2VpNlA3REJuNWZqRFo5aHlDcEhrUXU3RDF6QTlSemdaNGtjQzMzZUpaTDVtMDlwNEpnS3RnLWdFNnhJRnpKZUpQUW1feDZOVXBEMDdvbXhCT3RxNGJXcm9SRE8ySV85ekl4YU1mV251R0xDZldxZFpNczgxb3Z3R05LYl9XamZYbnpKenZVNGZLa1VlS2p1ZTJPV2dia3JzcjhvWkZrNHlKSWZ3NWx2eWM3a1FtR1nSAcgBQVVfeXFMTUJKbXVScFp3ZGR0bE05UzB2bkdfbERhMnI0QWF4ODR3dU9mUWtiVGt4M0k2Vi1xSG1TZDQ5YnpYMnJjWkFjbTZVaHR3blNkclhTQ1Z5ZTFjRkNNQ0FwN0kycXVfUzVmS1lkNks3WGJ1bkxsc2R4aTJrYWdwU2FRRzJuOW5xdEpfVURxSVFUNEdDRms2aEs4NnNiQXFSdmRVckkwSUtOdllzMktDWXJTQnFHem9rZmU1LVQzOTJfTWQtZTFfUUJJTXg?oc=5",
@@ -5959,12 +5959,15 @@
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSl9jRWd2MzExRnJ5WVF5OUVoLTRFYzdTNWNuNHJZUUhXV1Jkc0Q0OTFWMDNQTk5yZ1BhblhRVG5fY2xrN2hwY0lOcjJFbWU0WnE0aFZsakhOdXE4Q2FPTmFVTVJwYlhQUkNzVm9tb09FODlQT1FNUUpmaVVtVjUtR2oxekhvbUVid0NOY2pXWkVNN1JxcG1XVUl1NU1nWXRKWjZWdnJXZUJ2WS1uelc5V3YyT1MycXltbGF2X0JTWG5FbElteHprLVhwdk5UcHVBNUt6Sg?oc=5",
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXRPTmhub3Q4N2IwV0I4WndPQjlhekM0ODltUkdMZVJxdGZpZDJfc2JBNnkyMlY4SFM1bk12TE12ZktKaUNBNzZieUE5UHFjZ1g4Vmg4dXZsbmN3Z1MzOXkzbXh2al9nNDNZbVc2VFVjczFzY1l2RjBEYTEyc3NmTjRRM1lvbFFrc19zM3Fuc3lmVWRxWUlBRUxoNVkxM3Q3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 616,
     "propuesta": "2026-12-14T13:04:37.833887+00:00",
     "puntuacion": 49.5,
-    "aprobada": "2026-12-14T13:04:37.833904+00:00"
+    "aprobada": "2026-12-14T13:04:37.833904+00:00",
+    "publicada": "2026-12-14T13:09:35.223430+00:00",
+    "instagram_id": "17988298415899499",
+    "facebook_id": "1930707521230764"
   },
   "c9d4c90df4": {
     "publicable": true,
