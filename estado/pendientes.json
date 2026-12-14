@@ -6079,7 +6079,7 @@
     "imagen": "publicaciones/2026-12-14/d4783d8a37.png",
     "historia": "publicaciones/2026-12-14/d4783d8a37-historia.png",
     "reel": "publicaciones/2026-12-14/d4783d8a37-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/migraciones/canarias-desactiva-emergencia-sanitaria-hierro-llegada-migrantes_1_13734945.html",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkdQRFBGRGl1emItYUhGc05WWlI5U2RFVEJtSkdESGR5TTZUX3pYMTk2RnJCUVJ0VEJKTlR0RWxQMFR2dUpmWWlIQ1V5UGQtRWc3Qkp1RjNJd0VOUGNaV2pzUGs2MXYzY1cwSmdLUVdFVkJZaGswQjBDZno2Rk51am1vY2JPTTRFb3A0cXo0NjlxeG4tck84VnNHZFd3NjBDR0hScF9iX2Z2eTJoS2NTRXRSODR4bXhWOTB2cTlpSnVIWU1vTHFfMVd30gHPAUFVX3lxTE0tM3UxNTRqLUkxbE04T3NaRDVjNjMwRWxUTTM0TG9meXFybTlvYWVsVFlYNW15aUtla2w2WmllY1VXN2FoUnN6Tk9EdjBZTjhBaU9QdFZONXFtSHRVNDNMN0RMaTlqWFRDSU1oaXNyWFVtVzB4UXhCbHJGWG5Sc2tUUkFPTlBpVFFiU2lJQUJ6OU5DaWUtd1VyQUNnY2xfN2xsRlNDOTZFTEZwTGdYMkx3c1VlVlFLN0ZybGlKZ1BjbmF6dnBNUnFPaUxsZkU4OA?oc=5",
@@ -6092,12 +6092,15 @@
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSWxKLVB1U0hzYUp0Z19JMkowengxLUxsRWt0bC1GY1VTcVhWWkdQdXlTQktKeXM5bzYyZEdHUkxzczB4MURPbnE4bVVzYmQ4OWZ0ZTI0c3dxS3FMSUxUVmZsS1dDSVdqellSeVhXei0xWmhlVGJ4NldnQTBGMm1hX2hkV3lPME8tQ0MtTFdaVVcxeEtjbHlTekoySkdIeVVGQUJZLXpYaDRrcGVIZk93LUc1SzFCTXJ6QVlqN3dnWl9fakFPUGVsQmFoNVREMXM3dmQwcm04ZllYQ1BpS0V1NU1SeTctYUE?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkdQRFBGRGl1emItYUhGc05WWlI5U2RFVEJtSkdESGR5TTZUX3pYMTk2RnJCUVJ0VEJKTlR0RWxQMFR2dUpmWWlIQ1V5UGQtRWc3Qkp1RjNJd0VOUGNaV2pzUGs2MXYzY1cwSmdLUVdFVkJZaGswQjBDZno2Rk51am1vY2JPTTRFb3A0cXo0NjlxeG4tck84VnNHZFd3NjBDR0hScF9iX2Z2eTJoS2NTRXRSODR4bXhWOTB2cTlpSnVIWU1vTHFfMVd30gHPAUFVX3lxTE0tM3UxNTRqLUkxbE04T3NaRDVjNjMwRWxUTTM0TG9meXFybTlvYWVsVFlYNW15aUtla2w2WmllY1VXN2FoUnN6Tk9EdjBZTjhBaU9QdFZONXFtSHRVNDNMN0RMaTlqWFRDSU1oaXNyWFVtVzB4UXhCbHJGWG5Sc2tUUkFPTlBpVFFiU2lJQUJ6OU5DaWUtd1VyQUNnY2xfN2xsRlNDOTZFTEZwTGdYMkx3c1VlVlFLN0ZybGlKZ1BjbmF6dnBNUnFPaUxsZkU4OA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 619,
     "propuesta": "2026-12-14T13:04:41.027519+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-14T13:04:41.027533+00:00"
+    "aprobada": "2026-12-14T13:04:41.027533+00:00",
+    "publicada": "2026-12-14T14:51:51.964885+00:00",
+    "instagram_id": "18145606075714515",
+    "facebook_id": "122105482911575456"
   },
   "c1c0673c40": {
     "publicable": true,
