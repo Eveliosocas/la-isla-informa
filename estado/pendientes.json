@@ -5911,18 +5911,21 @@
     "imagen": "publicaciones/2026-12-14/8f437a143a.png",
     "historia": "publicaciones/2026-12-14/8f437a143a-historia.png",
     "reel": "publicaciones/2026-12-14/8f437a143a-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWlydzlhM3lYeGpuNXlhTkp5Q05oSG83SnZwQUNXeGRzLUI3SWthMERlMTJyX1J0WDdiSnctTGRoanJKX1htZ2J6VndJSGcyc1NqRnh1YllnR0xwVWFKZUE1RjNHdVIzdVlNeXRrX0pJU1BRVC1hN0RkUlFYUTVOb0VuS3prWE9WQlpTcHlfNllEM1VGQk82STJ0S1g2U29oa21FOEFpR1FieGFiUnRST1dyR0FCNjUyajQ3U1RVbkh5ejRNVnhxWDdiY9IB0AFBVV95cUxNLWVWRUdUcnF3ZXRuanc2djdaeDJtQmI3dUN4MXUtVlZQSkY0Tk85X1hHeEViMmgzLVlPaExxQWdVUi1WQ0xnLVhHOFNRc3dCZDY4V3dUM2QzdUJ4NS1zYzlmNHlxQ2E3dHpiNmlrb0FHVWIxX0xXN25mZTVZVEtVTmVqbXZfWHVSUFlLanJTblJlaHA1bDFNM2FIcG83anZnTmFfM05CNnBoUTVOR25SbmtSdnA0TmFkcjIyM284T3JnVjVjNWpaWnpTYm13Z1JL?oc=5",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazNWVHFZLUVWRkhvbVRKelJkODc0WTRJRWJGUlUwV3BfYlNTRXd5UnY0VnVSTjNTZjlzNC1McnJRM3JuX0s1ZWpyTGV4YnhUa01oRmEyUmxPNTlqbzNmOWFobGFkSVpQRzlfUFVkZjQ4ZXpLYWxwYnZvT3VGZzJlRjNZVTNYUW81Mlh4d2FFYVdXUWPSAZgBQVVfeXFMTXBTbkZfMm94SkJBR1Jqa1lGbWNIS1QtWjU5XzExWG1tQjBDMnplVnozaDFNaFJETmI5SWl2NDZKa2tXU1FhRk5SMVdyMGdiaG15Z2s1LTREcm9ueHFvTlBuZVNiWHc0dDB5SjdhMHNNR2dTblN1TzFOU1YwV0E3NWwtY1JOZWlNZl9IdF9sV01tMmRwbFdSdG8?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWGVBc2RuMmRXMFRnM0liRGFkQXQ2d0NKM09udWNuNnM2dEhmMkw0NmJtVUhfM0RCeWhUOURPRVZ0VmVCbWhqOFpTU0tZM18yVnhZVG5YM0VyNzJ6UVIxbGg5MjlLOUZHXzFIZnMxUVlQd0swVktYM1BfZi1sVmR4aVhHY0ZMMTU5aEdMUUhzS1BxSWtjVS1tak5n0gGfAUFVX3lxTFBtRHIySHZnajNUR2ZaUkxJQk1Yc1NLRnBQWFZuWVRUQ09vMTZWM3YzbnpBMlRJZXRrS0FKV21vWlRkOGZaUGlLZWJvWngzQS1NdnFwT01CY3Yzd0kzZjludzVueTBZWEFCd1BPQjlNdm5vdnR4RnExU0FjSEk1ci1tTlQxOFQ4REhHYkR1TW9jSjZWLTdCdTUzTDY1SjVjcw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 595,
     "propuesta": "2026-12-14T07:04:36.643186+00:00",
     "puntuacion": 21.5,
-    "aprobada": "2026-12-14T07:04:36.643208+00:00"
+    "aprobada": "2026-12-14T07:04:36.643208+00:00",
+    "instagram_id": "18150392197575962",
+    "publicada": "2026-12-14T16:23:51.033138+00:00",
+    "facebook_id": "1733597494802870"
   },
   "acab55a270": {
     "publicable": true,
