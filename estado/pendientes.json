@@ -5710,7 +5710,7 @@
     "imagen": "publicaciones/2026-12-14/292ab24943.png",
     "historia": "publicaciones/2026-12-14/292ab24943-historia.png",
     "reel": "publicaciones/2026-12-14/292ab24943-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-actualiza-la-situacion-de-prealerta-porl-lluvias-en-la-palma/",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnNpNXBMQUVUOHh1b25KNUd5WERqVmdtR3U2VW5HWGlEcmZTV2VkSjZpNkxGVXBmR28zVWxvWHh0V0s0ckR1R1JMeEg3eWdaLWlCbU4tQVBpc1oyUmF1bmpBRUk5Y1M0eUtqLU9oSEVWcVM1cmg2dVBUWHhwTFlqTXN3UEsxTDRyWUxNdkpqM0dsZ1R0QUF3QUtkOHJUd9IBowFBVV95cUxPcWFVZzJlRFE4MDdpSURwVmFCc1pIZ2E3M1hLT1dLU21jTlpGU3hOcUswZ1hTeVU0djFWenZfNjRXY3MzOGZnc09HZFBJYk1ZQ1o4Vm55YW00dWdLSi1JeVB1YmdmLW5xTElsYTRuUnlxYy04ODE2T1pWcmNKMnJOVXNZQVQwTUZKVEcyS1BMcS1VS2ktSGxyd0RNa09jUjU0TFRF?oc=5",
@@ -5731,12 +5731,15 @@
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVoydERqZHhDMG44ZXV5V2Ric3M3ajdHaWpMVzJxR01CRlhEQ0FEdkNYU3lVLWhnMTlwRWlzNjZCU1J0SlQyc3lGVlY2YmN2b25pWXBuSFgxRWpvYnkyb1Y2cWNYc0NaSUduZG8wdlR3RWJVdGh0cUZHYzd0UWZzSWJGTkNqeHlybEtTVGV6UQ?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ04wZkRmaXZTT3owcVNwV0drbDVTV1FGUDNMNjZ3MmRCWVUzN3hVSjM3TkZmQjZEVGJsNnlBMWhzMWRKeHZOSHBRcnR0NXZEeTE1NmQzY3czcUlUaTl1eTFqa29oT2d0bGZUV05LSlF1V3FWR0VjQktOYVNQWmhuTEdlQVlMb1NxVFpHOWdWOENoRzdiN3Q4QVlCVGZYRFpVZTB3VFV1TjVYNUpTQ3BialE5Tkp0MGs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 591,
     "propuesta": "2026-12-14T07:04:32.720698+00:00",
     "puntuacion": 48.0,
-    "aprobada": "2026-12-14T07:04:32.720721+00:00"
+    "aprobada": "2026-12-14T07:04:32.720721+00:00",
+    "publicada": "2026-12-14T08:00:49.577714+00:00",
+    "instagram_id": "18003240450023295",
+    "facebook_id": "1141241625396605"
   },
   "357827028e": {
     "publicable": true,
