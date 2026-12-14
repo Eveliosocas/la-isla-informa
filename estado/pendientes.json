@@ -5988,7 +5988,7 @@
     "imagen": "publicaciones/2026-12-14/c9d4c90df4.png",
     "historia": "publicaciones/2026-12-14/c9d4c90df4-historia.png",
     "reel": "publicaciones/2026-12-14/c9d4c90df4-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/incendio-vivienda-santa-cruz-tenerife-menores-intoxicados/",
       "https://www.eldiario.es/canariasahora/sucesos/adultos-tres-menores-afectados-incendio-vivienda-santa-cruz-tenerife_1_13734058.html",
@@ -6011,12 +6011,15 @@
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVndpSWNTckhDaUFlaFRQQ1RkbWgzMDJlOW02SU5HMERsMlUzeUk5WnpBNmJ0THZncnpQakZVZ015OEVBVzVoMURPMURfM3BfZnZISjRIZk5Ea2I5ZW1GYlkzckpUWWVSZ2tyUUNGMm5URkhTcnkzVEVuZ2R4OC1ManloZnVHNUcxOUVYajVOWkFoaDB4UkI0NVVRVUo4eXpKVUhtLXV3?oc=5",
       "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVlVa1dIWk9RVVRzbk4xY3FfenlPdXBfcmVybWxMa0JIRXJpckdoT1FJWl94V2ZYamZyMElWX2F5ZUc3OENIblM2NE1Tc2VNdmFsSVpES0RqQ25ubGZCZE5CanFqM0tTbVBPWGV6ZEwxX05wcmRpcjExdXpGenlpeHZERGk0R0laM0tLWVpIeG1qN0dyVEFoQS0zTjU4LWhQbHBhdW5VakZGYlRROGQyYkgwUU1IaEtUVExNS0lSYmdyS2RzYXJLMUt2SlNxSjdBaDRrRGJfQ1NkLXhQU3Y2QVFtN0dudjl1VWZFNGo1WWVkU0E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 617,
     "propuesta": "2026-12-14T13:04:39.014773+00:00",
     "puntuacion": 48.0,
-    "aprobada": "2026-12-14T13:04:39.014787+00:00"
+    "aprobada": "2026-12-14T13:04:39.014787+00:00",
+    "publicada": "2026-12-14T13:47:58.164980+00:00",
+    "instagram_id": "18661979137042523",
+    "facebook_id": "1189699453501861"
   },
   "ea5f342d0a": {
     "publicable": true,
