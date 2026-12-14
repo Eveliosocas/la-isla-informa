@@ -6135,7 +6135,7 @@
     "imagen": "publicaciones/2026-12-14/c1c0673c40.png",
     "historia": "publicaciones/2026-12-14/c1c0673c40-historia.png",
     "reel": "publicaciones/2026-12-14/c1c0673c40-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-aprueba-una-oferta-de-299-plazas-de-acceso-libre-para-personal-laboral-fijo-de-la-administracion/",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFAwZTVjN2NyTG9KcUZ0OFYzOExuNHhEeG9JUlQySXdsNUhhdEFNTFVhT1ZZanh1ZmJEM1JlZDhOZzh1ZU15WDg0RkprcTBWUmRaQVY4WktoZHlab0NkVEI4Z1ZXSEdfcEZrRWx2Y1FsUzZ2MTl1Y0xjc1ozNDR6eVk5SzdweGY4MVFKR0dDUzlBMUhpTDBNckFlbmxTanRXLTN5QmZ6a0pVZG1BRDR2UEJn0gG3AUFVX3lxTFBPdElkUVNnS1ZSSDE1b2V4SGhaVVBLTGpoOUdYT19MNkVIdHpMb2RjNDc2a1h3VDFUUEExeUo0R3I1MjZfYXA1S2pFcmtySG9lWFZ1dzdxNUtOR0N4TUFuWURCZHJqYzVYeVNfMERabktwQ0tTZFVxSTlGM1F4bElGVjZEY005d1U0MXN4SEY5SWprOXU3dmJ1SHkySy1JRWJhSEJ1XzlIYUFzcUpCR0hHR01PcmgyNA?oc=5",
@@ -6143,12 +6143,15 @@
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1dYd3hzZl9zMGgwdXdsQUs3ckZsanpjM3gzMDA0WTh2UUtsUXNVOXRpUjczV1N1N2NTdzJKWTZ3cGxlMTJzMnBDNENpOXhIeWxHVWNpWV9qekRLZXFubmpwUUc0NGZaVzdneEZYQ3BORzdRSmNuYkxJLUdLRHdsMGx4UHB5a3N3V3BJbk5iYk1VMXNBZnNLVXE2WQ?oc=5",
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JLVI0SDhUYWlucHpab2xXSW5WdWN5aFU3bjRhMzFDYWg3R0ZuWHhTMHlIZVlfRU4tVUxKc21WZVJlUzJGUXJDX0tfaGNiRDVrMGt4X256NE5CSnVWODJqZmpFdE53WnlSWGFqeFUtNUttT00xb3FUVVRyc2QwTlk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 620,
     "propuesta": "2026-12-14T13:04:42.624260+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-14T13:04:42.624273+00:00"
+    "aprobada": "2026-12-14T13:04:42.624273+00:00",
+    "instagram_id": "18148855114593818",
+    "publicada": "2026-12-14T17:08:08.617803+00:00",
+    "facebook_id": "1178905528065875"
   },
   "bd2d561642": {
     "publicable": true,
