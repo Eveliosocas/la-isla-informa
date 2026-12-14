@@ -5514,7 +5514,7 @@
     "imagen": "publicaciones/2026-12-13/581d1c4fe7.png",
     "historia": "publicaciones/2026-12-13/581d1c4fe7-historia.png",
     "reel": "publicaciones/2026-12-13/581d1c4fe7-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/economia/turismo/patronal-turistica-palmas-sale-defensa-jessica-leon-20261213115004-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/feht-respalda-jessica-leon-segundo-reves-supremo-unidad-explotacion-turistica_1_13733078.html",
@@ -5522,12 +5522,15 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3pFbGFHS0VFUTlTcmlFdFhuZFhQY1FzdS1NRF9tNENRa3czZVQ5dWh4M1AwbllqeW5pMzM3ZmJJUU1LZVNDSGltRFJkaTRPMFUzV0xHNGtmWTY0ajJmNXZUanR6SGJYdnptdWEzSGtmQThOMlhBZUV3SHVoaW9CT0llUkFFc2JBV1hKSHd5NkdVRW4zakNHWE5vQkRCc0dOVFQxNXJHeTVRblZUaUFLUWFwMmljU1nSAbwBQVVfeXFMTTgwTGxGXzJCR3lpUEd4eC1RNmdLWnF3VUNYckI1RFhJQVlUa2J5N2VrblBzZHlwZlo4TXo1N2RpZ0tkaHVqWnp1WmY1bDc5emplcmVoY1FQWlpMOGpyRkdiemRKWmdpNFFsdXhNVGo1dzdxak5FX2ZjRHFUVzdFeUdOTlhrclozOEJ6dXVFdWplaFoteGFLai1pV21ac09IUFdseERVbVVZa2taaHd6STZBamNSUHlKOGUteXI?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPck1hVU5vU0hITE00R3FLMGhkZDFycDRwajZjeWZxbFJBLThIdVRpd3lVb0xlYlZINkx2bTNIaHFmOHVGMjBFOXU0SzMzUTY3dG1ERmlubWQzTjVGX25BMTk1UHpPNFpOaENQZWFfaTktU1lKN1ZLRHVIWmxIOUdfLVhNWHFjV0xONU9ycTlWVGhPbjVReG5kdnVSWU5ZMkxFRDJuOUtYRjgtY2dxcHFGQllMcENfQkNFRWNXeTJrZURTZFNSVGEzbEJzVjNKS19kZEcxdVEtMNIB3AFBVV95cUxPS2pDSTkwVFU3WUNMQzVORVBlczlJX1p3b1NCcm5VTmItbzBJZVhLNThYOVpuSF95bnhCY2hYWXFlRlFpMXlZRUFUeVNCMW1oc0k2ZjZpWXB4eC10cWtFbWVUWlBORWp6QjlHWi1MRGhQYXVLMlFnTVNjcE9pb04wcklaLV9tX1RxTTBLcVA4UHRzVDdWbE5VcUZmbDJPcVM0c3FjT3g3M183VHcyMU5wcFc5dWI1b2lzREtnZkZKeVZFQzVDTTZiWFhPdnpwVlR4R1NnVzl1OWlZd2di?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 566,
     "propuesta": "2026-12-13T13:03:58.329102+00:00",
     "puntuacion": 20.5,
-    "aprobada": "2026-12-13T13:03:58.329115+00:00"
+    "aprobada": "2026-12-13T13:03:58.329115+00:00",
+    "instagram_id": "18508572379102204",
+    "publicada": "2026-12-14T09:32:56.777313+00:00",
+    "facebook_id": "981728178142276"
   },
   "3730366533": {
     "publicable": true,
