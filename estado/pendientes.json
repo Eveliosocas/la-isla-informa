@@ -6947,7 +6947,7 @@
     "imagen": "publicaciones/2026-12-15/070c8e2b19.png",
     "historia": "publicaciones/2026-12-15/070c8e2b19-historia.png",
     "reel": "publicaciones/2026-12-15/070c8e2b19-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/evacuado-en-helicoptero-un-senderista-con-una-lesion-en-fuerteventura/",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2EwdUx1YUVyenJPR2VXQUVrYjAxbjZhMVJGa2cwM09hSVN1VjRMVlNoLUtqRWdWcm90LWNYdXJJLU16ZnRwTGlqakp0Rngtd01hVWRHSkFkeWY0U05uM2lZZ0ZaNWJpX2djMlRtSjN4d21FU1QzNUhDOURWczFjbDQwMF9GRGplMGtyYzI3NUhjanQyYUN0aE9aekNOVjM3eER6UkRLbTZXUnZSQjlLV2h6Uk9kamtHZGc?oc=5",
@@ -6958,12 +6958,15 @@
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWdaMVJLR0VFc01ldHVZOXY5WWJtejdkNDZXOWNqUC1NRVZLd0VJSEpWQm4zWDZ1T3h6N0tSeFZ0QVB5MkF0SHR5aHFXbUlxRHppZkkwdFQ2M2R4dllxLUVHakh0dUREaEZDNzhJTXZaZkVibGRDX2dDUnNXOWY2eVZzV2p2a0lMdTM3dXNqRzY?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGNsaFpKSWh3MXdQT3BZMHU2dVY5VXk0TmsxYXgtYlpPNHZiaEcyR1pndktzaDZ5a3g5VDBYYmFiQjdBbmlfLXhEdTBHaTc0LWhBeV9kTGg5YkNqRV81dkRtMEtDNHNVb3lnTGVyeGdYRU1vOHZKbXhBT09mQmtlU21qTHNsN0kxNTZFNzVmNWV1S0pwVzkzT3d5MmJGOTNBSTNBRFhxeF9HMm04MWt2Nzg2ampTY0lGekJvdGY4Z2o?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 657,
     "propuesta": "2026-12-15T09:04:07.568051+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-15T09:04:07.568072+00:00"
+    "aprobada": "2026-12-15T09:04:07.568072+00:00",
+    "publicada": "2026-12-15T16:31:40.335430+00:00",
+    "instagram_id": "18106039139188620",
+    "facebook_id": "1157326206709768"
   },
   "1ed0972e8e": {
     "publicable": true,
