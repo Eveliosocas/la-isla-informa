@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-15T20:00:36.182329+00:00",
   "portada": "publicaciones/2026-12-15/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Herido grave un motorista al chocar contra una farola en Las Palmas",
     "Canarias autoriza 87,3 millones para atender pacientes en concertados",
     "Quevedo da un concierto gratuito desde un balcón en Puerto del Rosario"
-  ]
+  ],
+  "instagram_id": "18654497101053513",
+  "facebook_id": "1390198787520133_122107102983575456"
 }
