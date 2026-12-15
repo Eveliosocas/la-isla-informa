@@ -6319,19 +6319,22 @@
     "imagen": "publicaciones/2026-12-14/8e4951b4b7.png",
     "historia": "publicaciones/2026-12-14/8e4951b4b7-historia.png",
     "reel": "publicaciones/2026-12-14/8e4951b4b7-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/atencion-primaria-de-tenerife-reduce-casi-un-40-por-ciento-la-demora-para-las-consultas-presenciales-de-medicina/",
       "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGpRWnJwNkpKZU03MVpqRjlqVi1WbUhLQU14bEx1dk1VeS1sekVxQ0s3UVBuSmpTc1IxcDVhWk4xTTJhbWN1TUUxQUJhT1M2a0RRMjcwd0VxaE14dWdNanBidnF3STZiUzQ3MldRN3FOakVobVVOcmlNUDNuMUlOZXNsMFlvSHEwTG9RLW50Ql9zTGVCMU0talpscWI2TE1DSEtuQ3AzLUVYcVZsRVRxbW5nZ04xOFFFY1Noc0ZyelBXWnFOOTVDOTlnUjhNazN5NjBkYWJZcHNfQTl2aHRCWVl4X2R4ZG5xendaUFZhVnJyWlRSVi1v?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3QklETGF3eFlMX0ZJb2RfMnUzc0tjUjdIMEhFMWhTQ2VNS1F0b2JzZlhqZDF2cEJSeG9YdGo5UXl3T0k3VkZXVVFGT0F0Y1M0bFdvcHV6ajF4V3NYWGpGRndHZ2tBdWthd0s2dnVxRUJGLXNR?oc=5",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXRHb2tjdFF1dUZZaHpqamlPU2pxU1dDOEFEakp6a1NQb2ctR2l0WkVxbi0wQzRrNlJhMVZFdTBTTXBPR0VaZENTZS1mUVRTM1FHTEd5WjJZMW1ZMEphaXhRMi02LWJ4ajgtTEZMR291WU9QTmNNVXNUMmVZdXhKVjJvMlhUcl9BQkNDOFBiYW9vMDBuNy1BeW1NRGk5Q0ZteU8wOXZ1MzZZcjYzRGE3T1BLY2JHVmx1X1BRaHFBSQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 630,
     "propuesta": "2026-12-14T15:04:32.549659+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-14T15:04:32.549681+00:00"
+    "aprobada": "2026-12-14T15:04:32.549681+00:00",
+    "instagram_id": "17914235868670249",
+    "publicada": "2026-12-15T09:32:51.621379+00:00",
+    "facebook_id": "1192046497121061"
   },
   "653f9cf164": {
     "publicable": true,
