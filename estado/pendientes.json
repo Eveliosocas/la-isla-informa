@@ -6877,7 +6877,7 @@
     "imagen": "publicaciones/2026-12-15/3e98836182.png",
     "historia": "publicaciones/2026-12-15/3e98836182-historia.png",
     "reel": "publicaciones/2026-12-15/3e98836182-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/sociedad/transparencia-da-razon-tierra-bonita-obliga-gobierno-canario-desvelar-criterios-valoro-bienes-afectados-volcan_1_13736226.html",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQU9HZkNUVVA1SXQ1M2EtTnJJQkpHeDZvZ3RUSUhacFBfd3JXc3dXSjFOdlBscGFzeGtlMl94TWprVXItVWF0YjNvT0VRX3FGOTB6TW1oTFBYTUdwUjJxR3YyNmV0YmowMjQ4eExpQVJwM0R4RmthNTJXT09mY0NXMTNVY3dpLWozNnc?oc=5",
@@ -6890,12 +6890,15 @@
       "https://news.google.com/rss/articles/CBMilAJBVV95cUxQaVZqb2VJQTRSejVkZ1JKS2JTU3UzWWQ5Nzg4RFZld1B5NTZtY25XMVRMVkRiSm9NeGYxeXZ6NGZHTDFTaTFKbk84R29sX2s1UGlvZmZxdjB2UFVmMzlJbzRMTWpFRFZIdjBDV0tjS1diS0NuM2NqLWM1bjJWNUxVa0xNNF8zZURKUmRIZTlmOFYyWkNCWUtKTEZUSF9CdDA3WTdsVF9yNnZxLWRxTkVwTmoza1o3SHhvMnVnSFhILTFncWxVV2pWbHN2aWxMREJyUkJYblhEWGg5UERTNF9uLW4tRkFDdW1ORng2b0lDNk1xdjBPcmQ3Nk5la1RsR0o2TkRJLVZhaDVwWkFlaWdZeDJGSV_SAZoCQVVfeXFMT3Q2TnpLTks2ZElhZHJPU3lSR3NmZkNIc2xodjU4U1NpTmFiRVBLUXpTVnhFVFVNX3RLVVpaQUhXVlZadzk1b3FKYjJEbENkdGF1dElOY2t4aXdyVVMyZ0pYNUUxZ1JOdE9mRzhQNXFGeHhWMzh2RTZUR2VyVFRRRmQxUXRkQkhka245QVNEaU5fUjVwLXpITjZPTHVlQlNudW41SmpTbTZPZzBxWEM4Z2pJUXd0clRxQllqMmUxM1E0aHRaamRHV1FoVUtFSGpjd1VTNUtmSzlQR3Rja1BoSUJ5c2E2MUtzdnlTRVhQUEpGcWh2RmYxTjlVM2YtWjVzUklBTS0zU2FmaEotOGhJYXkwWGhGdWR4ekxB?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ25rZzRrQVNmTFd1b3N0WTN2MFRVWVhQZXc1Y0VKSWgwOUhvNG9BQkFhMThYak5VWFV0X2RtUi1OdUh5ZndlcS14cWEtQm9vdEM4Ti1PdFJTV2lKVHh6b1pGZVQ3d0t5RnY4WDBWSUlTMGJxZXBMM2MybE16WWMtOE1xMFJuZUkzY2JJbkNWZXlwRnJ6RzFlY0JzSmVKRGJmWUlyd292OFV4V1cwOFE5cEZOQUJSSG15UlJjajNBemF5aDE5b1BjMk1WcWlCSXM1c2p1OTE0d1VvUjA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 656,
     "propuesta": "2026-12-15T09:04:06.951480+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-15T09:04:06.951511+00:00"
+    "aprobada": "2026-12-15T09:04:06.951511+00:00",
+    "publicada": "2026-12-15T09:59:46.340757+00:00",
+    "instagram_id": "18114457679623822",
+    "facebook_id": "1040108252469046"
   },
   "070c8e2b19": {
     "publicable": true,
