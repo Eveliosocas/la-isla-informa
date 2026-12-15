@@ -7267,7 +7267,7 @@
     "imagen": "publicaciones/2026-12-15/ffad69cae9.png",
     "historia": "publicaciones/2026-12-15/ffad69cae9-historia.png",
     "reel": "publicaciones/2026-12-15/ffad69cae9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/incendio-vivienda-santa-cruz-tenerife/",
       "https://www3.gobiernodecanarias.org/noticias/un-afectado-de-caracter-moderado-en-el-incendio-de-una-vivienda-en-tenerife/",
@@ -7286,12 +7286,15 @@
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUTJiQTZMa1l1dFhEeTllRFZwLUI2YTBEd21ZVXpxcnFocy04MEVVZHNJTWpSeVZQWnl0SWdqay1BMDdMdVEydDQ4VldZR3FkX2FhcU1DSVl2ZjF4RHdOQl9iMzFLSVZpaDlEb3U0MzdQZGVvMVBuUldTN0xHTExjTUlncG5mdHBNd3BmUFJ0NXdBc2pXaFo2dG1NR1BTS0MtV1NBV2RBc3FGRG5LM185dXJNbUd5VGx0RGY40gHAAUFVX3lxTE94UkZXODI4ZFVVM1ZXbHFDZXMzVGZRSVJBSkdld2Nfb1UzNERfRE1XU1ZjdzRrQ25yRnZyUHVuOFBUdkNJVXlYUk5xalJTc05nMjRTZGhYUmptanRfc0twU2FsT1Q4SmxZcEQ0UXpRbnh0REx6bEJ5YThXRjlBWkU1azVENGxyVG8waFNldUJ5cG5JbTRVTUNCYUhWcFg3aWlibi1TaTlYa0NNRllvUXFOTVFWWEZFQlI1UmlEZVFnOQ?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGhDSWxzeVhNNkZLRFhVRmlsZHFRQWdKTFliZm5pWWdTalB0UXh2ZDN1NHlTZ0M0ZHk2aVBLRlRPZ3BTTUlpdW01WU5XRkNDOERFLWJ1ZlI4dUVTVjJHdFpDd29uSTJqeEdETW9kRVgxYTFqeHJDMU1WUU9TckJ5NldyRkZxb0MwbkxjMDNUY085NmhhcTUzZnd1ak1MellFV1VYSWJheC1aMGZ2M0ZZUmpjOEFqX1M2Q09GUndQYU4tNms?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 672,
     "propuesta": "2026-12-15T13:11:34.082405+00:00",
     "puntuacion": 39.0,
-    "aprobada": "2026-12-15T13:11:34.082455+00:00"
+    "aprobada": "2026-12-15T13:11:34.082455+00:00",
+    "publicada": "2026-12-15T18:50:19.390481+00:00",
+    "instagram_id": "18249266314315098",
+    "facebook_id": "1540313354912521"
   },
   "0603e229b9": {
     "publicable": true,
