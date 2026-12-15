@@ -6689,7 +6689,7 @@
     "imagen": "publicaciones/2026-12-15/62dc6c8b94.png",
     "historia": "publicaciones/2026-12-15/62dc6c8b94-historia.png",
     "reel": "publicaciones/2026-12-15/62dc6c8b94-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sucesos/motoristas-heridos-pronostico-critico-colisiones-automoviles-gran-canaria_1_13736328.html",
       "https://www3.gobiernodecanarias.org/noticias/dos-motoristas-heridos-uno-con-pronostico-critico-por-las-colisiones-con-dos-automoviles-en-gran-canaria/",
@@ -6705,7 +6705,8 @@
     "telegram_mensaje": 648,
     "propuesta": "2026-12-15T07:04:25.575305+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-15T07:04:25.575327+00:00"
+    "aprobada": "2026-12-15T07:04:25.575327+00:00",
+    "intentos": 1
   },
   "032c437850": {
     "publicable": true,
