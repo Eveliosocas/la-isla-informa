@@ -7146,7 +7146,7 @@
     "imagen": "publicaciones/2026-12-15/52608528ed.png",
     "historia": "publicaciones/2026-12-15/52608528ed-historia.png",
     "reel": "publicaciones/2026-12-15/52608528ed-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/distingue-16-personas-colectivos-labor-crisis-migratoria-canaria_1_13736128.html",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDR0WFVzdTZxOWczUHBxRVlWbXM5RENsZXNOMGRPZGtJUlFtU0FrSXc3QWUzUGEwMGd4Ui1ES1FnTUp1MHN1VGI2U3NVUlJwZHlrMXNnbnVORzJEZkRubVc4SFk3V2MtaXNCTHA0QnMzQVhlTFNvdlVEeFA5QXBfUE1wMkJwdG13YWtkb0VfQVgwc0JSZ1FWQS13?oc=5",
@@ -7157,12 +7157,15 @@
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3hKeUhqZWx6X0VFYWNmaW1QLVA5WlotZlAwaGZJYWp3ZmwxdF9FRG9yQi1oNlJ5cHd0dWhMRExMRDhHajBfS19ZWmdRWUQ3WGRQMUtON2pRQVdsNV9GMG8tMC02U0RXT3hqLVVFa1AwVHB5ekh4ck82ZWthb1VnM093eThtRnNPVVhIaWdlU3QyLVZ6YTFTbXNxeDhkRWYtTVJIVTNqdlQ1alN1U0NyeXV5aHNvalJPOUlKMzBsOGlEdDBTV0gzNG5PZ0d1cnV6UURZMGZsb9IB8gFBVV95cUxOM3lMR01WQ1JUeHlLMHlaYV84QXBubzA0TkNwTlVNdmw2cURLQWlqemJpYWlKUW9YRTNjMGNVTDM4am03N1VwRHBWS0dEeHZwRVhVUjF4WXlmMmxXaEY0MEV6X2RablV0dEVKajlfelowbDFfSW1vUFRRUnpvOURnalJMblRWd0w2ZU9jSkoxUGpOczJpblN2c0VSX3h2VDlEc0hDb3JWMTgzSWo1N0stcGVZV2QtQzU1OVUxSk5WVUVtOHgyQWxqVzV5VWpSTGowX19UMnhkRDNhUTV6YUhxUTh6VllNVTR0cndjVXJvd0xtUQ?oc=5",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTzRSWTZ0NENpQzI4R0ZwR2dGa0EyQ2xDZ1NFTHR1dW9IVUUzSEx2dWtGTHZkekIya29EOVhkTVE3Q2daNnpEZzV1Z3BlWXlRcmJnZFZGVnNVRnZ5aVU4UmFsM25XSkVOTzFPQ1RXZ3plN2FfQ3ZicjlVTzd0SVg2STNQNGhKNHB5S3MxQW9fRVpkRzRwSkQ4X0pnbkw5THNZcGVOdFFxNTE3VU1RN1JpWXN5RjVveXBfXzJ0NnZTUkx4RHBWc2p5bTFFUEJfWjJreF9OcHAzWkJMOTd6R0Z5Ng?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 665,
     "propuesta": "2026-12-15T11:04:12.975771+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-15T11:04:12.975792+00:00"
+    "aprobada": "2026-12-15T11:04:12.975792+00:00",
+    "instagram_id": "17977771971192251",
+    "publicada": "2026-12-15T18:20:43.551935+00:00",
+    "facebook_id": "1633977411367801"
   },
   "1d6b6ce73a": {
     "publicable": true,
