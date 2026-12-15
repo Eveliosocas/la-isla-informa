@@ -6465,7 +6465,7 @@
     "imagen": "publicaciones/2026-12-14/0773c917a2.png",
     "historia": "publicaciones/2026-12-14/0773c917a2-historia.png",
     "reel": "publicaciones/2026-12-14/0773c917a2-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/cabildo-tenerife-escenifica-pacto-movilidad-5-100-millones-2045-apoyo-psoe_1_13735394.html",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTMtZ0R1YzZtSm1mWmpudWRNdWQ0TC1BbmZSRWs0YUdycnIzTnRfM3FVc3dRaTl0YXNmUnRZbXluMF9rNXRFeUlDamRpR1ROWFZTWDFrcV84enU4Q0oyVERUVkQzTzVZY2NBaFFfSlIwNnJ4T3Rlb0JHdFUyaWdYLU9zTUJvZHJ4alh3V0hrdw?oc=5",
@@ -6476,12 +6476,15 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDhlX2gwVmFJOVNiblkwcTQtNGdjbVdQbUJFWlJTWnBGX3NVRTZYZERaSnkxaTQzOUlHaEFOUE5wSDJVbHZCbHVzV3dIbXlBTXFIbWs5cGJXMndnRERWaVBpTVR1MTRtYVM0VDhnQXBuMV9RU0pfV2xOa01jUExaUS1aVGlaUlo0TmRwQTB5aENVLWRUYThVdWdWM3ZkRnFnX0lrT3g2Q2FRZGFZcl9XRXJZQU5uczZDTkI4RzJvVXJFc1k3bGZrdGUwN3BsWWJ2ek55SUotRlk2SGEzM2c?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTMtZ0R1YzZtSm1mWmpudWRNdWQ0TC1BbmZSRWs0YUdycnIzTnRfM3FVc3dRaTl0YXNmUnRZbXluMF9rNXRFeUlDamRpR1ROWFZTWDFrcV84enU4Q0oyVERUVkQzTzVZY2NBaFFfSlIwNnJ4T3Rlb0JHdFUyaWdYLU9zTUJvZHJ4alh3V0hrdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 638,
     "propuesta": "2026-12-14T17:03:45.649373+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-14T17:03:45.649396+00:00"
+    "aprobada": "2026-12-14T17:03:45.649396+00:00",
+    "instagram_id": "18095612711221088",
+    "publicada": "2026-12-15T12:13:44.198609+00:00",
+    "facebook_id": "1699764671585170"
   },
   "392ea2aded": {
     "publicable": true,
