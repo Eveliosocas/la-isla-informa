@@ -6862,7 +6862,7 @@
     "imagen": "publicaciones/2026-12-15/0a2bceb283.png",
     "historia": "publicaciones/2026-12-15/0a2bceb283-historia.png",
     "reel": "publicaciones/2026-12-15/0a2bceb283-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/gobierno-canario-aprueba-oferta-empleo-publico-millar-plazas-2026_1_13735153.html",
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ08ydnZ4VTlhbldIZmhqSDVPZ2VBcUpGNnpFanc0LUU4WGI4c3BmTlJMX3FBWTdXNldqRDZHcVhUaGpKOExiQWt1V3VzbjJueldfdVg0ZUtEeFdJX0RaMFBZZUlLLUJvNDRNTHlyQjRDdURXWG5OeUliRThoT2hUTk5xOWN6dw?oc=5",
@@ -6876,12 +6876,15 @@
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNXJSWnB1Q3VUSThUYjQwQmFaaWR2V3Y2Uzg0OU9DVmV4U1hoMzhkNWxrSHJhMFNWUnJtMlBzelVtcXdjU1V2UlpTcjJJdnhlaVVwZXVKby1uSi1pRnlaelBYejVncnVIS2VRbm1lc3JYVmtVTVphaVloSU5PX2dxTXNJLW0wSDJLVGx2ZkgzSXZueHc3YTE4Rlo0dWV2dFdpMGR6S0RSV09mWkZZV2R2RW1obUh6YlpBZGMtNTNBWldkWWdqN2ZkcUpkRmJsMWZpOUxLdUtR?oc=5",
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMkZjanY5UlYwVGxGbVVtMUI4Rlg1YjE3REVrQkNfaGZZRmY4QzhjMmRjQXQtTEp6Y2hYUHNIYkV4UDBUR1JyMmpXR3JIOTlWTG9mR0N0Rl8yTWtwV3FsNWducWxXbU1qamlMeUJCMXlwVnlYQ3lvNmE1UXdmVzFTT0pEMzE5MHR1elM2VHc1VHYyYzhvQXRPSHFhNDV2RHJzbUZHSzF1RW93dWZ1eVNXaE1MN2FYODIyc2duT1dlaFF6QjJSbTJhU2JkaDZkaUxkVkhJQUg5SWt0STFBOFRWVkdBcU3SAfgBQVVfeXFMTzV1RTFHNlpTaWFqanFrc05PQl9mTjFaeHNhT3pGaF9fa19nbThNR0VBdG5kMlJQWmtRenRDWTFKTzZTcFFEYUNDNTlpaFFOYjhCd3p0MV92dG5SdExSTzVLNl9CUVZxRmpEMDRHYzQycURqVVIwV2pRY3VudnZCNWRXZXVuZmVvZEJIRHdZVzBWN0Z4XzNmN202cnpyTE5hcGYwNFRHRmhJV2h5bC1vTDFmV1J6SlYzOW40UTZ4S1J5YlhUZ1RVay1iS3ZMcmg0Qk5jWHR3OTVHUlhHYV9qSWxIb29IX2VyVWJYMk9Rd0ItZUxCNWRNNGs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 655,
     "propuesta": "2026-12-15T09:04:06.235981+00:00",
     "puntuacion": 34.5,
-    "aprobada": "2026-12-15T09:04:06.236000+00:00"
+    "aprobada": "2026-12-15T09:04:06.236000+00:00",
+    "publicada": "2026-12-15T16:11:42.693929+00:00",
+    "instagram_id": "18137588065706378",
+    "facebook_id": "1613401800555516"
   },
   "3e98836182": {
     "publicable": true,
