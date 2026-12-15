@@ -1,21 +1,5 @@
 {
   "vistos": {
-    "lluvias|202612131200|202612132359": {
-      "rango": 0,
-      "zonas": [
-        "Cumbres de La Palma",
-        "Este de La Palma",
-        "Oeste de La Palma"
-      ],
-      "fin": "2026-12-13T23:59:00+00:00"
-    },
-    "lluvias|202612130000|202612132359": {
-      "rango": 0,
-      "zonas": [
-        "Este de La Palma"
-      ],
-      "fin": "2026-12-13T23:59:00+00:00"
-    },
     "lluvias|202612131000|202612141759": {
       "rango": 0,
       "zonas": [
@@ -24,5 +8,5 @@
       "fin": "2026-12-14T17:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-14T23:50:31.803835+00:00"
+  "ultima_comprobacion": "2026-12-15T00:20:43.568980+00:00"
 }
