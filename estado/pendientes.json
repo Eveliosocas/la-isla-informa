@@ -6730,7 +6730,7 @@
     "imagen": "publicaciones/2026-12-15/032c437850.png",
     "historia": "publicaciones/2026-12-15/032c437850-historia.png",
     "reel": "publicaciones/2026-12-15/032c437850-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50RmZwYlR0VzduWFZBZFdBSUpDcy1RZGY0MnBBODhsZ05pTmdyU09mQ2lVZWkyRmlENlFEX0VEZWV5RDNQVzhKMFFwR3E4WDlEQWtOeW1Wdk5PR3J0WmgtYzlSVHBUQVU?oc=5",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU53T2ZHblByaEFtc1FSY1pKWjVranRYM3VJQVdtT09qbkVpOTRlZmZJSDcybW5Eb1dsQWtOVkc1NjVPYWpsclQxdVZSU0NzS0JVZlVUY0NGeEdsYndadkpsTDB0QldYekRiY0p5ZE1JeGxiM19rU05QVnQ5cVVwU3ZMaFpoQXhQYlprdjF2cXlnekFEdVBxR0hYVWFKNG1SY2xHV0E4cUcwejdYVl9MUjVCU1Z2S3hfTUg0Qk9MdWFXOEN30gHKAUFVX3lxTE9TX3loMHpEWkd1MWNOcTV5dXlEOExOcWE1NGl6UzYyNzc4cUVnVFV5QVVSMm9VcE5kdGZhdTQ3bFJ0Y3lYS0NpWWo1bUdpZFJDTGFiOS1CSkVxcy1HQmEwWl9LU0hLMVRteXhQZ3VyLWJKZUs2VjhEWXdXUjdhMDdDSlJyMW8tdnhVRl91LVpUbzg0ZGduV2szNjh5WXhlMVE5OHBYMWF0YmE0ZWNkaU9IWkRuMXRxRFctSjdtQzR2QmtESGc2SUoxSWc?oc=5",
@@ -6739,12 +6739,15 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdjVCVHh5bEhTZVIzVHAtY3BmYUlQaVA2UF9uREN6ajZwVThKalM3b29xYlVoNkt6S1hZczNndno0bWo5VDFrNnhaXzRldFM1TWs3VjhVYVhVbjdmWUo3b0ZnTnlXdlgycE1ha041NF90cDNMLTJqNXhOcEE4bjdtbklMd3otZE9rdl9kVC0zM01Wa2VUVU1HY0JJMzJnelV4RDExb1N0Z1dRcXV5Qlo1R3FTXy04U0XSAbwBQVVfeXFMUGpUZnZhNmlELU1GOEZHdk52bnI5X3JGNU9uNDYyQ2RwOGdhbUVlVFBQQWZiWjJFbVdDRmpQTFh4Z18ycFRXX01KY0N5RE1MOV90QUZBTXM2ajEzOHAyMmE5bU5Td05XZHEtLUxXbTAxNGUxZzN6bnRQeE5sRHJTbmdTSHdhNHZDSG01M1AzLWRrTENPTmktUWtxQXU4MFBtbzI3MXQ0X09vX3dqY3ZmdjZYSjRDY1NRWjJ0MHE?oc=5",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlUxQVhRbmN5d1hVMnRIanNHWDFmOEl0WFpMU0FQbWphMmtMY0pfSkxYYnhwNWRsSmFiQU1SS0d4YUNGaEVsWk1Sdll2c0JJNUhVTm9XWVVFWV9xZktJOUJVUk5TOWdJRmZZR2xkRFhZeFpUNGJDeU1YWTNQSXlMUGJUaWthMUExU0VzV09FT1lFNHdyZ0xWUUtVclZLYnJwc3JuRnMtYzJOV0EyZVMwMFNidw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 649,
     "propuesta": "2026-12-15T07:04:26.332073+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-15T07:04:26.332094+00:00"
+    "aprobada": "2026-12-15T07:04:26.332094+00:00",
+    "publicada": "2026-12-15T15:06:31.390452+00:00",
+    "instagram_id": "18084955046782417",
+    "facebook_id": "3049962002052550"
   },
   "a6325c0f01": {
     "publicable": true,
