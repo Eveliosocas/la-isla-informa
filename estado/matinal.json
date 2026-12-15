@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-15T08:00:44.518503+00:00",
   "portada": "publicaciones/2026-12-15/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Quevedo confirma concierto sorpresa en Fuerteventura tras Lanzarote",
     "Dos motoristas heridos, uno crítico, en la GC-1 a su paso por Telde",
     "Calima ligera y subida de temperaturas este martes en Tenerife"
-  ]
+  ],
+  "instagram_id": "18390205156235390",
+  "facebook_id": "1390198787520133_122106290007575456"
 }

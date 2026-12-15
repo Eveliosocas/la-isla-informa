@@ -6565,7 +6565,7 @@
     "imagen": "publicaciones/2026-12-15/340750c42f.png",
     "historia": "publicaciones/2026-12-15/340750c42f-historia.png",
     "reel": "publicaciones/2026-12-15/340750c42f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/9000-personas-vibran-quevedo-balcon-fuerteventura-necesito-20261214211016-nt.html",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYnZZejcwaHdPQUgtTlA4Wnp1cmZISjBNR3Z5YXBaa3daWkZxeWlVeHI4Z05oUmM4WElpY1BNZ2o1S3VVRGJqYkFkNkN4Yk14S1ZrQzd6RzNCcHVvbUkyTVVzak5rSG9nOV9SZnJpRE5uLUhKaC1xTV9vTkpfV0ZUMmhVX0M4aGV0Z09qd2VjblhTSGpoeVZBWm5ZQzNmak9sZnkyY2ZlUTVHWWVybUNaMlZyQ0tRNGRiQ1p4M3BxbDVVaS1KV2pvQ9IBzgFBVV95cUxNUkNmR2k4WTRsQmJxblVJVnNPWmVEb1p2NkVXMFRmMkszTEE4VUtHV04zV2dVOFFMRXBneEFNWC15WngzbG5KUk1idWhJQV9CTS05dzhKOXNiRG1nZkxLcFNWOS00QzRrcUZ2QlRZbms4UTJNUEhNSkJ2eWdZcmpDQ0hVazJRSTdNUjBPRll3TTREcGFIdmZvdUFaUTFkbnhfcGREbVhFVGpnTGJuRmdxblRnLXV2SjRHeC15Wkp1bGpESTlUV2xRRkRNaEQ1UQ?oc=5",
@@ -6595,12 +6595,15 @@
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMER3bDJrN2dHOVhBYmNiNHdKZElqaXNhSHdQam9jT2d4MUU1Z1lCbExaY0Q5TzNJbUdDa3JYUUZVbi1LOVZ3SHh6YU1ZamFDakhFOEh4TnppNjg4NkxRajljakhmUVZKVjdFZWlXM29aeGNoQkM4ajZqR2tEUkNrcGpBdGVqVmJnbW9aem9JY2tUV0V3NUtmZDhwQ3VVdE5hbUJNYmRCR2M2Y0FVOTc4ci1EN0xWUTctMWExQ3F1dEt5QTMzSGx2QTZySnRDdw?oc=5",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS2U3Y1ZHX1lQWENUaGRUR29QSzAzQW85UmQwNmI5WmxuTHRDcGhkZm5aTkdTRmsyZUtrb1UxWEttRW5ZWFpNdlhENXVoRjNOWkhKTXp2Y3VUYmJnX0ctZlc0eUtWYlQwVkVubW1xLURiTzBDZHVGOHFXS1ZjMlhQZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 646,
     "propuesta": "2026-12-15T07:04:24.151315+00:00",
     "puntuacion": 55.0,
-    "aprobada": "2026-12-15T07:04:24.151336+00:00"
+    "aprobada": "2026-12-15T07:04:24.151336+00:00",
+    "publicada": "2026-12-15T08:06:01.995389+00:00",
+    "instagram_id": "18142109764650143",
+    "facebook_id": "1645253483459963"
   },
   "a7172286dc": {
     "publicable": true,
