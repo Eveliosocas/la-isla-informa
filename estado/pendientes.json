@@ -6796,7 +6796,7 @@
     "imagen": "publicaciones/2026-12-15/37206302e6.png",
     "historia": "publicaciones/2026-12-15/37206302e6-historia.png",
     "reel": "publicaciones/2026-12-15/37206302e6-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sucesos/motorista-accidentado-sebadal-palmas-gran-canaria-20261215075626-nt.html",
       "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/palmas-gran-canaria-aspira-poblacion-mueva-manera-20261214132458-nt.html",
@@ -6820,12 +6820,15 @@
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EeUNhMElQTkwyU3RicGpVVlhZM2ZZUGJLRUpJdDhka3VleW5QR1hYa2tiSzk2dGtuN20tV2pYaC1TRVlBRE1RMFZpQWNYWm9pR3BVdzVoblp4UkV2TFR5ZWpCRDVNVXRvdFctbXlpTkJDdlVHQmVqUA?oc=5",
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTBXaFpCZjhGaWxhV1hlLWxWa09kbVkzWWtMYVZ5eGxKSnVvSkwxTTh1ajA4UU5LYTNEd05SaloyMG9QalVHbk41NDZXS2JRRTY5a1dUS2JHQXlVTEhZNVYtMm9jbHBHTjU1a2NSeWZGZXRRbWVpZk9DWUE1bzZiX3lEMDFtZkhGZ2daRUluaGRIRlowZ2hXWVBuLWJNVDVrcEFwSURvMkhwX0tXeWVQN2tLUU94di1Bd2I5Q3FHemNuWHFLSy1zXzJmWjRtN1JIblk2aWVLNEItYWlxYnBWQkU3R1M4cjJ5aDY4MXEzVXd5Zw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 654,
     "propuesta": "2026-12-15T09:04:05.625431+00:00",
     "puntuacion": 50.0,
-    "aprobada": "2026-12-15T09:04:05.625452+00:00"
+    "aprobada": "2026-12-15T09:04:05.625452+00:00",
+    "publicada": "2026-12-15T13:15:24.937141+00:00",
+    "instagram_id": "18110711168575881",
+    "facebook_id": "1181608204335870"
   },
   "0a2bceb283": {
     "publicable": true,
