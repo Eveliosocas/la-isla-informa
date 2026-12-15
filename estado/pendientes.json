@@ -7223,7 +7223,7 @@
     "imagen": "publicaciones/2026-12-15/a110672983.png",
     "historia": "publicaciones/2026-12-15/a110672983-historia.png",
     "reel": "publicaciones/2026-12-15/a110672983-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/9000-personas-vibran-quevedo-balcon-fuerteventura-necesito-20261214211016-nt.html",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMER3bDJrN2dHOVhBYmNiNHdKZElqaXNhSHdQam9jT2d4MUU1Z1lCbExaY0Q5TzNJbUdDa3JYUUZVbi1LOVZ3SHh6YU1ZamFDakhFOEh4TnppNjg4NkxRajljakhmUVZKVjdFZWlXM29aeGNoQkM4ajZqR2tEUkNrcGpBdGVqVmJnbW9aem9JY2tUV0V3NUtmZDhwQ3VVdE5hbUJNYmRCR2M2Y0FVOTc4ci1EN0xWUTctMWExQ3F1dEt5QTMzSGx2QTZySnRDdw?oc=5",
@@ -7241,12 +7241,15 @@
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS2U3Y1ZHX1lQWENUaGRUR29QSzAzQW85UmQwNmI5WmxuTHRDcGhkZm5aTkdTRmsyZUtrb1UxWEttRW5ZWFpNdlhENXVoRjNOWkhKTXp2Y3VUYmJnX0ctZlc0eUtWYlQwVkVubW1xLURiTzBDZHVGOHFXS1ZjMlhQZw?oc=5",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkRWMzFGM1k0UmNUVkdqVGNEa3dDN0JJS0lZT3lzeFJTYnpNRUp6V0lTTU9yQkNkMHZqT0R4am04c2RQSVhfdENNckZyOXE2c3E2SjVLazJpUVcxWFdVZW02Vk85RTg5NV9tTElJV0NhR3VPaWNOb1FRR1laeVE0OWNzNXZleXN6b2FFSTJCS1JmRlFpMERkQkx6amY3VjlxRGpfRXdmcC1vSGhZWGJqdzFzZnlhZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 671,
     "propuesta": "2026-12-15T13:11:33.271075+00:00",
     "puntuacion": 40.5,
-    "aprobada": "2026-12-15T13:11:33.271102+00:00"
+    "aprobada": "2026-12-15T13:11:33.271102+00:00",
+    "publicada": "2026-12-15T19:32:05.819531+00:00",
+    "instagram_id": "18125320975948377",
+    "facebook_id": "122107083477575456"
   },
   "ffad69cae9": {
     "publicable": true,
