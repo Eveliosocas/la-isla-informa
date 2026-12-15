@@ -7027,7 +7027,7 @@
     "imagen": "publicaciones/2026-12-15/6b9e9ffd40.png",
     "historia": "publicaciones/2026-12-15/6b9e9ffd40-historia.png",
     "reel": "publicaciones/2026-12-15/6b9e9ffd40-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/turismo/ashotel-registra-bajada-reservas-alojamiento-navidad-provincia-santa-cruz-tenerife_1_13736748.html",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYWNqNDR2QmNETmRTaklOb0RKc1pTQXRiQjM3bks1UWJpUkhsb1hYNllLM1oxZzJPTWRsdURrb3hIVG1SQ0prUFBtekZLVXBCVHNMckl4OEl4TXRDSVVjdmlJSWtZQWs0SDlvaFRrdWpUUlV4WlZxUHJkZ0lPaFhVRFEtd2M1NDNDZlRRSEZkWDlFTklSRWVDadIBngFBVV95cUxQSGhFSFpmREpEdmh2TDI0YTQ1V0NRTHhXTHZISDRWOHZUMExhTkZJaXpmQUNHSXRZS2VZdTIxeHlMMlhVSWo0UzF1Yjg0RXdodWJIcmx0UmlMQkl2ZkI3NTJldC0zSjA2OVNyLW56SDc0ZHY4MUNpd1JTOHk1M0lDMms3ZUFjWXFTTDZ1OTI3OHRydmpvWTRrNUVCckFZUQ?oc=5",
@@ -7040,12 +7040,15 @@
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGdGS21Kb2d6THFpNkx0N3UtU3NtOHRZdFpJc2dnM1oyUzJYMzN1emhrQ294NE1UaUN5YlZRamVVMVQtYmZ2bTVieW5kU3lWeUJ0TTRmU0NLbFMzMm5ORnhVUm8zUFM3eHNtekFEUUZycEJ5ZjRQYXBTSzVvd2tLRE1pZXlCWWZGUEpvNGIwcHYtWkdvang4eEVYUkxKZHBTX2xRZ0lEOW9lUXFuNkJ5MzlCeTF5ellsQ1IwY1ppcHplOW1MMmsxUEJ6TVM?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnFpVmN5cl9hdEp6SWJrQWRWblVkMms2RDZha3gwbFFnUngyZlZCM2JoZXJsd0JtLUh2SnlSWDNuRm5BWVpkNkFfT0NzYzVXQmJrNGZSNzFYX3RpRUUxU3dtb2RzbXRPMUlaRDdtVkptbVZKdlZkX2N5SURQbVAtZUpMc0tudTZGaFdpMk9XVE1saFo0b3FGSTNlanpnMmJ4WlZyZllLRjJhZnpfcVlCN25CY0Jna3NHWW5YY2FxcGk3VDlwT2NPdEE2NWtDQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 662,
     "propuesta": "2026-12-15T11:04:10.968355+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-15T11:04:10.968374+00:00"
+    "aprobada": "2026-12-15T11:04:10.968374+00:00",
+    "instagram_id": "18138486409877392",
+    "publicada": "2026-12-15T17:03:56.325929+00:00",
+    "facebook_id": "1520013510028270"
   },
   "9eb1a5a677": {
     "publicable": true,
