@@ -7108,7 +7108,7 @@
     "imagen": "publicaciones/2026-12-15/6e6f59fb98.png",
     "historia": "publicaciones/2026-12-15/6e6f59fb98-historia.png",
     "reel": "publicaciones/2026-12-15/6e6f59fb98-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/ipc-canarias-noviembre-2026/",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSnpIVHpiclBHc2U3SjJNSGJLaE91SldsOTd2RjdDV1lzVGgwaEtRd3pqRjkxWVFZQmcxeVhRWm1MLWtrQVVHU0xDR2xOa0pET2dfNl8tV1BWMmo1el9Da2htVGJsbm84WUQ2blRJZm9lX0t0Y1NUYkh0bWQ0d9IBgwFBVV95cUxNTDJEQmNCRl9JUXU1X0NjV18zRXduUzd4NU1MQXk3U0VSM0ppWlhzZUlUZlFOWTBwRjdUaHRScWgxYmxtSG45R1RUX0xMUWRhMHo3ME1SMDBOc3JwWW41YW9yMkw2cGllYmRCYWlTMlFsZnd3dnEySWw4WG0yenZWMTlDSQ?oc=5",
@@ -7117,12 +7117,15 @@
       "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Tejd6Y1FROGxoWkpuLWR6YVhrcWxLX2pEMFgxSWR3a0kxVDg2aFRld0dKUXREcGNEczh6bUU1ZEpXUnVZUlprMnVyY3p2LVdxMHBkOUJsOWRQbDhMNTdwa1VyZVlBX0RQaV9jQk9R?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXVGMktoQWNhcXN6dERiaWtrVzUwMWN6SlhWb0l4eUwzcTZRc2ZZQW0wMWJMeXNZS0xPZm9yNHpMOUQycmx4UDVUSTdOMmN5SFpwZUxxdmdGempyVHRIeFFHQ3k2Nk5zWXBZRWFFQ1c3OTlWVGNEMlZyOUtqNW9OX0NXOXU2eG91NndKOTFaTzJGMUs0YmYwRXd2NGQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 664,
     "propuesta": "2026-12-15T11:04:12.376414+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-15T11:04:12.376434+00:00"
+    "aprobada": "2026-12-15T11:04:12.376434+00:00",
+    "instagram_id": "18181383913456598",
+    "publicada": "2026-12-15T17:54:07.536931+00:00",
+    "facebook_id": "2207546973168169"
   },
   "52608528ed": {
     "publicable": true,
