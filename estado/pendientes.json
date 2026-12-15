@@ -6413,7 +6413,7 @@
     "imagen": "publicaciones/2026-12-14/6c1b9e11ad.png",
     "historia": "publicaciones/2026-12-14/6c1b9e11ad-historia.png",
     "reel": "publicaciones/2026-12-14/6c1b9e11ad-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/canarias-destinara-873-millones-euros-2027-atencion-20261214163836-nt.html",
       "https://www.eldiario.es/canariasahora/politica/gobierno-canarias-gastara-87-millones-derivar-pacientes-centros-concertados_1_13735316.html",
@@ -6430,12 +6430,15 @@
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcDhnMHFHM0s0T08wYWIxZW1PcVBqSUJqTS1iVU03Z1VzYVc1eXQ2bmVjRWFlUWlybER6RG1VN29VbUw5N1B0bFljdk9sTm9aM3hhbXY0UzFoUHo3RDBQNWIzQTFsckxfby1uM3NiQklMVzZCLUpDRXJNaEMzZ01YV2ZtdTcwR1VqUktEX1lnRTN0YTA3WkZPTWtQOU5tWHJ4eEJVSk5jYWVJM3NjNmJDMXZ3WURQWHRpbFZMZmRxZ1ZlUC1YbElpTld4a1JGempBV2V3RE16UkdoZXdOU3Zfbm9jd2lLMXg3Umc?oc=5",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXg4N0czdnhQblpfNzFJREJ1RzJ2SlEwQ01KTWJQbV9yR1dTb3pIOTdQaEtCSXRRNHZvaFhUT19UOXpyVHZURzAyWlRKUzFqbTdhcm5UVkZoZDBqZXE0SHlXRDFjRTZ2MUhHMWZPYlJBOFJ6UlFSVGJhSHZZUnZRenFXaEY2a2lJMlVBMWM5eklyUEN5YkY3ZmNPNVd3QnVsN3FHZml4TkpPdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 637,
     "propuesta": "2026-12-14T17:03:44.889034+00:00",
     "puntuacion": 41.0,
-    "aprobada": "2026-12-14T17:03:44.889055+00:00"
+    "aprobada": "2026-12-14T17:03:44.889055+00:00",
+    "publicada": "2026-12-15T08:26:40.749712+00:00",
+    "instagram_id": "17933572251182697",
+    "facebook_id": "122106309537575456"
   },
   "0773c917a2": {
     "publicable": true,
