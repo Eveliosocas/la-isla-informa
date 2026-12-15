@@ -6627,7 +6627,7 @@
     "imagen": "publicaciones/2026-12-15/a7172286dc.png",
     "historia": "publicaciones/2026-12-15/a7172286dc-historia.png",
     "reel": "publicaciones/2026-12-15/a7172286dc-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/cultura/quevedo-confirma-concierto-sorpresa-fuerteventura_1_13735574.html",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSW9qY3hGMXBmLUhnZzFGUGYzWlJBTmJTWHAxNTZ0WGJaR2ZiZHBDUDdRWjBORjl6QmFaY3lYTUtyZmF2aEJJYk9WbVppUVJUTGNLX01oaWZNZ3g4eV9EUzBRQWVXaHJpcThEdnJtMEZqZDZmQlZpbkFGYXVaZl9GN3dUUEpXWEpwS04tRG5ONXNyRmlKbDNPSXNEUFRPRmF5Q1RIYmZYWXZ0dm0zU3BDekRrM3VNc0tPaGh0LU1hUEotTWJxQk8ydXRaMnNRbmExRlphdG9ObWx4Ykl4TE9zdElDcnBqcEZnTUxV?oc=5",
@@ -6645,12 +6645,15 @@
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdkZRRmhmS1hLR29mYjE1QVhlTk1uMlhSeVltZEZqcjlqeHp1VUpGRlF0aER0VkJyLVpXSjFuLTBkanR6bDBvcUw5ZTFzeG1iUzN5ZGNtRl9pWF9EaUplLUtoUnh3MlhkWGFwUUdzY283bThsdjQwZUJranZxOFoxVUZHZ25jTGFrbWt3R0NRMDNVa041VzNtcWd4b3JHdFNzLXgtMjVVeWxHeTVzd0NHNTBCUTlxd0g4WFJxU0tqQnhmUXE0bVphN0Z4bm5HblVRSkN2aXlWREp1VHAwWXV30gHkAUFVX3lxTE80bWluWHBXcDJXaFFVRDZWNEdsbVduNFNRY256T0JmMWtLOEl6N3BiaWU0WFR0VFVRSFU1cjB0dEVuVlFkRmdDaE1BVFhHaE5MeDhwWWdtbzc5UlZYQi05aTVTM3JERXlGMHYtVEZFVXJsOXVkLTJMOEVqaU1UY0Z5LWlLUXZrOVo1cm90Q1VVbjByX1pfbjdSelM1X19vSG9HQmR4TGtFcS0td3JiWFZJZlJOX1N3MTBLTGVlWW8wWUdMYVZ6NDFOcnlVRUo1dXBJRFY5V1h5bHIySklwMC1xcmJ0Rg?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUtuaU9Ba1Q5S25QODZUTGNUZzRSQk5YQmtMZktTbnROcm9HQk9RS2JiRVo4a1Q3QVRwd0FtcHotelBRRkxJZWVJdE9vZ1F6Nlp1dXl4ajVHSnNrQ1VTZ3dsUEw3MHdTbWdTNVpMMWZEWkFIWUU2eTBkSzJaMFc2UXljZVBrLVljLWJvalFFZnFnSXZGZ1ZvZm9XQjRFalczTVdJVGc3cGhDTkNXZ3VqQ3JfaGY5eE1ldzh6cGRuUV9UYjFtbmRxVmVhbFhlb3BOblJFOWlwU0V6LUdu?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 647,
     "propuesta": "2026-12-15T07:04:24.805270+00:00",
     "puntuacion": 38.5,
-    "aprobada": "2026-12-15T07:04:24.805290+00:00"
+    "aprobada": "2026-12-15T07:04:24.805290+00:00",
+    "instagram_id": "18119552402116187",
+    "publicada": "2026-12-15T08:56:29.951228+00:00",
+    "facebook_id": "1372342968259449"
   },
   "62dc6c8b94": {
     "publicable": true,
