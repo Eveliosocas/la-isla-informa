@@ -6956,7 +6956,7 @@
     "imagen": "publicaciones/2026-12-15/1ed0972e8e.png",
     "historia": "publicaciones/2026-12-15/1ed0972e8e-historia.png",
     "reel": "publicaciones/2026-12-15/1ed0972e8e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/cayuco-el-hierro-migrantes/",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2VYdmVqdGtKcHJXUjZFWmlLN3F4bzhoWFZmS3NfYnl2MndoSGVvcW5OeWZ4OFgwTUxaUThRSElLX0xMTkNremxtc19fTlYyenJQdmRrU2I3UU5Kem9NWWZlbjlKSXRPZkMybEpOcWduTE83UHk3VnhaRFphbWNoWWI2WQ?oc=5",
@@ -6967,11 +6967,14 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY2dkZjdXcGl1WWk0OFBKbVFKclBGMlJXaVYzWnhtekRTMDBnTWN2THF5eFVIaTJwOU9jRVAzMy1Kand2TGpZVmZQdGYxSjBZcjItZ2RSdkRfN185eGdEU2lxSVh1d2FIdXNsVmg5d2ZsWFBXT1pjQmFZS2JVdmdNTHZyWllZRGhOcmdRQnloTDkwNEVyZ3F6NFFUQ3pjSEYzeGVnc0E0WVlBY3EyV1VrNUd3RXU3S0RnWWs2SVY4MllaUHJtajNjRnozRQ?oc=5",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTBYYWNXQTE3Tjc0aS1Cb0JKNDdiT0JrbEQ4RGNTUFNCSmFiUGhoVHhpWkJJdkg0bVV0djJIVVhwYWlubXBiSnRmUFpMdmJfTEdUNGEzQUpISGpMM09sMDh3S25yRFZQb08wMEQtUmJOZ2tyMlJERVI3d0JDbmlfcDRKUnZQZU56MHJFaWdreU1vd1kzSkpld1NJQjc5enRvX0dFa2h3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 658,
     "propuesta": "2026-12-15T09:04:09.425756+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-15T09:04:09.425776+00:00"
+    "aprobada": "2026-12-15T09:04:09.425776+00:00",
+    "instagram_id": "18120824453598280",
+    "publicada": "2026-12-15T10:23:40.630910+00:00",
+    "facebook_id": "3777497119067757"
   }
 }
