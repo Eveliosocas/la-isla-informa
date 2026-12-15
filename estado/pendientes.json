@@ -6768,7 +6768,7 @@
     "imagen": "publicaciones/2026-12-15/a6325c0f01.png",
     "historia": "publicaciones/2026-12-15/a6325c0f01-historia.png",
     "reel": "publicaciones/2026-12-15/a6325c0f01-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/gran-canaria-recupera-conexion-aerea-directa-norteamerica-20261214170951-nt.html",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkhYZWVHeGtkUnY2MnZzelNxcC10MERydDhyMWNiMHZteU9Zc1FTT3psLTBxRmd4eG5IREdsYzlldzFiZko3R0dUdktsaVRpT1F3VWRLRjl4cXFkYTNQR2VlTi0wcFhwUktzTEdjRjlfS3F2VXRGVUJLTTQyR0ladWZUWjFzVTNYa2FuQ1pzaldRWHY1dmRuZnJWMnlQeUQwckhmX2l4ZW9neVJ1ZldmcHFMQ0xEWnJpWXNmU05QQk1wY3F3elHSAcsBQVVfeXFMUGJSR004TVdkcDhRdHJoQTExY2gxSl94NHp1bDdNbGRoZmsxU0d5Sjc5NF96VmZ5aTBERnRPNlZzZ3pxUlhKaGozSXh0a21sOEtucHh2MWlMVXB1NkdlTkF5bmxiRXpJbUhnSDZGcm5Ta3RJZFp6RGhsWDAzRVNhdmRSTzVNdnpab1BrNzJCVHdPUlBfWFFpekFTeXp1enp3a0kyc2tGcE1GSGtMV2tyWVF5VV9ORHJIVlZIcXNaOWduYVc2anpodXo3Vkk?oc=5",
@@ -6780,12 +6780,15 @@
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQX0hEeGZHU1dHQTBDREliaWhodldTd2lVQzBMMDJfaUppbEdraHZ1cS1DYzc5QXR5Um5zdkJvUGl1QmJMbVVibG9mU3Ric3J2TzNWd3RNekgxVmY2NTAyZHBsaElJMjhxekR2ckd4Vm95R1AtU2Z5SlprNkZOYThDaXVab1U1dy1fWl9tX2RkWmdmTFlPMFhhMUxjMjk3RlBVaTN4NDRFSTBHSmNKLUhveVVRS2dUem90TGhLSHZMUGZ1RFJFUXNzMVFyVTBhdDdtT2xFNVo0Q2hUcnhfWTJjWmpnV3RBM0YxZGk5Tw?oc=5",
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUV6SFdBSHNnSTNSM2F3Y3RwRExxemFvQjRnNUEwS0pjWlJxSlgxeU5FWGpSZG9CUHB3bkxkYzZhekNOT0MwOFR1d1cwY0lHWFFiMlpTeWtadzN4R3VYXzN0dng1UWVqemZGbE5IWWdoLTZEWFFVRTZDWUc0QWlFTHNDYVlSdTBVNHh1X1ZyUHNQc21TaktsWklkMm1vOEpmcVBDVUh6VDJoMTFhWWdjWQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 650,
     "propuesta": "2026-12-15T07:04:26.982406+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-15T07:04:26.982426+00:00"
+    "aprobada": "2026-12-15T07:04:26.982426+00:00",
+    "publicada": "2026-12-15T15:44:30.841401+00:00",
+    "instagram_id": "17966419899260280",
+    "facebook_id": "122106734547575456"
   },
   "37206302e6": {
     "publicable": true,
