@@ -6507,7 +6507,7 @@
     "imagen": "publicaciones/2026-12-14/392ea2aded.png",
     "historia": "publicaciones/2026-12-14/392ea2aded-historia.png",
     "reel": "publicaciones/2026-12-14/392ea2aded-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-adjudica-la-construccion-de-21-viviendas-protegidas-en-sta-lucia-de-tirajana-gran-canaria/",
       "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWVlRaC1sYzdMV1RySmxFOVNDUFFQeWg4cEM2R3pGSkliQWd4cGhnRldwbENDWlYzbjl1UzJMYUZQYUcxWW9NV0g4UXczTXZvTzJwLWhPclEyLTlUZnNxMWJQZWZ2Q3NLMFQ0MTA5X09XY1FBejk4dENaTmtUZ1FTc3dpbGxRV0poa0FUSUVIdm90ekpxaU02ZlJIQWhveGlmTFl5N2dtRE1FNk9acC1vWDdqc2d6QVFmSjc3bEYxdDNISHZTYTlLUnROVFY0a3VjTkxpQk9TU182WmVaYkVoTEQ0MW9tazMxaTdhM2kta2NZRWJWazd2WnhvWVF3eEhfSjMxXzd2V0xRS2lISVNVTzM0TVpudw?oc=5",
@@ -6516,12 +6516,15 @@
       "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxX1lURE43YnlabkRuR3h0TENqY3puc1FvazQtYmE5ZmxuTXRwNTRNQ1MzeFhpMlk4QlR0TFlRVDNhYTBYa1JZdW9xYkNKQ2ZOSEJhQjJud3hVbF9wM2h2R2d2V2RySnFXUjRBN1c4VV93VkphR0ZyS3oyZHdOUTg?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX05NaVBZdGhsRnVkbml1YWxVUnFFQmRLMkNjLUY0aWRHbVhLVWJ6a3RoT1l1andkSktOYmM5dW1lVFAtZldNWTF5TUtEZmdDZHJTbXhOMmFDY0Z1bXltaEtHWm8tdERMcnRxNmFGaVdvWk5lenRhZHljcDZ3dW9qa3FuNFdaZ1Bmb2FTUmxQblA5TzQ1MnpYUXhhVnBiWjhYZ0k2ekdtdm1XQXBsOHRnemN0VVg3Z0JoMk91d2V4RTRfcC1WQWM0cllWOG5GR19MaXo5d0RXVDljOVU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 639,
     "propuesta": "2026-12-14T17:03:46.607272+00:00",
     "puntuacion": 25.0,
-    "aprobada": "2026-12-14T17:03:46.607306+00:00"
+    "aprobada": "2026-12-14T17:03:46.607306+00:00",
+    "instagram_id": "18118953125137208",
+    "publicada": "2026-12-15T12:50:30.004853+00:00",
+    "facebook_id": "1156701297143469"
   },
   "526e70ff05": {
     "publicable": true,
