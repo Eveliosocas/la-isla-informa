@@ -7434,7 +7434,7 @@
     "imagen": "publicaciones/2026-12-15/dc00bd1ae0.png",
     "historia": "publicaciones/2026-12-15/dc00bd1ae0-historia.png",
     "reel": "publicaciones/2026-12-15/dc00bd1ae0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-moviliza-10-334-me-de-inversion-publica-y-publico-privada-en-infraestructuras-movilidad-y-vivienda/",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNER5YUZIa0UzZHBIZDZiTHZPaXZERVBYN0diWnE3M29UNC1aRlBKUUlBREUydjRPRTQ1OExGUVZHY1pHWWhuWUtoeUxHeHdROHRxMWJ6aTg4ekIzR1hLVTU5Wm5BcEppLXNuc2gyb3Itdi1TTXFYQWYySXZoX01qQ1ppX3ZMNmVwTGs2UkJXeE9taVR2V25MYWtlc1RIYS02MWo0MmpuOHpaekRSczRBTFRUNTJoX3RDbzUybHF5Z9IBxAFBVV95cUxNcGVnd0UwZVRJU3dMR19sQklRZERTaFlXUTBUNW5tUDlYWUM2RFFabUk4Vk95T1Uzc3RaVGw3Q2wwMGpMcjB6RXhHQjVYSkhPQllOTjRYWVVhQkpXY3k0X2hwU3k5cXc4eGF3NVFqam9GRjVxVjFrcFBIa3JqM2RTZExoWmdKdTloTmZQQUJEU0FreDhMdjZRUHBWNXF6Slhnc1V4X3R4eGNDX0Fhclo5YW5DZFBSNllrM0ZaV2JYN2VJcEpW?oc=5",
@@ -7457,12 +7457,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXoyelMwenpmbWNaMnRzOTk2Um1HUnFSb19RakQ1U0VNVVM1R2ZoT29CM01rS3lialdkRFE3eFZZVE5zc1hneDJnR2tLcEo1U3VTTVFoTEhyaDM2REFHM1RRSVhHTnZ4S3Bpci15LXFfVEszN1Q2Njg5bHdWa2cwYy1tRF9pLVhDOW1HUTFlUFpEUnNwRTB1QWltRkJHMzFtWXZYbGRPVFpkVGdhdk1XSWY5djIzS0NuaWc?oc=5",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHRMUlA2WmVQWU8xZmQ5TTlHM1ZKbjB5OHpMTXBsX2pOZEhrbmIwWEtmeWxkZlhWZkt2Yzg5ZGlWWDhZWFJhazNYQzdjS0o0QXlwdGh6eFlGdTdjVkZMOUVfV3BLSktTTzVOVjJaSjlodTBvdkpqaW1wTWJoMEQ5bkFHUDNhMEVKZUdCQUgzTDRmRWRlT3diSjFDYzZFNEJhWmtjQkdYVXQzTmlqNG02T0RhWHc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 685,
     "propuesta": "2026-12-15T17:03:33.019708+00:00",
     "puntuacion": 61.0,
-    "aprobada": "2026-12-15T17:03:33.019735+00:00"
+    "aprobada": "2026-12-15T17:03:33.019735+00:00",
+    "publicada": "2026-12-15T19:09:18.859090+00:00",
+    "instagram_id": "18175748716510149",
+    "facebook_id": "1808760980178224"
   },
   "a8a71e1fce": {
     "publicable": true,
