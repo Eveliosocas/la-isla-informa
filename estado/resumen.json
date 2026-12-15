@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-14",
-  "estado": "publicado",
-  "preparado": "2026-12-14T20:00:24.247744+00:00",
-  "portada": "publicaciones/2026-12-14/resumen.png",
+  "fecha": "2026-12-15",
+  "estado": "preparado",
+  "preparado": "2026-12-15T20:00:36.182329+00:00",
+  "portada": "publicaciones/2026-12-15/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-14/653f9cf164.png",
-    "publicaciones/2026-12-14/acab55a270.png",
-    "publicaciones/2026-12-14/292ab24943.png",
-    "publicaciones/2026-12-14/c9d4c90df4.png",
-    "publicaciones/2026-12-13/aemetcc476cf1.png"
+    "publicaciones/2026-12-15/dc00bd1ae0.png",
+    "publicaciones/2026-12-15/340750c42f.png",
+    "publicaciones/2026-12-15/37206302e6.png",
+    "publicaciones/2026-12-14/6c1b9e11ad.png",
+    "publicaciones/2026-12-15/a110672983.png"
   ],
   "titulares": [
-    "Quevedo da un concierto sorpresa desde un balcón de Punta Mujeres",
-    "Muere atropellado un operario de residuos en San Bartolomé de Tirajana",
-    "La Palma, en prealerta por fuertes lluvias",
-    "Tres menores y dos adultos, afectados por un incendio en Santa Cruz",
-    "Aviso amarillo por lluvia en La Palma"
-  ],
-  "instagram_id": "18109611427992563",
-  "facebook_id": "1390198787520133_122105769033575456"
+    "Canarias movilizará 10.334 millones en infraestructuras y vivienda",
+    "Quevedo da otro concierto sorpresa desde un balcón en Fuerteventura",
+    "Herido grave un motorista al chocar contra una farola en Las Palmas",
+    "Canarias autoriza 87,3 millones para atender pacientes en concertados",
+    "Quevedo da un concierto gratuito desde un balcón en Puerto del Rosario"
+  ]
 }
