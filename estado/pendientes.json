@@ -7069,7 +7069,7 @@
     "imagen": "publicaciones/2026-12-15/9eb1a5a677.png",
     "historia": "publicaciones/2026-12-15/9eb1a5a677-historia.png",
     "reel": "publicaciones/2026-12-15/9eb1a5a677-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmRYZmdJekplM29jSUFrVWsxOWdyM3VIbm4tZ3FBa1hpR0cxNmFnV3c4QV9yZWNIQS1OaFFzMGJoZ2R3ekJRemYxNGx4WER4cGFYbE8yZFd0aXFibGZOTDdlVUhoSTBNaDhEcXV3dEd5cTlXNWROWlg5SEZaUC1rQS1EdzlQQkxqWTdFeU5CRlBwUmNHWUxHdHNnSjVqS2NVNDJPTWlyYzdiWXl3czBDVG9NSkktcC1WVjNXMWNqOGJYR2xVcWx1RENnRE5zUmc?oc=5",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmRYZmdJekplM29jSUFrVWsxOWdyM3VIbm4tZ3FBa1hpR0cxNmFnV3c4QV9yZWNIQS1OaFFzMGJoZ2R3ekJRemYxNGx4WER4cGFYbE8yZFd0aXFibGZOTDdlVUhoSTBNaDhEcXV3dEd5cTlXNWROWlg5SEZaUC1rQS1EdzlQQkxqWTdFeU5CRlBwUmNHWUxHdHNnSjVqS2NVNDJPTWlyYzdiWXl3czBDVG9NSkktcC1WVjNXMWNqOGJYR2xVcWx1RENnRE5zUmc?oc=5",
@@ -7079,12 +7079,15 @@
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ0FtU2hfaUx2eExxQlppNlZwbi1LZEhsNG80enRKS2puemFXUTgxcXdpYUZhNUcwTFl1ajQ0dFk1OFRjODBYTXY3Vy0zQVZONzN3V3FNQUJnSF81VkdzQlZMREwtcVhKakVaZmthdnlJSDZEWXlBeDJKS3N6OE9QWWJGR1BoVFYwTTk2Zzh5alg0YnJNdmljVkRLNEdTdC1KSGJib3NCV0RJVVZFN3ZhbjZmVjdLWDdpTm91c0FmTjg5YnhhMS0zNU9GWDE3NGJHUG9xS0lXaUc?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGx3R0FmMVV6ZlUtQkNLRFFrN3Y1cjBDUGFzbjFyazM1aXpRMzE2WTljS0dVdHJ5MnZKVHVNaktSaWJxdWFIcGg1WU55aDlITDlkX2JHS1VWWXl5cHZKYjVoRXBobndjOWpYRldkeE1mdnJXano3bFcwX0s4ckNZdDh5R1lJcWY1NmU1ZjNCeG9EWkYyLWxQNkl5djAzaEVNdksyaVQ5NWk4SWsxeng5Zk82eEJydVlMWjY4czh4dmE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 663,
     "propuesta": "2026-12-15T11:04:11.747269+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-15T11:04:11.747289+00:00"
+    "aprobada": "2026-12-15T11:04:11.747289+00:00",
+    "instagram_id": "17945732952392977",
+    "publicada": "2026-12-15T17:29:30.586522+00:00",
+    "facebook_id": "1567607658530997"
   },
   "6e6f59fb98": {
     "publicable": true,
