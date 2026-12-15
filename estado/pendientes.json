@@ -6284,19 +6284,22 @@
     "imagen": "publicaciones/2026-12-14/30f36657f5.png",
     "historia": "publicaciones/2026-12-14/30f36657f5-historia.png",
     "reel": "publicaciones/2026-12-14/30f36657f5-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-destina-12-millones-de-euros-a-mejorar-las-infraestructuras-y-equipamientos-pesqueros-de-las-islas/",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1ROaVFrY0QxUV8zWkVNQWM0UEwzNS1VVTVpdDlyRXNUWl93Tkl0TVNyaHVNbUViU1cxOVhLdVlzVThQYktZRENuaGtfVEU1QkpxTzR6Z0ZsZzh3NURGQUl1NUpPU3M0RGtJTTUtSG1qOUdWRHktSHJxZnlrMjg4UTA2dWJlU1M4WXZEUWFmbXNmNW9MVURWRGtadjZLcXZIbUpsLUgtcS1IX0U?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZTUzQUFhelZLQ1dXZmhkY3puQzlGWlNRMXczdDFJUFNtS3VodEtwcWpLR1N5RTF4cDJ0WWpUVEFzNGdrbG5ibEZXa3FYT28zRG9aRE1oZktndm5QZENnaHNFVHFDLURMelhPSzM3TVVOVHVoX25ERjYyNXEtU3NBUHpPb2dncjhpLWVkekd1VUdGUzc1NHRIYm9od05wVDZwQVJfTU9ESDVxTkNPNlhxeDhOa2tZUkVDa2tNQkxneHJ5NElCUXV2ZlA5dENOdw?oc=5",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHMweWRFcTBfbGFzV3dNRTBpeTNxMTdXSWt0d1U0akJHMGtWWl9uOV9YOTBUQUZNeUhtVnFPX0hmN0VaQjAzSmxlN0tWV2RQN3FDeHhIV1VyeHo2dVZPRnJDam01Q1ZNUjdwTjQ1YmZKeVBJbWthUDF5VzVGRUZuNm82ZTdYOUZDUWpEb2ltSFZaNHNsODNtZW1ob2xlZld5SnhieTgzMzVqOXoybERod1hOMEZfN2h4a2ttSWRJaTdRSU1Vcy1YUlVuNXRPcUxwZEo1ekgtd2nSAd4BQVVfeXFMTk9UZmhPa1FJWXRXY0w0T182dFNqZUhMM2hIZ3ZBYmpLMU9oVDk4c05oSlROdlBNZzRGSG9Bd1hrWWVOZFdXN0R3UVpnb0F1S0FrVEw0a1BYWHI4WlhoRG9RdlRYWk1YVkhDX1AyUHZyenhMYW1CdUFmTm01UzIzcnYwR0ZmZDk2WFlFWHIwbW9kT1FxeWFIRE12R0Q1M1VEWVRLOWtzdnNMSE9MOTJ4NXlyN2RnVnlmRFVQX0JnLVF4bDRvS0lqY0VXeFlVQkl0SWxwRDBuaUp4SE5uSWdB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 629,
     "propuesta": "2026-12-14T15:04:31.615962+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-14T15:04:31.615982+00:00"
+    "aprobada": "2026-12-14T15:04:31.615982+00:00",
+    "instagram_id": "18095995721224617",
+    "publicada": "2026-12-15T11:35:47.057356+00:00",
+    "facebook_id": "1054885440998599"
   },
   "8e4951b4b7": {
     "publicable": true,
