@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-14",
-  "estado": "publicado",
-  "preparado": "2026-12-14T08:00:19.241406+00:00",
-  "portada": "publicaciones/2026-12-14/matinal.png",
+  "fecha": "2026-12-15",
+  "estado": "preparado",
+  "preparado": "2026-12-15T08:00:44.518503+00:00",
+  "portada": "publicaciones/2026-12-15/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-14/292ab24943.png",
-    "publicaciones/2026-12-14/357827028e.png",
-    "publicaciones/2026-12-13/aemetcc476cf1.png",
-    "publicaciones/2026-12-13/2c1b91d5f9.png",
-    "publicaciones/2026-12-13/f737ab25c6.png"
+    "publicaciones/2026-12-15/340750c42f.png",
+    "publicaciones/2026-12-14/6c1b9e11ad.png",
+    "publicaciones/2026-12-15/a7172286dc.png",
+    "publicaciones/2026-12-15/62dc6c8b94.png",
+    "publicaciones/2026-12-15/032c437850.png"
   ],
   "titulares": [
-    "La Palma, en prealerta por fuertes lluvias",
-    "Quevedo da un concierto sorpresa desde un balcón en Punta Mujeres",
-    "Aviso amarillo por lluvia en La Palma",
-    "Dos motoristas heridos en un accidente en la TF-28, en El Rosario",
-    "Rescatan a 73 migrantes en una neumática en aguas de Lanzarote"
-  ],
-  "instagram_id": "18094276133252795",
-  "facebook_id": "1390198787520133_122105103897575456"
+    "Quevedo da otro concierto sorpresa desde un balcón en Fuerteventura",
+    "Canarias autoriza 87,3 millones para atender pacientes en concertados",
+    "Quevedo confirma concierto sorpresa en Fuerteventura tras Lanzarote",
+    "Dos motoristas heridos, uno crítico, en la GC-1 a su paso por Telde",
+    "Calima ligera y subida de temperaturas este martes en Tenerife"
+  ]
 }
