@@ -7362,7 +7362,7 @@
     "imagen": "publicaciones/2026-12-15/a599121a28.png",
     "historia": "publicaciones/2026-12-15/a599121a28-historia.png",
     "reel": "publicaciones/2026-12-15/a599121a28-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-43o-festival-internacional-de-musica-de-canarias-pone-a-la-venta-las-entradas-para-sus-56-conciertos/",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmNEdVF6Wlg2b2V5VEEtdTZ4NVY4RzR0bWh4LXc2V1hXYXRvZTI4RzVKMTdiY1N5NmF6SnhzZ3h2MjhKMS05V2dGblc5WWNiNW9LWHhvWm9uOXJSUW9HX0Rqbm1ZdnNXMU5xdk5GUWJ4a3R4bUdHRlc2NE5KSVF6N01wUHJQZ0V1VmNLQ2RSbU0wQUFCNmNuc182SHZmM3lrWldONnlWQzNXQ0NaZ2pHMXFvdUlYbWV3VUQ4NGdXOWc0aTVLOEdjY1dITkNncjAydkZCV0E0TTI?oc=5",
@@ -7375,12 +7375,15 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWdtbERlcmZkQmxVbkRJOTVQazUzb2VDcmd1RWxqQTBydElmcThQWmxscHFZSXpERG1KVjExUms0ZmJsb1NsUlpxWlB1TE8wZ3YtQzNHQ2hEMXVTeG5weGozYl9pWEZDa0ozOXZuWlM5U0xlbkVCM2JPR1Jla0lhakRYU1JkR2NZcXZVSmNncjlFalotTlE?oc=5",
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSXYyTnpBcWF2OHRJeEdhajB4RlpOQ01hWEduOVgwUWh4d1BabEIyNWxoRGRMN0p6Y2RKdlBfcjZ6ZEhIVDRLX240WndoOUVoWGxqS1pfakdNN1FaUnhBMXZNS2JNQ3BKUkxoc3l2SThST3l5UGxrNzB5Z1FBZXl3X3RESVM4WFY4ODFVTkdNSm5iT0lHancxTFdGdXBHZklIQ1pSTUlTNFAtOHpZQzExMEhiM2hTYTRJZUlzUmhzVkJmZkxSMEVYLWZHRndWd3BYa2E0OGdPTWFCY0NIUm1hRzBaZVoyQdIB6wFBVV95cUxOeEFQcUxsbGNHZF9NWWtTSVo3b2cxLS1lX0F0czJvZXlRZWlhVUI4MC1YSEloVFk2RkZNazd3MVJ3SXpjdjJoajhyeUdMa0ZIbVFjMlV5WXFOTGFZWjlIZ1QwUThhQVNKbU93UXlQSDl3eEhGTnJHbjdrNXpWZHlKWnNDWDRpeTY4TEt0LXlvbHNGY1V1RGdoemFlZUVrR1NfQWpOUm1UYnFPRC1lSV9aU2xKM1lPUklEbDdZUl92UFFKRWtOWm5uSkl3Ny11QjhrZXZudWFxUVdTdzBSYlFzbnJnNVY5aTY3QkJr?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 674,
     "propuesta": "2026-12-15T13:11:37.342363+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-15T13:11:37.342386+00:00"
+    "aprobada": "2026-12-15T13:11:37.342386+00:00",
+    "publicada": "2026-12-16T11:22:04.383852+00:00",
+    "instagram_id": "17955053235056235",
+    "facebook_id": "1780588133031250"
   },
   "4702e6fea4": {
     "publicable": true,
