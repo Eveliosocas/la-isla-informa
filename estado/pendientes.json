@@ -7385,7 +7385,7 @@
     "imagen": "publicaciones/2026-12-16/5bc57ea7fd.png",
     "historia": "publicaciones/2026-12-16/5bc57ea7fd-historia.png",
     "reel": "publicaciones/2026-12-16/5bc57ea7fd-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/accidente-tres-vehiculos-herido-grave-guia-de-isora/",
       "https://www3.gobiernodecanarias.org/noticias/herido-grave-un-motorista-por-un-accidente-con-varios-vehiculos-involucrados-en-tenerife/",
@@ -7396,12 +7396,15 @@
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUNWSlJ6TGxDNWVkWS1SY29zeHo3OVF1VTNqd0VYZ1RaaDA3aVJ5eXJYejl1QzdhV3FUS2V5V3cwRHlyLW00VmxiYkp6S0sxVTFYTFBMcjlhMUlKU3NldG1VRG95b1RISEp0dkFYS014c1o4S0hMTnNqNDdhNl9BZTU3M0dOMTU1R2JrcEdrTlY1MWZXY2lYLVFyQ0pNdDBuTXZDcW9qY29GdmxCUlNsTmNwONIBuAFBVV95cUxOVXpTTjFhdEItaXowczFzS0luNXJYX1hZTjRxb0RQTmxBaEpQNlRCVGh2R0RzXzliR05yNklHLUd5Qk5CS2w3eXB1Vm5vRjVOekNXMF8ybnJyaG83QXNIZUdsX0paeXZ2YXRhTEJaZzJ3bl9HTGVOdHhHZjdnQUREY3BFMjRncF92Sl82ZVpxN040aFNSdl9EVjZ2Y0tQaGpXS09YYm9yT3lqbl9GTWlZZGtUaWpSTUNS?oc=5",
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ1JkSUwzTEJUMzQ4TDYzNDRrTTJlNnh6eFIzbElsbFFLT0NOWXp6VHZpaWpmYWxiallGQWN0bzh6YnpVYno5WWdhZjlidWM1WWQ5Z09nVEVPLXo1eUFvWDJKeDIzekxZZmg4OFZXRm1zanVkdXJpbDZFNVl0SlNFeDc3M2Q0OTRrTTdRb2tJTWtyYkJHcEtYbnBFYzFIVWRwdFZXSUtFZTZCS0llVGpjNU16QkhoOGJndG4yenh4dTR6RmhzaFpzLVprLTZSWlZFYVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 700,
     "propuesta": "2026-12-16T07:03:43.980569+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-16T07:03:43.980591+00:00"
+    "aprobada": "2026-12-16T07:03:43.980591+00:00",
+    "publicada": "2026-12-16T14:30:49.654236+00:00",
+    "instagram_id": "18009605667001171",
+    "facebook_id": "1153241644115644"
   },
   "b589c99bea": {
     "publicable": true,
