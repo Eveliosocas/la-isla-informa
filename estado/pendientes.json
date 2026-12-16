@@ -7489,7 +7489,7 @@
     "imagen": "publicaciones/2026-12-15/a8a71e1fce.png",
     "historia": "publicaciones/2026-12-15/a8a71e1fce-historia.png",
     "reel": "publicaciones/2026-12-15/a8a71e1fce-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/prueba-piloto-colas-taxis-tenerife-sur/",
       "https://www.eldiario.es/canariasahora/turismo/patronal-hotelera-pide-prueba-permita-taxis-sur-puedan-recoger-pasajeros-aeropuerto_1_13738454.html",
@@ -7503,12 +7503,15 @@
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdHNDRXNPbEVvTk5lT3hwdVptaEJ1STBWRkJncGJ6b3c4WGphS3pqS1M3VDNIb1VwdzJOUTJjRll0dFpNbUJCMm9kSE1mVGl5cXlnN0t3emNmNHNxblI4VTBzY2FNbVROcnl3T1g1QkpxcU8zNTljSzRkRmtjbnlBVVd6eGlXeVlzSXh4RUZVSDZaeGNjZlJSV2dSTERBTVZvQ0J4VUNiRmpWUjZkTDE5Uk45ZjhCZXZ3OFd2Y3VpSFJnc29CMVpLSUtUUU9FUnhRRHcxUzVxblNWT1RxWjc5RHQ1eDN6SXhKc3A00gH2AUFVX3lxTE9EME53T0pnZ2MzQS03LUI3cHVpUHQ5Xzc2SFpsVzEyMkptWTRHa09JSzlpdXZwdnZYamwxN0JHOGQ3aHJfcGd1clZLT01IM3NpTG9odDNmdldnWS1rdm9kYzJTZUdDMUF2ZTZVQ3pYdE5JVmZJSHRONVdPWmZFQU0xTFhZM1BIWFFPbExMMGVYSW0yTWg0WlNfdGx1OF9tekRiTVdkVXFlMUJRZWJWR3lyUG1sZmZXMUI4N1JKendCZVpSTTM2YVVmUjFDalNZMjBHM0RHM0pBcndWSmE5dzB5dEJ1ZGNPMVI0TjZBeVJWcFZfT1NhUQ?oc=5",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWlJiSFBOLVczZHQyUVgzMDNsSTZIdjhiYmpEU3FIT3RpTHpOQ0Z0ZTN5dW55dUFwaTJPWndCT1Z2S0R2Q0VuVXh4Wk5CVW11TENTSFBFRmZlTUVwbWxsdlBqSFRYNy1kOGJEU2hTcnFCdV82M3RxTGlkNHZrZkkwWVNqcTNiR0NxRUx4SkFZZ3JwRzVRSzhiWdIBngFBVV95cUxPanpCaUZiTS1QVDNuTjVMbEtLaHVmanQ4LUlRaFRHcDBwWnBPOTJxSFk0cWJWRXJjNUt5bHdSVEE0RVlhZ2h5eHYzbGRHdmlRblUwbUFIeFhSbzgwel9TcnpTUnJXTkJlNktmMUt4eVJMZXRfZ01NTlVENVgzbWtFUFM4ZWFpVG1haE83aHJ5Q1U0YTJvVTZ0QU44VHJJUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 686,
     "propuesta": "2026-12-15T17:03:33.788954+00:00",
     "puntuacion": 40.5,
-    "aprobada": "2026-12-15T17:03:33.788979+00:00"
+    "aprobada": "2026-12-15T17:03:33.788979+00:00",
+    "publicada": "2026-12-16T08:44:57.285976+00:00",
+    "instagram_id": "18153529090569852",
+    "facebook_id": "1888513675785235"
   },
   "f0cd8236cb": {
     "publicable": true,
