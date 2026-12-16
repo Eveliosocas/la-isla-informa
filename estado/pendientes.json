@@ -7455,7 +7455,7 @@
     "imagen": "publicaciones/2026-12-16/648bc1915a.png",
     "historia": "publicaciones/2026-12-16/648bc1915a-historia.png",
     "reel": "publicaciones/2026-12-16/648bc1915a-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-canario-concede-ayudas-por-359-me-para-compensar-los-sobrecostes-de-la-crisis-en-oriente-medio/",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTA4UksyODhFNDBYOXhzU3dueFdDZ2o4ZkhPN3Yxc2ZHa05oMmVTWDgzNl9Ydnl3SFhxTm04RE1hNTdiMkVBdmpGTUZBOEJONkVrM0FwMElUOGp3YUhEcXQyczZaZHZycDRTMmpCYU5DblIxVXhCLVRaQ2U1c2xONjAzRjEySThHbUE4T2ZjOW42Nk9fQmRv0gGcAUFVX3lxTE16M2tNSnJnbGZaeW5TS19MYXUxeHFvYzh5ZDZVT2V0ZFBaMDBNeGwzYlNnV3ZlcnZVS3lCZnN4OTBjbVJQd0NMQkk3amlWamhIUTJZMDNfRndEbUhtQW5EVVVZOUVCMjgydlFVbEE3azlBOXd6VUU5alF6NmRpNVppVEFaQk5oQ3ZhZkstcFIyZGlUQTdza3NXNFpYUw?oc=5",
@@ -7468,12 +7468,15 @@
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOamtaOXRUaWwzNHp3SEtOYmNvZ3RhWm5zRElrNUMtRm5NckRIQ3dCU1BzWl9TQ1cyNnBkRTNOMXlodW90S0hmdGRoQzFhSmdYX2ZKcE9ucGRUSkphNDF3bnAtZ3o4V19rUmU4elZ6c2x5NWZTTnlmTXpyUG9oWWFFRXI1NUpBdk5LX1RhMjZMb2xHanhpaTM5NGNqUURvdW1OSnA0bjlfRURtWUFrT1Y1cXdBcmVmYlBWdjRlZ3hYOWQ4bDkwM3RsM1pqcWxzRzc5RXlTeWtNT3ZrWHRMLWlDSW1GSGRWM2p2N0x1QnFEWEtkQQ?oc=5",
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOamtaOXRUaWwzNHp3SEtOYmNvZ3RhWm5zRElrNUMtRm5NckRIQ3dCU1BzWl9TQ1cyNnBkRTNOMXlodW90S0hmdGRoQzFhSmdYX2ZKcE9ucGRUSkphNDF3bnAtZ3o4V19rUmU4elZ6c2x5NWZTTnlmTXpyUG9oWWFFRXI1NUpBdk5LX1RhMjZMb2xHanhpaTM5NGNqUURvdW1OSnA0bjlfRURtWUFrT1Y1cXdBcmVmYlBWdjRlZ3hYOWQ4bDkwM3RsM1pqcWxzRzc5RXlTeWtNT3ZrWHRMLWlDSW1GSGRWM2p2N0x1QnFEWEtkQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 722,
     "propuesta": "2026-12-16T13:03:38.409797+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-16T13:03:38.409818+00:00"
+    "aprobada": "2026-12-16T13:03:38.409818+00:00",
+    "publicada": "2026-12-16T18:21:03.305491+00:00",
+    "instagram_id": "18122236850046773",
+    "facebook_id": "1019564967889388"
   },
   "2b6d7b077b": {
     "publicable": true,
