@@ -7354,7 +7354,7 @@
     "imagen": "publicaciones/2026-12-16/fe6c4d3ec4.png",
     "historia": "publicaciones/2026-12-16/fe6c4d3ec4-historia.png",
     "reel": "publicaciones/2026-12-16/fe6c4d3ec4-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/cabildo/bono-atencion-psicologica-jovenes-cabildo-tenerife_1_13738377.html",
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd0FFSnFUaVZFVFFtM0xrWHU1eTI2cGtHX3RmYUxaREstVGY0LXpWME5xMWJ2ZUJteV9ETWlrX2xZTjRzakZ3Q1ZWRExBTUZmb2duMGlaM1F1RmRfU3lrSUJEOUxYVV9pUTBtN2Jlb245MXNEdmlYbmhTSU9NMy1kQW5LVWIycXdxZUxFREVzSmg5T0lrRC12RUVBbndLQWMzSWRHNnZjTjg1SFhwVk03ZUJZYUFWemszd3pYQm96YVlnbnNobkswVC1RUkRnTlJfZlg4djdxSVVoVGxOVFRJZDR5OFJKZEp0Znc?oc=5",
@@ -7365,12 +7365,15 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE12TWZxQ29nNGRVODZLUkwzMkRNYTA4TDBCaHVncGlNTjRmYW13RWtGRkFaTmJaUmZ5a2NjQS1MZDJuOF9Eb2xyaUIyNGRJUXp5MFRyT1VmalBpbkY4S0RkaVhHeFViMnVxMkI3NTlHdFh2MnlE?oc=5",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFpVcXNZVUhhSVVYNEhvQ2J3WHY3VzVmVmJDcGxvX0VwTUxLVG5FNDFYU0tPYnFSdFZ4c2x6aFlMZENUenotWjRkYlJYcTFrVlowUlczUDRyb0lXMHhacGsySGVDTVFSVXRzLXQ0eFpEeEx3d1RKYzZmUkJxVGdVU21TUDdySjVIbndHUS1BMjl1dzNHOHI1MTRtQW1vVFZTcmlGVklXclBUT200NUt2ajJsUG9sRUlZOHk3S2VBZGZfcGJXRUREQmR5Y3htV0RIbzVVQS1HNFDSAdgBQVVfeXFMUHhaVXFzWVVIYUlVWDRIb0Nid1h2N1c1ZlZiQ3Bsb19FcE1MS1RuRTQxWFNLT2JxUnRWeHNsemhZTGRDVHp6LVo0ZGJSWHExa1ZaMFJXM1A0cm9JVzB4WnBrMkhlQ01RUlV0cy10NHhaRHhMd3dUSmM2ZlJCcVRnVVNtU1A3cko1SG53R1EtQTI5dXczRzhyNTE0bUFtb1RWU3JpRlZJV3JQVE9tNDVLdmoybFBvbEVJWTh5N0tlQWRmX3BiV0VEREJkeWN4bVdESG81VUEtRzRQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 706,
     "propuesta": "2026-12-16T09:04:15.441102+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-16T09:04:15.441125+00:00"
+    "aprobada": "2026-12-16T09:04:15.441125+00:00",
+    "instagram_id": "18023671109960466",
+    "publicada": "2026-12-16T15:59:39.444470+00:00",
+    "facebook_id": "1809139963710943"
   },
   "4a8ac50044": {
     "publicable": true,
