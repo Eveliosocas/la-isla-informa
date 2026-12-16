@@ -7984,7 +7984,7 @@
     "imagen": "publicaciones/2026-12-16/4a8ac50044.png",
     "historia": "publicaciones/2026-12-16/4a8ac50044-historia.png",
     "reel": "publicaciones/2026-12-16/4a8ac50044-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-trabaja-con-el-sector-agrario-de-nisdafe-para-garantizar-el-relevo-generacional/",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDlORllGZ0lUenRwam51NGEyY1ZPUEhRWThxWlVnNDV0LVBubWJzSkJ2eC11SlZFZ2l0SUJfR3ZZc3Vyam5SRkNSNllXenNyTXZIRHdHXzRyc21zdFZtZ0pRcmR4eDNxOHBGR2xtZ1VpS0ZTVEFkdTJzdXhLRlBydjVNdmRrcHNwNDVicnJya05PY3VURFE?oc=5",
@@ -7996,12 +7996,15 @@
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQzlFUVphNUtlUzZNWTJRQjlLREhVcnJvLUdFNlpiN2dVNFVNbzJxVk80eDhvdHF3TWNLcHRRTkJ5NE8yYlZMZUlQaVZvWTRhZkFDNXA4WXJ5ZDd6Z24zXzVUUUs4R1lxU1psSDlHc3JaX3B5X3V5d1FiVmZsUDFPOFNTN29ZZ1JfMldNNXpNSHZXZ0JuWkcwaWo5TjcwcVVZSVF0TVBhLXJTYTdJeVlqRkZkZVhPbk11a2hxMG1aZVI1enNvQkpVTVNOWExCY1lkSEhtYTdiUEFCOWNDU0wwTkV4TVBlZFFfcUE?oc=5",
       "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOXB3MXlCbE5TbzVlbVRfazVwa1cyRlU4M2MwUDNkMnZDbzdKX3dUd2wwRFdxcU80a0Zrc1JRLVg5d0hwaVc5Z01iT29JN0xRTW5kYWRvQXdTbllDV3F2WEhGdmVuaE1RSWxWWQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 707,
     "propuesta": "2026-12-16T09:04:16.854822+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-16T09:04:16.854843+00:00"
+    "aprobada": "2026-12-16T09:04:16.854843+00:00",
+    "instagram_id": "17960432430337494",
+    "publicada": "2026-12-16T10:48:39.532416+00:00",
+    "facebook_id": "1035870409581119"
   },
   "11f903fbfe": {
     "publicable": true,
