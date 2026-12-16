@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-15",
-  "estado": "publicado",
-  "preparado": "2026-12-15T20:00:36.182329+00:00",
-  "portada": "publicaciones/2026-12-15/resumen.png",
+  "fecha": "2026-12-16",
+  "estado": "preparado",
+  "preparado": "2026-12-16T20:00:53.626170+00:00",
+  "portada": "publicaciones/2026-12-16/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-15/dc00bd1ae0.png",
-    "publicaciones/2026-12-15/340750c42f.png",
-    "publicaciones/2026-12-15/37206302e6.png",
-    "publicaciones/2026-12-14/6c1b9e11ad.png",
-    "publicaciones/2026-12-15/a110672983.png"
+    "publicaciones/2026-12-16/593fc600db.png",
+    "publicaciones/2026-12-15/a8a71e1fce.png",
+    "publicaciones/2026-12-16/7b4c6becda.png",
+    "publicaciones/2026-12-15/f0cd8236cb.png",
+    "publicaciones/2026-12-16/913e0a86b6.png"
   ],
   "titulares": [
-    "Canarias movilizará 10.334 millones en infraestructuras y vivienda",
-    "Quevedo da otro concierto sorpresa desde un balcón en Fuerteventura",
-    "Herido grave un motorista al chocar contra una farola en Las Palmas",
-    "Canarias autoriza 87,3 millones para atender pacientes en concertados",
-    "Quevedo da un concierto gratuito desde un balcón en Puerto del Rosario"
-  ],
-  "instagram_id": "18654497101053513",
-  "facebook_id": "1390198787520133_122107102983575456"
+    "Colocada la primera piedra de la reforma del Estadio de Gran Canaria",
+    "Ashotel pide al Cabildo una prueba piloto de taxis en Tenerife Sur",
+    "Dos detenidos en Arucas en un operativo contra el tráfico de drogas",
+    "Marc Anthony actuará en Tenerife el 10 de julio de 2027",
+    "Canarias impulsa el envío de 50 equipos respiratorios a Venezuela"
+  ]
 }
