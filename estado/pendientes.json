@@ -7437,7 +7437,7 @@
     "imagen": "publicaciones/2026-12-16/11f903fbfe.png",
     "historia": "publicaciones/2026-12-16/11f903fbfe-historia.png",
     "reel": "publicaciones/2026-12-16/11f903fbfe-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/calima-canarias-tiempo-16-diciembre/",
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnBXaThjSVo3NUcwcDRINVlSbW9KRTk4V0Q2b1BHRFhwM2RWSEl4ZFlNWl9kaFpYUnA5dmZKM1cycElFSVRKb3BWQ1ZXaGhQTGV6VVlXYy0yTmlSMGI4ZmNOT1dmRC1oRW5jdDVBMDNrclFyUGhEWGJQUTFMMGdrRDc4RG96YU4x0gGOAUFVX3lxTFBERnpkNzA2ZFhUMjZ5bXdmWUlSeVJaRmZxMURLQ2VxeUQ3cXRuQ1liSENLREV2U3RPRUR6NkFkN2daYzZsZlljTkRBYUtkNlg1SkNRS04tY3haUENkT1dta2dNZF9VQm1mc2trZkpNeWljeHo4N200VzlGSlVJLU04aFdxNjNqNXVpTlYyc2c?oc=5",
@@ -7445,12 +7445,15 @@
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnBXaThjSVo3NUcwcDRINVlSbW9KRTk4V0Q2b1BHRFhwM2RWSEl4ZFlNWl9kaFpYUnA5dmZKM1cycElFSVRKb3BWQ1ZXaGhQTGV6VVlXYy0yTmlSMGI4ZmNOT1dmRC1oRW5jdDVBMDNrclFyUGhEWGJQUTFMMGdrRDc4RG96YU4x0gGOAUFVX3lxTFBERnpkNzA2ZFhUMjZ5bXdmWUlSeVJaRmZxMURLQ2VxeUQ3cXRuQ1liSENLREV2U3RPRUR6NkFkN2daYzZsZlljTkRBYUtkNlg1SkNRS04tY3haUENkT1dta2dNZF9VQm1mc2trZkpNeWljeHo4N200VzlGSlVJLU04aFdxNjNqNXVpTlYyc2c?oc=5",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHAzdnlqWWpGeWtkYjZJV0VwaHp5eW4wWUhENWhZT3gwOUx0TkJRQ0NldWRQV2tmXzZCcG9uU2lfaUJKejU2MG5EYVBqMzRBOVZKY201X1pXaGUwcmdRT2QwRjU0bmxYS3N0clNlczFsQ2p1S2cwaHNCS01HdnBxQ04xajYwdERtT0xhS2YwQnFIcDZudWNfRkhjaDc1MTRycGpnWlEwVlhyQkhCYUJIV1hRa2U?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 708,
     "propuesta": "2026-12-16T09:04:17.694766+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-16T09:04:17.694789+00:00"
+    "aprobada": "2026-12-16T09:04:17.694789+00:00",
+    "instagram_id": "18363890299219253",
+    "publicada": "2026-12-16T16:29:08.528836+00:00",
+    "facebook_id": "3738418549658497"
   },
   "bdecd90311": {
     "publicable": true,
