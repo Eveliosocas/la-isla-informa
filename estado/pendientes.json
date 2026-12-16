@@ -7415,7 +7415,7 @@
     "imagen": "publicaciones/2026-12-16/7a0c26df77.png",
     "historia": "publicaciones/2026-12-16/7a0c26df77-historia.png",
     "reel": "publicaciones/2026-12-16/7a0c26df77-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/economia/compraventa-viviendas-canarias-cae-20-8-empeorar-evolucion-interanual-octubre_1_13739968.html",
       "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
@@ -7424,12 +7424,15 @@
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE05dldPR3J1eEd5WlItZ2ktbzRoUkdGeDFzRXQ4MVRuSnJ3TERPd1ZuM0dadW1EX2liVFh5eFhWdTVRTFBjeTJRb29waU1kS1VOZ0dkZVN6cWdLR29XRjMzT25lY3ZUa1ZTNUMyMnNfQ1U3NHExdWc?oc=5",
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEpOc2pCSWk2ZXBpNHVXbV9QQ1g0UFVWN3RDVVZVVHY0SFJfdnFzR2RTVC15R1lWQ3RxSWxsR0J3OHBqQ19WcWRielFWempnZlBJOTlKVzFieG1LWVE4VmxLWkMxWlZvREc3MzNVb0VzYlBVSk93R0ktdTVSWFRpamxsNWFCWW1jNTBGYnlBWlJ6aGdUME9SRGpobkZucFp1ZHR3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 717,
     "propuesta": "2026-12-16T11:04:33.195594+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-16T11:04:33.195617+00:00"
+    "aprobada": "2026-12-16T11:04:33.195617+00:00",
+    "instagram_id": "18135616082501089",
+    "publicada": "2026-12-16T18:00:02.573711+00:00",
+    "facebook_id": "2198045527469791"
   },
   "648bc1915a": {
     "publicable": true,
