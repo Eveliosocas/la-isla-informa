@@ -7269,7 +7269,7 @@
     "imagen": "publicaciones/2026-12-16/bca2b1c235.png",
     "historia": "publicaciones/2026-12-16/bca2b1c235-historia.png",
     "reel": "publicaciones/2026-12-16/bca2b1c235-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/sanidad-pide-donar-sangre-canarias-ante-caida-20261215133852-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/sanidad-llamamiento-urgente-donar-sangre-reforzar-reservas-hospitales-canarios_1_13738437.html",
@@ -7282,12 +7282,15 @@
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUHpURThyLVNCeHNhbm1FTjMwZHMyOFdQSUltaUNJZVNiVDRKdy1FNDFiZzJGdXVxS3dkamZyd2RxR1ZzSTRhaE1IYWY3UTJSR2RZZkdETFBfMWdyZmVKUnQwdkpONzZUUWRUbTJBbDQ5aXU4aGdNTElfZHBpQ3pFWklNRUREd3dZQ3hRQzZTSlVZNEdyR2Rfb2tPa1JYd0NZNmFLcVhrODBGOEZqMFlRRjVjX19vQUw5MWRHdXg3YTZNOGZVeUxRY3JSdmtMODVSak02dkJn0gHbAUFVX3lxTE40NnZWZjYwczUtM0NGT21YYzg0RjIwaURaN3B0TGg0WU55T0F5SEZSb0RJMkNYcXhveXJEWjc4UFRkMW1NY0dDRmhlMFB2em5WUVBsX24zdzg2UGNKWk1Ic1h3NkNic0hPY21jU2huOTFZOGxYcGZvNGFTVXlKbEd3ci1BbzZsUDF3djNSTkRMLU5WMXdlUTk5VnF0X0N6anhscHk2d3RVRmtEWHAtU0xfLXd6aFFFWXpGVzhtc1FFY2FQOTJvb3pPeE5nekZiVDF2ZmZBNmRrczFxZw?oc=5",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUHpURThyLVNCeHNhbm1FTjMwZHMyOFdQSUltaUNJZVNiVDRKdy1FNDFiZzJGdXVxS3dkamZyd2RxR1ZzSTRhaE1IYWY3UTJSR2RZZkdETFBfMWdyZmVKUnQwdkpONzZUUWRUbTJBbDQ5aXU4aGdNTElfZHBpQ3pFWklNRUREd3dZQ3hRQzZTSlVZNEdyR2Rfb2tPa1JYd0NZNmFLcVhrODBGOEZqMFlRRjVjX19vQUw5MWRHdXg3YTZNOGZVeUxRY3JSdmtMODVSak02dkJn0gHbAUFVX3lxTE40NnZWZjYwczUtM0NGT21YYzg0RjIwaURaN3B0TGg0WU55T0F5SEZSb0RJMkNYcXhveXJEWjc4UFRkMW1NY0dDRmhlMFB2em5WUVBsX24zdzg2UGNKWk1Ic1h3NkNic0hPY21jU2huOTFZOGxYcGZvNGFTVXlKbEd3ci1BbzZsUDF3djNSTkRMLU5WMXdlUTk5VnF0X0N6anhscHk2d3RVRmtEWHAtU0xfLXd6aFFFWXpGVzhtc1FFY2FQOTJvb3pPeE5nekZiVDF2ZmZBNmRrczFxZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 704,
     "propuesta": "2026-12-16T09:04:13.636024+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-16T09:04:13.636044+00:00"
+    "aprobada": "2026-12-16T09:04:13.636044+00:00",
+    "publicada": "2026-12-16T15:14:32.009553+00:00",
+    "instagram_id": "18118320596229242",
+    "facebook_id": "1756502459227953"
   },
   "b3e9e1bc03": {
     "publicable": true,
