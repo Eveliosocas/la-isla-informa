@@ -7404,7 +7404,7 @@
     "imagen": "publicaciones/2026-12-15/4702e6fea4.png",
     "historia": "publicaciones/2026-12-15/4702e6fea4-historia.png",
     "reel": "publicaciones/2026-12-15/4702e6fea4-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/adios-calima-aemet-confirma-retirada-nube-polvo-20261215070000-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/canarias-calima-temperaturas/",
@@ -7415,12 +7415,15 @@
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnM5dkljN2JONFpPcVlOU1FBZ1UwdTN4b3c2Y1RnTEl0eFgyUHpIc1pjd0VIQ2tzYmhRbDQ1WnFEOXliZlhLUWRlWjFjQ2k5WjlmUnpjdEI0OHFYYWxzWUxMaGRaRnhHX2YzQlQtUXBfR0VMZUFTUk9PX1NGQjBGdEFPWGE3OE0?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUtuaU9Ba1Q5S25QODZUTGNUZzRSQk5YQmtMZktTbnROcm9HQk9RS2JiRVo4a1Q3QVRwd0FtcHotelBRRkxJZWVJdE9vZ1F6Nlp1dXl4ajVHSnNrQ1VTZ3dsUEw3MHdTbWdTNVpMMWZEWkFIWUU2eTBkSzJaMFc2UXljZVBrLVljLWJvalFFZnFnSXZGZ1ZvZm9XQjRFalczTVdJVGc3cGhDTkNXZ3VqQ3JfaGY5eE1ldzh6cGRuUV9UYjFtbmRxVmVhbFhlb3BOblJFOWlwU0V6LUdu?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 675,
     "propuesta": "2026-12-15T13:11:38.147475+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-15T13:11:38.147501+00:00"
+    "aprobada": "2026-12-15T13:11:38.147501+00:00",
+    "instagram_id": "18226490695342270",
+    "publicada": "2026-12-16T11:43:45.547725+00:00",
+    "facebook_id": "1200532709130616"
   },
   "dc00bd1ae0": {
     "publicable": true,
