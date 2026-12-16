@@ -7499,7 +7499,7 @@
     "imagen": "publicaciones/2026-12-16/2b6d7b077b.png",
     "historia": "publicaciones/2026-12-16/2b6d7b077b-historia.png",
     "reel": "publicaciones/2026-12-16/2b6d7b077b-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/educacion-adjudica-por-15-millones-de-euros-la-ampliacion-del-ceip-francisco-navarro-artiles-en-fuerteventura/",
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0VsNzRjdEoyYmJ4bjY0cG5reERVdnRUMkc3TmN6aDFlenFpOHVFNWEtamNnY3lUZUUtSmptbUNrOHItS0dqcGNiZVN4M2RhUzZSSXZTRkwyS1p4LUV0TE1vTUtHYm1BTVYyQThES0Z1RnRScjZBVFpOdTA0ZlNtUXozNTMwbE92YmFmMVJjWlE0QlFMMV9XUGNQZ1huVG5VQWIwaG1MRkpYU3Vnb0FicQ?oc=5",
@@ -7510,12 +7510,15 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxOamxielZNd0RqWXZLSFlIcldSOU0tTmxEcTQ0NDdIRnk1Q1pNYmJ6SXcwQUdqVDJLTlpsR2NFVlpRT19CemdSam5QM0RweDhONHVYOGZYTUFuMzJCSWRVSl9hcENsZE5qSXhfaDFlZjJteW9FTGZ2OG5aZjVrUXpDMkNYMDhKS29Qa2JwcV9UZU10XzAzTDh3RUZQeDRSSnRsd1d5LVZLT1M0dVhFb1lwR1ZOWHpTVlp5ZmpKQmlaSk5SVXVGNDhUejFVZmZJTU0?oc=5",
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORU1xeEFIeUd2eEtJcGN6NGhIZUNUUlc1SEJsSGlDR0JIM3FaWFRMaFAtV19CSDJxbl91akU1SEotUV9PRTYycHZGQUlCaTVSTWlhUUVRcW5jVFNuWm1XOWdZRDFLel95M3c4OUJzMWNXaS1pazB5UkVGMnVldWlPaGljX2J5S08yNW1meThNcHlSLUJ6SHpxaHcyTU55X0xDQlZXd3N5UDhaeGNYRFFFUnZlZVV1czFTN2ZhQWlzckViRFY1VTZ5a1V2RlM3Z20yd3BDVHpXNHRqYjVaS0d3MlVnVWgzM3hmNFlWUzhkbw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 723,
     "propuesta": "2026-12-16T13:03:39.442477+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-16T13:03:39.442499+00:00"
+    "aprobada": "2026-12-16T13:03:39.442499+00:00",
+    "instagram_id": "17953275729401061",
+    "publicada": "2026-12-16T18:57:02.797449+00:00",
+    "facebook_id": "2504411356759134"
   },
   "ad7dd3083d": {
     "publicable": true,
