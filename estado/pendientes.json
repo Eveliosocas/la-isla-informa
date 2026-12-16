@@ -7294,7 +7294,7 @@
     "imagen": "publicaciones/2026-12-16/7b4c6becda.png",
     "historia": "publicaciones/2026-12-16/7b4c6becda-historia.png",
     "reel": "publicaciones/2026-12-16/7b4c6becda-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/dos-detenidos-arucas-operacion-trafico-drogas-incautaron-20261215175758-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/policia-detiene-hombres-arucas-operativo-trafico-drogas_1_13739307.html",
@@ -7307,12 +7307,15 @@
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVnFNRTIyRGlUSnpWZHM3cHlfWEhRSTJ4aTFzdjlHZGpiakdRZVhzbUlfQ2JlRm1yNjRvaTUyZXM0Z0Jsajg4WkpWSFJ3ZXZDOEI1Skd0TS1YLWw3a2JkM3RuUFE1UnBBeXJ5WmNXR05xNTM0MFI4LXhldGdUT3pBX21Gd1BvOU1aWE5taG5iQ3BPem1xRnQ5djNQX1pXZnNpTWExUDNvbkhTcGJFLVlnU3M4WUpGd3Z2TEIwLVpqM1pHczM0S3hDMmI5MjBFSUxzSlBSeHgwNWNURUZKSDFQNDA5NjVLcWNCWUV2ZlJuV04?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOE1BbC0xZDBnelJpTy1VVHhlNEM1Sk56ejJGU2M5OFlsY0pya3RkY3E3ajBWSnlEZ2VPSkhTX0ZFeFFzdUZfaFJxMGRvUEw5ZG9SMVFOOHdhblBxbi1MVGh1UWxVZTIyQXBnVVlGa1V1WEpOMjZyS3Z3Mk5oS2JlMXBFbkNsZ0hFUUdaN2VrN0hCNDBaZVpjalBXSWg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 698,
     "propuesta": "2026-12-16T07:03:41.881072+00:00",
     "puntuacion": 39.0,
-    "aprobada": "2026-12-16T07:03:41.881094+00:00"
+    "aprobada": "2026-12-16T07:03:41.881094+00:00",
+    "publicada": "2026-12-16T13:12:08.202317+00:00",
+    "instagram_id": "17946572721101753",
+    "facebook_id": "122107813599575456"
   },
   "913e0a86b6": {
     "publicable": true,
