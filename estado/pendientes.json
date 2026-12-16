@@ -7643,7 +7643,7 @@
     "imagen": "publicaciones/2026-12-16/593fc600db.png",
     "historia": "publicaciones/2026-12-16/593fc600db-historia.png",
     "reel": "publicaciones/2026-12-16/593fc600db-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/empieza-reforma-ampliacion-estadio-gran-canaria-20261215124255-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/colocada-primera-piedra-obras-estadio-gran-canaria-mundial-2030_1_13738368.html",
@@ -7661,12 +7661,15 @@
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMzdRa3duejR1RlY3bUFKdE5kdTBuT01aTUV1Mnh1VzZ4RVVSLXdRSU9TdkxaN244cUVXYVlMV3dFei12blBVVURxRTRVd1h6RHRQcmoxVVVyTUZjQk1ydE85TV9sVFNYZzhBREFEMUVWaTJ6akI4ZGFuV0cwbGRDRWNYeFNzVVpNdWZCVkZzanMxTE85U0ItMGllSEtmcEduUW1qcFMyM0l4cU1kUTI0Z3hZYlRBUU1rc1dQN2NKdmM2U1hSRkdPS096aEZYeTRNZXQ3c1ZOenlneFlvanNR0gHzAUFVX3lxTFBiTmFZU0dmT2JsZWhSVWxMdDZQTFZBZ1ktQ193eWp4NkY3M1oxaVlkUG9iaUJ2d3VONWduTXRDRjUzZ0lLcFp6QWJHem9FVkNwajktaGRTZTAxOFNzeU1QWnVZOFJRWnlaUEhac244SnJzTlBhcVZSOGhSQklDclBValNVMExwYmludmtrbXZmVnl3aUx3UEpQR3lSdktqQ0xuZXphZmFWLWdXZWd3d3JKQ0VCVm5ZelFIV0hEUU41SmprRzM1b01KM1dWTk1TOHhvcElJU2VCYkJfdzIwSVlKMHZIN2c4TUx5a0d6TWowXy1kcw?oc=5",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHdjNExnQl9FUWgtamxLWDNtUWREdWIwdGdteTFzNHVXRlZXNjlINmh1ZGlZaHZsZ2VDNXVaeURlVTU2STZlREdFc1MzVlhuWjE4V0c3VWxWZkhFbWxCN0dXZEotWkswTUFjQzROVTNHM0FYZUtMTDg5T1NNZVJHZFVwNFFsLVZMSVBBOG5ObHlhYVJpZ185TDJBejVCc3ZBM3NYNdIBpAFBVV95cUxOdnBrdllXblVIbmlsa0daRlBIQ2pxcE5GTlJvMGFIa0dLUUl0TWdJMEhtck5GSWo2YjMyU1pYUFV4bFduTVRaa3lIZVphbmhSMnBkSFpjcS03X0ltalVGVlBMeFdkejAtUmFZYnJCVlhQa3FuSVAtZ0dfdXNqejZJYVVQdjY1SFdUaDg0TjJCel94S0tLTVphajB4Sk0xN3V2VjZzNw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 697,
     "propuesta": "2026-12-16T07:03:40.720026+00:00",
     "puntuacion": 42.5,
-    "aprobada": "2026-12-16T07:03:40.720048+00:00"
+    "aprobada": "2026-12-16T07:03:40.720048+00:00",
+    "publicada": "2026-12-16T08:03:42.855321+00:00",
+    "instagram_id": "17899116072617018",
+    "facebook_id": "1844957160169973"
   },
   "7b4c6becda": {
     "publicable": true,

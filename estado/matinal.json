@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-16T08:00:20.622053+00:00",
   "portada": "publicaciones/2026-12-16/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Dos detenidos en Arucas en un operativo contra el tráfico de drogas",
     "Marc Anthony actuará en Tenerife el 10 de julio de 2027",
     "Canarias impulsa el envío de 50 equipos respiratorios a Venezuela"
-  ]
+  ],
+  "instagram_id": "17876524092641899",
+  "facebook_id": "1390198787520133_122107570221575456"
 }
