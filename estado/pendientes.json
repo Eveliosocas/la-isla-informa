@@ -7613,7 +7613,7 @@
     "imagen": "publicaciones/2026-12-15/638e908adf.png",
     "historia": "publicaciones/2026-12-15/638e908adf-historia.png",
     "reel": "publicaciones/2026-12-15/638e908adf-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-lluvia-en-la-palma/",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-finaliza-la-prealerta-por-calima-en-el-archipielago-2/",
@@ -7623,13 +7623,16 @@
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZG5lRm10Y09UeWZ4ZlRkaUZ0S3N1VC1hRlF5eTJZZWhrSHVHWUNFRHNBVWtnc0lsNUYyZkFGUjZYb0tOVmIzYm14X0dlRzZYVVExT0UxQV9sbFVaV3hmNktWZWJtWllHWDVmV0U3R2Y2VzhxY1h4NFVtNVV0Z3NNVHJKcnR5Z1JrVldnZXdaMlhtUkdOUDdmZzNpNkNfUEU5?oc=5",
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk1xMHR2VWk1ZWxPTFNSME0zdlVFZk16azA4aG9NTWpIWlg3Nk9uRWJoUkZlVy16VE1DN2dmNWFqdTY4bVhPdDhhQ2wxX3c3M0hGQ0djdXpLeHBXeGxVYkJtdzhla0JWN2xEanZaTEFINW1GWkt0RkoyaTNhS1pOOEJBb2JVN0czZVl6dm9iN0Nwb1ZuWDRGVmRTRXFDWWhuVEZz?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 689,
     "propuesta": "2026-12-15T17:03:36.327091+00:00",
     "puntuacion": 32.5,
     "aprobada": "2026-12-15T17:03:36.327122+00:00",
-    "intentos": 1
+    "intentos": 1,
+    "instagram_id": "17982604311175575",
+    "publicada": "2026-12-16T09:47:37.031664+00:00",
+    "facebook_id": "1490053169124330"
   },
   "593fc600db": {
     "publicable": true,
