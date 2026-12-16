@@ -7823,7 +7823,7 @@
     "imagen": "publicaciones/2026-12-16/b589c99bea.png",
     "historia": "publicaciones/2026-12-16/b589c99bea-historia.png",
     "reel": "publicaciones/2026-12-16/b589c99bea-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-hospital-general-de-fuerteventura-celebra-la-navidad-con-magia-villancicos-y-actividades-para-los-pacientes/",
       "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRXB4UUVRaXd0Qjg2ZWw2NVFrV3BBVGFQc2E5Q0ZkYl9UOHFzbWFqbG11QmVjbEo4QUUwbkhkWnlIYjV6Y21sR2wyWm01Y2FHd2N0LXVnNm5MNUdpS2w0UFhXd2VQMHR4Y1JmYWVnWldXTEdNTHRIb3hpVEF6LTZUS0tPOUxDMGwtTXZMdTBfQ0xpM0NvNElQbFpvd0xPdGdid3hrTHdWcEdxMDBRQXNWVUdMZWN2Nk5hbEY0SWxjVDRvMjF4X0dueEYtcUhvZkJpX0ZBMHF1cjFkRG5IVldzRUJfVWVNLTJ4V1BEcWRNN2RmMklOc3Q3UjNFbUJyZw?oc=5",
@@ -7835,12 +7835,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVkl6YXVIT2xQcGp0R0VXenBlZE9rUUkxOW1xY0haNlZzckduUVJBck51aFEtd2NLbzFpMXBPV2ZuRnA3dXJQZjlrdmJmMWpnWENKRUZ2a2VLUXdkSmVtS2F3eUlFRVJaTjREM3U4WUpfNTJTR1ZncWh0cE43QXpsdVlLLVRveFFsaUowNnhtcng3RmhFMXpKNllRYkNIWWItS2RJemJrbnFnTGxMNVhXUVhraElPa3N0SjM3NC1hRTJWbVNVVmdqX2U5OHpWUmVkemI2TU1VOEc3anhHalVWZVhnYnc?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmlqVXdOUEx5aTJDbE9tZjZ6TGo1aXpuRFZ5MkZXRXNtVkNral9VMFVDTjN5a2JUaWhWUXkxN09kTXFmQkdQeC1La2ExSTRSQWdkSTJUa0FZb1V3VFJVdElvUThBVk1Dek9nQ0VPNm5obW9paEJhVlpRYVFJUWpPNUZEVjlfYk02QXhreWdiNkFQSlJ3cEhVQ05GVnA4M1ZpSVR4eDU3UkFjNFBWWEZhQmtOTXRTR0ptTHM0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 701,
     "propuesta": "2026-12-16T07:03:45.197042+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-16T07:03:45.197065+00:00"
+    "aprobada": "2026-12-16T07:03:45.197065+00:00",
+    "instagram_id": "18134054246313254",
+    "publicada": "2026-12-16T10:31:16.547047+00:00",
+    "facebook_id": "1164974969583241"
   },
   "bca2b1c235": {
     "publicable": true,
