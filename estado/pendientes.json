@@ -7541,7 +7541,7 @@
     "imagen": "publicaciones/2026-12-16/913e0a86b6.png",
     "historia": "publicaciones/2026-12-16/913e0a86b6-historia.png",
     "reel": "publicaciones/2026-12-16/913e0a86b6-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-impulsa-el-envio-de-50-equipos-de-terapias-respiratorias-a-venezuela/",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVU4ck1YQ2M3RUhKanRVd094Tk84ZWduX1ZsQVgxamh5cWFEYnNvOTlxX3hHaGhsb2lqOTBzSklkSmxadl9fZ1ROd0dZaUo1WmJEUS1JdkV3NDVOcUZaanB4dXVRdmQ0bXdZeTYtQnNvQUlXLVdybTFsS0djUWNWVU1lZEJsLWEwRHZidjNBX2hzeE11ZENabV9ja0haRC1QLTJqNzZaZ2NNRW9xejlpWUJUTU9pVWdw?oc=5",
@@ -7556,12 +7556,15 @@
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJBa2FTdXgwNTVsaWRscHpxMXUyLWR0WFYzTW5jU0xsZWlNeDI5aW82RDg2WXFXTXR2NHlibFdHRlk2NDlPRFZab0xlQWQxSmQyWU45UVNudHFObHVYcFU2Q2YwMndUb055ZWlJNEh5c3R4eUQ2ZDJ0YXVmMlBMR3lSVFZCVEpOOERMbnhaNFllQ0c0MUprY3NrVHNrNlVyaUEzb0Y3Slg4Zw?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlBUNXgxNGVkTzkxZmdGZTFjeXZHQ25YX2tRc2RtZUQ2Yi10Z0RoUGx1NnhHb3dua1BLckV1SnNNZi1pV3Vpby1hUFNBM2wtbUhYVlRseGFENWVodzFwMk9EYXBrSzNVOVoyTk95NDlOM1RVdE12d1VWNXZPbmw4WGlFSmhUMURKNDdTUlZwUmFNX29aX2VYdEFIZTNxdEVtTWZMLVZ4Rk5hUUVJeFJWbGpnaVNfR20yNWM3ejVESzMxU1NWV0o5RHBGN0ZBQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 699,
     "propuesta": "2026-12-16T07:03:43.193460+00:00",
     "puntuacion": 38.0,
-    "aprobada": "2026-12-16T07:03:43.193481+00:00"
+    "aprobada": "2026-12-16T07:03:43.193481+00:00",
+    "publicada": "2026-12-16T12:36:36.179288+00:00",
+    "instagram_id": "17908026027608848",
+    "facebook_id": "2433203904174791"
   },
   "5bc57ea7fd": {
     "publicable": true,
