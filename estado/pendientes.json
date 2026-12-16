@@ -7376,7 +7376,7 @@
     "imagen": "publicaciones/2026-12-16/d7c3df1cc8.png",
     "historia": "publicaciones/2026-12-16/d7c3df1cc8-historia.png",
     "reel": "publicaciones/2026-12-16/d7c3df1cc8-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/energia/consejo-reserva-biosfera-aprueba-propuesta-zonas-aceleracion-energias-renovables_1_13738949.html",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmtpa2dsZ19saDdwNGJDdDRua1U1czUwWWdod3A0Q2k2NndZTzc3SFlNLWtjNjJWOFVTZmhZbjhJUFU2WU5hdHpRZm91ZGdlWWdWX2gwRnhad2FKc3RiWjdLRE4xRC1hZWwydG42Q1duNm40bVJpZDhNNEhYRWgzZzk3ejdiY2ZBT2VyRjB4MEVRQkNzV09yUFl4R3pQZlZiSFBvOUNUd0JkRDRn0gGyAUFVX3lxTE5YMm5XQkxPZWhadlBfX1hrVkN1NVhoU3dkOEo2SmJhZjV3S2JWTmZ5S2p5LVZGdkpPdVBQWldRbEhvMXBWVkdWS1lKdEdsa2VFemxTMHYzYjNxcUFSdnFCX1lCM1M0WDMtc2NjMEhNNHZwWmgzdG10MHlhU2JlMm9UY25lcU5KdVNPMHNkZnZQaWVQNVFlQTk0UHdpODUtU0g0RHFGblU4LTdjNGctbGo0S2c?oc=5",
@@ -7386,12 +7386,15 @@
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMzZEeFNNWFUzUTJJVlVBdWFTa1YzcWVCU1VTTEhIc0I5Z3hHbVBKbFVsZWdrMVAzVHBGS04tc2RMRzVBek45RU1HaDVOZ1g3TU1HNjFZajZ6ZU9HRzdKY0x1Yk1QMkdwaVY0c0Ezc2g4TjdSQmdVUjhxUWktck5MYkFGUXJkeEgzQ0dtMUxVVDNSOEw2WkszNTZjWENCWTN4X1ZRRjE0Uy1jeERKSEhuZ3hmZnZPVjRaalNsbEVJSlFiTEhKc1VIeUpuZFkycy1XWTI3M0hhWWhiZUhzSkc3ckpR?oc=5",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlp3MzRvU04xdEF6QmVSTEhwY3htYlVwTVkyc0dWTjhrOUdQN0dKX3ZTcU4wT1Q0UFJNUFJtQUtuWEpSNnJ0WXdYWTJOQWttMy1ZZjZRWXNpeE1hRElJb1NkT3N5eGdQWEx1X2NlY3ctb2hvQWwtUkpzV24ycHl2Tnl3WTRoTDJWcGI3SldvbGhOOUg0OHVpS2prVG0wM04wLXFYUXFEVWMtZ3RxeThiTVJ2QXQzVE5V?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 716,
     "propuesta": "2026-12-16T11:04:32.369173+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-16T11:04:32.369194+00:00"
+    "aprobada": "2026-12-16T11:04:32.369194+00:00",
+    "instagram_id": "18135815158845219",
+    "publicada": "2026-12-16T17:38:27.053977+00:00",
+    "facebook_id": "2161534941419588"
   },
   "7a0c26df77": {
     "publicable": true,
