@@ -7318,7 +7318,7 @@
     "imagen": "publicaciones/2026-12-15/0603e229b9.png",
     "historia": "publicaciones/2026-12-15/0603e229b9-historia.png",
     "reel": "publicaciones/2026-12-15/0603e229b9-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sucesos/tres-detenidos-lanzarote-kilos-cocaina-ocultaban-coche-20261215114114-nt.html",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUdsVGpDcWRkeEZpb25NVVEtdkFxQV81UE1OVmVkd3FzV1NySnZYdWxrOUx6Q0pBTHVvWXVJMjR1R0duSHBteExhSk9uMlRqSVhFWmdxNkJ6Q1kydXBENldBNmNPWDFJSXBpTUc4QUJPR1lKMTkwamE0dHVPWVUzRFF3VENZUkE?oc=5",
@@ -7331,12 +7331,15 @@
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDE2S1VDQk1oU0otcmoxdnQtcEtkVk0yWHV5amFpTzUyUW9rcDNmSVkzM19QRGZsR2l5b1dueElFV2NYd2dBRkFNQXlpOURJa2xtdGdST2JkNUlRaHhQeDVrM3ZJd2lQRWM3LUFlaUFuMXg2MTl2NEFjZ0ZLQ1p0bWRqRmloNjNxcGxzQ0N5d2RqaWg4cFQ0VFBNYmNLRFZLUGc5eg?oc=5",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEJraW5rTXNvcnJiRUJmNjhTc3BCbXh0bG5iTjNLMnlscjhJamtrMnk1Um5YOGRpNHlPYVpraThCdXdIY1FUQlNCTFZrTUxZQk82NVUyejVoNm9mMl9jRURQbkRHYVN2NWNHOUFlSVdCamtaR2czSnZBWFlPMFAzNWl3TTBTaURRbkJ0eUF6Tl9yeE43SlRQdF9MMjVFd3MwaWZlTHRyN21xTWlmRkRmQjJZeFVYbDdRZmRxemRn0gHDAUFVX3lxTE1lTlI3dUFOMDA2emlQbEIxYktyYUtQRWRhZGZ6VGIxa1pabFNWTlBxbFcwb19lcjZVMUFwZkFHWkppZVRNdmg3djBrV05YWFlLYUFodk5CdjhLN3BaWUhabUppTnVub1lELUJJdHZ1U05HMXlfZllTYUxzcW90c3h5MGxoQVprX1RWd2ppM3J5VlRDUmlNYVhiU0FXTFluVUlXb0pKY2tSdER5dE5oR1YzT1g3TUFlajJyUVZnZFJFcnVyYw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 673,
     "propuesta": "2026-12-15T13:11:34.848852+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-15T13:11:34.848877+00:00"
+    "aprobada": "2026-12-15T13:11:34.848877+00:00",
+    "publicada": "2026-12-16T09:04:32.973867+00:00",
+    "instagram_id": "18138556882706129",
+    "facebook_id": "122107613463575456"
   },
   "a599121a28": {
     "publicable": true,
