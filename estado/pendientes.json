@@ -7581,7 +7581,7 @@
     "imagen": "publicaciones/2026-12-15/1aaa33f2fb.png",
     "historia": "publicaciones/2026-12-15/1aaa33f2fb-historia.png",
     "reel": "publicaciones/2026-12-15/1aaa33f2fb-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/localizado-desaparecido-lanzarote/",
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/guardia-civil-fuera-servicio-localiza-hombre-lanzarote-desaparecido_1_13738620.html",
@@ -7593,12 +7593,15 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxNODk0bWJ3YTN3eEQzTk51MVViQU9Eejc2VnBnaHMyeDdGN1NRVDIxa3RKN011MXZ5enZmWXprTE4xRXdiYUZXbXVNVVZyUjNlZHlqOHhCalk5WXZNQ1lVTnhWaE50VlBfaEZ4dFUzZl9tZEFiS0F5TGFpM1FTbmpwckdjZW9GbWhKNUc4OGFHckY4QTVLeEdRd0x4cDZIMXpqUkZpRHduRWk1Vi1qaGNxc1RDeURGakNWVmZwcTRWV2tRNnUzS0g5NWo2c0NNYVU?oc=5",
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZldZb3E5c1JuczlFUTRTZXFneVI2SmViaGNPMF9Db1RuMkQtRGdkVzBkcHQwNi1tQ2daTmdRbHNGcUFvWUQ5VE84eEprcy00aG5GcHBvQ2dfRkphN2Jlb0M5T2t2VW90MjJXdFZEOHRrb2RPbGVlZmpfMjFNZzR5TzNOa2k1d9IBiwFBVV95cUxPWWtrUVNTckR2dnhCZ0VScjFudnJGVEJvVzVQNENGMTVQOWhUTDJvWDRLdGR3SVltTjd2eXUyV0NmU2VxS0hRenI0MFBXZmFMMV9ZN1U3eDhlN0hhc3F4VkplbW5pOUJwQ1g0TTJCTjBReWg4UzVudnB1Q1p3Tm1FSVlVeFJ0c0hDMVF3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 688,
     "propuesta": "2026-12-15T17:03:35.522022+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-15T17:03:35.522047+00:00"
+    "aprobada": "2026-12-15T17:03:35.522047+00:00",
+    "publicada": "2026-12-16T12:05:30.475403+00:00",
+    "instagram_id": "18115500803296928",
+    "facebook_id": "1535782841740075"
   },
   "638e908adf": {
     "publicable": true,
