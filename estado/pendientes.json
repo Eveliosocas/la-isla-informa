@@ -7474,7 +7474,7 @@
     "imagen": "publicaciones/2026-12-16/bdecd90311.png",
     "historia": "publicaciones/2026-12-16/bdecd90311-historia.png",
     "reel": "publicaciones/2026-12-16/bdecd90311-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/rescate-migrantes-el-hierro-lanzarote/",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWtXR3NSSHdLODF4YkFQR25uOGFZS0stdmIyUGxHbThNcS1OOFZlYTFMdEtKZTNBaTZKVXg5cVgwUTFUZ0RuQWZHWnNtX0RhRmRIYXhWTHlZT1VEOWNmM1p5Z2Y3bXJYV2FaX3NRaFVNSFh4SFFRUGYwcmhDZU1yUUY2TkNhYXBCQjFZV1BReWhiZDR4VzdpR3hfYVNFYmVOUlFIY2RDRUpJUi1iN2lGMmtKNlVBTFnSAbwBQVVfeXFMTk9vSTJhNncxdThlUV9hak5GdkNqc0RoT1pjeGhmOFdfbWYyN2wzWS1Hbkl3Q2VXNm50WS1rcmV3b3JyVTVJYVBFTnhjVGllVG5kRU9TbmpKWUh2dzQ1QjlhNlpLNWZrLU1pb0hPVzVFWEp3Y0o4MzVUZGQtOGJBTTRrMDZVMkxEbmY1c1hwcE80dGNTSlRHN0VLUzRkSGdBX3RXbU50enAyNVFWUFZndllxcmdfRktHR1hfcTg?oc=5",
@@ -7492,12 +7492,15 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSW94akJuMktib1l0UXZFLXlRb2s1UkZjbTJtTFVsenc3bHo0UkZJbUM3Yy1xdHlBMTF5LVU5LWVDcDlxZkh3MkZ1ZmQxQmFmbENCanVMT0lucWROS2xFZlY5TkhEdEpFLUt4dnllYVJwMlZkcks5S3FtOTdqSDJ4RXlhQXc5VFFQZ1RpU0tlSUZuSzNfaUc5bFhiT3UtOV9DaHNGUFZDX2FnQ2k2Ym9GaXJqMGVoMlVTb3B0S3RFYWxPaTJtU01xSndyWld5VG54ZjFNZW9zWU1RdWZ5LVVBUlBlellnZw?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0ViVlVuTHdhS04zUGFRYm1sTGZBaVp5TEloNmcwVHdrRzJCb0dfTmd5YUpNS003YnFlNVE5Q29ZajUwWUpZNGJyb18wUzRPRnVhakU4LTFpVXRYWXFWOXNCY3EtcG1oVW1aM1p6X2FxSno4ZVo5MHoxZkVqWUVuQzlPOXhqT0NkVDNkT3Uzem9NTEVONDlaV0d1eDU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 713,
     "propuesta": "2026-12-16T11:04:29.806785+00:00",
     "puntuacion": 37.5,
-    "aprobada": "2026-12-16T11:04:29.806806+00:00"
+    "aprobada": "2026-12-16T11:04:29.806806+00:00",
+    "publicada": "2026-12-16T16:56:34.004193+00:00",
+    "instagram_id": "18018132770763526",
+    "facebook_id": "1188144037025529"
   },
   "05165fcd05": {
     "publicable": true,
