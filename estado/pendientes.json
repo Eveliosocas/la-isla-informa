@@ -7339,7 +7339,7 @@
     "imagen": "publicaciones/2026-12-16/687662ca12.png",
     "historia": "publicaciones/2026-12-16/687662ca12-historia.png",
     "reel": "publicaciones/2026-12-16/687662ca12-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/en-navidad-cero-riesgos-lema-de-la-campana-de-autoproteccion-del-112-canarias-para-estas-fiestas/",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTE51czM3TDFBXzdKRy1qTTFtcDlYbEIydm9TOTREWFVtVjBJVkM0dzNLZzJrTlFNU0gwQXEtQTJWbG5iUTBfRFdzMnZsTlBOZkRnemc4OC0tN0wyZDd5TFdQZFdKN0dsbHVROG1keXpwaUF0ajRGRjdZ?oc=5",
@@ -7347,12 +7347,15 @@
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTTdIMFYyV1l4LTJQMjZoY3F3YVhpdE5PZUo1bGJ0d08tcGxiUW5DU1dKZUE2SFg1THU3Yk5STW8wcWc2VkRYUnFjTmdJVGx0QkI0NkdRUWdmQmRzaHBrb2Rja0NTRGY3VHFKVnRjZ016WWN5cktrNEk3VXlrTzhoVGVDRjc5ZlIxd1dMb1Z6SXd4eHhPampvSnpfYldackxiZC16TFRsSFBseHVYbWZGODdMTkhsTWM5bnRubW1kbDFBYV9BNmc?oc=5",
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGJSb0kyN19nSnRjNWdmQlpVRm9landZS2tTWHJqNVp0dXYyU3p1U2VHWjJvOWU1WnV4Ukl2aW82ZHJRNTlMYXdMTkJLZWZMQ2tVWnk2OHhCWEx3M2cwVXR5SkQ4V2xEYmxhTGdHVjdMWU1ib3J3b3FpMDQyOGNxMmY3QTFkUDRieG9xRjFyNjJ3MkRTd1BISUlLaTVHRGtY?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 715,
     "propuesta": "2026-12-16T11:04:31.463423+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-16T11:04:31.463444+00:00"
+    "aprobada": "2026-12-16T11:04:31.463444+00:00",
+    "publicada": "2026-12-16T17:15:35.224512+00:00",
+    "instagram_id": "17914581048605460",
+    "facebook_id": "122108021667575456"
   },
   "d7c3df1cc8": {
     "publicable": true,
