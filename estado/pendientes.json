@@ -7794,7 +7794,7 @@
     "imagen": "publicaciones/2026-12-17/63c0e3e7b9.png",
     "historia": "publicaciones/2026-12-17/63c0e3e7b9-historia.png",
     "reel": "publicaciones/2026-12-17/63c0e3e7b9-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/fuerteventura-queremos-respuesta-presupuesto-cabildo-2027-20261216142109-nt.html",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQmNoeUEwTHR0TFU2ekZleF9mWHU1a3kzYlRFR0pVWE5DanR0TDZJWjl4aTQyTVhkdHM3M3c1NTgwekFGWWs3MkwweDJ3Z1RqdDkwQmFNSTQ4RXRYTE00dWhsVGFZQjhZaExHWGxrM2dENFlyQUtqOTR0UnpibWlvRGlBQTdORlBuT2kxVG02d2liZThUdVZsVW5OeERkTTdkRk9wN0xVVlRoSk5XVmdORTh4TTJEUmxyM3ZvQzB5TmhQbnhVdldNNGZxVWlJZXdwYzU4RUVNblY?oc=5",
@@ -7810,12 +7810,15 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGJLUmd5M1c2YVByendwODRsc1U3NXIxamxTekFuUFZsRldyVEo1VDllTVYwLXI5VndXdm9Mb2JhN3NuUEFKS3pkSnB4QWpiRGJLR0R4MzNQWmFObzFLNHhGM3hFa0d5YlJoT0V1OFNoeHE1OFRqTW5rd09teGxMMGM1R1VjZS1lSXlrODJVcUNvcFAzMnc1RXZRX1lhN3o4ZG15UTFEc1EzZkE2bWtSSGpZNWhOR3NCZTBOdlBSOXJmQkdjenBNTzhZV2N2MVk?oc=5",
       "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbWYyTi1UMVI3Tno1X2hRTkZQbXRwLW1VOWFRYjl1OTVJbzdqREFuUXlILTJwZFpYSHRlWWxDQVdrUGpWaUR3QXpiSE5scGpJMU5YUnc5Nl9td1BlcGtfVUdZR3F1cHZTQWF4SGp3R2RGaXNBMndBYldwYVFjZ1FHOFk4Q1F5YlpfdXlOYnpVTDI0X3NmdnprMUdJbjkzRFY5V3RfRm83TTFQdERIaUxfLWtQYWpZUjlzQjRzMkwtR2UxUHBmZkhZeHY4Um1ENF8xdENmdEtmbG9nSDg1V19yRTlrU1BRVUJnWXdlTmlIUWxRekl1QVp1MUtaOEM2a0RrLXfSAYwCQVVfeXFMT2ZmYnlRT2NVM09fVld1MEF1dmViZUpfMnQwNzBlRjdSOC1UWjk4YnJTREROLUVIRzRfam5ETG93cEcwajBBSVZLbWprNVlWSFZIeGNYdlp2b1VKUHdGVklWNlRXYzJsaXpUUmVqamVDR0ZSTjVZb0VuM3NPTXFacExGcS1oVjBjdUhnZExHZ0t0VUdlenZYekYta0FpZUlBSnFqTERmV3Fudy1KUTlXQnhBMV9qUUVqMmxxMlZadFpDbXkwZ1NJam8wYXA0Qk5RejhzdDdfZnd0SVF1dnYxZEItZmhEa1pSUjRTU0tUMHhuaEMtR2NoTVo4enc1NU5RTjdKVU9WNXRUV0gzOQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 776,
     "propuesta": "2026-12-17T13:05:08.479785+00:00",
     "puntuacion": 35.5,
-    "aprobada": "2026-12-17T13:05:08.479810+00:00"
+    "aprobada": "2026-12-17T13:05:08.479810+00:00",
+    "publicada": "2026-12-17T13:35:02.582143+00:00",
+    "instagram_id": "18104833637657585",
+    "facebook_id": "1010797941689897"
   },
   "aa4d36dcdc": {
     "publicable": true,
