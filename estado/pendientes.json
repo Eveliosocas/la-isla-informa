@@ -7035,7 +7035,7 @@
     "imagen": "publicaciones/2026-12-16/7c23775bb3.png",
     "historia": "publicaciones/2026-12-16/7c23775bb3-historia.png",
     "reel": "publicaciones/2026-12-16/7c23775bb3-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/centros-arte-cultura-turismo-2027-527-millones-20261216070700-nt.html",
       "https://www.canarias7.es/canarias/lanzarote/reclama-millones-euros-2027-20261216071600-nt.html",
@@ -7047,12 +7047,15 @@
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzFDcGFQYnp6b1ZQaFYzcjN4R0ZvYmpnSF83T3pKb1Z2QV9WVUN1NkRteENWQThhaGJKRThXUUJtdU9fRzlxQmVjbkV4SDJ1VVVTQnpPckZzUnBnSlpnbHgyR2dnN3EtcWw4OHpULXM5eWV0QWZnclJYZ1diY1EzeHlmaWNTNkY4aVNIdDlVQnNZcGVodWQ0cHNlNWpzU3h6a0J3UHktZG9QZ3VjXzRhWTFjTTVuY25BZUlwcnhlVmJkNkYwS21GandsYTg3bVlXd0tyaA?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDJLajhYSUVSc25hcHhrdnhfR0l6RjlicmNJcTdwMnlqd3NNRUVGc2hGRXhPbDFCZnNlM2h0NU5Fd24wLTZpeWtWZ2w4Mk1jTkZiRzlTd3hzQWdJUnptY1JrcWtTajMySHRCZHVnZE1uSU5vQ3pHSGRWWWY5WTRJR3hqTFNGMUFMcURmM1pDZEVTNEN2OE1adDN30gGfAUFVX3lxTE9sSGJDVHpHT2RqM190bzQ0OXlfbkNWbFNQVDEyWlhsd0g2b05kWlVLY1dralJTTDYxX2ZGR2otWk54aGtGVG5PZmtVYU1mcjM2MEp1OVlJdmFGRHpGY1o2RXZjUzBMVzVRSXMwR1JuZGRHUTNfcjE5MkVhVEFxc1RTTWVOMXRsRUVkc0xwbDBMd0F1UmRBQkM1SDNwTm9Faw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 726,
     "propuesta": "2026-12-16T13:03:41.948366+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-16T13:03:41.948387+00:00"
+    "aprobada": "2026-12-16T13:03:41.948387+00:00",
+    "publicada": "2026-12-17T11:51:21.072637+00:00",
+    "instagram_id": "18612107083071049",
+    "facebook_id": "2935447106811858"
   },
   "960d57e81b": {
     "publicable": true,
