@@ -7877,7 +7877,7 @@
     "imagen": "publicaciones/2026-12-17/2b49c63c73.png",
     "historia": "publicaciones/2026-12-17/2b49c63c73-historia.png",
     "reel": "publicaciones/2026-12-17/2b49c63c73-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/empleo-amplia-hasta-los-4688-millones-el-presupuesto-de-los-programas-de-formacion-en-alternancia/",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXJNNkNodGhjRmNQMldoNDZhWmk1T3oxMXJhNFVLejdscmRjZmkxbUFIQ1ZrUFA1bnNpa3JEbXhnNlRldDNIOUx1d2Z0TTRFVDV3a2VIM1B0THBpdnhMeTNsS1dNdF9mQjhlTW5vdWtWTVJlNHI5dzJ6MFJsZkVBejVPYm55b2tyTlBYSUJzbnQtT2h5bl82UEwwQi1rNDhXMzJTU0dUNmV5Q0oxUHRuOVFoU3NHdEVSOGtweEdISjFQdw?oc=5",
@@ -7890,12 +7890,15 @@
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLTRkVElDcXdYTkNGV0VPY2dlSWxMd0dxVVVwckRHSXVMTE91TmVKcWVJTkxTM01nSkxCQThTcGljU2ZlXzdxa1V1ejhQakxsUmpfdWVfd0F3aE1PZDdLRmtmY3VZc2Z1eVB2ZWFBQ1B5TnQtQ2trOTN5ZWxldldxNEpUdmF2M1ZnZDVXaThWalBsN1NkWndjUHRNa3JYR3RS?oc=5",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEtjeThyWGtNaThCQ2g0RHpTSWdpSlNsa2xEYy1HWmNSMmNiQmItakc3dk5lMTFTdWlhdnBsbVlTcFRzWDZzUWk3V1UtbWR6NnFNYUlvQlF6OTVZZVBKTkRIbzhWYTk3d0JqZFZ4bm5MeGlBQldRSFp5NHRVZGdIMzU0Z2pVbm1iRGhyb1d6NGl4aE51UTZKNVVJdVRqaVJBX0IzSEFsZ0FVclE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 752,
     "propuesta": "2026-12-17T07:03:36.030743+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-17T07:03:36.030767+00:00"
+    "aprobada": "2026-12-17T07:03:36.030767+00:00",
+    "publicada": "2026-12-17T08:25:56.753738+00:00",
+    "instagram_id": "17912791386330917",
+    "facebook_id": "2220716645470609"
   },
   "723bbf3d91": {
     "publicable": true,
