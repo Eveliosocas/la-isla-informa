@@ -7794,7 +7794,7 @@
     "imagen": "publicaciones/2026-12-17/0f6d602fde.png",
     "historia": "publicaciones/2026-12-17/0f6d602fde-historia.png",
     "reel": "publicaciones/2026-12-17/0f6d602fde-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/vicepresidente-comision-europea-viajara-canarias-tratar-ayudas-rup_1_13744670.html",
       "https://www3.gobiernodecanarias.org/noticias/la-comision-europea-adopta-un-nuevo-reglamento-que-mejora-las-ayudas-a-canarias-como-region-ultraperiferica/",
@@ -7805,12 +7805,15 @@
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOEJ5UnlISmFCeFZpa3FKbS1ZQi1sYkFnTzNfOGlsb1prWE1SQllBZ0pva1ZOYUQ5cUdrczFtNENveDdnMklpQmo4dkg2NWluSmtvV3RfU2FjX21sUFB2NVRUM25KYTNTNld1enJleHBFbnFMbEExdkJlbmdVMHE0ZjZ5OWZ6QmRYNW9JbkliT2lQX2w5cW4tcEtaMnNVZENSWk1xQmZic0g1UWZRbUNOdGtOdFp1LV8xdV8wLTVFby1IRXFoWThOd1BBMXhwUnBYUHMtclA3ZlFzRlE?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazZQMU51M0g0cGVyc1JLS3hWUkpPYUwwYTdjNE1LSWdYNmN3VldQbjBxXzBHNm9qM2w3bEJ1ak11Zm11NlpNci1leFROcmdMUGZ0WWZENDY0RVY0bWpJN3hzcUs0SjBwLWZWQ3lFaS1UNGh6MDlQUmRmXzN3Q2VYdW1ncnZocTdHSnRLdXBKaFJqY1ByZzMyS0x4QXE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 794,
     "propuesta": "2026-12-17T17:04:57.921370+00:00",
     "puntuacion": 35.0,
-    "aprobada": "2026-12-17T17:04:57.921395+00:00"
+    "aprobada": "2026-12-17T17:04:57.921395+00:00",
+    "publicada": "2026-12-17T19:17:09.555318+00:00",
+    "instagram_id": "18347983189273549",
+    "facebook_id": "1716583076547957"
   },
   "f1a4a9c270": {
     "publicable": true,
