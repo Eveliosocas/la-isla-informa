@@ -7193,7 +7193,7 @@
     "imagen": "publicaciones/2026-12-16/4f1d83538a.png",
     "historia": "publicaciones/2026-12-16/4f1d83538a-historia.png",
     "reel": "publicaciones/2026-12-16/4f1d83538a-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/20-centros-educativos-de-canarias-compiten-en-la-final-del-ii-concurso-de-buenas-practicas-edu-ref/",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUs2cVJsMnlNSDJMS2p6SHkzanMtRXRrY2RrOTJlMEJHWndSa2liR3BKUEs0QlNJekY3bmdjeWl1dzJuSzR2Zm1kc2ZPX3RGVWN4a3g0T1BubjZoZ2FrZjZWdTREZDJENnlua0xfRndGQ0g3dDBnM2JkU0pVdGF0ZllLRjl0aDlVeWRVUUJUMnJDeEtHT3Y40gGcAUFVX3lxTFAydjFuMlpzdE5lMFdObWw4Z2o0OTUtdi1SQ2drTldqU1l3WTdwV0VvcC04U3pITDRubmVlWFBsRm53Um03YmQwRGtWU1YyZ3lJaVlXT2NMTFZEU2RCallTM1UwNFhDblNsVDBEM05ocjI5MTQzVXdoSUlyYXdfbTUtQ3ozVVBtZEtpOWRFN1NYYUdycFVKWW5Sd2VhZQ?oc=5",
@@ -7201,12 +7201,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTURWeDBkb0JEWEpRY0p3Y2VaYUxiNFk1QVZFVzNmS3lxeW5QOFNXbTRXRkFmcTVXSUZDOVA4cnJkS0s3U2x5YVBZa3FDZER5Z29NVjRBMzNwN3M0NXE0SmFMNThtX1ZnYThJQU9rTmhubng1UW5EdW5nT091eTBoelRiNjN3SUVnODNfb0F0TmhKdFpyQ2JWVEhlWkh2aldfU1VlcEE3ZDlkWEVuZmxlYmtKR2d6dWVZYlhqOGdLN0tuS29OQi1OaVRLM19xa2pmbGZ5QWk5eHVSV2hG?oc=5",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUpIOUwxaGNWVTRqZHJUWmtnLVJOSWcxU3BpWVNoZVN3ZS1qVnhHdGd1OXZLcW5yMHVja0Mta3Nhd0xkSkFUeTh1b0VnOTYxNVpXcF9FUTNNOUtMTkZ2bHVXNmZrOXZQLWtkYXpFaGpfMDlOME8zU3piZ0phTGx1eVdRek9qVHdiQkZNNVlMZWlubUJPMjdfWDRjeHAwWjZzR3ZGa2N1XzN6Q1UwWENJQ01LZ3JINDBFVXJMY25R?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 725,
     "propuesta": "2026-12-16T13:03:41.161338+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-16T13:03:41.161359+00:00"
+    "aprobada": "2026-12-16T13:03:41.161359+00:00",
+    "publicada": "2026-12-17T10:44:52.792043+00:00",
+    "instagram_id": "18114385289190183",
+    "facebook_id": "1961420531969262"
   },
   "7c23775bb3": {
     "publicable": true,
