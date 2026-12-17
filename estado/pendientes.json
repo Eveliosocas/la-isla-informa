@@ -6990,7 +6990,7 @@
     "imagen": "publicaciones/2026-12-17/0c9d631b03.png",
     "historia": "publicaciones/2026-12-17/0c9d631b03-historia.png",
     "reel": "publicaciones/2026-12-17/0c9d631b03-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/cultura/gran-canaria-museo-bellas-artes_1_13741742.html",
       "https://www.eldiario.es/canariasahora/cultura/museo-bellas-artes-gran-canaria-muestra-traves-arte-primeros-pobladores-produccion-anos-sesenta_1_13741426.html",
@@ -7002,12 +7002,15 @@
       "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSVA1UDdoSVhVRGU5My0tbTBMREtwN1d4Ui1pNmVCaUJRU2N6ejB5VGVJWDFGZ2dmeEJoM01oSTc5UDZUX1hVbUo0c0FnVU1UZEFSQzZfX2x0X1pxZGZHSnVqTlY2aVBMY1BOWU02QXl6ZWxyZXBYUXo5akNJRHdfbXJTU2ZBenR0SmphdkpTczF4V2ZxSUNwRlVwVjJRVTB1bkVJdFN2bmFEWXlPOWFhT0FOWFlPYTVBU2VONVl2LXJGbkt1UHpqb2lvbVFVY2UxMmM4S01GdExKTFFJUGxObWZDYzZjT0xUckk1WnF4NlhhbHNwdXBrRGNn?oc=5",
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc3haUnpHdzBBRG8yWVZUOUFsNEhmNWRtUHVJb3g1bmh5b2xqVVl5UGlnN19WTW9rQjJzT2VEcU4yRVlXWXIwWTdIVllLUzhxbHZGVENiOVRMZER0WmcyWWhyY2tCeXlvYklzem8xUFg4WlNMbFlka0VzV09uN3VtZWRyeFV2MW8xUm9nM3pFTUhhQ0hQS3liQm9ScEtDbWgwYVN4aXNBU0J3ZFRhWkxGWHBLbkJEd1NtRDc5eGw2YjhTZHFpTzJsOW5yVFFJdEVjRU45S2t4Y3oyR21KWUllY0FqUUM4WWFqQmIyLWo1NE9UQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 754,
     "propuesta": "2026-12-17T07:03:38.002787+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-17T07:03:38.002811+00:00"
+    "aprobada": "2026-12-17T07:03:38.002811+00:00",
+    "instagram_id": "18087584579737399",
+    "publicada": "2026-12-17T18:06:12.647644+00:00",
+    "facebook_id": "28392912017051927"
   },
   "645f6a0d3b": {
     "publicable": true,
