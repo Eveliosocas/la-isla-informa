@@ -7096,7 +7096,7 @@
     "imagen": "publicaciones/2026-12-16/05165fcd05.png",
     "historia": "publicaciones/2026-12-16/05165fcd05-historia.png",
     "reel": "publicaciones/2026-12-16/05165fcd05-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/cultura/musica/silvio-rodriguez-ofrecera-dos-conciertos-canarias-julio-20261216093322-nt.html",
       "https://www.eldiario.es/canariasahora/cultura/conciertos-silvio-rodriguez-canarias-2027_1_13740156.html",
@@ -7113,12 +7113,15 @@
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUlVyRFlpdjZEXzkyYjlhZ1Z3UmlSQmIyczJJU3RVSmk5LWUyVzJNeEhnaC1mTVZSZnZCSkJTMHlLRkJ1eUtHdUpEeWFOeTczWXRfV01FbDZzLU1CblhpUEpDTVMtM25LUzJhR1FyZVRuZjRQa0tmS1BwdUdqRE5EZWg1eHF3cWJKY1pZcHVzMnktekdLVVVqb0l3OVNyYVQyVkFpTW9ub3Y3a2hRVF9veU5zVHBjUXVtMmFB0gHAAUFVX3lxTE1xNS1LN2g3QnZveGdtZ2lrTmZ4TzBXbUJ2TDE1UlNWeDNoVC1QMzhLMkMxSDk5VWtGTElDX0J6Nm5hSHAyOEhLZ2d4QXUydEZVald2UEFDSWZWZmpHVGJDbVZPUndUMWMwV041dVgwQ3BhbUlpWTdpV3d1RzVWWk5iN0xDclFhTF80S0pBV0hYTUxQXzJOU3hJQkJQQjZHWDViVmduX0QtRDVUNUhXbTBRaTFucnN5am54bTJzTkc2Rg?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1pYSUs1MXc4RzFtNmIyaDlLSkZSUGlvX1ljNEptMExaR3pWeTZTSGFyYjVyUGJyblFrUmxJTGtDaXdYR3VybmM3S0p2OFMxRTZrVUJ3dXp5UUd2UXVGNzhaWE4xellSd0R4X3lpZTJtZ19wT3QteVVaNkROZUliWm5wbFF0U0p0eHZqQlVsS1FZcjhVOHVCeXNVNUxmc28?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 714,
     "propuesta": "2026-12-16T11:04:30.658866+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-16T11:04:30.658887+00:00"
+    "aprobada": "2026-12-16T11:04:30.658887+00:00",
+    "instagram_id": "17917651659578832",
+    "publicada": "2026-12-17T08:51:36.585931+00:00",
+    "facebook_id": "1213652804424722"
   },
   "687662ca12": {
     "publicable": true,
