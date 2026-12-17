@@ -7117,7 +7117,7 @@
     "imagen": "publicaciones/2026-12-16/6cf2cc4971.png",
     "historia": "publicaciones/2026-12-16/6cf2cc4971-historia.png",
     "reel": "publicaciones/2026-12-16/6cf2cc4971-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/transicion-reune-en-tenerife-a-especialistas-para-analizar-los-retos-de-los-sistemas-de-observacion-meteorologica/",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE12YWJNeWVIWGFIcXc5UV9HMzRSNFEwMER3dUVwZjgxUk9DR1dDekIwU0VXSURZcW9VQmRybHMtand6YmhzWTVLTmI3STQ4WUFwQ0Zla3BTZExwN1ZiMENERmRSbl9oTUp4ZWo4SHFrZ3JOUmJvTTlfSFRsbWwxZw?oc=5",
@@ -7128,12 +7128,15 @@
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYldYYWtuUEFHenNWeGpTUm9GLUViQ2ptckFwSGV4OVZ6Y1JmS2NKbFZ6U0tWbms0QWxhTmdsQ3RxSnl4dnZkYmlBZl93b2N4VlBkZi1na3UxdUI4MFhvWUk5eVFEOFRnRU1hcGlUVmlidmdnTUozTzh6QktDVjl0aHJPX3Bld0F1bUpsLUNpZ1pkYXdkcDM5SjhlN2w0X2RIM0doeUpSM3JSWjg4bXBRRHdJT2ZENUZUMXR1cEpEVnNERVpFMFIzVkZNb2ctQmJJaXRBWmE1NF9wU3FDdjhPcG1za19ORVE?oc=5",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE12YWJNeWVIWGFIcXc5UV9HMzRSNFEwMER3dUVwZjgxUk9DR1dDekIwU0VXSURZcW9VQmRybHMtand6YmhzWTVLTmI3STQ4WUFwQ0Zla3BTZExwN1ZiMENERmRSbl9oTUp4ZWo4SHFrZ3JOUmJvTTlfSFRsbWwxZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 731,
     "propuesta": "2026-12-16T15:03:46.534725+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-16T15:03:46.534745+00:00"
+    "aprobada": "2026-12-16T15:03:46.534745+00:00",
+    "publicada": "2026-12-17T12:27:30.932126+00:00",
+    "instagram_id": "18009241068009992",
+    "facebook_id": "2342988186490740"
   },
   "db13abddf1": {
     "publicable": true,
