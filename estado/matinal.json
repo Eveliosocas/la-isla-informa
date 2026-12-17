@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-17T08:00:18.409232+00:00",
   "portada": "publicaciones/2026-12-17/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Silvio Rodríguez dará dos conciertos en Canarias en julio de 2027",
     "El Cabildo de Fuerteventura presenta un presupuesto de 191,4 millones",
     "Cinco detenidos en Tenerife por una estafa de 1,4 millones a un belga"
-  ]
+  ],
+  "instagram_id": "18482509393140220",
+  "facebook_id": "1390198787520133_122108388555575456"
 }

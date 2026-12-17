@@ -7825,7 +7825,7 @@
     "imagen": "publicaciones/2026-12-17/cda556d22e.png",
     "historia": "publicaciones/2026-12-17/cda556d22e-historia.png",
     "reel": "publicaciones/2026-12-17/cda556d22e-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/fuerteventuraahora/evacuado-helicoptero-hombre-ahogamiento-grave-playa-fuerteventura-cofete_1_13742176.html",
       "https://www3.gobiernodecanarias.org/noticias/evacuado-en-helicoptero-medicalizado-por-ahogamiento-grave-en-fuerteventura/",
@@ -7846,12 +7846,15 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHZ3X0Vhd1l0TTAwMU1oMlhER1RCaERwc1VqaFZqLTE3UTBkR24wSkM2R21BMGRkRzdjNmxFSXUwOEZ4TmI2MUE1OXZvOFQxdEdOa182cTVoNDI0Zmx1OW5iRjlpa28xYzZ1VGtBYUszN2thdE5tWEUxdnVQQnpRdkZqQjNoYlhLbW4xV2xMeFk2OFFhX3o5bkpvR19Lcmxjd3pvTVByOXVNLWRIMHdiWDF6aS0xTWxFV3ltc3FkcHjSAcYBQVVfeXFMT2tIa284U0cwZmFqbmNzQjg1TXhsSHdFUlRsbG1YZUxMeU11RWw0cUZvWldUOUhWUHNWdXU0Rm1reGJ5cllSbW16TDVfTWxpRVhMSHVyY2UwWloweHVaSUxiSjNvTl9lUGZkb1loQi1Cc21MZDhzXzA2eGlZOVpmeHJURExkR2dIaHMzQmRKUzJiNWF4NXItS1BodzJGTUVoR0tmWFhMcFh0VDhENGwtU191R1NlUGw4OTFoZzc5bm5lTVlKTkVn?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2tNLU85Mzk0SHBQNjlGNEl1YTJQRUhBZXNWRmJJSDFwc19ZNFh1NVBMUVBWZ3o1OUQ2TWZwNzdmSS1jVEM2OUNnb2ZHOHdJTnRmWHktNWxjdXVCSE40UFlIdmtNbWNoWE1SZnRXT29udjNPNTlRNFVzeGNwb25wcVF2ZTdiMmt3Q3RCSEw0MTRnMEN1N0hfLTNWYzFBMU0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 751,
     "propuesta": "2026-12-17T07:03:34.541017+00:00",
     "puntuacion": 47.0,
-    "aprobada": "2026-12-17T07:03:34.541042+00:00"
+    "aprobada": "2026-12-17T07:03:34.541042+00:00",
+    "publicada": "2026-12-17T08:03:50.627889+00:00",
+    "instagram_id": "18126231595995086",
+    "facebook_id": "1507616891553969"
   },
   "2b49c63c73": {
     "publicable": true,
