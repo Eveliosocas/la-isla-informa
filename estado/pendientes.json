@@ -7609,7 +7609,7 @@
     "imagen": "publicaciones/2026-12-17/e919b2e731.png",
     "historia": "publicaciones/2026-12-17/e919b2e731-historia.png",
     "reel": "publicaciones/2026-12-17/e919b2e731-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/oficina-autonomo-de-canarias/",
       "https://www3.gobiernodecanarias.org/noticias/manuel-dominguez-inaugura-en-gran-canaria-la-primera-oficina-de-atencion-al-autonomo-de-canarias/",
@@ -7621,12 +7621,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU01SMWNOSHFBdTgxamNwdUttb1VMSzUwWDBHQW9WMEFNMjhmMzljckxfZGNoQWxIWUxmNjRmS0lXSjFGUmVjLUxVanhacXg5YmJKS1k1TURHN1d4SkhtTmduektPLWJBR0ZHV1BaWmNOcXFjVGNxTEtfQ0FSMW9XXzVFX0dWV0EtN3B4Yjc5bmh5NzdLR25zZGNqZnk4UGREUWp2SzBvWDF0SWR6c09aOGJpampHY0hxTl9mWnJiSHJZWFM2TGxiQUNLYXE0bWJWN0RBbjNIMHhJcTZz?oc=5",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pclN2cE5HR0xPM0hOMXQydi05d1dla182Y3BRc3lSSlRwZlh3YW9Pei1YUFhRWld3bVdOdUxDaEpNdjZQS2czS1dUd1FNa2hLS1d4NXg4THk4OXppelFDMmYxOG54a3RVUU9fdmVUQ2JuaFZQTHc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 784,
     "propuesta": "2026-12-17T15:12:47.555403+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-17T15:12:47.555428+00:00"
+    "aprobada": "2026-12-17T15:12:47.555428+00:00",
+    "instagram_id": "17888130609527679",
+    "publicada": "2026-12-17T19:58:59.519996+00:00",
+    "facebook_id": "2328841657658712"
   },
   "9f5519d3b0": {
     "publicable": true,
