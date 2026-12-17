@@ -7834,7 +7834,7 @@
     "imagen": "publicaciones/2026-12-17/f1a4a9c270.png",
     "historia": "publicaciones/2026-12-17/f1a4a9c270-historia.png",
     "reel": "publicaciones/2026-12-17/f1a4a9c270-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/motorista-herido-tf-5/",
       "https://www3.gobiernodecanarias.org/noticias/herido-un-motorista-en-el-choque-con-un-automovil-en-tenerife-4/",
@@ -7843,12 +7843,15 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHBQd0RCakkycVBEZmdhQWcyZHZxN2hsTlRFSXRfRVd3WldHYnIzMUhvLU43UTAyUmdSZ3pGTjEzMGE2OEZjRGtoQW5lc1RQeFBCQkI2VFc0M1M5QmtNal9TMmg3WUhjVFZ1dXJ5MHZ4ME5YbmJBdklNYXgxZUJ5c1hjZHd3UW9CTzN4c0NBdncyWFpBemlZN2dERERsMVhsUlY0Umh2TnBwWnVDMGxoeUVPUi1QZnNTZWdCT0lyWmY?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGZ0UHEzQ1hBY21vUldOR0xMXzJYdXJWZHJKM3BsTVd4U0JMYTNuRDNuYm9mdEt4QloxcktCY0dNU051bl82RUpvRTRQa0xIcGV1Nk9oRWRxTWMyQ3FIeVlXZGFIcDQ1SUFwWU81RmRkMUw2RnRzc1hES3lITmZVVlI2VEpNOU8wQ1VrTDM4U2RkZWFsaURpTUcxVDJxQ0lEckpMZkY5RjFFUW1LeWFvOVBHTmN5M2RKck9CTVNGdzhfVkE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 795,
     "propuesta": "2026-12-17T17:04:58.819431+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-17T17:04:58.819455+00:00"
+    "aprobada": "2026-12-17T17:04:58.819455+00:00",
+    "publicada": "2026-12-17T19:36:11.880020+00:00",
+    "instagram_id": "18141645529640392",
+    "facebook_id": "1123500190738915"
   },
   "5fc6139ddc": {
     "publicable": true,
