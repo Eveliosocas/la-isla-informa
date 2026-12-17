@@ -7031,7 +7031,7 @@
     "imagen": "publicaciones/2026-12-17/645f6a0d3b.png",
     "historia": "publicaciones/2026-12-17/645f6a0d3b-historia.png",
     "reel": "publicaciones/2026-12-17/645f6a0d3b-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/juicio-caso-18-lovas-prostitucion-menores-canarias/",
       "https://www.eldiario.es/canariasahora/tribunales/juicio-caso-18-lovas-prostitucion-menores-tuteladas-canarias_1_13742304.html",
@@ -7040,12 +7040,15 @@
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWJMSkRMX2RGTXQtSmhlMFUxSk1wWVRfRGdNUG9yanNHMUxpd2pzYkpIekJvRldqZFE4WEZUQWZxQ1ZJR1pQX2RZVl9hbS1kd0Nidk5xSmlrb0RSQ1RfbFFVWkNQNjRWcW9KeGh4aHEtSWFpMmViYm9JaXlHd3luUm1KQkhGcG1GV21xdll2VlFDajVpS3h3ZVJYYnFRYUxIbnc5cFRyWjRLTndMc2hfNWpiY0VvLTNtN3lGLUVoa2hGS2dIelktenFB0gHPAUFVX3lxTFBNQW5Tb2E1cHVVaFEwYmtDVk9TWXptTHhVNVRjZms2SnVYN1U3V3d5UWdMdEZWN2FOd0dmemtHbERNbEhXNzVlZDhQd0tTZXlOck55cGhPWV9hYkF6ZWtWZ2JEaEN3WjZ5NFY0S0FicGZseU9STkNuUUg4ZFNPbVJQN1pVQy1mQUZxM29JQmZDbUhmUm42ODBkN19Naldud3JPb1paTkZ2c0hWc0dSX2xqYzdJdE5FQ3B6SHlYRXQ5NnhnYV9EUzNuaWltOHdkOA?oc=5",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZlpTODY5RnhUbjA3dzRIWHRpTDlSd0tTMHc1ZzFoMzFHb01lX1FkNzh3dVlZdE5DQnd4TWQ2ZTJsY0NHSWEyNnVWajI1US1zUjA5OXhCWFYtdFJLMDNxMkxkMUlQOTZKTmdyVEtHVjNHeHhyWC1rVVY1am9yQmh6bTJFVi1ndXR3XzFIVTFNUWdHaDBMaVY2VTlTd3BuU1RuRmR1eW44YnVaMTFmUlpINW1tbVBmY20tQlZXdmtrMDlZMVpoMHlOMzFtTGctckhH0gHrAUFVX3lxTFBvQ0RuQWxLaXQ1eVpscmRESjlFOXBwMER5cy1GeFpEaXpJVVc2eXM2S2V1MV9LbU1VVlBRcmhBWWUyOEw5UGNjTXVWTGdKaUFvcFB3OEFZdFMtdkpKTWNYZWJoaXJ1cGZpRnJiRG9xbHZ5ZzFyOTdRZWYyTklmaDlpRi1RamR0VGdvNC1mcEdUMUZBeDlQdUVRaUVMbFZCQms3TWFPZWtiNzBuVXEyeHQ0M0hWR19OQzhUYzJCR2NuRUxQSm5iSm50aXpWNnlqMnpPMnFKWmNocjdoVEdobE5NQ2pzUnJTTkhKY00?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 755,
     "propuesta": "2026-12-17T07:03:38.977534+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-17T07:03:38.977557+00:00"
+    "aprobada": "2026-12-17T07:03:38.977557+00:00",
+    "instagram_id": "17920185810559227",
+    "publicada": "2026-12-17T18:35:47.328957+00:00",
+    "facebook_id": "1525440216065694"
   },
   "5aea490f55": {
     "publicable": true,
