@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-16",
-  "estado": "publicado",
-  "preparado": "2026-12-16T08:00:20.622053+00:00",
-  "portada": "publicaciones/2026-12-16/matinal.png",
+  "fecha": "2026-12-17",
+  "estado": "preparado",
+  "preparado": "2026-12-17T08:00:18.409232+00:00",
+  "portada": "publicaciones/2026-12-17/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-16/593fc600db.png",
-    "publicaciones/2026-12-15/a8a71e1fce.png",
-    "publicaciones/2026-12-16/7b4c6becda.png",
-    "publicaciones/2026-12-15/f0cd8236cb.png",
-    "publicaciones/2026-12-16/913e0a86b6.png"
+    "publicaciones/2026-12-17/cda556d22e.png",
+    "publicaciones/2026-12-17/2b49c63c73.png",
+    "publicaciones/2026-12-16/05165fcd05.png",
+    "publicaciones/2026-12-16/84d5a59df3.png",
+    "publicaciones/2026-12-16/960d57e81b.png"
   ],
   "titulares": [
-    "Colocada la primera piedra de la reforma del Estadio de Gran Canaria",
-    "Ashotel pide al Cabildo una prueba piloto de taxis en Tenerife Sur",
-    "Dos detenidos en Arucas en un operativo contra el tráfico de drogas",
-    "Marc Anthony actuará en Tenerife el 10 de julio de 2027",
-    "Canarias impulsa el envío de 50 equipos respiratorios a Venezuela"
-  ],
-  "instagram_id": "17876524092641899",
-  "facebook_id": "1390198787520133_122107570221575456"
+    "Hombre de 51 años, grave tras un ahogamiento en Cofete",
+    "Canarias amplía a 46,88 millones los programas de formación y empleo",
+    "Silvio Rodríguez dará dos conciertos en Canarias en julio de 2027",
+    "El Cabildo de Fuerteventura presenta un presupuesto de 191,4 millones",
+    "Cinco detenidos en Tenerife por una estafa de 1,4 millones a un belga"
+  ]
 }
