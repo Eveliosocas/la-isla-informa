@@ -7875,16 +7875,19 @@
     "imagen": "publicaciones/2026-12-17/bb37fedfbe.png",
     "historia": "publicaciones/2026-12-17/bb37fedfbe-historia.png",
     "reel": "publicaciones/2026-12-17/bb37fedfbe-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-canario-promueve-el-consumo-de-productos-agroalimentarios-locales-en-la-feria-de-artesania-de-el-hierro/"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 760,
     "propuesta": "2026-12-17T09:05:52.361490+00:00",
     "puntuacion": 11.5,
-    "aprobada": "2026-12-17T09:05:52.361514+00:00"
+    "aprobada": "2026-12-17T09:05:52.361514+00:00",
+    "instagram_id": "18081898619730600",
+    "publicada": "2026-12-17T09:22:33.775551+00:00",
+    "facebook_id": "1503699881722424"
   },
   "7b7a3d520a": {
     "publicable": true,
