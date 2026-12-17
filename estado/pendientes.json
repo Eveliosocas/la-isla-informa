@@ -6862,7 +6862,7 @@
     "imagen": "publicaciones/2026-12-16/960d57e81b.png",
     "historia": "publicaciones/2026-12-16/960d57e81b-historia.png",
     "reel": "publicaciones/2026-12-16/960d57e81b-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/atropello-adeje-tenerife/",
       "https://www.eldiario.es/canariasahora/sucesos/cinco-detenidos-sur-tenerife-estafa-1-4-millones-hombre_1_13740579.html",
@@ -6875,12 +6875,15 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EbjN5aEJKVEZVdE83cmNnODV5OEtIMktNT0VWOVdWRTRDcXJGdkx5WXFQU1ozekctUXJJQXMwcXQ4ZGY5TEd4WDZiWTVxdm5rdTRKREY3SWhFLXdFLWJKR09nMF9HU1RmV1NMU2JfS3pWUkU4OGJzUE530gGyAUFVX3lxTFB6NlNfWFFOZTA4c2w2QXdlWnRHXy1Eb0h6V0djVnNCZ1llV2RhcUFtdlNWLWZQUWpXOTk0WC1USkpvaHJUV1NZR2tpU0RjSVRFT3M4Ymttbk9PaGU3dk9tOFlKMGRDTV9CeDA1bnZkV0pqejEtdGxCbnlGb0xuSUFINW9COUV6YjExMlhpNzgxbDc1TFVFR2VNVkZyMU9YbE02OGVwdjNzOGRkMWZoZk55THc?oc=5",
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EbjN5aEJKVEZVdE83cmNnODV5OEtIMktNT0VWOVdWRTRDcXJGdkx5WXFQU1ozekctUXJJQXMwcXQ4ZGY5TEd4WDZiWTVxdm5rdTRKREY3SWhFLXdFLWJKR09nMF9HU1RmV1NMU2JfS3pWUkU4OGJzUE530gGyAUFVX3lxTFB6NlNfWFFOZTA4c2w2QXdlWnRHXy1Eb0h6V0djVnNCZ1llV2RhcUFtdlNWLWZQUWpXOTk0WC1USkpvaHJUV1NZR2tpU0RjSVRFT3M4Ymttbk9PaGU3dk9tOFlKMGRDTV9CeDA1bnZkV0pqejEtdGxCbnlGb0xuSUFINW9COUV6YjExMlhpNzgxbDc1TFVFR2VNVkZyMU9YbE02OGVwdjNzOGRkMWZoZk55THc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 730,
     "propuesta": "2026-12-16T15:03:45.461697+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-16T15:03:45.461718+00:00"
+    "aprobada": "2026-12-16T15:03:45.461718+00:00",
+    "publicada": "2026-12-17T14:12:05.253620+00:00",
+    "instagram_id": "18123581228588326",
+    "facebook_id": "1677377153927562"
   },
   "6cf2cc4971": {
     "publicable": true,
