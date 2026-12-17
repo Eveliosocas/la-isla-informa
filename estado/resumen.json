@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-17T20:00:08.553135+00:00",
   "portada": "publicaciones/2026-12-17/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "El Cabildo de Fuerteventura presupuesta 191,4 millones para 2027",
     "Bruselas aprueba un nuevo reglamento que amplía las ayudas a Canarias",
     "Silvio Rodríguez dará dos conciertos en Canarias en julio de 2027"
-  ]
+  ],
+  "instagram_id": "18140353915660970",
+  "facebook_id": "1390198787520133_122108833467575456"
 }
