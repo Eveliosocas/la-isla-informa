@@ -6980,7 +6980,7 @@
     "imagen": "publicaciones/2026-12-16/df4e2bfd9e.png",
     "historia": "publicaciones/2026-12-16/df4e2bfd9e-historia.png",
     "reel": "publicaciones/2026-12-16/df4e2bfd9e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/cabildo/cabildo-tenerife-aprueba-triplicar-capacidad-complejo-ambiental-arico-trabajadores-piden-actue-fiscalia_1_13741301.html",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sociedad/encienden-alarmas-complejo-ambiental-arico-trabajadores-piden-actue-fiscalia_1_13739494.html",
@@ -6990,12 +6990,15 @@
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzhJOUExZUwzQXFTRDBtVXRWajVEdS04T2Nnbno5Z2U1X2xCeE5mTkVVSkcwZ19JQXA1SURFV3l1a081NEVMaWFWNVF5ZlNyYlh4YzhKTHlVSFljVUMzUk5BU1JyWkVMR2E3Z2xZb0QwaVBPdk9wZ2xSb2paZEh2NEVEZFhTSkg3dXdBMmQ1RXVhTS1FX0FtcXAtbHRqVGxZd3hmaE1fR1B4NlliT2pLT3JMLXpuOHVvQzh4VWYtTDZJeW5Lb3M2QUo1WHZVdWFPUmpuQUdn?oc=5",
       "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOWk4eHF0a1c3VW1zbmZVVUFYRE5LRnhld1hrZlJzZ2lPZnM0bnJQbDZRREtYSnJmdFlLMzl0Z1RGTVl4eTlYLWFDZUxReHVLVlZZcmN6dmZaam1PSk1vZUduaGJpay1TNkVoVUhVVXBsZGtmNTY0RmJGdXE5Wlh0VHFoZGhDdWQ0Q0xOUjVGYTVpQ1ctUGdZdzJId1lyUHh2WnNYMlRFSzA3UzFlRk5mV1RFTXpqU2Qtd2djVWUzcXlHVlp0NGN6bUF2d2x5eFg3MWViRlRpdm5SVDUxVWxHM3ozREZGR201ckNrVGRidEZLdmhvSURwSmxNX0VMWlpYeTI5eEZFX29ieEnSAZACQVVfeXFMT0FDVEFxQ19qVmw5SkdhQTdFN0VfaHpZWHYtNGtPZFRGUlNZUjdVQ0NiNFFIRlI4VHdoUWR6RV9ITmw0VWRTZ01ramNVcTN1aU5PdExwUTRLcHZKcXF5RUl1ZmNudGtUSDFGdlpXa3NDUkdvdjh6SjVwOWFldklOVmxkUjFHcHJoTy1IS3kwQ2tyaHdSVXdsNGJrNjZwZ0MwelhrUVVYaU9Mek5Yc2NEMVozR05LVnBHc1paUXA1LXN3WWJZQnVsQ2R4WUhDdmdNT1lQWFFUamIzTDJhSDhsYThMU3RnaGtQSXVGa0VTdTExaE1lSUEtLW0zaC1Ib05WRW5PVjBZNWh6Z1pIeWtfcms?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 743,
     "propuesta": "2026-12-16T17:03:15.022344+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-16T17:03:15.022368+00:00"
+    "aprobada": "2026-12-16T17:03:15.022368+00:00",
+    "instagram_id": "17969636805230016",
+    "publicada": "2026-12-17T16:16:56.726184+00:00",
+    "facebook_id": "1232489356015800"
   },
   "8679fdc69b": {
     "publicable": true,
