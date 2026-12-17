@@ -6901,7 +6901,7 @@
     "imagen": "publicaciones/2026-12-16/50b68e1464.png",
     "historia": "publicaciones/2026-12-16/50b68e1464-historia.png",
     "reel": "publicaciones/2026-12-16/50b68e1464-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/turismo-pone-en-marcha-la-primera-fp-adaptada-21-de-canarias-en-cocina-para-jovenes-con-discapacidad/",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeHVLclNheHFPUEdmQUQ4RFhHR0VzTTFqUlhtSGpKSmg5NlpUWWRyTGoxMW5FblQ3bkdQdzVzY2VCMVc5NENGVDJkRDhMOExfTV94RnpsSzhtSmpDdnRxLU1XeUhZSmNrWHJzbjRIa1VGdVlyVERUVV9ZLTctakRRME5SYTRDcWpCaEpsQkU4dHI0a2tNVTNxQ3NORnpnaU5FYkZGZVNXQTRYMEhzbUU3LTdTT3UxWUR6VnRiMmZhcUZVMnJtS1EyeWQ3czNWeHBqYzNjSjZreXVma2fSAeABQVVfeXFMUGNQNnpDcnBuSkFQM3dEU1F3c1JPbW1ONkZwRlNzR0FJMmp0UVpkZ2c0R1dNM2tOQVdRNVBCWGRKMzlWSXFORTNtRXNxODNCZXZIN2Z2T0p4VUUxaTJBbHhSY2lQNExCYi04c19kUlZwbnI0WGI5UEc4ZGNOWnBtaWR6RVpPRDl1TTdpSmpUaGlXX01nTkJOckh1cFBWMXFYeHp6WDNJWVpiWmlza3BkaVk3a0ZGSFdaOFlTcHMyLUxzNm8tLWkyZ2x6QmQzaU45ZTVxQklscENSTDg2eUt6Q3k?oc=5",
@@ -6912,12 +6912,15 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZXJqbkZKTzZ5enowWnJUeXlEVXpDdm9mdEVpalIwZjVJVFFmNTNhbndEUUhjR1d2ZUhwaDRNc3JJVWxUbzBta0VmMkZUVkp4eTE5ZXB4M1dCRHhqc284YmRIMVp1S2w0RFFHMHBtVndwbVh1ck1QUnZZWUM1WkZXeGZ2QWM4RW1MZldiRXliaWI3dmpjQ21YUHVzNGpDV0pacjBabF9PRkl4SEtwa0pEZ2tJR2k5VGY4YlVoOTNha1ZaWFZwUGpGZHdsLUdWWDBkN2hj?oc=5",
       "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxdENldVZVM3o2U25kbU5fMklBOS1DRWVQLUZyajBPNUlZVWEzSzZlTkJOeGo3SFlRRTVsd0FOU01hNjJSRlpFb2x6eFdLOFMwRlZFTU1OZFlIejZ0Z3pDaDAtSkRvOU1pSDEwcA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 741,
     "propuesta": "2026-12-16T17:03:13.001074+00:00",
     "puntuacion": 29.0,
-    "aprobada": "2026-12-16T17:03:13.001100+00:00"
+    "aprobada": "2026-12-16T17:03:13.001100+00:00",
+    "instagram_id": "18095963168240822",
+    "publicada": "2026-12-17T15:47:21.406301+00:00",
+    "facebook_id": "1508653964693803"
   },
   "9256969fa9": {
     "publicable": true,
