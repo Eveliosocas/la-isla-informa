@@ -7021,7 +7021,7 @@
     "imagen": "publicaciones/2026-12-16/8679fdc69b.png",
     "historia": "publicaciones/2026-12-16/8679fdc69b-historia.png",
     "reel": "publicaciones/2026-12-16/8679fdc69b-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-presidencia-refuerza-en-la-palma-la-formacion-juridica-especializada-en-violencia-de-genero/",
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdVlpQ1VwZGQ0MWZrQkNpNUNFaVdvTTBjMW9SOExhTFprb2lvX3ZuSnlOdlhMTjR4NXdGQlktTmxNR2d2VjRBSm02d2dHWVAzdlphRUFoVWF4dHJCcEl5NWIwNVREX3ZVUzdQektEdGZfOWVEWEZQSm5mLVQwcXFmVzI0dWNjNTlQekNmZm9abHJvNl9TbTV3TDFGT1lLM1NaWmNsNzdqSEQxcDJTQzBSWEN2ckgzN3E3M2ZWRVhKR0lyOWlTdUQ4Y2p3VXU0VVZ6UDJtekUwYTc3Z3BhdTlFRm1hYldqRUXSAewBQVVfeXFMUHhuYlNzT2ctMGM3T1Nkd19sbXBOTENwd2pWMXR5Y2VGblJBLTEtNEpheDRwblZDeDZIekh4X00wbHVTU2dkelExMm5NbndMbUhWZjA4V3c1cXFNREVhU0hEUXM3SGVQVl9nZVktZEo2amV0WFhqbkNsdkIxbXA5TkpSdGVZd0RrZnRLdHoxLXdrVnBRelBDR29CcEExSklIOWFsSDU1VHNEdHo2X3FYUUpLWGV4T010bkp1MEV6SVBfZ3c0Zkg2ZUFraTFnRl8xanhnTmtTYVFXUkFCZFhUUjhvYlZLelF4LUx3T1Y?oc=5",
@@ -7029,12 +7029,15 @@
       "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SzJWUnRpbFZyYXhycEtCYm5zMnJKdWVhTmdPenU1RF9ZMkVkNlVQRkVFWndXWmE0dUVmMjFfUFBybHFTWWR3TDUyNkFmV0xkXzlrMzVrei1OOXExbmpHX2R2TVdWSDNpcHVPU3htVk9QQ01uXzY0?oc=5",
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdVlpQ1VwZGQ0MWZrQkNpNUNFaVdvTTBjMW9SOExhTFprb2lvX3ZuSnlOdlhMTjR4NXdGQlktTmxNR2d2VjRBSm02d2dHWVAzdlphRUFoVWF4dHJCcEl5NWIwNVREX3ZVUzdQektEdGZfOWVEWEZQSm5mLVQwcXFmVzI0dWNjNTlQekNmZm9abHJvNl9TbTV3TDFGT1lLM1NaWmNsNzdqSEQxcDJTQzBSWEN2ckgzN3E3M2ZWRVhKR0lyOWlTdUQ4Y2p3VXU0VVZ6UDJtekUwYTc3Z3BhdTlFRm1hYldqRUXSAewBQVVfeXFMUHhuYlNzT2ctMGM3T1Nkd19sbXBOTENwd2pWMXR5Y2VGblJBLTEtNEpheDRwblZDeDZIekh4X00wbHVTU2dkelExMm5NbndMbUhWZjA4V3c1cXFNREVhU0hEUXM3SGVQVl9nZVktZEo2amV0WFhqbkNsdkIxbXA5TkpSdGVZd0RrZnRLdHoxLXdrVnBRelBDR29CcEExSklIOWFsSDU1VHNEdHo2X3FYUUpLWGV4T010bkp1MEV6SVBfZ3c0Zkg2ZUFraTFnRl8xanhnTmtTYVFXUkFCZFhUUjhvYlZLelF4LUx3T1Y?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 744,
     "propuesta": "2026-12-16T17:03:17.789646+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-16T17:03:17.789671+00:00"
+    "aprobada": "2026-12-16T17:03:17.789671+00:00",
+    "instagram_id": "18013778379006720",
+    "publicada": "2026-12-17T16:44:25.967280+00:00",
+    "facebook_id": "4172589473043113"
   },
   "cda556d22e": {
     "publicable": true,
