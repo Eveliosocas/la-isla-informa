@@ -1,5 +1,6 @@
 """Reels de leyendas e historias reales de Canarias: dibujos planos animados por código (sin IA)
-y narrados con una voz de Google Text-to-Speech (Chirp 3 HD).
+y narrados con una voz sintética: ElevenLabs si está el secreto ELEVENLABS_API_KEY y, si no,
+Google Text-to-Speech (Chirp 3 HD) con GOOGLE_TTS_KEY.
 
 Salen en los días y la hora fijados (por defecto miércoles y sábado a las 18:00), siguiendo el
 orden de config/leyendas.yaml; al acabar la lista se vuelve a empezar. Cada escena dura lo que
@@ -30,6 +31,10 @@ DIAS = [int(d) for d in os.environ.get("LEYENDAS_DIAS", "2,5").split(",") if d.s
 HORA = int(os.environ.get("LEYENDAS_HORA", "18"))
 VOZ = os.environ.get("VOZ_LEYENDAS", "es-ES-Chirp3-HD-Charon")
 URL_TTS = "https://texttospeech.googleapis.com/v1/text:synthesize"
+# ElevenLabs: id de la voz elegida en su biblioteca (Voice Library → «ID») y modelo multilingüe.
+VOZ_ELEVENLABS = os.environ.get("VOZ_ELEVENLABS", "").strip()
+MODELO_ELEVENLABS = os.environ.get("MODELO_ELEVENLABS", "eleven_multilingual_v2")
+URL_ELEVENLABS = "https://api.elevenlabs.io/v1/text-to-speech/{voz}?output_format=mp3_44100_128"
 MUSICA = PLANTILLAS.parent / "musica" / "noticias-2.mp3"
 FPS = 30
 MARGEN = (0.4, 0.7)  # silencio antes y después de cada frase (s)
@@ -54,7 +59,26 @@ def escenas(leyenda: dict) -> list[dict]:
 
 
 def narrar(texto: str, destino: Path) -> float:
-    """Convierte el texto en voz (MP3) con Google y devuelve su duración en segundos."""
+    """Convierte el texto en voz (MP3) y devuelve su duración en segundos."""
+    if os.environ.get("ELEVENLABS_API_KEY", "").strip():
+        return narrar_elevenlabs(texto, destino)
+    return narrar_google(texto, destino)
+
+
+def narrar_elevenlabs(texto: str, destino: Path) -> float:
+    if not VOZ_ELEVENLABS:
+        raise RuntimeError("Falta la variable VOZ_ELEVENLABS con el id de la voz de ElevenLabs.")
+    respuesta = requests.post(URL_ELEVENLABS.format(voz=VOZ_ELEVENLABS), timeout=120,
+                              headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"].strip(), "Content-Type": "application/json"},
+                              json={"text": texto, "model_id": MODELO_ELEVENLABS, "language_code": "es",
+                                    "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35}})
+    if respuesta.status_code != 200:
+        raise RuntimeError(f"ElevenLabs respondió {respuesta.status_code}: {respuesta.text[:300]}")
+    destino.write_bytes(respuesta.content)
+    return duracion(destino)
+
+
+def narrar_google(texto: str, destino: Path) -> float:
     cabeceras = {"Content-Type": "application/json"}
     clave = os.environ.get("GOOGLE_TTS_KEY", "").strip()
     if clave:

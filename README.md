@@ -112,13 +112,15 @@ como historia. Para volver a los Reels de noticias, poner la variable `REELS_NOT
 
 Los Reels ya no son de noticias: son leyendas e historias reales de Canarias (Gara y Jonay, Guayota,
 San Borondón, el Garoé, Nelson en Santa Cruz, Timanfaya…), con dibujos planos animados por código
-(sin IA, `plantillas/leyenda.html`) y narrados con una voz de Google Text-to-Speech (Chirp 3 HD).
+(sin IA, `plantillas/leyenda.html`) y narrados con una voz de ElevenLabs (o, si no hay clave de
+ElevenLabs, de Google Text-to-Speech Chirp 3 HD). El texto sale palabra a palabra al ritmo de la voz.
 Salen los miércoles y sábados a las 18:00 en Instagram y Facebook, en el orden de
 `config/leyendas.yaml`; al acabar la lista se vuelve a empezar. Para añadir una leyenda basta con
 escribirla en ese archivo (cada escena dura lo que tarda la voz).
 
-- Necesita el secreto `GOOGLE_TTS_KEY` (clave de API de Google Cloud con Text-to-Speech habilitada).
-  Con el uso previsto (~8.000 caracteres al mes) entra en el millón gratuito mensual.
+- ElevenLabs: secreto `ELEVENLABS_API_KEY` y variable `VOZ_ELEVENLABS` (id de la voz). Plan Starter
+  (~6 $/mes); el uso previsto (~8.000 caracteres al mes) cabe de sobra. Modelo: `MODELO_ELEVENLABS`.
+- Alternativa: secreto `GOOGLE_TTS_KEY` (Google Cloud con Text-to-Speech habilitada).
 - Variables: `LEYENDAS=no` lo apaga; `LEYENDAS_DIAS` (0 = lunes, por defecto `2,5`), `LEYENDAS_HORA`
   (`18`) y `VOZ_LEYENDAS` (`es-ES-Chirp3-HD-Charon`).
 - Muestra sin publicar: `python -m src.leyendas muestra gara-y-jonay salida.mp4`.
