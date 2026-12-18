@@ -7691,7 +7691,7 @@
     "imagen": "publicaciones/2026-12-18/72e3daebe0.png",
     "historia": "publicaciones/2026-12-18/72e3daebe0-historia.png",
     "reel": "publicaciones/2026-12-18/72e3daebe0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/canarias-defiende-bruselas-posei-autonomo-financiacion_1_13745192.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-y-el-sector-primario-unen-fuerzas-en-bruselas-en-defensa-del-futuro-del-posei/",
@@ -7706,12 +7706,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ1h4SzhucUxILU4yOUt6aGhDUFhEUHNiRXE0c0lsQWw4WHlPV0ZZdEg2YTFXYmZMWnhxNVlrYWZoWFJtaXFIc21kdmZBR01Ka3g4ZzRIdVRVeVZpTmc1eG5ySzRWOUlabm9ja2VUaEVxOXFWM0k3c1JibVgycnVqd01TVVJvVWhZcEQyX2RHX3lDbmtpVVZQY3ZxYWhBR1ZIQmlRZG5veXowMHplMllxOXlYRkxvUGJLWFQyd2Y2MUc4bFFfMDJlRElOMm9NUVZOeVNLSy1vanlxWG5kTXFGNU9QOWI?oc=5",
       "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbVJ6aUdxSXUtbFA1WF9JMkl1c0owaUNaWjdFSFJZTUN0LTRGVzJpcERoWmtTUEdzcUtOLWNLWF8zRWgxQTlIdGhHVklyZUlCaE56aGVMYzR6bjFKMVB4T3g3TXA4bjQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 807,
     "propuesta": "2026-12-18T07:04:32.828741+00:00",
     "puntuacion": 41.0,
-    "aprobada": "2026-12-18T07:04:32.828766+00:00"
+    "aprobada": "2026-12-18T07:04:32.828766+00:00",
+    "publicada": "2026-12-18T08:32:16.671033+00:00",
+    "instagram_id": "18407569879201484",
+    "facebook_id": "1506246528117388"
   },
   "fcc5b691b5": {
     "publicable": true,
