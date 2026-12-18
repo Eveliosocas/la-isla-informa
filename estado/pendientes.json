@@ -6702,7 +6702,7 @@
     "imagen": "publicaciones/2026-12-17/1a5974fd3e.png",
     "historia": "publicaciones/2026-12-17/1a5974fd3e-historia.png",
     "reel": "publicaciones/2026-12-17/1a5974fd3e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/patrimonio-canarias/ampliada-2028-investigacion-arqueologica-barrancos-agua-dios-milan-tenerife_1_13743171.html",
       "https://www3.gobiernodecanarias.org/noticias/impulso-a-nuevas-investigaciones-arqueologicas-en-los-barrancos-de-agua-de-dios-y-milan/",
@@ -6710,12 +6710,15 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3NocVlpVWhzNnJ1ME9LZm14RHU3UmZaWE1MRWRhT3ZYY01FNlVPVnlFMVV1NFB0aDA4d3Zha1M3MVhHQWZKZDNEOFJxTlFlMFZUNWhYcGVCeXlMZlFsWmtEcVg0bTVJOVZFMlk4a2FFRnV2Z0tVcVhyNWNrQUw1RmtMdlpNbzF5dTV3WXEzVXg3amxDQ0E?oc=5",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ3FVNXp0d3F6OWZ0OW95RHJZclBfQ1RjdWl0a0lKYlVwdTFhNFQyU2JrUTNEUGwxZ1Vua3pza1oyNDJORUtCajFabkxpMVQ1RzRlcFNRWjVDbHdoYWM1aFFPOVNXSmtkQzhNZlk0cjZTUmZaYUluSFVVa25SSU5FTkZWRDNPcXdMb0JFMi1nRXp6VUJvS3hhUVU1ZU1RRWtxcVNOSXhySFhqeHNPTGRZcURaNEt1bnBLVThILXM2YlhlaTc1Uk5Ha0xsbTBCcmVheDFLTFVKQUQyMGV6N09JZkYyY24zWmxiNDRYZg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 778,
     "propuesta": "2026-12-17T13:05:10.600038+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-17T13:05:10.600063+00:00"
+    "aprobada": "2026-12-17T13:05:10.600063+00:00",
+    "instagram_id": "17940982065415872",
+    "publicada": "2026-12-18T11:45:47.620024+00:00",
+    "facebook_id": "1195244356171512"
   },
   "7adade6125": {
     "publicable": true,
