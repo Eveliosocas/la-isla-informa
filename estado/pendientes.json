@@ -6695,7 +6695,7 @@
     "imagen": "publicaciones/2026-12-17/5fc6139ddc.png",
     "historia": "publicaciones/2026-12-17/5fc6139ddc-historia.png",
     "reel": "publicaciones/2026-12-17/5fc6139ddc-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/obras-publicas-aprueba-el-proyecto-para-renovar-el-alumbrado-del-tunel-de-la-cumbre-en-la-palma/",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEI3OTh3YmxJSXFrOUpkQVhVc1pkVmQ3TzFGY2dST3YzMEZqV0pFcEN2M2RrWGUzSHZ2VTd0ZVN1NDVQOF9PdjRZS3NDenVCRHo4QTZOVDlOaThZS2UzVHU4MFlFVmY5UWpkNWp1TU8yRzRjSTVKcGxFM3pSUThCaTFCRGt4VmRFYXJodFEzTlQycTFIZ1RCTDhDa3JQSW1QbGo5NGxpcHpCdw?oc=5",
@@ -6704,12 +6704,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVpIQkl3TDBSbjZTaUVyNHRQOU8zRTJLRkcwaWlxaGhOYzVURW15M1R5YVZhMks2RUlnMDh0cFY1YnZOUXlCTi1sTllwbWVjU1FqRGw0TlVCUUoweUlwbmtmMVBkaXdGNzYxWVRzSE10RnhXQ3V1TlhZLW9PZjRvWFhLYll2RXdkUWtGQ3p5ODJJUndUSjFVS0pDWlB4aENlVy1QeFdSNWwtclVwZEFuREg0RWhBRmx2QUJXeG83Ql9VbDlfSVNpYmtENHVJMFJ1QlZONWhGa1VTdGJM0gHiAUFVX3lxTE9GbkJ0TjZ5WUViV0pMMWVQSE81a1ZERDY0TElKNEloVjY1ZmVLcDFBa1NtVEZfWXgxUFNfaHRLVW5iTzBXM21FQzVvZ3dwZmItVEZNTEU3c0U5bEtmSWp5RlE1bjJiTGJ4NkdtMzdLMU5DQkV5YUVFSDBsTHVvbkNFNUROMGdQNGJaME04UXR4WUFSck5xM19rQ2x4Q0dtcVp1MVNjRUhWQUE1RXI5dlVfS3pZb3NHZkc3YThLeTdCUXllMmlwZVo2WGRta2tHME1rLWFaSkVqcVhPT0kzLTJtdGc?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVpIQkl3TDBSbjZTaUVyNHRQOU8zRTJLRkcwaWlxaGhOYzVURW15M1R5YVZhMks2RUlnMDh0cFY1YnZOUXlCTi1sTllwbWVjU1FqRGw0TlVCUUoweUlwbmtmMVBkaXdGNzYxWVRzSE10RnhXQ3V1TlhZLW9PZjRvWFhLYll2RXdkUWtGQ3p5ODJJUndUSjFVS0pDWlB4aENlVy1QeFdSNWwtclVwZEFuREg0RWhBRmx2QUJXeG83Ql9VbDlfSVNpYmtENHVJMFJ1QlZONWhGa1VTdGJM0gHiAUFVX3lxTE9GbkJ0TjZ5WUViV0pMMWVQSE81a1ZERDY0TElKNEloVjY1ZmVLcDFBa1NtVEZfWXgxUFNfaHRLVW5iTzBXM21FQzVvZ3dwZmItVEZNTEU3c0U5bEtmSWp5RlE1bjJiTGJ4NkdtMzdLMU5DQkV5YUVFSDBsTHVvbkNFNUROMGdQNGJaME04UXR4WUFSck5xM19rQ2x4Q0dtcVp1MVNjRUhWQUE1RXI5dlVfS3pZb3NHZkc3YThLeTdCUXllMmlwZVo2WGRta2tHME1rLWFaSkVqcVhPT0kzLTJtdGc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 796,
     "propuesta": "2026-12-17T17:05:00.143164+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-17T17:05:00.143185+00:00"
+    "aprobada": "2026-12-17T17:05:00.143185+00:00",
+    "publicada": "2026-12-18T15:28:03.854787+00:00",
+    "instagram_id": "18118357634159624",
+    "facebook_id": "29552875467673172"
   },
   "8bb28b6f3e": {
     "publicable": true,
