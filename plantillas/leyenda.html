@@ -291,6 +291,47 @@ function rotulo(lineas, k) {
   g.textAlign = 'left'; g.globalAlpha = 1;
 }
 
+// Texto palabra a palabra al ritmo de la voz (estilo «kinetic»): grupos cortos, la palabra que suena
+// en amarillo y con un pequeño salto. palabras = [{p, t0, t1}] en segundos desde el inicio de la escena.
+function grupos(palabras) {
+  const gs = []; let actual = [];
+  palabras.forEach((w, i) => {
+    actual.push(w);
+    const fin = /[.,;:!?]$/.test(w.p) || actual.length >= 4 || i === palabras.length - 1;
+    if (fin) { gs.push(actual); actual = []; }
+  });
+  return gs;
+}
+function cinetico(e, lt) {
+  if (!e._grupos) e._grupos = grupos(e.palabras);
+  const gs = e._grupos;
+  let gi = gs.findIndex(gr => lt < gr[gr.length - 1].t1 + .05); if (gi < 0) gi = gs.length - 1;
+  const gr = gs[gi]; if (lt < gr[0].t0 - .15) return;
+  const sombra = g.createLinearGradient(0, 1150, 0, 1800); sombra.addColorStop(0, 'rgba(5,10,25,0)'); sombra.addColorStop(.35, 'rgba(5,10,25,.75)'); sombra.addColorStop(1, 'rgba(5,10,25,.85)');
+  g.fillStyle = sombra; g.fillRect(0, 1150, W, H - 1150);
+  g.font = '800 92px Inter'; g.textBaseline = 'alphabetic';
+  const espacio = g.measureText(' ').width * 1.6, filas = [[]]; let ancho = 0;
+  gr.forEach(w => { const a = g.measureText(w.p.toUpperCase()).width; if (ancho + a > 900 && filas[filas.length - 1].length) { filas.push([]); ancho = 0; } filas[filas.length - 1].push({ ...w, a }); ancho += a + espacio; });
+  const entrada = suave((lt - gr[0].t0 + .15) / .2);
+  filas.forEach((fila, fi) => {
+    const total = fila.reduce((s, w) => s + w.a, 0) + espacio * (fila.length - 1);
+    let x = (W - total) / 2; const y = 1480 + fi * 112 - (filas.length - 1) * 56 + (1 - entrada) * 40;
+    fila.forEach(w => {
+      const dicha = lt >= w.t0, sonando = dicha && lt < w.t1 + .08;
+      const salto = sonando ? 1 + .12 * Math.sin(Math.min(1, (lt - w.t0) / .18) * Math.PI) : 1;
+      g.save(); g.translate(x + w.a / 2, y); g.scale(salto, salto); g.globalAlpha = entrada * (dicha ? 1 : .45);
+      g.lineWidth = 14; g.strokeStyle = 'rgba(0,0,0,.55)'; g.lineJoin = 'round'; g.strokeText(w.p.toUpperCase(), -w.a / 2, 0);
+      g.fillStyle = sonando ? AM : '#fff'; g.fillText(w.p.toUpperCase(), -w.a / 2, 0); g.restore();
+      x += w.a + espacio;
+    });
+  });
+  g.globalAlpha = 1;
+}
+function vineta() {
+  const r = g.createRadialGradient(W / 2, H * .42, 300, W / 2, H * .45, 1250);
+  r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, 'rgba(0,0,10,.7)'); g.fillStyle = r; g.fillRect(0, 0, W, H);
+}
+
 // ---------- escenas ----------
 let GUION = { etiqueta: 'LEYENDAS DE CANARIAS', escenas: [] }, inicios = [], total = 0;
 const FUNDIDO = .6;
@@ -308,10 +349,13 @@ function dibujarEscena(e, t, k) {
   });
 }
 function escena(i, t) {
-  const e = GUION.escenas[i], k = (t - inicios[i]) / e.duracion, z = 1 + .04 * k;
-  g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); dibujarEscena(e, t, k); g.restore();
+  const e = GUION.escenas[i], lt = t - inicios[i], k = lt / e.duracion;
+  // golpe de zoom al entrar en la escena y acercamiento lento después
+  const z = 1.10 - .08 * suave(lt / .5) + .06 * k, sx = i % 2 ? -18 * k : 18 * k;
+  g.save(); g.translate(W / 2 + sx, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); dibujarEscena(e, t, k); g.restore();
+  vineta();
   cabecera(GUION.etiqueta);
-  if (e.rotulo) rotulo(e.rotulo, k); else subtitulo(e.texto, k);
+  if (e.rotulo) rotulo(e.rotulo, k); else if (e.palabras) cinetico(e, lt); else subtitulo(e.texto, k);
 }
 window.cargar = function (guion) {
   GUION = guion; inicios = []; total = 0;

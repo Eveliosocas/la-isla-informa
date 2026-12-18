@@ -70,6 +70,19 @@ def narrar(texto: str, destino: Path) -> float:
     return duracion(destino)
 
 
+def tiempos(texto: str, inicio: float, habla: float) -> list[dict]:
+    """Reparte la duración de la voz entre las palabras según su longitud y las pausas de puntuación
+    (Chirp 3 HD no da marcas de tiempo; la aproximación basta para resaltar la palabra que suena)."""
+    palabras = texto.split()
+    pesos = [len(p) + 2 + (6 if p[-1] in ".!?" else 3 if p[-1] in ",;:" else 0) for p in palabras]
+    escala, t, salida = habla / sum(pesos), inicio, []
+    for p, peso in zip(palabras, pesos):
+        hablado = (len(p) + 2) * escala
+        salida.append({"p": p, "t0": round(t, 3), "t1": round(t + hablado, 3)})
+        t += peso * escala
+    return salida
+
+
 def duracion(archivo: Path) -> float:
     salida = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(archivo)],
                             capture_output=True, text=True, check=True).stdout
@@ -107,6 +120,17 @@ def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float,
         filtros.append(f"[{n + 1}:a]aresample=44100,volume=0.10,afade=t=out:st={max(0, total - 2.5):.2f}:d=2.5[mus]")
         filtros.append("[voz][mus]amix=inputs=2:normalize=0:duration=longest[mez]")
         mezcla = "[mez]"
+    if len(inicios) > 1:  # «whoosh» corto en cada cambio de escena
+        m = n + 2 if MUSICA.exists() else n + 1
+        entradas += ["-f", "lavfi", "-t", "0.7", "-i", "anoisesrc=color=pink:amplitude=0.6:sample_rate=44100"]
+        cortes = inicios[1:]
+        filtros.append(f"[{m}:a]bandpass=f=900:w=1400,afade=t=in:d=0.35,afade=t=out:st=0.35:d=0.35,volume=0.22,"
+                       f"aformat=channel_layouts=stereo,asplit={len(cortes)}" + "".join(f"[w{j}]" for j in range(len(cortes))))
+        for j, c in enumerate(cortes):
+            ms = int(max(0, c - 0.45) * 1000)
+            filtros.append(f"[w{j}]adelay={ms}|{ms}[wd{j}]")
+        filtros.append(f"{mezcla}" + "".join(f"[wd{j}]" for j in range(len(cortes))) + f"amix=inputs={len(cortes) + 1}:normalize=0[conw]")
+        mezcla = "[conw]"
     filtros.append(f"{mezcla}alimiter=limit=0.89[a]")
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(carpeta / "%05d.jpg"), *entradas,
@@ -123,7 +147,10 @@ def crear_video(leyenda: dict, destino: Path) -> None:
         voces, inicios, t = [], [], 0.0
         for i, e in enumerate(lista):
             voz = tmp / f"voz{i}.mp3"
-            e["duracion"] = round(narrar(e["voz"], voz) + sum(MARGEN), 2)
+            habla = narrar(e["voz"], voz)
+            e["duracion"] = round(habla + sum(MARGEN), 2)
+            if "texto" in e:  # escenas con subtítulo: palabra a palabra al ritmo de la voz
+                e["palabras"] = tiempos(e["voz"], MARGEN[0], habla)
             voces.append(voz)
             inicios.append(t)
             t += e["duracion"]
