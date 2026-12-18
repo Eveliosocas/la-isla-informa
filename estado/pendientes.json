@@ -6781,7 +6781,7 @@
     "imagen": "publicaciones/2026-12-17/0bbfc8550f.png",
     "historia": "publicaciones/2026-12-17/0bbfc8550f-historia.png",
     "reel": "publicaciones/2026-12-17/0bbfc8550f-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/navidad-puede-pasar-factura-salud-recomendaciones-sanidad-20261217114506-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/sanidad-ofrece-recomendaciones-para-pasar-un-invierno-saludable-con-especial-atencion-a-las-fiestas-de-navidad/",
@@ -6789,12 +6789,15 @@
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaklfN3NsV2J4TnBvWW05THVGRmFzSnZRWkp6aVFkTVhHVGYzNmtyVVRZRENLaVJOUERleU4xRjZjSzBpYmpjNEg5RUhQWEwyU000Zm9veGhMdk54bmdsVjFBdDRpWGUwUjY3aFpuZFNjS1Z3a21tVUZscExaVEVZdW1aNGM1V2tlUzI2cUdFWUZTMlMxemJrNQ?oc=5",
       "https://news.google.com/rss/articles/CBMickFVX3lxTFBvLWF0R2RGVmlybThZdlJFZmhPcXVweVBkQ2J4Y1VxUGFYczFPRzVQcVdUbkpjSFR3VGV1TXVPbUkxRlpLRGVqR1d5YXZia1Z3Q3JPQmplTmY4aHA2SzZpejhLT0RxVVFzNThEbFFCVE80UQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 780,
     "propuesta": "2026-12-17T13:05:12.660362+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-17T13:05:12.660386+00:00"
+    "aprobada": "2026-12-17T13:05:12.660386+00:00",
+    "instagram_id": "18112784953952365",
+    "publicada": "2026-12-18T12:20:19.326745+00:00",
+    "facebook_id": "1106285282463538"
   },
   "e919b2e731": {
     "publicable": true,
