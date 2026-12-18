@@ -6712,7 +6712,7 @@
     "imagen": "publicaciones/2026-12-17/eb4b570c9f.png",
     "historia": "publicaciones/2026-12-17/eb4b570c9f-historia.png",
     "reel": "publicaciones/2026-12-17/eb4b570c9f-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/cultura/musica/melendi-regresa-gran-canaria-junio-2027-gira-20261217093852-nt.html",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUFJXX3VHLUNvX19scDU1bzgtR2t0bngwV1J0WXBZU2xXdkxvdm15bE1JSnlpbjk0SktHVjFNYUMyMDVhUzJxOTZKa3hzTGhCRlo3VkhIbjkxR0IwaUlRSXJOQXZuOWRHeDZVeXVKSEt5OUJVcGZ2T3RLYVVHanpZdFJfbk4xcy16UkE?oc=5",
@@ -6723,12 +6723,15 @@
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWVZ2bFF4MHlhQ2M5TjZlektqVjV2NVJzZHMxU3hEQVNJR2VZZzJPZWZzMUlwWWdnZk1UMTNJV3hqRFJmVDduQ0xhOFB2ZFo5bGFMVVZsYktDRF81UXpaX2Y1aW1XdjFlLWs2bG50emg0S28wMXpLN01ieFExbGZiQTJZLUVVVGxSbGlydzlreUVaa1JYVXBGVGEyVTJRc3oxanlXRjFJa3llWTExMUJ6bzlSOXBNOGdjU1FXSUdOX0NORHBHUm1IbjlqVnZhNE5oYWNLWEZCRzZLZS1VZmY1ek55UQ?oc=5",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUFJXX3VHLUNvX19scDU1bzgtR2t0bngwV1J0WXBZU2xXdkxvdm15bE1JSnlpbjk0SktHVjFNYUMyMDVhUzJxOTZKa3hzTGhCRlo3VkhIbjkxR0IwaUlRSXJOQXZuOWRHeDZVeXVKSEt5OUJVcGZ2T3RLYVVHanpZdFJfbk4xcy16UkE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 768,
     "propuesta": "2026-12-17T11:03:56.581464+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-17T11:03:56.581490+00:00"
+    "aprobada": "2026-12-17T11:03:56.581490+00:00",
+    "instagram_id": "18075008162789919",
+    "publicada": "2026-12-18T09:30:04.216548+00:00",
+    "facebook_id": "2430657914342375"
   },
   "1a90946560": {
     "publicable": true,
