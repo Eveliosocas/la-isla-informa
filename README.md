@@ -99,11 +99,14 @@ guardados y compartidos, el token necesita el permiso `instagram_manage_insights
 
 ## Muro e historias
 
-Para no cansar a los seguidores, al muro (Instagram y Facebook) van como mucho unas 12 noticias al día:
+Para no cansar a los seguidores, al muro (Instagram y Facebook) van como mucho 3 noticias al día:
 las más importantes de la cola, las de hora pico, la última hora y los avisos naranja o rojo de AEMET. El
 cupo se reparte a lo largo del día. El resto sale solo en historias de Instagram y de la página de
 Facebook. Los carruseles de las 8:00 y las 20:00 y la encuesta van aparte. Se cambia con la variable
 `MAX_MURO_DIA`.
+
+Las noticias ya no se publican como Reel (ni se generan sus vídeos): salen como imagen en el muro o
+como historia. Para volver a los Reels de noticias, poner la variable `REELS_NOTICIAS=si`.
 
 ## Cambiar ajustes
 

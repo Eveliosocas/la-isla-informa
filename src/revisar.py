@@ -11,7 +11,7 @@ from datetime import datetime, timedelta
 
 from . import encuesta, facebook, informe, instagram, resumen, telegram
 from .ajustes import (
-    HORA_FIN, HORA_INICIO, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
+    HORA_FIN, HORA_INICIO, REELS_NOTICIAS, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
 )
 from .textos import islas_de, pie
@@ -23,7 +23,7 @@ RESERVADAS = 2
 
 # Reparto del volumen: solo las más importantes van al muro (sin contar carruseles ni última hora);
 # el resto sale solo en historias, para no cansar a los seguidores.
-MAX_MURO_DIA = int(os.environ.get("MAX_MURO_DIA", "12"))
+MAX_MURO_DIA = int(os.environ.get("MAX_MURO_DIA", "3"))
 
 CADUCIDAD_HORAS = 12  # una propuesta sin respuesta en 12 h ya no es actualidad
 CADUCIDAD_APROBADA_HORAS = 24  # una aprobada que no salió por la noche aún puede salir por la mañana
@@ -41,7 +41,7 @@ def recoger(pendientes: dict) -> None:
         if accion in ("ok", "reel"):
             p["estado"] = "aprobada"
             p["aprobada"] = ahora().isoformat()
-            p["formato"] = "reel" if accion == "reel" and p.get("reel") else "imagen"
+            p["formato"] = "reel" if accion == "reel" and p.get("reel") and REELS_NOTICIAS else "imagen"
             como = "como Reel" if p["formato"] == "reel" else "como imagen"
             telegram.marcar(mensaje, f"✅ Aprobada {como}. Se publicará en su turno.")
         else:
@@ -90,7 +90,7 @@ def fijar_proxima() -> None:
 
 def elegir_formato(pendientes: dict, p: dict) -> str:
     """Más vídeos que imágenes: Reel, salvo que las dos últimas publicaciones ya fueran Reels."""
-    if not p.get("reel"):
+    if not REELS_NOTICIAS or not p.get("reel"):
         return "imagen"
     ultimas = sorted((x for x in pendientes.values() if x["estado"] == "publicada"), key=lambda x: x["publicada"])[-2:]
     if len(ultimas) == 2 and all(x.get("formato") == "reel" for x in ultimas):
@@ -148,8 +148,8 @@ def va_al_muro(pendientes: dict, p: dict, cola: list[dict]) -> bool:
         return False
     local = ahora_local()
     transcurrido = max(0.0, (local.hour + local.minute / 60 - HORA_INICIO) / max(1, HORA_FIN - HORA_INICIO))
-    if hechas >= MAX_MURO_DIA * transcurrido + 1:
-        return False  # va por delante del ritmo: esta a historias
+    if hechas > MAX_MURO_DIA * transcurrido:
+        return False  # va por delante del ritmo (con 3: huecos desde las 8, 12 y 16 h): esta a historias
     if local.hour in HORAS_PICO:
         return True
     puntos = sorted((x.get("puntuacion", 0) for x in cola), reverse=True)
@@ -192,7 +192,7 @@ def publicar(pendientes: dict) -> None:
             if p["estado"] != "publicada":
                 break  # falló: se reintenta en la próxima vuelta
             continue
-        if p.get("formato") == "auto":
+        if p.get("formato") == "auto" or (p.get("formato") == "reel" and not REELS_NOTICIAS):
             p["formato"] = elegir_formato(pendientes, p)
         texto = pie(p, "instagram")
         try:
