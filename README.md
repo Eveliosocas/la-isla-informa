@@ -108,6 +108,21 @@ Facebook. Los carruseles de las 8:00 y las 20:00 y la encuesta van aparte. Se ca
 Las noticias ya no se publican como Reel (ni se generan sus vídeos): salen como imagen en el muro o
 como historia. Para volver a los Reels de noticias, poner la variable `REELS_NOTICIAS=si`.
 
+## Reels de leyendas
+
+Los Reels ya no son de noticias: son leyendas e historias reales de Canarias (Gara y Jonay, Guayota,
+San Borondón, el Garoé, Nelson en Santa Cruz, Timanfaya…), con dibujos planos animados por código
+(sin IA, `plantillas/leyenda.html`) y narrados con una voz de Google Text-to-Speech (Chirp 3 HD).
+Salen los miércoles y sábados a las 18:00 en Instagram y Facebook, en el orden de
+`config/leyendas.yaml`; al acabar la lista se vuelve a empezar. Para añadir una leyenda basta con
+escribirla en ese archivo (cada escena dura lo que tarda la voz).
+
+- Necesita el secreto `GOOGLE_TTS_KEY` (clave de API de Google Cloud con Text-to-Speech habilitada).
+  Con el uso previsto (~8.000 caracteres al mes) entra en el millón gratuito mensual.
+- Variables: `LEYENDAS=no` lo apaga; `LEYENDAS_DIAS` (0 = lunes, por defecto `2,5`), `LEYENDAS_HORA`
+  (`18`) y `VOZ_LEYENDAS` (`es-ES-Chirp3-HD-Charon`).
+- Muestra sin publicar: `python -m src.leyendas muestra gara-y-jonay salida.mp4`.
+
 ## Cambiar ajustes
 
 - Fuentes: `config/fuentes.yaml`.
