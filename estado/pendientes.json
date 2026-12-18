@@ -6986,7 +6986,7 @@
     "imagen": "publicaciones/2026-12-17/7adade6125.png",
     "historia": "publicaciones/2026-12-17/7adade6125-historia.png",
     "reel": "publicaciones/2026-12-17/7adade6125-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-hospital-general-de-fuerteventura-avanza-en-la-planificacion-de-sus-infraestructuras-para-los-proximos-20-anos/",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVjVKNGY0SW9ZbjR1R0xOb2N1c0w1SlJlTDJlQWs5M1MtWE9pVG9KQzdiOGhfb25hUzdmZHNNbGZ0bEp0X0tsVUtySWhtUlNnb2g1b2NHVXhHRDdibURablFJRkw3S0FKNHRBN25LRXV3U3pZVEJtQ1dxcnNIdUw3Q0cwOFdJMDYtSW9VZWllX19oYkNiQ09rQWhjN3c5Ulk4MGNTQnR4MDU5S0ppTGZ0MmZRblRESWRfdlBianpiWFdrZWQwbjN1UGdBdDhLMmhDQlBKaGYtWGpnUQ?oc=5",
@@ -6995,12 +6995,15 @@
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVzdZY0tYZ3gyWTlaZFpfdlVJdEZ4MU56MUNGd1BZYVlYSXk0VmF6cHdFUVY1ME4zOVNkUDRmWFdmRnZwNjhxME1LYXRXX0FmUkpmM0hqTUl2R3p3OTNDTG5Ja0VRay1rTFRnd1FKUEo5NmdtVGdUeTh5ZjY0UFVtc0V3ZENDSG5yVHAwYURTTHIzRjFvVjNiMHFTWlBjS0JIVUtpWElPTlo2RFlZY1plQXhyS0hQUkUxTDZUYm9LbEJDZHNLQ0w5a2xlVVQ4TklzeHJxN1BWZndsQQ?oc=5",
       "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUmxDWlpXeEFsT0RrSnpQWnF4TzgwN1pxMTRWVDZseFpDSHpWNjhCSWY0T2pBdGctNE5SQWJMZkNsYUt6aG5IbWpXT0xLSjd0eHJiRWF1aFgxOXl4M0VSNlUtdEtjNUNuTFVDNWtLMThJRzlEbmN3bkoxTWpwYUEwUml6elIwTzlaSmZ5WVI1TXhybDR6aGhQcWpwcUc1M1ZJb2xjNUhUa2F1QldLSGdWNTVCT1ZkbUp2RGdMWkZUT3l3RkZjNWtob1gyNkZORTJ0VGVGX0dEd1h5eU9pUlZaZ0o4LWxpdm1pX295TGgzMTV6eVZNZnc2T0pNMjI3eEds?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 779,
     "propuesta": "2026-12-17T13:05:11.708259+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-17T13:05:11.708286+00:00"
+    "aprobada": "2026-12-17T13:05:11.708286+00:00",
+    "publicada": "2026-12-18T10:31:58.485434+00:00",
+    "instagram_id": "18391947451233012",
+    "facebook_id": "1427601102522704"
   },
   "0bbfc8550f": {
     "publicable": true,
