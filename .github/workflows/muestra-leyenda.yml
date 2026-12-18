@@ -36,10 +36,17 @@ jobs:
         run: |
           python -m src.leyendas muestra "$LEYENDA" muestra.mp4
           ls -la muestra.mp4
+          # Telegram no acepta vídeos de más de 50 MB enviados por bots
+          if [ "$(stat -c%s muestra.mp4)" -gt 49000000 ]; then
+            ffmpeg -y -loglevel error -i muestra.mp4 -c:v libx264 -crf 28 -maxrate 2500k -bufsize 5000k -c:a copy telegram.mp4
+          else
+            cp muestra.mp4 telegram.mp4
+          fi
+          ls -la telegram.mp4
           curl -s -F chat_id="$TELEGRAM_CHAT_ID" -F supports_streaming=true \
             -F caption="🎬 Muestra del Reel de leyenda: $LEYENDA (sin publicar)" \
-            -F video=@muestra.mp4 \
-            "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendVideo" | grep -o '"ok":[a-z]*'
+            -F video=@telegram.mp4 \
+            "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendVideo" | tee respuesta.json | grep -q '"ok":true' || { cat respuesta.json; exit 1; }
       - uses: actions/upload-artifact@v4
         if: always()
         with:

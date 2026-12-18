@@ -159,7 +159,8 @@ def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float,
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(carpeta / "%05d.jpg"), *entradas,
         "-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]", "-t", f"{total:.2f}",
-        "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS), "-b:v", "4M",
+        "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(FPS),
+        "-crf", "21", "-maxrate", "3500k", "-bufsize", "7000k",  # dibujos planos: calidad constante y < 50 MB en 2 min
         "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(destino),
     ], check=True)
 
