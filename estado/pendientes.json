@@ -6861,7 +6861,7 @@
     "imagen": "publicaciones/2026-12-17/9f5519d3b0.png",
     "historia": "publicaciones/2026-12-17/9f5519d3b0-historia.png",
     "reel": "publicaciones/2026-12-17/9f5519d3b0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/Deportes/futbol/palmas-aprueba-presupuesto-36-3-millones-euros_1_13742536.html",
       "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYUZnNVpzeXFRUDF0NExzVVRJTkZvVVFUZmV0cVdUeXBjWU5nNEFtdUdFZjJPRjQ5Q1Z5ak9TdTNsNXhzUXZuNEdCOWNnN3R0djhIcE53UExTT2w4aWhZZGEyNGtNMVMybnpQLVZYLXlvQkk5OUc1X2g0SXVyaXNOZWppS2ZDU3h4U3JHTk05dF9QWVlUdmwwRHQwQ09GbDJKYWZ6TVhTTVllOGs3bHFFcnppcmpETWVfWGZoRm1TYll5Z3Q3Wk0xRU5DaEpMSmJlS3RUSTRVTzY0VVZrVm16WW1GelFBV1Y4ZC1rX1VyRFlqakdiSDdEX2lVdWIzM1lqSmRyVGwwTEgyRUwtMkJuOW5wYmpteDNpNzRFRm4wR2ZRMXhnN0N3bGR5Mjk3QQ?oc=5",
@@ -6871,12 +6871,15 @@
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeDhPVS1rckFVeTVUSnZ2cGROQ0huNUhYeU1KWTlyV0xkbXpvX2hsbXFfTUFrdF9vSHVZbVJ0SVhfbHA4T25WV1NqNDlwVUh1OS1ObVdYRlhYZk9JdGRRVFNiODBpczl0bDZFSzdfVkl0bEdDYjJnME15N2FWUEZYZ3h0OWtWLS12M3ZVY0x0U2Q1NDkzSWdFcTNzMUpDZ0NLdmlpWE92eFNGRUtKaC1CRVBQNFZsR1RyRDZhakhGazlHWHV3bExJdlFUOVVVTzA5bU5peXdQRQ?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHVrT1Z2dEFSWGprNTJvUW85V2VZTk9MaEdPcXIxRlgxREdQa2ZCRzNvVTAwX3hJOE11azNzVTdrNEhfa2hadzVKU2tKYXBLeElVX1pqMWlZaVU0UlpxbWNfazFJZXFtaXBBWDF6dXVPbGRRU0VwWTZHdWZpaklYUEJMbmJMbmNUUjBYcktnTWpRVDBmYUo2Z1BiSV92eU5ITFZGZFR1QWtPdHhOQ3RwNzFjNC0tMFXSAbwBQVVfeXFMTURlX3IzeEdkelhvdlhKcFlYOWhOb2ZCOFk2MTBOOU1Sd0FZd1VobF8ydkZtc2ZlNmRCUFlkTnVkMlpmcHNBRXE1ejQ4SzJBc3NPZnBIZ2FUSWdlVHk3OFhvemc1QVVEdXNyRVJscEllUW8tRUdDYWlCbVc1Sl9ycW5JNzhwWHRMaFRHcWRkcWo4WFJEdUdITDZWekx0aXoxQXhZM2E2UEl5SW9iS3REWU4xMXpXc1FqN1dENF8?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 785,
     "propuesta": "2026-12-17T15:12:48.436755+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-17T15:12:48.436779+00:00"
+    "aprobada": "2026-12-17T15:12:48.436779+00:00",
+    "publicada": "2026-12-18T12:47:10.298777+00:00",
+    "instagram_id": "18203723569381626",
+    "facebook_id": "2408534363294885"
   },
   "e46ec7dc5e": {
     "publicable": true,
