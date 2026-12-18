@@ -7781,5 +7781,41 @@
     "propuesta": "2026-12-18T17:03:54.626980+00:00",
     "puntuacion": 25.5,
     "aprobada": "2026-12-18T17:03:54.627000+00:00"
+  },
+  "aemet9e1e8561": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por fenómenos costeros en Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 11:00 a medianoche.",
+    "isla": "Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 11:00 a medianoche. Zonas afectadas: Lanzarote. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Lanzarote",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-18/aemet9e1e8561.png",
+    "historia": "publicaciones/2026-12-18/aemet9e1e8561-historia.png",
+    "reel": "publicaciones/2026-12-18/aemet9e1e8561-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 867,
+    "propuesta": "2026-12-18T23:13:31.859154+00:00",
+    "aprobada": "2026-12-18T23:13:31.859168+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-20T23:59:00+00:00"
   }
 }
