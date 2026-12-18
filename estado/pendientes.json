@@ -7735,7 +7735,7 @@
     "imagen": "publicaciones/2026-12-18/fcc5b691b5.png",
     "historia": "publicaciones/2026-12-18/fcc5b691b5-historia.png",
     "reel": "publicaciones/2026-12-18/fcc5b691b5-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/prision-funcionario-dgt-palma-presunto-fraude-200-20261217175142-nt.html",
       "https://www.eldiario.es/canariasahora/lapalmaahora/sociedad/prision-funcionario-direccion-general-trafico-palma-presunto-fraude-200-examenes-teoricos-conducir_1_13745062.html",
@@ -7747,12 +7747,15 @@
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2hFbUl5ZVVSTWMwUnBJV1RYT0dLQ284VmZuZjcyd1Bzc1dqU000TTFlX095aG9WRENTX3A1MjZKdHdJbUVIdTEzd2xabnQ2TUk5R0xTd2J1dkNKQTUwbjhhN1NHMnFxWmlDVThiU1dBN1BNVG94cUZiV2U2UVNEdkhEVi1rNWxTUEZPVHpmSHNFNGFDNjh30gGcAUFVX3lxTE8xMWNfbGtKS1k0MzY0TkVPRmJNUmlKdy1yNHlfV1dlWmVrTkFpRFNGMS1kT1F3Z3VHOEZicENpRk55Y0lPaGNDWXpjV1VwTUtub3o1YWF1NWJWSnNtXy1CV3cwQk9wYW9fV3BYYTVxbGlmZVU2TFVoSHBJU1hsR2l1WmgwS3lxRmNUTkNFeWZqQUZqMHVvSUFqTTZtZQ?oc=5",
       "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM0NCcktjWVBsU1pWMUVpVm5CVWhxVVBUUjhwYWFSY0xmUTVyVTFLUGtINEVzc1JPRjI0ZWNuMDFTRnJvX3V3Q0Y3N1ZVeWJuMFB5Y1hqQkd0T29MRldiZl9mVS1wVExhX1BIUUg4NE54REV4Yi13OXlLaVdGTzk5S2FYN2lqWEM3ajY1WmhELTZYTkJ3QUJFU0tVUVdSQ0U2dktLUzh1NmFHZ1h6VDFiZUFxZ0NDc3Zua0w2eDA2S3BTbmtaeEEwcU1IQk1fS2RNLXExRFdBajdlXzllS29UanJHY2xhSHQwdHdlRnF1WllYTzBpVVdPNlk2bm1Ta1NtdFZIbdIBigJBVV95cUxOV0VEV21FZkl2VnNlWVFrTlNqd3RVdFlsVzZvNjdHMDh2d2dpbDY3TXZ5cEpfRHFHYktnWTBzalhzeXdVWVNMVmtJall5SEZ6VFdYRWZwNzk4b3gxR2dfZFZNb2tFZU1PRmlYYmQwQ2FvQzhQUmI2TGJwODZyOFQyQk5wS29raEFZT0NrV0RadUhZRTdDWkpiT01ydFJtS3FhaU9fS3BsVHRwVlZGU3UwZllTdXBReEVMZ20zRnpIZFRSNDRzc0hGZEtvS3pqNW9NNXk0Z1N0NlBNd2l4U2thMllVb0FsaUlteDk5QzBKRFQ3azlLcE5nWUt4dnMtV0E0RVA2NkJhYWJtZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 808,
     "propuesta": "2026-12-18T07:04:33.407729+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-18T07:04:33.407754+00:00"
+    "aprobada": "2026-12-18T07:04:33.407754+00:00",
+    "instagram_id": "17885340678548446",
+    "publicada": "2026-12-18T08:52:51.279542+00:00",
+    "facebook_id": "1737457244678574"
   },
   "9c34493a4f": {
     "publicable": true,
