@@ -6733,7 +6733,7 @@
     "imagen": "publicaciones/2026-12-17/8bb28b6f3e.png",
     "historia": "publicaciones/2026-12-17/8bb28b6f3e-historia.png",
     "reel": "publicaciones/2026-12-17/8bb28b6f3e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/economia/empresas/balearia-canarias-incorpora-cinco-empresas-canarias-socios-20261217152324-nt.html",
       "https://www.eldiario.es/canariasahora/economia/cinco-empresas-canarias-incorporan-balearia_1_13744396.html",
@@ -6743,12 +6743,15 @@
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQkdKR0hwV2taZjcwMkhfMXRiNng3RG0wWG94WlNkYzA2b0J4TS1XSFhxWjJUOWRxanR2TzVJMU0xMVVEOWNzVm9oTTBYR085QWlDZERqWHhrMmp1UjFqZ0FqTmlUVjdjZW4wSzZEMWhkVXVja2hFdU5DOUJfbnJqSUhDQjMyUQ?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMnZGZlUxNXhXU2U4Z2tYcmlrakhuQ3l0MDY0VDF4WnVWblZZWFVwR1VTbHhmZ0dOMV9MMUcxRDRjSXdnbzNzZzFSbzFXd2hRQWdsVlY5MTFDaUdXMV9hMkFTQzBveFVQVTJsSjZfX3E2MnhBMEVFa0hEanlXUF8wUjdLNFRRZTZfRThBVmRKSl9GYkpjeXFvQlpacnAwR3VOUDVneWRlQkR5QzlKTTlIWDNhVjNNUVZMdlIxY3dZSUxqd9IBxwFBVV95cUxQSlc2aEplNndJUWFDY3lBX2hvM3RNbmhPYzJVekFqcDBTN1ZvM2RVX1B2UHVGVTU3Q0pnUjdOQ0RyM21UWHY0d18yWlBtMXU2NGZBTkVkdEVpaDFrNlEwcFRTSXlrZGt6ZmdUNkY3SmhUOTNTR0FwMkFWbFdsbzhfNDV5NEJqeDd5VXBobk9WYl9yaWc5empJYWNwNG5jZkNmSzJGMVRBaDFaZk9URkdJTnh1LXItcHlqcllCdG1BZWJTZERFclpV?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 797,
     "propuesta": "2026-12-17T17:05:00.975224+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-17T17:05:00.975249+00:00"
+    "aprobada": "2026-12-17T17:05:00.975249+00:00",
+    "instagram_id": "18125216950968158",
+    "publicada": "2026-12-18T15:46:45.416903+00:00",
+    "facebook_id": "1819847233477013"
   },
   "56c7ce0af6": {
     "publicable": true,
