@@ -6920,7 +6920,7 @@
     "imagen": "publicaciones/2026-12-18/df786ecf8f.png",
     "historia": "publicaciones/2026-12-18/df786ecf8f-historia.png",
     "reel": "publicaciones/2026-12-18/df786ecf8f-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-suc-presenta-la-campana-una-navidad-con-pequenos-grandes-consejos/",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2NyMWZNcll1R2VJOFQ0d2hucERvVGVINWhkR3EwMEhTY2lQZmN4NnBsa0pRNGdxejNraEdkaGR2TkJDcTZjV1B0cTB3SnlENk1WQTZ3aG9vUWtGU3ZvSkVBTTRGVGJvOTV2QVdrTzl3QVA5Q3ZyemRodHpJS0hsTHAtYl9jVlkzZnduSkRqWkg4azlzWDZEOGI5VkhoZ1k?oc=5",
@@ -6928,12 +6928,15 @@
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMG1CNnlwci1NZUV5YVpoRVhhenVva3RJODYxNDFhSmpUVElqWE4zMEw1cXRyNUNzV3RybmdVanZKbGhsOWV0RjJOWFVjQWtwQWFVVEd3NTd0eTJQYnpUeEp4OWtwQVJ6LWhyQXJCTXNKVU45LWlDekE2bzkxbHI0LWlxYkpKanZwYVBpN24zNUtKN01NQXZWelIzcjVqTW5OdlNzZHlR?oc=5",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3NqR0V4YlZyemUzZ05UVHpwbU01VmRMUU5lZzhNSndIalpOZGE2aW5pa2xyWVg5clZWVHB3YXZzektQOE0zTzRKSi0zeHZYUmZ2NmxhWUxQSnN1N21tVndiRnV6SkdxNm1rajFyVy1ucUdsa082UlY3TTNrYzBZbDBURmJacU4well1dU1fOWd5Q2M0RWxuTUhPNi1OcngxWTFmVA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 816,
     "propuesta": "2026-12-18T09:03:29.532094+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-18T09:03:29.532115+00:00"
+    "aprobada": "2026-12-18T09:03:29.532115+00:00",
+    "instagram_id": "18148714039614269",
+    "publicada": "2026-12-18T18:42:07.994100+00:00",
+    "facebook_id": "1737313904666873"
   },
   "05cef7e839": {
     "publicable": true,
