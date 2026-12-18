@@ -24,7 +24,33 @@ function cielo(tipo, t) {
   const [a, b] = CIELOS[tipo] || CIELOS.dia;
   const gr = g.createLinearGradient(0, 0, 0, 1300); gr.addColorStop(0, a); gr.addColorStop(1, b);
   g.fillStyle = gr; g.fillRect(0, 0, W, H);
-  if (tipo === 'noche' || tipo === 'oscuro') estrellas(t, tipo === 'noche' ? 70 : 25);
+  if (tipo === 'noche' || tipo === 'oscuro') { estrellas(t, tipo === 'noche' ? 70 : 25); fugaz(t); }
+  else { nubes(t, tipo); if (tipo === 'dia' || tipo === 'amanecer' || tipo === 'tarde') pajaros(t); }
+}
+function nubes(t, tipo) {
+  const color = tipo === 'gris' ? 'rgba(80,80,95,.55)' : tipo === 'tarde' || tipo === 'amanecer' ? 'rgba(255,225,200,.7)' : 'rgba(255,255,255,.85)';
+  for (let i = 0; i < 4; i++) {
+    const x = ((azar(i + 40) * W + t * (12 + i * 6)) % (W + 500)) - 250, y = 180 + azar(i + 50) * 420, s = .7 + azar(i + 60) * .8;
+    g.fillStyle = color; g.beginPath();
+    g.ellipse(x, y, 130 * s, 42 * s, 0, 0, 7); g.ellipse(x - 70 * s, y + 10 * s, 80 * s, 32 * s, 0, 0, 7); g.ellipse(x + 60 * s, y - 18 * s, 90 * s, 40 * s, 0, 0, 7); g.fill();
+  }
+}
+function pajaros(t) {
+  g.strokeStyle = 'rgba(30,30,40,.7)'; g.lineWidth = 5; g.lineCap = 'round';
+  for (let i = 0; i < 4; i++) {
+    const x = ((t * 60 + i * 70 + azar(i + 70) * 200) % (W + 200)) - 100, y = 330 + i * 28 + Math.sin(t * 2 + i) * 15, a = Math.sin(t * 10 + i) * 10;
+    g.beginPath(); g.moveTo(x - 22, y - a); g.quadraticCurveTo(x - 10, y - 8, x, y); g.quadraticCurveTo(x + 10, y - 8, x + 22, y - a); g.stroke();
+  }
+}
+function fugaz(t) {
+  const k = (t % 4) / 1.2; if (k > 1) return;
+  const x = 200 + k * 600, y = 150 + k * 260; const gr = g.createLinearGradient(x - 160, y - 70, x, y);
+  gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(1, `rgba(255,255,255,${1 - k})`);
+  g.strokeStyle = gr; g.lineWidth = 5; g.beginPath(); g.moveTo(x - 160, y - 70); g.lineTo(x, y); g.stroke();
+}
+function brasas(x, y, t, n = 14, ancho = 120) {
+  for (let i = 0; i < n; i++) { const k = (t * .7 + azar(i + 90)) % 1; g.fillStyle = `rgba(255,${120 + i * 8},40,${1 - k})`;
+    g.beginPath(); g.arc(x + (azar(i) - .5) * ancho + Math.sin(t * 3 + i) * 20, y - k * 300, 5 * (1 - k) + 2, 0, 7); g.fill(); }
 }
 function estrellas(t, n) {
   for (let i = 0; i < n; i++) {
@@ -43,6 +69,9 @@ function mar(y, t, c1, c2) {
     for (let x = -40; x < W + 40; x += 20) { const v = yy + Math.sin(x / 70 + t * 2 + r) * 8; x < -30 ? g.moveTo(x, v) : g.lineTo(x, v); }
     g.globalAlpha = .35; g.stroke(); g.globalAlpha = 1;
   }
+  g.fillStyle = 'rgba(255,255,255,.7)';
+  for (let i = 0; i < 18; i++) { const xx = (azar(i + 200) * W + t * 25 * (1 + i % 3)) % W, yy = y + 30 + azar(i + 300) * 700;
+    const v = Math.sin(t * 2 + i) * .5 + .5; g.beginPath(); g.ellipse(xx, yy, 28 * v + 6, 5, 0, 0, 7); g.fill(); }
 }
 function colina(puntos, color) {
   g.fillStyle = color; g.beginPath(); g.moveTo(puntos[0][0], puntos[0][1]);
@@ -94,7 +123,7 @@ function teide(x, y, s, t, conHumo) {
 function volcan(x, y, s, t, conHumo) {
   g.fillStyle = '#5A3A2E'; g.beginPath(); g.moveTo(x - 300 * s, y); g.lineTo(x - 70 * s, y - 260 * s); g.lineTo(x + 70 * s, y - 260 * s); g.lineTo(x + 300 * s, y); g.fill();
   if (conHumo) {
-    humo(x, y - 265 * s, s, t);
+    humo(x, y - 265 * s, s, t); brasas(x, y - 270 * s, t, 16, 140 * s);
     g.fillStyle = '#FF6B1A'; g.beginPath(); g.moveTo(x - 30 * s, y - 258 * s); g.quadraticCurveTo(x - 90 * s, y - 120 * s, x - 150 * s, y); g.lineTo(x - 90 * s, y); g.quadraticCurveTo(x - 20 * s, y - 120 * s, x + 20 * s, y - 258 * s); g.fill();
   }
 }
@@ -115,6 +144,7 @@ const FONDOS = {
 function personaje(o, t, x, y) {
   const s = o.s ?? 1.4, andando = o.andar, paso = andando ? Math.sin(t * 8) * 18 : 0;
   const bote = andando ? Math.abs(Math.sin(t * 8)) * 6 : Math.sin(t * 2 + x) * 3;
+  g.fillStyle = 'rgba(0,0,0,.22)'; g.beginPath(); g.ellipse(x, y + 60 * s, 60 * s, 14 * s, 0, 0, 7); g.fill();
   g.save(); g.translate(x, y - bote * s); g.scale(s * (o.dir || 1), s); g.lineCap = 'round';
   const piel = o.piel || '#B97A50', brazo = o.piel ? o.piel : '#A06A45';
   g.strokeStyle = o.piernas || '#8A5A3B'; g.lineWidth = 16; g.beginPath(); g.moveTo(-14, -10); g.lineTo(-14 - paso, 60); g.moveTo(14, -10); g.lineTo(14 + paso, 60); g.stroke();
@@ -138,10 +168,24 @@ function personaje(o, t, x, y) {
   if (o.sombrero === 'bicornio') { g.fillStyle = '#111'; g.beginPath(); g.ellipse(0, -238, 70, 22, 0, Math.PI, 0); g.fill(); g.fillStyle = AM; g.fillRect(-4, -258, 8, 18); }
   if (o.sombrero === 'casco') { g.fillStyle = '#9AA3AD'; g.beginPath(); g.arc(0, -222, 44, Math.PI, 0); g.fill(); g.fillRect(-56, -224, 112, 8); }
   if (o.sombrero === 'capucha') { g.fillStyle = o.ropa || '#6B5B4B'; g.beginPath(); g.arc(0, -205, 50, Math.PI * .95, Math.PI * 2.05); g.fill(); }
-  g.fillStyle = '#1B120C'; g.beginPath(); g.arc(14, -200, 5, 0, 7); g.arc(-8, -200, 5, 0, 7); g.fill();
-  g.strokeStyle = '#5A2E1E'; g.lineWidth = 4; g.beginPath();
-  if (o.cara === 'triste' || o.brazos === 'miedo') g.arc(4, -176, 10, Math.PI + .3, -.3); else g.arc(4, -186, 10, .2, Math.PI - .2);
+  const cara = o.cara || (o.brazos === 'miedo' ? 'miedo' : 'alegre');
+  const parpadeo = ((t + azar(Math.round(x)) * 3) % 3.2) < .12;  // cada ~3 s, a destiempo entre personajes
+  g.fillStyle = '#1B120C';
+  if (parpadeo) { g.fillRect(8, -201, 12, 3); g.fillRect(-14, -201, 12, 3); }
+  else { const r = cara === 'miedo' || cara === 'sorpresa' ? 7 : 5; g.beginPath(); g.arc(14, -200, r, 0, 7); g.arc(-8, -200, r, 0, 7); g.fill();
+    g.fillStyle = '#fff'; g.beginPath(); g.arc(15.5, -202, 1.8, 0, 7); g.arc(-6.5, -202, 1.8, 0, 7); g.fill(); }
+  g.strokeStyle = '#2B1B12'; g.lineWidth = 4; g.beginPath();  // cejas
+  if (cara === 'triste' || cara === 'miedo') { g.moveTo(6, -214); g.lineTo(20, -218); g.moveTo(-2, -214); g.lineTo(-16, -218); }
+  else if (cara === 'enfado') { g.moveTo(6, -218); g.lineTo(20, -213); g.moveTo(-2, -218); g.lineTo(-16, -213); }
+  else { g.moveTo(6, -216); g.lineTo(20, -216); g.moveTo(-2, -216); g.lineTo(-16, -216); }
   g.stroke();
+  g.fillStyle = 'rgba(230,110,110,.35)'; g.beginPath(); g.arc(24, -186, 7, 0, 7); g.arc(-18, -186, 7, 0, 7); g.fill();  // mejillas
+  const boca = o.habla && HABLA ? HABLA : 0;
+  g.strokeStyle = '#5A2E1E'; g.fillStyle = '#5A2E1E'; g.lineWidth = 4; g.beginPath();
+  if (boca > .05) { g.ellipse(4, -182, 9, 3 + 9 * boca, 0, 0, 7); g.fill(); }
+  else if (cara === 'triste' || cara === 'enfado') { g.arc(4, -176, 10, Math.PI + .3, -.3); g.stroke(); }
+  else if (cara === 'miedo' || cara === 'sorpresa') { g.ellipse(4, -180, 7, 9, 0, 0, 7); g.fill(); }
+  else { g.arc(4, -186, 10, .2, Math.PI - .2); g.stroke(); }
   if (o.lanza) { g.strokeStyle = '#6B4226'; g.lineWidth = 8; g.beginPath(); g.moveTo(-60, -260); g.lineTo(-60, 40); g.stroke(); g.fillStyle = '#C9C9C9'; g.beginPath(); g.moveTo(-60, -300); g.lineTo(-72, -258); g.lineTo(-48, -258); g.fill(); }
   g.restore();
 }
@@ -214,6 +258,8 @@ function perro(x, y, t, s, dir) {
   g.restore();
 }
 function hoguera(x, y, t) {
+  brasas(x, y - 40, t, 10, 80);
+  g.fillStyle = 'rgba(255,160,40,.18)'; g.beginPath(); g.arc(x, y - 50, 190 + Math.sin(t * 9) * 8, 0, 7); g.fill();
   g.fillStyle = '#5B3A24'; g.fillRect(x - 60, y - 15, 120, 18);
   for (let i = 0; i < 3; i++) { const h = 110 + Math.sin(t * 10 + i * 2) * 25; g.fillStyle = ['#FF6B1A', '#FFB01A', '#FFE08A'][i]; g.beginPath(); g.moveTo(x - 50 + i * 18, y - 10); g.quadraticCurveTo(x, y - h * (1 - i * .2) - 30, x + 50 - i * 18, y - 10); g.fill(); }
 }
@@ -335,9 +381,12 @@ function vineta() {
 // ---------- escenas ----------
 let GUION = { etiqueta: 'LEYENDAS DE CANARIAS', escenas: [] }, inicios = [], total = 0;
 const FUNDIDO = .6;
-function dibujarEscena(e, t, k) {
+let HABLA = 0;  // 0-1: cuánto abre la boca un personaje con «habla» (según la palabra que suena)
+function dibujarEscena(e, t, k, paralaje) {
   cielo(e.cielo || 'dia', t);
+  g.save(); g.translate(paralaje || 0, 0);
   (e.fondo || []).forEach(f => FONDOS[f.tipo] && FONDOS[f.tipo](f, t));
+  g.restore();
   (SUELOS[e.suelo] || (() => {}))(t);
   (e.objetos || []).forEach(o => {
     const desde = o.desde ?? o.x ?? 540, hasta = o.hasta ?? desde;
@@ -350,9 +399,22 @@ function dibujarEscena(e, t, k) {
 }
 function escena(i, t) {
   const e = GUION.escenas[i], lt = t - inicios[i], k = lt / e.duracion;
-  // golpe de zoom al entrar en la escena y acercamiento lento después
-  const z = 1.10 - .08 * suave(lt / .5) + .06 * k, sx = i % 2 ? -18 * k : 18 * k;
-  g.save(); g.translate(W / 2 + sx, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); dibujarEscena(e, t, k); g.restore();
+  HABLA = 0;
+  if (e.palabras) { const w = e.palabras.find(w => lt >= w.t0 && lt < w.t1); if (w) HABLA = Math.abs(Math.sin((lt - w.t0) / (w.t1 - w.t0) * Math.PI * 2)); }
+  // planos: cada ~3,5 s se alterna plano general y primer plano del personaje (o del objeto) principal
+  const planos = e.rotulo ? 1 : Math.max(1, Math.round(e.duracion / 3.5)), p = Math.min(planos - 1, Math.floor(lt / (e.duracion / planos)));
+  const lp = lt - p * (e.duracion / planos);
+  const foco = (e.objetos || []).filter(o => o.tipo === 'personaje')[Math.floor(p / 2) % Math.max(1, (e.objetos || []).filter(o => o.tipo === 'personaje').length)]
+            || (e.objetos || [])[0];
+  let z = 1.10 - .08 * suave(lt / .5) + .06 * k, cx = W / 2, cy = H / 2;
+  if (p % 2 === 1 && foco) {  // primer plano
+    const d0 = foco.desde ?? foco.x ?? 540, d1 = foco.hasta ?? d0, av = suave((k - (foco.empieza ?? 0)) / ((foco.acaba ?? 1) - (foco.empieza ?? 0)));
+    const fx = d0 + (d1 - d0) * av, fy = (foco.y ?? 1130) - (foco.tipo === 'personaje' ? 230 * (foco.s ?? 1.4) / 1.4 : 120);
+    z = 1.55 + .05 * (lp / 3.5); cx = Math.min(Math.max(fx, W / (2 * z)), W - W / (2 * z)); cy = Math.min(Math.max(fy + 120, H / (2 * z)), H - H / (2 * z));
+  }
+  const sx = (i + p) % 2 ? -18 * k : 18 * k;
+  g.save(); g.translate(W / 2 + sx, H / 2); g.scale(z, z); g.translate(-cx, -cy); dibujarEscena(e, t, k, -sx * 1.5); g.restore();
+  if (p > 0 && lp < .12) { g.fillStyle = `rgba(255,255,255,${.35 * (1 - lp / .12)})`; g.fillRect(0, 0, W, H); }  // corte con destello
   vineta();
   cabecera(GUION.etiqueta);
   if (e.rotulo) rotulo(e.rotulo, k); else if (e.palabras) cinetico(e, lt); else subtitulo(e.texto, k);

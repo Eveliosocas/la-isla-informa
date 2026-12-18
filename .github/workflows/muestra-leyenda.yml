@@ -9,7 +9,7 @@ on:
         default: gara-y-jonay
   push:
     branches: [claude/project-thread-4b6pxr]
-    paths: [.github/workflows/muestra-leyenda.yml, plantillas/leyenda.html]
+    paths: [.github/workflows/muestra-leyenda.yml, plantillas/leyenda.html, config/leyendas.yaml, src/leyendas.py]
 
 jobs:
   muestra:

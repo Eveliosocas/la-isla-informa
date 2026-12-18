@@ -18,32 +18,78 @@
   pie: "Gara, princesa de Agulo, y Jonay, hijo del mencey de Adeje: la leyenda de amor que explica el nombre del Garajonay."
   portada: {cielo: tarde, fondo: [{tipo: sol, x: 540, y: 760, r: 140}, {tipo: gomera, x: 300, y: 1060, s: 1.1}, {tipo: teide, x: 800, y: 1060}], suelo: mar}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 620, r: 120}], suelo: bosque}
-  cierre: "Por eso, la cumbre más alta de La Gomera se llama Garajonay."
+  cierre: "Desde entonces, la cumbre más alta de La Gomera lleva sus nombres: Garajonay. Y dicen que su amor sigue vivo en la niebla del bosque."
   escenas:
-    - voz: "Gara era una princesa de Agulo, en La Gomera. Las jóvenes se asomaban al chorro de Epina, cuyas aguas, decían, mostraban el destino."
+    - voz: "Gara era una princesa de Agulo, en el norte de La Gomera. Era tan hermosa como el mar en calma, y toda la isla hablaba de ella."
       cielo: dia
       fondo: [{tipo: sol}]
       suelo: campo
-      objetos: [{tipo: fuente, x: 680, y: 1080}, {tipo: personaje, x: 330, ropa: "#C8553D", pelo: largo}]
-    - voz: "Un día llegó desde Tenerife Jonay, hijo del mencey de Adeje, para las fiestas de Beñesmer."
+      objetos: [{tipo: personaje, desde: 200, hasta: 480, ropa: "#C8553D", pelo: largo}]
+    - voz: "En la isla había un lugar sagrado: el chorro de Epina. Decían que sus aguas mostraban el destino a quien se asomaba a ellas."
+      cielo: dia
+      fondo: [{tipo: sol}]
+      suelo: campo
+      objetos: [{tipo: fuente, x: 540, y: 1080}]
+    - voz: "Las jóvenes gomeras iban a mirarse en el agua. Si la veían clara, encontrarían el amor. Si la veían turbia, les esperaba la desgracia."
+      cielo: dia
+      suelo: campo
+      objetos: [{tipo: fuente, x: 680, y: 1080}, {tipo: personaje, x: 260, ropa: "#8A6A4A", pelo: largo}, {tipo: personaje, x: 430, ropa: "#4E7FA6", pelo: largo, pelo_color: "#5A3A22"}]
+    - voz: "Cuando Gara se asomó, el agua se volvió oscura. Era un mal presagio: su amor sería como el fuego, que quema todo lo que toca."
+      cielo: gris
+      suelo: campo
+      objetos: [{tipo: fuente, x: 680, y: 1080}, {tipo: personaje, x: 380, ropa: "#C8553D", pelo: largo, cara: triste}]
+    - voz: "Por aquellos días se celebraban las fiestas de Beñesmer, y a La Gomera llegaron invitados desde la isla vecina, Tenerife."
       cielo: dia
       fondo: [{tipo: teide, x: 860, y: 980, s: .8}, {tipo: gomera, x: 150, y: 980, s: .7}]
       suelo: mar
-      objetos: [{tipo: barca, desde: 880, hasta: 320, y: 1120}, {tipo: personaje, desde: 880, hasta: 320, y: 1130, s: 1.1, dir: -1, andar: false}]
-    - voz: "Se enamoraron nada más verse. Pero las aguas de Epina se enturbiaron y el Teide echó humo. Era un mal presagio, y sus familias los separaron."
-      cielo: gris
-      fondo: [{tipo: teide, x: 800, y: 1000, s: .95, humo: true}]
+      objetos: [{tipo: barca, desde: 900, hasta: 360, y: 1120}, {tipo: personaje, desde: 900, hasta: 360, y: 1130, s: 1.1, dir: -1, andar: false}]
+    - voz: "Entre ellos venía Jonay, hijo del mencey de Adeje. Un joven fuerte, valiente y de mirada noble."
+      cielo: dia
+      fondo: [{tipo: sol}]
+      suelo: monte
+      objetos: [{tipo: personaje, desde: 900, hasta: 560, dir: -1, ropa: "#7A4E2D", lanza: true}]
+    - voz: "Gara y Jonay se vieron por primera vez durante las fiestas. Y bastó una sola mirada para que se enamoraran."
+      cielo: tarde
       suelo: monte
       objetos:
-        - {tipo: corazon, x: 540, y: 690, desaparece: .55}
-        - {tipo: personaje, desde: 440, hasta: 300, empieza: .55, acaba: .8, ropa: "#C8553D", pelo: largo, brazos: mano}
-        - {tipo: personaje, desde: 640, hasta: 780, empieza: .55, acaba: .8, dir: -1, brazos: mano}
-    - voz: "Jonay no se rindió. Una noche cruzó el mar a nado, flotando con pieles de cabra infladas, para volver junto a Gara."
+        - {tipo: hoguera, x: 540, y: 1180}
+        - {tipo: personaje, x: 330, ropa: "#C8553D", pelo: largo}
+        - {tipo: personaje, x: 750, dir: -1}
+        - {tipo: corazon, x: 540, y: 620, aparece: .45}
+    - voz: "Pero entonces, al otro lado del mar, el Teide empezó a rugir y a echar fuego. Para los gomeros era la señal: aquel amor traería la ruina."
+      cielo: gris
+      fondo: [{tipo: teide, x: 760, y: 1000, s: 1, humo: true}]
+      suelo: monte
+      objetos: [{tipo: personaje, x: 300, ropa: "#C8553D", pelo: largo, cara: miedo}, {tipo: personaje, x: 480, dir: -1, cara: sorpresa}]
+    - voz: "Las familias decidieron separarlos. Jonay tuvo que volver a Tenerife, y Gara se quedó sola en Agulo."
+      cielo: gris
+      suelo: monte
+      objetos:
+        - {tipo: personaje, desde: 440, hasta: 260, empieza: .3, acaba: .7, ropa: "#C8553D", pelo: largo, brazos: mano, cara: triste}
+        - {tipo: personaje, desde: 640, hasta: 900, empieza: .3, acaba: .8, dir: -1, brazos: mano, cara: triste}
+    - voz: "Pero Jonay no podía olvidarla. Una noche, se ató pieles de cabra infladas a la cintura y se lanzó al mar."
       cielo: noche
-      fondo: [{tipo: luna}, {tipo: gomera, x: 180, y: 1000, s: .8, color: "#173A2A"}, {tipo: teide, x: 900, y: 1000, s: .5}]
+      fondo: [{tipo: luna}, {tipo: teide, x: 820, y: 1000, s: .7}]
       suelo: mar_noche
-      objetos: [{tipo: nadador, desde: 900, hasta: 380, y: 1150}]
-    - voz: "Juntos huyeron al bosque de laurisilva. Rodeados, prefirieron morir unidos antes que vivir separados."
+      objetos: [{tipo: nadador, desde: 960, hasta: 760, y: 1150}]
+    - voz: "Nadó durante horas, en la oscuridad, entre las olas del Atlántico, hasta llegar a la costa de La Gomera."
+      cielo: noche
+      fondo: [{tipo: luna}, {tipo: gomera, x: 180, y: 1000, s: .8, color: "#173A2A"}]
+      suelo: mar_noche
+      objetos: [{tipo: nadador, desde: 900, hasta: 330, y: 1150}]
+    - voz: "Allí encontró a Gara. Y juntos huyeron a lo más alto de la isla, al corazón del bosque de laurisilva."
+      cielo: amanecer
+      suelo: bosque
+      objetos: [{tipo: personaje, desde: 120, hasta: 520, ropa: "#C8553D", pelo: largo}, {tipo: personaje, desde: 20, hasta: 400}]
+    - voz: "Pero los descubrieron. Rodeados, y sin ninguna salida, tuvieron que tomar una decisión."
+      cielo: noche
+      suelo: bosque_noche
+      objetos:
+        - {tipo: personaje, x: 460, y: 1180, ropa: "#C8553D", pelo: largo, cara: miedo}
+        - {tipo: personaje, x: 620, y: 1180, dir: -1, cara: miedo}
+        - {tipo: personaje, desde: -100, hasta: 160, y: 1230, s: 1.2, ropa: "#4A3221", lanza: true, cara: enfado}
+        - {tipo: personaje, desde: 1180, hasta: 920, y: 1230, s: 1.2, dir: -1, ropa: "#4A3221", lanza: true, cara: enfado}
+    - voz: "Abrazados en la cumbre, prefirieron morir unidos antes que vivir separados."
       cielo: noche
       suelo: bosque_noche
       objetos:
@@ -76,8 +122,8 @@
       suelo: monte
       objetos:
         - {tipo: hoguera, x: 540, y: 1150}
-        - {tipo: personaje, x: 330, ropa: "#7A4E2D", brazos: arriba}
-        - {tipo: personaje, x: 750, ropa: "#C8553D", pelo: largo, dir: -1, brazos: arriba}
+        - {tipo: personaje, x: 330, ropa: "#7A4E2D", brazos: arriba, cara: miedo}
+        - {tipo: personaje, x: 750, ropa: "#C8553D", pelo: largo, dir: -1, brazos: arriba, cara: miedo}
     - voz: "Achamán bajó del cielo, luchó contra Guayota, liberó a Magec y tapó el cráter para que el demonio no volviera a salir."
       cielo: amanecer
       fondo: [{tipo: teide, x: 540, y: 1050, s: 1.1}]
@@ -271,7 +317,7 @@
       cielo: oscuro
       fondo: [{tipo: volcan, x: 540, y: 1000, humo: true}]
       suelo: malpais
-      objetos: [{tipo: lava, y: 1000}, {tipo: personaje, desde: 700, hasta: 150, y: 1310, ropa: "#7A4E2D"}, {tipo: personaje, desde: 820, hasta: 280, y: 1310, ropa: "#C8553D", pelo: largo}]
+      objetos: [{tipo: lava, y: 1000}, {tipo: personaje, desde: 700, hasta: 150, y: 1310, ropa: "#7A4E2D", cara: miedo}, {tipo: personaje, desde: 820, hasta: 280, y: 1310, ropa: "#C8553D", pelo: largo}]
     - voz: "Las erupciones duraron casi seis años y cubrieron alrededor de una cuarta parte de la isla."
       cielo: gris
       fondo: [{tipo: volcan, x: 300, y: 1050, s: .7, humo: true}, {tipo: volcan, x: 780, y: 1050, s: .9, humo: true}]
@@ -298,7 +344,7 @@
     - voz: "Lugo lo invitó a negociar la paz. Pero fue una trampa: al acudir, Tanausú y los suyos fueron atacados y capturados."
       cielo: gris
       suelo: monte
-      objetos: [{tipo: personaje, x: 360, ropa: "#4A3221", barba: true, cara: triste}, {tipo: personaje, desde: 950, hasta: 640, sombrero: casco, ropa: "#5C6B7A", dir: -1, lanza: true}]
+      objetos: [{tipo: personaje, x: 360, ropa: "#4A3221", barba: true, cara: triste}, {tipo: personaje, desde: 950, hasta: 640, sombrero: casco, ropa: "#5C6B7A", dir: -1, lanza: true, cara: enfado}]
     - voz: "Lo embarcaron rumbo a Castilla. Según las crónicas, se negó a comer y murió en el mar, repitiendo: vacaguaré, quiero morir."
       cielo: noche
       fondo: [{tipo: luna}]
