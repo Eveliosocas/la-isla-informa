@@ -7078,7 +7078,7 @@
     "imagen": "publicaciones/2026-12-18/63b1d514c4.png",
     "historia": "publicaciones/2026-12-18/63b1d514c4-historia.png",
     "reel": "publicaciones/2026-12-18/63b1d514c4-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/herido-en-la-colision-entre-una-coche-y-una-moto-en-tenerife/",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZkNkYnFrRktOeHp3SXJEUVJmSW9EbzVERzQ3NXJYQkllSkJzbHJGXzJKX3NpSnprYkwtOUN5OTUxQmFyRFpHRzR0dkkwX2NkZV9ROTZEWU5QMG1Ja25iNkNCSFlkd2JWLXhZMS0zNDlBbHkxRldhOE1CVjhrZnRfN3hkN3lZWHo4MVRJVFBoeHJfeHQ2YUNXbV9xajBaRGhaVi01aXFzREJOa2pxZ3RNTnA4b0Z1T3c?oc=5",
@@ -7088,12 +7088,15 @@
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnM1bzg3cDJhcWxUMXROeW9ZZ09HaXRXblVQN0kxdHpIc2xCWTdsUDZyUTZ4eWtYZTY4bzMwQldBUWo0b2VQa18zVi1wMFF6Q295aDZ2N1NXa2JmSGhGY1RxQWcxeHhJYnpnYk44X2d5b2dwOWFrQzI0Y1YwVm1mYnpnN2pVZHNlSDllOGJuaEd4ZmhLU2stTmw5cTZzNmtsOVdSSG5EVEpFLWNvbFRBRG4xMmQ?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGpCRjlmN1k1cDZKYnVxV2Q2ZmhMeHVMTTduZkFVa0kxazBQOVlHT1FXbFpIb0ItRXBmSkdNS08tT2xOdVhPNFVuYXBKYnZDYzNoSEFnOU5MUFlXZjJqeUV0NzYwX1VfTjJnd3kxX0FqV2tXSkVEUk1CVzdfNXl5a1dFdnN3M2ExWGNnMVFJbF94enlBa2dxZmdQbUZZaFBqOEJHWHNhcW5vRlhsbmdCZDFnVWFyODg0NU5GbW5wSTA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 826,
     "propuesta": "2026-12-18T11:03:47.013152+00:00",
     "puntuacion": 34.5,
-    "aprobada": "2026-12-18T11:03:47.013171+00:00"
+    "aprobada": "2026-12-18T11:03:47.013171+00:00",
+    "instagram_id": "18190191841425051",
+    "publicada": "2026-12-18T19:48:06.559517+00:00",
+    "facebook_id": "1902271167873715"
   },
   "9ec5905e28": {
     "publicable": true,
