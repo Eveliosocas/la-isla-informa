@@ -6800,7 +6800,7 @@
     "imagen": "publicaciones/2026-12-18/7969bcb9f5.png",
     "historia": "publicaciones/2026-12-18/7969bcb9f5-historia.png",
     "reel": "publicaciones/2026-12-18/7969bcb9f5-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/vivienda-vacacional-canarias-crecimiento-noviembre-2026/",
       "https://www.eldiario.es/canariasahora/turismo/vivienda-vacacional-vuelve-crecer-canarias-diez-meses-descensos_1_13744069.html",
@@ -6810,12 +6810,15 @@
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWZWOXJUcEw1LXNKN09ZY2NsbU1BZC1oeWxGaWRLaTRDemE2LVFmdDlwNDA2WDJEam5DT1lVZElLNGFFcFNiSUlxZzVNd2V4TEhndFRzblhDcEdsandIbmVHcV92Y0thaWVtaXEyaEZKZV9BT2JDM1R5eWM4RWlMWmlDQ2lQWDNFOWp2SzBDMGdNVVRLRkE0TXE1aG1udHExRG5Bd1o3T3NpRGUyWWtIYkh2MnRySWd5elBtMVQxYU10SGPSAcgBQVVfeXFMUEt0Zkg1emNrSEtKbEpqc0xBdVlITkxiS2dJb05Oc3JkTGQyZDNtNk9NRU5SeHpGZHNFdVMzUVE4SmlLT1lLM2VabUhLUjdsNVhiczZJTENGOWhmcV92YzhUN252ZVdlTFR2Z1ZUNEw3M3hCckhOdTFzZS1UZEpBTTdVLXZadmZ4OWhpUF91cjV3ZG4ydWpVMTN3eHFJWGh2MmNvMXlKYkU0SDhyTy0za0pCamEtd2JwTkpseDAwSXhtZUx6cTVwcFg?oc=5",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rMUNfaEp0T0ZwaVM0WFlwNUMxbkJEUDJESFlER3pXT1k3QnltZ0NLZnh6d1RpUzBtY3FwR1ltSV9PUk12UzVsX3JWZ1lLWVpRSXNtRlFUa29UTG1Ja2tnSlVvNUtEc3BSTlNNOHN0UUh5YVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 810,
     "propuesta": "2026-12-18T07:04:34.642273+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-18T07:04:34.642299+00:00"
+    "aprobada": "2026-12-18T07:04:34.642299+00:00",
+    "instagram_id": "17936099475431621",
+    "publicada": "2026-12-18T17:13:14.184281+00:00",
+    "facebook_id": "2558985638240032"
   },
   "1580cec4db": {
     "publicable": true,
