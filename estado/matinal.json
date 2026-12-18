@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-17",
-  "estado": "publicado",
-  "preparado": "2026-12-17T08:00:18.409232+00:00",
-  "portada": "publicaciones/2026-12-17/matinal.png",
+  "fecha": "2026-12-18",
+  "estado": "preparado",
+  "preparado": "2026-12-18T08:00:51.424788+00:00",
+  "portada": "publicaciones/2026-12-18/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-17/cda556d22e.png",
-    "publicaciones/2026-12-17/2b49c63c73.png",
-    "publicaciones/2026-12-16/05165fcd05.png",
-    "publicaciones/2026-12-16/84d5a59df3.png",
-    "publicaciones/2026-12-16/960d57e81b.png"
+    "publicaciones/2026-12-18/72db82fff2.png",
+    "publicaciones/2026-12-18/72e3daebe0.png",
+    "publicaciones/2026-12-18/fcc5b691b5.png",
+    "publicaciones/2026-12-18/9c34493a4f.png",
+    "publicaciones/2026-12-17/ec9e2efd30.png"
   ],
   "titulares": [
-    "Hombre de 51 años, grave tras un ahogamiento en Cofete",
-    "Canarias amplía a 46,88 millones los programas de formación y empleo",
-    "Silvio Rodríguez dará dos conciertos en Canarias en julio de 2027",
-    "El Cabildo de Fuerteventura presenta un presupuesto de 191,4 millones",
-    "Cinco detenidos en Tenerife por una estafa de 1,4 millones a un belga"
-  ],
-  "instagram_id": "18482509393140220",
-  "facebook_id": "1390198787520133_122108388555575456"
+    "El CD Tenerife se clasifica para los octavos de la Copa del Rey",
+    "Canarias reclama en Bruselas un Posei autónomo y con más financiación",
+    "Prisión provisional para un funcionario de la DGT en La Palma",
+    "Rescatan a 48 migrantes en una neumática al este de Lanzarote",
+    "La Aemet prevé lluvias, bajada de temperaturas y heladas en Canarias"
+  ]
 }
