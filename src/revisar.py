@@ -89,13 +89,8 @@ def fijar_proxima() -> None:
 
 
 def elegir_formato(pendientes: dict, p: dict) -> str:
-    """Más vídeos que imágenes: Reel, salvo que las dos últimas publicaciones ya fueran Reels."""
-    if not REELS_NOTICIAS or not p.get("reel"):
-        return "imagen"
-    ultimas = sorted((x for x in pendientes.values() if x["estado"] == "publicada"), key=lambda x: x["publicada"])[-2:]
-    if len(ultimas) == 2 and all(x.get("formato") == "reel" for x in ultimas):
-        return "imagen"
-    return "reel"
+    """En el muro, siempre vídeo (Reel) si existe; en imagen solo si falta el vídeo o REELS_NOTICIAS=no."""
+    return "reel" if REELS_NOTICIAS and p.get("reel") else "imagen"
 
 
 def islas_hoy(pendientes: dict) -> set[str]:
