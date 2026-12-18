@@ -7629,7 +7629,7 @@
     "imagen": "publicaciones/2026-12-18/72db82fff2.png",
     "historia": "publicaciones/2026-12-18/72db82fff2-historia.png",
     "reel": "publicaciones/2026-12-18/72db82fff2-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/fc-andorra-cd-tenerife/",
       "https://elpais.com/deportes/futbol/2026-12-17/tenerife-sporting-y-athletic-se-meten-en-los-octavos-de-copa.html",
@@ -7660,12 +7660,15 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUdDOGpLX1gxQ3VURnA0M0xScEVBOE5fSmJ0OUlxeWM3ZTRaYzVSRE5pdFZFZko3RzJQZmRidHBhSXpkdGRSZ0p2TksxamZGaFFnMTlHRmxZT2tJQ21YOXdERl96bU9SS3BYZWhGTXY0dlNpSTJDZjBoMFdnTG5xTHlUVFRyVVNpZUhZaVlTQXJVZ3FuUWtsUmQ0NjVQMHVUT0tIVXRTRTEwT3FNaEHSAbMBQVVfeXFMT2h6dXFxbEt0MFB0X2ZKVGR6ZXVmaW9vRldTMGVOU3YtZ3RyS0doQi1nMWxrYkxVOW5odHBUUGtfQVVjOHZRMms0T0F1SV9TeWI4WF9ubE9QcDZISDA3SjdUUldMdFNYaTFtQ1BkT2tGelRZeFUyQS1lbnp1dTFBT2xHdC1PSzFZandCWVhsdHZ2SVVzblZpdDFKWGptUU1aX0tWVDZZVXdteEhseWdqc2VRWVE?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUdDOGpLX1gxQ3VURnA0M0xScEVBOE5fSmJ0OUlxeWM3ZTRaYzVSRE5pdFZFZko3RzJQZmRidHBhSXpkdGRSZ0p2TksxamZGaFFnMTlHRmxZT2tJQ21YOXdERl96bU9SS3BYZWhGTXY0dlNpSTJDZjBoMFdnTG5xTHlUVFRyVVNpZUhZaVlTQXJVZ3FuUWtsUmQ0NjVQMHVUT0tIVXRTRTEwT3FNaEHSAbMBQVVfeXFMT2h6dXFxbEt0MFB0X2ZKVGR6ZXVmaW9vRldTMGVOU3YtZ3RyS0doQi1nMWxrYkxVOW5odHBUUGtfQVVjOHZRMms0T0F1SV9TeWI4WF9ubE9QcDZISDA3SjdUUldMdFNYaTFtQ1BkT2tGelRZeFUyQS1lbnp1dTFBT2xHdC1PSzFZandCWVhsdHZ2SVVzblZpdDFKWGptUU1aX0tWVDZZVXdteEhseWdqc2VRWVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 806,
     "propuesta": "2026-12-18T07:04:31.843778+00:00",
     "puntuacion": 54.0,
-    "aprobada": "2026-12-18T07:04:31.843804+00:00"
+    "aprobada": "2026-12-18T07:04:31.843804+00:00",
+    "publicada": "2026-12-18T08:04:19.828099+00:00",
+    "instagram_id": "18130418810515381",
+    "facebook_id": "1448552337058958"
   },
   "72e3daebe0": {
     "publicable": true,

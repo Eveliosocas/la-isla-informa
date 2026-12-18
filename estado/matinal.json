@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-18",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-18T08:00:51.424788+00:00",
   "portada": "publicaciones/2026-12-18/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Prisión provisional para un funcionario de la DGT en La Palma",
     "Rescatan a 48 migrantes en una neumática al este de Lanzarote",
     "La Aemet prevé lluvias, bajada de temperaturas y heladas en Canarias"
-  ]
+  ],
+  "instagram_id": "17999334878847710",
+  "facebook_id": "1390198787520133_122108996997575456"
 }
