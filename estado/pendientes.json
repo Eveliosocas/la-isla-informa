@@ -7420,7 +7420,7 @@
     "imagen": "publicaciones/2026-12-18/437e4a74eb.png",
     "historia": "publicaciones/2026-12-18/437e4a74eb-historia.png",
     "reel": "publicaciones/2026-12-18/437e4a74eb-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/Deportes/futbol/vuyst-conduce-tenerife-octavos-copa-rey_1_13745439.html",
       "https://elpais.com/deportes/futbol/2026-12-17/tenerife-sporting-y-athletic-se-meten-en-los-octavos-de-copa.html",
@@ -7439,12 +7439,15 @@
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMl93emtWeXcyVTRiN1hzVzg0OXAtTWNQM0V1ekx6dVQyVlZFNDRSOEk4clRkLUZkTzY5U0t1TkwzYUxsYzZla1JidE9jeFMyWGNjVzlEQUZ2UnBWbkZ3WnkzM2ZZQkM4Ukh1WC1FQTR6UnExcl9FVlNzWVg1eGZuWkYxNkY3TWFUMXhIR0Q5dE5wcXlXM2VieUVhRDBhVDNjdTFLM1lqX0gtLTdpUkw3d1VqYXQzVFRKV3hPTExGQ1N0QdIB1gFBVV95cUxQUXRjRXBvaVVYdERmaS01RTBHRjREVDZwdkRsMU1nRUxQTGliaWtqWm5SemtCVm4wNkNJMF9VcWw0QTNfbmxVTDllbWhMUXdQQ19SWFhwaTJma2NLMU5hNHg3d3J6Mmg4dE5RMTlTOGVrSC1hM195TVRzaHdnM1RMYzZlOHptZm1KSlRXVHhWUjNWbGZ3elhDRklleG52d3c3NjhDeVNJaDNvd3ViUkJEd21CLTgtN3NGLVJ2YlFGeThMTGJmWS1UWGtzTUhNMDkzQXZhRV9R?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUdDOGpLX1gxQ3VURnA0M0xScEVBOE5fSmJ0OUlxeWM3ZTRaYzVSRE5pdFZFZko3RzJQZmRidHBhSXpkdGRSZ0p2TksxamZGaFFnMTlHRmxZT2tJQ21YOXdERl96bU9SS3BYZWhGTXY0dlNpSTJDZjBoMFdnTG5xTHlUVFRyVVNpZUhZaVlTQXJVZ3FuUWtsUmQ0NjVQMHVUT0tIVXRTRTEwT3FNaEHSAbMBQVVfeXFMT2h6dXFxbEt0MFB0X2ZKVGR6ZXVmaW9vRldTMGVOU3YtZ3RyS0doQi1nMWxrYkxVOW5odHBUUGtfQVVjOHZRMms0T0F1SV9TeWI4WF9ubE9QcDZISDA3SjdUUldMdFNYaTFtQ1BkT2tGelRZeFUyQS1lbnp1dTFBT2xHdC1PSzFZandCWVhsdHZ2SVVzblZpdDFKWGptUU1aX0tWVDZZVXdteEhseWdqc2VRWVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 825,
     "propuesta": "2026-12-18T11:03:46.264593+00:00",
     "puntuacion": 43.0,
-    "aprobada": "2026-12-18T11:03:46.264614+00:00"
+    "aprobada": "2026-12-18T11:03:46.264614+00:00",
+    "instagram_id": "18114800962908235",
+    "publicada": "2026-12-18T13:54:04.921092+00:00",
+    "facebook_id": "1157983970466864"
   },
   "63b1d514c4": {
     "publicable": true,
