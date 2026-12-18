@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-17",
-  "estado": "publicado",
-  "preparado": "2026-12-17T20:00:08.553135+00:00",
-  "portada": "publicaciones/2026-12-17/resumen.png",
+  "fecha": "2026-12-18",
+  "estado": "preparado",
+  "preparado": "2026-12-18T20:00:24.439684+00:00",
+  "portada": "publicaciones/2026-12-18/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-17/cda556d22e.png",
-    "publicaciones/2026-12-17/2b49c63c73.png",
-    "publicaciones/2026-12-17/63c0e3e7b9.png",
-    "publicaciones/2026-12-17/0f6d602fde.png",
-    "publicaciones/2026-12-16/05165fcd05.png"
+    "publicaciones/2026-12-18/72db82fff2.png",
+    "publicaciones/2026-12-18/72e3daebe0.png",
+    "publicaciones/2026-12-18/c6d8823a49.png",
+    "publicaciones/2026-12-18/63b1d514c4.png",
+    "publicaciones/2026-12-18/1580cec4db.png"
   ],
   "titulares": [
-    "Hombre de 51 años, grave tras un ahogamiento en Cofete",
-    "Canarias amplía a 46,88 millones los programas de formación y empleo",
-    "El Cabildo de Fuerteventura presupuesta 191,4 millones para 2027",
-    "Bruselas aprueba un nuevo reglamento que amplía las ayudas a Canarias",
-    "Silvio Rodríguez dará dos conciertos en Canarias en julio de 2027"
-  ],
-  "instagram_id": "18140353915660970",
-  "facebook_id": "1390198787520133_122108833467575456"
+    "El CD Tenerife se clasifica para los octavos de la Copa del Rey",
+    "Canarias reclama en Bruselas un Posei autónomo y con más financiación",
+    "Sanidad da por erradicado el mosquito Aedes aegypti en Piletas",
+    "Herido un hombre en la colisión de un coche y una moto en Santa Cruz",
+    "La Aemet prevé lluvias, bajada de temperaturas y posibles heladas"
+  ]
 }
