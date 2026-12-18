@@ -105,8 +105,8 @@ cupo se reparte a lo largo del día. El resto sale solo en historias de Instagra
 Facebook. Los carruseles de las 8:00 y las 20:00 y la encuesta van aparte. Se cambia con la variable
 `MAX_MURO_DIA`.
 
-Las noticias del muro salen siempre en vídeo (Reel); el resto, como historia. Para que las del muro
-salgan en imagen, poner la variable `REELS_NOTICIAS=no`.
+Las noticias ya no se publican como Reel (ni se generan sus vídeos): salen como imagen en el muro o
+como historia. Para volver a los Reels de noticias, poner la variable `REELS_NOTICIAS=si`.
 
 ## Cambiar ajustes
 

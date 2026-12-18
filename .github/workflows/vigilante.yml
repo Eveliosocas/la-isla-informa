@@ -47,7 +47,7 @@ jobs:
           ENCUESTA_HORA: ${{ vars.ENCUESTA_HORA || '12' }}
           INFORME_SEMANAL: ${{ vars.INFORME_SEMANAL || 'si' }}
           MAX_MURO_DIA: ${{ vars.MAX_MURO_DIA || '3' }}
-          REELS_NOTICIAS: ${{ vars.REELS_NOTICIAS || 'si' }}
+          REELS_NOTICIAS: ${{ vars.REELS_NOTICIAS || 'no' }}
         run: |
           git config user.name "La Isla Informa"
           git config user.email "actions@users.noreply.github.com"
