@@ -6538,7 +6538,7 @@
     "imagen": "publicaciones/2026-12-17/8963d75b55.png",
     "historia": "publicaciones/2026-12-17/8963d75b55-historia.png",
     "reel": "publicaciones/2026-12-17/8963d75b55-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE01b1dlR3pjYWhSS2hvbFBUYjl5SU1MUEp5RUxFaVpPeU1iNlU3Mzl0c1dPOXhLRzAwdDhMUVRZUDZLLTlzUUM2TmkybGExUUhKVl9JdjlLUzh1VGxCa1ZkaUJXLThsa3JqWEV2RUNnQS1TU1BKYWfSAXtBVV95cUxPd0pmUnBvbkNRRjNKLVFVSnluODNNRnFaQlZkU2tLdWpsWDRJakpCaDlyQ09QTE1NNDZNamFONnpyS01jenpIUm9neDZnYmpPU0lEd1dvdkxFY2VZRFE4WVlOQUlmdUxrZ0NGTTIwUmo4cVBPaFEtUkFKaUU?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTRBTjNYa292bGk0ZHRLbTZlU1VoV1RSQklqazFnczlsak16bmJYUXRLNVF6NTJaTGR2aFpady1ZdXlzN3FIVG1IeXhUa2pEcFFmaTlsR1VnOXlxMm4tY2V4aTJiNFEtc0tsVGl3VmIyc01NNEMzbWhHeS0tY1BxMjdLOGNLaWpKaFlQUnJxOA?oc=5",
@@ -6549,12 +6549,15 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbGl4aHA0d0hRY0dwbUw4elBMb3AxM0lFV0FaNjRNR05YVms3YmIxV29sakJMLV9WSWVBYm5jS0pPN25EaC0tazA5S04xUTRRazk5cDV1X28zUE14ajVzeXp5TDRoZFA1UERRb21LSHBmc1ZmQlMwVkRMdG9adTJmT0lGLWExcDRWU0UtdWxQTXd4cEpGQWtYVVU4TDVheHZLeHdFOTlaT0JCSjJiNjFvdVQ1Q3JNSDBONFNTanZ1YzBlTFViTXQ5RExPMHRab3JmZW1kV2VZM3JrelVMVFE?oc=5",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEplZTdWRG96dERfSmxORnVGUmF5ellqMWtoQk04NDBORlRQYi00YWVEeWlOWjF6alBpcDNUMjVDTnY3UnRPU0dtdXdIY1ZibzQ0Tmc0b3RxcVNxTHJlem5oMkJQSkdvMW9HMERYZkRObkNhUTF6MTdhZUxYcGxHRUNWMjdlbGZtaktJZ2JNa2dIbVQ3dVJ1WGltallvQVIzLUluWWlXejJGQUNZ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 787,
     "propuesta": "2026-12-17T15:12:50.106473+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-17T15:12:50.106496+00:00"
+    "aprobada": "2026-12-17T15:12:50.106496+00:00",
+    "instagram_id": "18139878154707878",
+    "publicada": "2026-12-18T15:11:04.953442+00:00",
+    "facebook_id": "1202851645758850"
   },
   "0f52d9e50c": {
     "publicable": true,
