@@ -6839,7 +6839,7 @@
     "imagen": "publicaciones/2026-12-18/1580cec4db.png",
     "historia": "publicaciones/2026-12-18/1580cec4db-historia.png",
     "reel": "publicaciones/2026-12-18/1580cec4db-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/aemet-confirma-cambio-tendencia-canarias-comenzado-heladas-20261218070000-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/tiempo-canarias-18-diciembre-lluvias-heladas/",
@@ -6851,12 +6851,15 @@
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWE0RzRPQ3NMSFBjWldLS1NtcTFyS01pa01lQmN6R09LSWd0RmdWWWd1LWgzNlJkSEt6b29mdDYyY3ZzdndyMndYWFJLZWYwUWg4c1B5X2RUb0w4MmxsVzVXS0NpMkFobFMwc3lpNy1kcWxUd1lrb21MVjMzNGM4R2lHandxM01ZT2dmMk5oZVZDVFJaWWhvVFc1VXpvOWFwNGM4Y1FvTnU0TWZsZEVGMkg0TEVTZ9IBuwFBVV95cUxNUUJWYU9NOWZXZ2hVR09wckJNenFhQTg3R2dtT0lZREFSdlpxeDJZeFVJZGZDc0djMnFJS0xjRkVlMDlvd2loU2I5ZW9fNmFGenI5NnRwVHFzSGhVd1JCVXZ3U1hWR3FPT1JNUVBUd0Fva1VoWUF3aWxYaHRJbE8yajlzUlIxRU5UNkduRGZza0dfaTJ1TXh2VHhycURLVzdPQzVRdnNfYU9Hd0YtNGZmNGN2ZkhlbGpfYzZN?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcm1oMGVIelFfWVU0WS1WVTVVazJzV2xzUURVYjlRaFJNZkdoRWpDZUlpd0ZrWTV3VVJ1Vy1zcmRDQzBJTWk5dWhnUmZaT0tyWEx5S2hOSnVyanVFS1V0bFZUN1plVllDNThnU0dGZmdQQ3A1Yzd5Y3hoSldPLWlHVUhnaWhRYzY1X3VqR0d4RkpSbGl0RDhaTi1XcGM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 814,
     "propuesta": "2026-12-18T09:03:27.720979+00:00",
     "puntuacion": 33.5,
-    "aprobada": "2026-12-18T09:03:27.721002+00:00"
+    "aprobada": "2026-12-18T09:03:27.721002+00:00",
+    "publicada": "2026-12-18T17:34:58.120758+00:00",
+    "instagram_id": "18118627795860300",
+    "facebook_id": "1732798385218790"
   },
   "88169d9ba8": {
     "publicable": true,
