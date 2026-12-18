@@ -7276,7 +7276,7 @@
     "imagen": "publicaciones/2026-12-18/c6d8823a49.png",
     "historia": "publicaciones/2026-12-18/c6d8823a49-historia.png",
     "reel": "publicaciones/2026-12-18/c6d8823a49-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/mosquito-aedes-aegypti-erradicado-piletas-despues-tres-20261218113511-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/sanidad-da-por-cerrado-el-episodio-por-deteccion-de-aedes-aegypti-en-el-barrio-de-piletas/",
@@ -7291,12 +7291,15 @@
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMTBicTBrOHREZ2FiRE5GRVVCS2tEeEpwVzJLWGlrbDNmVWFhWThIcEk3LWNIemc4WXgyMlgxVkN3Q3lpSzNaLUpqWWR6ZW5LdEFhbWhCSVE1ZmZkLUllRXVNWU9LVWN5dEp2Q2N0VmU2UFVXcXUwZ1NOOTA0bmhKYUFBTG5adjl6OEhXbWJGZHVFb2h5V253VUo0ZTlJaXBmSVI0bUlBdzZHdmJxclFJVjZnaENWWXhHQkVZb1M3dGZ5VWpNOVFjMG4xekFRczJzZnR6ZWtOVmVJbEgwcWFUc0x4eFM5eUNlWmc?oc=5",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE00amNUSzZFdlhURnpNSkRuNm8xcVN5SkN4M3lSdzk0WlNuUExSNFc2YmZTdV9wSXBmZU5WN0VhOERndElNTFplbHEwbUh5SFltYUN4aTJuLVBMUUczRmZDUnF1akw0MDlyNEZ3X1hONV9qNTg5TFE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 838,
     "propuesta": "2026-12-18T13:04:23.773774+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-18T13:04:23.773795+00:00"
+    "aprobada": "2026-12-18T13:04:23.773795+00:00",
+    "publicada": "2026-12-18T19:02:52.167521+00:00",
+    "instagram_id": "18104285225556345",
+    "facebook_id": "4581341952132072"
   },
   "741605acf7": {
     "publicable": true,
