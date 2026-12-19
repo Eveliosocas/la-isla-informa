@@ -6608,17 +6608,20 @@
     "imagen": "publicaciones/2026-12-19/aemet8c885fe1.png",
     "historia": "publicaciones/2026-12-19/aemet8c885fe1-historia.png",
     "reel": "publicaciones/2026-12-19/aemet8c885fe1-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 871,
     "propuesta": "2026-12-19T03:16:12.656744+00:00",
     "aprobada": "2026-12-19T03:16:12.656758+00:00",
     "puntuacion": 30.0,
-    "fin_alerta": "2026-12-20T23:59:00+00:00"
+    "fin_alerta": "2026-12-20T23:59:00+00:00",
+    "publicada": "2026-12-19T18:17:47.005565+00:00",
+    "instagram_id": "18133354258911913",
+    "facebook_id": "2706126569902723"
   },
   "aemetcda88012": {
     "publicable": true,
