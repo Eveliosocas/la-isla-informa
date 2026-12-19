@@ -60,9 +60,11 @@
       "fin": "2026-12-20T23:59:00+00:00"
     },
     "costeros|202612210000|202612210759": {
-      "rango": 1,
+      "rango": 0,
       "zonas": [
-        "Lanzarote"
+        "El Hierro",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife"
       ],
       "fin": "2026-12-21T07:59:00+00:00"
     },
@@ -98,5 +100,5 @@
       "fin": "2026-12-21T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-19T20:51:08.155062+00:00"
+  "ultima_comprobacion": "2026-12-19T21:21:33.495147+00:00"
 }
