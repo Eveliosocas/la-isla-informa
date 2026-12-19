@@ -6601,7 +6601,7 @@
     "imagen": "publicaciones/2026-12-18/67e05204bd.png",
     "historia": "publicaciones/2026-12-18/67e05204bd-historia.png",
     "reel": "publicaciones/2026-12-18/67e05204bd-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/herido-un-motorista-por-el-choque-con-un-automovil-en-tenerife/",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUJ1THY5d2lMelZvbWQtRnFWZ2M4TWFzY2xMRkszU1ZHTWJSbkxaMkd3Rkc4LWs3YTcwY0ZfMUk0SWxfdVBhRHljQ0YtUXN2MXk1c3pRWWMtVlNUanFHWUY4TUNMdHdxMFFHMm1UZVo5Zkw1Z1JiU3hidGtpNXNMdkpLdGNDZkJxbWZoWlhNVVJJVjNhQ2k4ZVJJdGJxVklsR2UzWG1wSGlJeW1Za20zX0pR0gG3AUFVX3lxTE1KUVhyLUZSN1hqT1RrdjJ4LUhZa2twN0lZNDJmanRZcTU5dWZ0LWstaThMQTU4WVk1OGMzUU5zWHd6NVdVWTBLMktiUF9BTGJNVHYxenVBZ3gxckZ1ajRYWTkzb0pnMG82NjN2akUxTjZYR014MTFKSGMyVVFKU1hKOHhyTW1UeTF3bnBKQ0hyQnY5dGswUkJrRUFGM2pDbUQ2X1B0ak90TUNfb0JHS0RmZmdxR0M0NA?oc=5",
@@ -6610,12 +6610,15 @@
       "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwSV85SGJyaFdYTWlHV1VxMExDVDQ0bXBxUmhKa2prZUZhTFEyZ3lKM0hRZzFRQUxuM2JPcVBKc0FJdExaUVB1cjZYZ0RSZWdqOWlRbEphOUlLQVJVb0JJSVF2RjRQNHJqQzNqbw?oc=5",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTJPQkZmWHZhd2VVbXViTHRkWVVHVktzU3dlOEFrRGpSOURFMzhKQ2R0RWppVlEta2tFc29pdVk4MUwyT1V4MlVkMTlBSWQ3bElEZTNMeWdRQ2MtQURfVEliVlJ4cnVac1ZJeXBlWDFJVjA5ME5Tb3dueUxqbFM0X3g1U3VtZVpLYlJWRnRR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 857,
     "propuesta": "2026-12-18T17:03:51.674187+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-18T17:03:51.674206+00:00"
+    "aprobada": "2026-12-18T17:03:51.674206+00:00",
+    "instagram_id": "18007517198798666",
+    "publicada": "2026-12-19T16:01:40.686456+00:00",
+    "facebook_id": "2275114916403214"
   },
   "78fd5c1744": {
     "publicable": true,
