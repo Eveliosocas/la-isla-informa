@@ -123,6 +123,10 @@ escribirla en ese archivo (cada escena dura lo que tarda la voz).
 - Alternativa: secreto `GOOGLE_TTS_KEY` (Google Cloud con Text-to-Speech habilitada).
 - Variables: `LEYENDAS=no` lo apaga; `LEYENDAS_DIAS` (0 = lunes, por defecto `2,5`), `LEYENDAS_HORA`
   (`18`) y `VOZ_LEYENDAS` (`es-ES-Chirp3-HD-Charon`).
+- Música de fondo: 10 piezas propias en `musica/leyendas/` (creadas con
+  `herramientas/componer_musica_leyendas.py`, sin derechos de terceros), en cuatro ambientes:
+  misterio, épica, romántica y tradicional (timple). Cada leyenda indica su ambiente con `musica:` y
+  cada Reel coge una pieza distinta de las últimas usadas.
 - Muestra sin publicar: `python -m src.leyendas muestra gara-y-jonay salida.mp4`.
 
 ## Cambiar ajustes

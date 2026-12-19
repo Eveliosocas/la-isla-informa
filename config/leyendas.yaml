@@ -2,8 +2,9 @@
 # Salen en orden; al acabar la lista se vuelve a empezar. Cada escena dura lo que tarda la voz.
 #
 # Cada leyenda: id, titulo, gancho (frase de la portada), isla, tipo («leyenda» o «historia»),
-# pie (texto de la publicación), portada y final (fondo de esas escenas), cierre (frase final)
-# y escenas. Cada escena: voz (lo que se narra; también sale como subtítulo, máx. ~170 caracteres),
+# pie (texto de la publicación), portada y final (fondo de esas escenas), cierre (frase final),
+# musica (ambiente del fondo: misterio, epica, romantica o tradicional; cada Reel coge una pieza
+# distinta de ese ambiente) y escenas. Cada escena: voz (lo que se narra; también sale como subtítulo, máx. ~170 caracteres),
 # cielo (dia, tarde, noche, gris, oscuro, amanecer), fondo (gomera, teide, volcan, isla_niebla, sol,
 # luna), suelo (mar, mar_noche, campo, bosque, bosque_noche, monte, malpais, pueblo, puerto, caldera)
 # y objetos (personaje, corazon, barca, velero, nadador, fuente, garoe, drago, dragon, manzanas,
@@ -15,6 +16,7 @@
   gancho: El amor que dio nombre a una montaña
   isla: La Gomera
   tipo: leyenda
+  musica: romantica
   pie: "Gara, princesa de Agulo, y Jonay, hijo del mencey de Adeje: la leyenda de amor que explica el nombre del Garajonay."
   portada: {cielo: tarde, fondo: [{tipo: sol, x: 540, y: 760, r: 140}, {tipo: gomera, x: 300, y: 1060, s: 1.1}, {tipo: teide, x: 800, y: 1060}], suelo: mar}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 620, r: 120}], suelo: bosque}
@@ -102,6 +104,7 @@
   gancho: El demonio que robó la luz a los guanches
   isla: Tenerife
   tipo: leyenda
+  musica: misterio
   pie: "Los guanches contaban que Guayota, el demonio que vivía dentro del Teide, secuestró al sol. Así lo recuperó Achamán."
   portada: {cielo: tarde, fondo: [{tipo: teide, x: 540, y: 1060, s: 1.2, humo: true}], suelo: monte}
   final: {cielo: dia, fondo: [{tipo: sol, x: 820, y: 280, r: 110}, {tipo: teide, x: 540, y: 1060, s: 1.1}], suelo: monte}
@@ -135,6 +138,7 @@
   gancho: La isla que aparece y desaparece
   isla: Canarias
   tipo: leyenda
+  musica: misterio
   pie: "Desde La Palma, El Hierro y La Gomera, algunos juran haberla visto. San Borondón, la octava isla que nadie ha pisado."
   portada: {cielo: tarde, fondo: [{tipo: isla_niebla, x: 600, y: 1030, s: 1}], suelo: mar}
   final: {cielo: amanecer, fondo: [{tipo: isla_niebla, x: 540, y: 1030, s: 1}], suelo: mar}
@@ -164,6 +168,7 @@
   gancho: El árbol que daba agua a El Hierro
   isla: El Hierro
   tipo: leyenda
+  musica: tradicional
   pie: "El Garoé, el árbol santo de los bimbaches, sacaba agua de la niebla. Y una historia de amor casi lo cambia todo."
   portada: {cielo: dia, fondo: [], suelo: monte, objetos: [{tipo: garoe, x: 540, y: 1120}]}
   final: {cielo: gris, fondo: [], suelo: monte, objetos: [{tipo: garoe, x: 540, y: 1120}]}
@@ -191,6 +196,7 @@
   gancho: El mito que explica la savia roja del drago
   isla: Canarias
   tipo: leyenda
+  musica: epica
   pie: "¿Por qué la savia del drago es roja? Un mito griego sitúa en estas islas el Jardín de las Hespérides y su dragón guardián."
   portada: {cielo: tarde, fondo: [], suelo: monte, objetos: [{tipo: drago, x: 540, y: 1150, s: 1.1}]}
   final: {cielo: dia, fondo: [], suelo: campo, objetos: [{tipo: drago, x: 540, y: 1120, s: 1.1}]}
@@ -219,6 +225,7 @@
   gancho: Los perros de ojos de fuego de Gran Canaria
   isla: Gran Canaria
   tipo: leyenda
+  musica: misterio
   pie: "Los antiguos canarios temían a los tibicenas, perros enormes y negros que salían de las cuevas al caer la noche."
   portada: {cielo: noche, fondo: [{tipo: luna}], suelo: malpais, objetos: [{tipo: perro, x: 540, y: 1150, s: 1.2}]}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 700, r: 110}], suelo: monte}
@@ -244,6 +251,7 @@
   gancho: Un amor entre dos mundos en Tenerife
   isla: Tenerife
   tipo: leyenda
+  musica: romantica
   pie: "Dácil, hija del mencey Bencomo, y el capitán castellano Gonzalo del Castillo: el amor que contó el poeta Antonio de Viana en 1604."
   portada: {cielo: tarde, fondo: [{tipo: teide, x: 800, y: 1050}], suelo: monte}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 650, r: 110}, {tipo: teide, x: 540, y: 1060}], suelo: monte}
@@ -272,6 +280,7 @@
   gancho: "1797: el día que Tenerife venció al almirante más famoso"
   isla: Tenerife
   tipo: historia
+  musica: epica
   pie: "En julio de 1797, Horacio Nelson atacó Santa Cruz de Tenerife. Allí perdió una batalla y el brazo derecho."
   portada: {cielo: noche, fondo: [{tipo: luna}], suelo: puerto, objetos: [{tipo: velero, x: 760, y: 1110, s: 1, vela: roja}]}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 820, y: 300}], suelo: puerto}
@@ -299,6 +308,7 @@
   gancho: Seis años de fuego en Lanzarote
   isla: Lanzarote
   tipo: historia
+  musica: epica
   pie: "Entre 1730 y 1736, Lanzarote vivió una de las erupciones más largas de la historia. Así nacieron las Montañas del Fuego."
   portada: {cielo: oscuro, fondo: [{tipo: volcan, x: 540, y: 1060, s: 1.2, humo: true}], suelo: malpais}
   final: {cielo: dia, fondo: [{tipo: volcan, x: 700, y: 1060}], suelo: malpais, objetos: [{tipo: vinedo, x: 300, y: 1110}]}
@@ -328,6 +338,7 @@
   gancho: El último rey de La Palma
   isla: La Palma
   tipo: historia
+  musica: epica
   pie: "Tanausú, rey de Aceró, en la Caldera de Taburiente, fue el último en resistir la conquista de La Palma."
   portada: {cielo: tarde, fondo: [], suelo: caldera}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 650, r: 110}], suelo: caldera}

@@ -14,6 +14,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import random
 import subprocess
 import sys
 import tempfile
@@ -35,7 +36,7 @@ URL_TTS = "https://texttospeech.googleapis.com/v1/text:synthesize"
 VOZ_ELEVENLABS = os.environ.get("VOZ_ELEVENLABS", "").strip()
 MODELO_ELEVENLABS = os.environ.get("MODELO_ELEVENLABS", "eleven_multilingual_v2")
 URL_ELEVENLABS = "https://api.elevenlabs.io/v1/text-to-speech/{voz}?output_format=mp3_44100_128"
-MUSICA = PLANTILLAS.parent / "musica" / "noticias-2.mp3"
+MUSICAS = PLANTILLAS.parent / "musica" / "leyendas"  # <ambiente>-<n>.mp3 (herramientas/componer_musica_leyendas.py)
 FPS = 30
 MARGEN = (0.4, 0.7)  # silencio antes y después de cada frase (s)
 MAX_INTENTOS = 2
@@ -129,7 +130,15 @@ def dibujar(guion: dict, carpeta: Path) -> None:
         navegador.close()
 
 
-def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float, destino: Path) -> None:
+def elegir_musica(leyenda: dict, evitar: list[str] = ()) -> Path | None:
+    """Una pieza del ambiente de la leyenda (campo «musica»), distinta de las últimas usadas."""
+    piezas = sorted(MUSICAS.glob(f"{leyenda.get('musica', '')}-*.mp3")) or sorted(MUSICAS.glob("*.mp3"))
+    libres = [p for p in piezas if p.name not in evitar] or piezas
+    return random.choice(libres) if libres else None
+
+
+def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float, destino: Path,
+           musica: Path | None = None) -> None:
     """Une fotogramas, voz y música de fondo en un MP4 vertical apto para Reels."""
     entradas, filtros = [], []
     for i, (voz, inicio) in enumerate(zip(voces, inicios)):
@@ -139,13 +148,13 @@ def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float,
     n = len(voces)
     filtros.append("".join(f"[v{i}]" for i in range(n)) + f"amix=inputs={n}:normalize=0[voz]")
     mezcla = "[voz]"
-    if MUSICA.exists():
-        entradas += ["-stream_loop", "-1", "-i", str(MUSICA)]
+    if musica:
+        entradas += ["-stream_loop", "-1", "-i", str(musica)]
         filtros.append(f"[{n + 1}:a]aresample=44100,volume=0.10,afade=t=out:st={max(0, total - 2.5):.2f}:d=2.5[mus]")
         filtros.append("[voz][mus]amix=inputs=2:normalize=0:duration=longest[mez]")
         mezcla = "[mez]"
     if len(inicios) > 1:  # «whoosh» corto en cada cambio de escena
-        m = n + 2 if MUSICA.exists() else n + 1
+        m = n + 2 if musica else n + 1
         entradas += ["-f", "lavfi", "-t", "0.7", "-i", "anoisesrc=color=pink:amplitude=0.6:sample_rate=44100"]
         cortes = inicios[1:]
         filtros.append(f"[{m}:a]bandpass=f=900:w=1400,afade=t=in:d=0.35,afade=t=out:st=0.35:d=0.35,volume=0.22,"
@@ -165,7 +174,9 @@ def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float,
     ], check=True)
 
 
-def crear_video(leyenda: dict, destino: Path) -> None:
+def crear_video(leyenda: dict, destino: Path, evitar: list[str] = ()) -> str | None:
+    """Crea el Reel y devuelve el nombre de la música usada."""
+    musica = elegir_musica(leyenda, evitar)
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         lista = escenas(leyenda)
@@ -182,7 +193,8 @@ def crear_video(leyenda: dict, destino: Path) -> None:
         etiqueta = "LEYENDAS DE CANARIAS" if leyenda.get("tipo", "leyenda") == "leyenda" else "HISTORIAS DE CANARIAS"
         (tmp / "cuadros").mkdir()
         dibujar({"etiqueta": etiqueta, "escenas": lista}, tmp / "cuadros")
-        montar(tmp / "cuadros", voces, inicios, t, destino)
+        montar(tmp / "cuadros", voces, inicios, t, destino, musica)
+    return musica.name if musica else None
 
 
 def pie(leyenda: dict, red: str) -> str:
@@ -222,7 +234,7 @@ def main() -> None:
     try:
         with tempfile.TemporaryDirectory() as tmp:
             video = Path(tmp) / f"{leyenda['id']}.mp4"
-            crear_video(leyenda, video)
+            musica = crear_video(leyenda, video, [p.get("musica") for p in estado["publicadas"][-4:]])
             ig_id = instagram.publicar_reel(video, pie(leyenda, "instagram"))
             fb_id = None
             try:
@@ -236,7 +248,7 @@ def main() -> None:
             telegram.avisar(f"⚠️ Hoy no ha salido el Reel de la leyenda «{leyenda['titulo']}»: {error}")
         return
     estado["publicadas"].append({"id": leyenda["id"], "fecha": hoy, "publicada": ahora().isoformat(),
-                                 "instagram_id": ig_id, "facebook_id": fb_id})
+                                 "instagram_id": ig_id, "facebook_id": fb_id, "musica": musica})
     guardar_json("leyendas.json", estado)
     telegram.avisar(f"📜 Publicado el Reel de la leyenda «{leyenda['titulo']}»" + (" en Instagram y Facebook." if fb_id else " en Instagram."))
     print(f"Publicada la leyenda: {leyenda['titulo']}")
@@ -245,7 +257,7 @@ def main() -> None:
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "muestra":
         banco = {l["id"]: l for l in cargar()}
-        crear_video(banco[sys.argv[2]], Path(sys.argv[3] if len(sys.argv) > 3 else f"{sys.argv[2]}.mp4"))
-        print("Muestra creada.")
+        usada = crear_video(banco[sys.argv[2]], Path(sys.argv[3] if len(sys.argv) > 3 else f"{sys.argv[2]}.mp4"))
+        print(f"Muestra creada. Música: {usada}")
     else:
         print(json.dumps([l["id"] for l in cargar()], ensure_ascii=False))
