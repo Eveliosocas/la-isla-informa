@@ -7100,7 +7100,7 @@
     "imagen": "publicaciones/2026-12-19/339be6477c.png",
     "historia": "publicaciones/2026-12-19/339be6477c-historia.png",
     "reel": "publicaciones/2026-12-19/339be6477c-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-decreto-de-agilizacion-de-licencias-facilita-la-tramitacion-de-454-expedientes-a-traves-de-gesplan/",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMW8tT3dzTEhtOUJTTWw5ZnB1SFV6NGJOdWRhMHM2M3hVQl9IQ3BibjZQQmdJTHl3WkhOVzNoZDB4cDdpS3pQU0FUUlR6d1BCZEJoZkRCclVxWGlIeE9TVEFXcmFKSktSZGd2blFDODY4cGFxTUlNUHZKNGJZUXhxbFVwbFk0dnBIMTl1ZGlHU0tmRGRSWVZwaGRnOERHSTA1SjdUZVdQeWpnRzZFQ0tBWkZZanh5YUk?oc=5",
@@ -7112,12 +7112,15 @@
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2NkMURqTDdLdWhfV09PVU15UXo1NUZ3OGo2WEFwdjV2NE1TdlZVUnh3QTZEbkREQUlKakRUUlg5WFNfZ1NFY1pFSmtuQnAyU1VFR180TDVQMjJhX04zbklBTWJLVldxRFpqMG1jVWZHYlc1TVJGcFN3UFZ5dGdLMkUzQTVyWGtwNmtlVXlrcVlUNGtkT1o2YTJmek1zdmRxMHBpOXM0eHRlb0RQV2lWODlLQnJCLTlm?oc=5",
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHo0dzVwWkEtWWQxb0h5bEFkNG9MbnNmcFV0TG9jNEZqZkFTcnN0MWtjTUhvR0ZOU3FnUDNrQWVhaXF4cVVHXzJISzNxMkROMGUyX3Y1LXJqYU1zenpLbXZHNjZoQUNSNkdmQ21BNEJubW5WQ3pKMHBUd21FWXRqLVhNNkMzUkFkSGJiRXl5MUtIOWxPNG5EUnBNdFVoQkxzM0lWRDk1RDM3Y3ZYUkJxNw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 875,
     "propuesta": "2026-12-19T11:41:20.157337+00:00",
     "puntuacion": 33.5,
-    "aprobada": "2026-12-19T11:41:20.157363+00:00"
+    "aprobada": "2026-12-19T11:41:20.157363+00:00",
+    "publicada": "2026-12-19T13:29:03.394390+00:00",
+    "instagram_id": "18396631225230244",
+    "facebook_id": "1896650808342790"
   },
   "94be6a5369": {
     "publicable": true,
