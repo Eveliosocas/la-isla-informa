@@ -7141,7 +7141,7 @@
     "imagen": "publicaciones/2026-12-19/94be6a5369.png",
     "historia": "publicaciones/2026-12-19/94be6a5369-historia.png",
     "reel": "publicaciones/2026-12-19/94be6a5369-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/dos-personas-afectadas-por-el-incendio-en-una-vivienda-en-tenerife/",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUFsYWprWjdPWUxhQTFDSG9yMkxaYUJ5c0RaQnh1U1FKbmpya1JNMkotaHlqeGZOZ1Y5dUVGRF96TlJvVFhnLWVwYmpKQ2VWUVRNZlAxQ0tqSGc4am05WENtaVo5ZUNBSDZUcXRNRFh0WHZrd1p6R0FyTDFlSnJKdg?oc=5",
@@ -7152,12 +7152,15 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWJTYWMwSU1rMmxyNVhQbHoxa010Y2RWdk5oRDdyTkMxWHRsX2k1MGhhaVdic1UteEdac2FrQk9kZ2NsdUJ5NTgtRzNiLXJOVGVLaTduZUZQNnlhNndUSHkxOEpoeFYxN3FCQVllTXFVR05PNlUtQjAxOTlpVXJ2cVB5LTdmXzNnWko2Vi1vZWVrM0hLcVE?oc=5",
       "https://news.google.com/rss/articles/CBMibkFVX3lxTE1teEVDRkFyYVBYYU53Yk8xNTdkR3BXaDk2b192NmRUNERMS0VxY2RsNmZuVGoybTBtby1ucmRrX0xOcFlEYnozVmF3X2drT2F1MFFUWWZGWWtaWFNYSTl4ZzlWMmtWZDIwc1dub09n?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 876,
     "propuesta": "2026-12-19T11:41:21.080467+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-19T11:41:21.080494+00:00"
+    "aprobada": "2026-12-19T11:41:21.080494+00:00",
+    "publicada": "2026-12-19T13:44:43.354805+00:00",
+    "instagram_id": "18100890494492136",
+    "facebook_id": "122109582837575456"
   },
   "52ba758e37": {
     "publicable": true,
@@ -7440,17 +7443,20 @@
     "imagen": "publicaciones/2026-12-19/aemet2bff5709.png",
     "historia": "publicaciones/2026-12-19/aemet2bff5709-historia.png",
     "reel": "publicaciones/2026-12-19/aemet2bff5709-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 910,
     "propuesta": "2026-12-19T13:43:38.308404+00:00",
     "aprobada": "2026-12-19T13:43:38.308420+00:00",
     "puntuacion": 40.0,
-    "fin_alerta": "2026-12-21T07:59:00+00:00"
+    "fin_alerta": "2026-12-21T07:59:00+00:00",
+    "publicada": "2026-12-19T13:44:20.382362+00:00",
+    "instagram_id": "18124374023052488",
+    "facebook_id": "1976229583346805"
   },
   "aemet21ac1e4c": {
     "publicable": true,
