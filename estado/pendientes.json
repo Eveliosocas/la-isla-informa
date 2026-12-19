@@ -7224,9 +7224,9 @@
     ],
     "estado": "aprobada",
     "automatica": false,
-    "telegram_mensaje": 953,
-    "propuesta": "2026-12-19T19:20:23.253688+00:00",
-    "aprobada": "2026-12-19T19:20:23.253703+00:00",
+    "telegram_mensaje": 957,
+    "propuesta": "2026-12-19T20:20:52.475937+00:00",
+    "aprobada": "2026-12-19T20:20:52.475953+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-21T07:59:00+00:00"
   },
@@ -7786,5 +7786,41 @@
     "propuesta": "2026-12-19T17:03:15.645390+00:00",
     "puntuacion": 21.5,
     "aprobada": "2026-12-19T17:03:15.645415+00:00"
+  },
+  "aemetf913f397": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por fenómenos costeros en Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el lunes 21 de 08:00 a medianoche.",
+    "isla": "Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el lunes 21 de 08:00 a medianoche. Zonas afectadas: Lanzarote. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Lanzarote",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-19/aemetf913f397.png",
+    "historia": "publicaciones/2026-12-19/aemetf913f397-historia.png",
+    "reel": "publicaciones/2026-12-19/aemetf913f397-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 958,
+    "propuesta": "2026-12-19T20:20:53.487949+00:00",
+    "aprobada": "2026-12-19T20:20:53.487965+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-21T23:59:00+00:00"
   }
 }
