@@ -6562,7 +6562,7 @@
     "imagen": "publicaciones/2026-12-18/efe60ba06b.png",
     "historia": "publicaciones/2026-12-18/efe60ba06b-historia.png",
     "reel": "publicaciones/2026-12-18/efe60ba06b-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-joven-orquesta-de-canarias-celebra-su-decimo-aniversario-con-carmina-burana/",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQazVFMjJQLVNsb0J5WVBIRUxJQ0JPVGZpM3BWZWVPNzRrNnZ1Z0tsTnJJdW9weFk4bDVDcWpPdWZ0RGJRblktb0pWRjBReWZjUTJsZXhkeUdNaTFjQUM2aVFLVEkyQmg3TnBOXzhWMm80bi1kbnVaQ05VelBERHJsVFFPQzR6dlI3V0JnRFo0SWRqSHlYSmNVSTJBM1VnS0NidWNmOFBpbEVLU1J3MUJJYTFQSQ?oc=5",
@@ -6576,7 +6576,8 @@
     "telegram_mensaje": 856,
     "propuesta": "2026-12-18T17:03:51.027408+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-18T17:03:51.027431+00:00"
+    "aprobada": "2026-12-18T17:03:51.027431+00:00",
+    "intentos": 1
   },
   "67e05204bd": {
     "publicable": true,
