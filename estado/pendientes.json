@@ -6678,7 +6678,7 @@
     "imagen": "publicaciones/2026-12-18/96926c6f17.png",
     "historia": "publicaciones/2026-12-18/96926c6f17-historia.png",
     "reel": "publicaciones/2026-12-18/96926c6f17-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/hemodonacion-y-hemoterapia-refuerza-la-donacion-de-sangre-en-canarias-durante-las-fiestas-navidenas/",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkMFNrYWYxcGx5MkhVaTFCS3FKbGdSN1pjWUdLdEwwSV82TzJxd0R0dFZLbXJCSm9oZHhYSzFCN3BjYmJRdHhST29JY2t2cV9JUmtVZTJqN1dEZEJ3Z29hQ1E5Y3hRTG1uYzRwZW5MWTlMMzA?oc=5",
@@ -6686,12 +6686,15 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUJ4S1ItTUNPTU9jalIyZlNSc1pUVEZzekJnNGhCemo0a3JqN2M3WnZOOXh1R0RfT1Q4bXJUTVFHNGJ2T2xXcU9OcGxhUmJUSEwtb1ZlOTNrZDJLZUtZX2RhVFBDYUl6WU5QTFZlQjNXUDBqSzhTMmhUT0gxR2x6VVBxU0NScUVfdTlKejFmQ0NwZ3JQU3c?oc=5",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkMFNrYWYxcGx5MkhVaTFCS3FKbGdSN1pjWUdLdEwwSV82TzJxd0R0dFZLbXJCSm9oZHhYSzFCN3BjYmJRdHhST29JY2t2cV9JUmtVZTJqN1dEZEJ3Z29hQ1E5Y3hRTG1uYzRwZW5MWTlMMzA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 859,
     "propuesta": "2026-12-18T17:03:53.369161+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-18T17:03:53.369182+00:00"
+    "aprobada": "2026-12-18T17:03:53.369182+00:00",
+    "instagram_id": "17950578117389421",
+    "publicada": "2026-12-19T16:57:15.276070+00:00",
+    "facebook_id": "1703627464623467"
   },
   "24cf496f5a": {
     "publicable": true,
