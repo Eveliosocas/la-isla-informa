@@ -10,9 +10,12 @@
     "costeros|202612201500|202612202359": {
       "rango": 0,
       "zonas": [
-        "Fuerteventura",
-        "Este de La Palma",
-        "Oeste de La Palma"
+        "Norte de Gran Canaria",
+        "Este, sur y oeste de Gran Canaria",
+        "La Gomera",
+        "El Hierro",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife"
       ],
       "fin": "2026-12-20T23:59:00+00:00"
     },
@@ -26,7 +29,36 @@
         "Área metropolitana de Tenerife"
       ],
       "fin": "2026-12-20T23:59:00+00:00"
+    },
+    "costeros|202612201400|202612202359": {
+      "rango": 1,
+      "zonas": [
+        "Lanzarote"
+      ],
+      "fin": "2026-12-20T23:59:00+00:00"
+    },
+    "costeros|202612201100|202612201359": {
+      "rango": 0,
+      "zonas": [
+        "Lanzarote"
+      ],
+      "fin": "2026-12-20T13:59:00+00:00"
+    },
+    "costeros|202612201200|202612202359": {
+      "rango": 0,
+      "zonas": [
+        "Este de La Palma",
+        "Oeste de La Palma"
+      ],
+      "fin": "2026-12-20T23:59:00+00:00"
+    },
+    "costeros|202612201300|202612202359": {
+      "rango": 0,
+      "zonas": [
+        "Fuerteventura"
+      ],
+      "fin": "2026-12-20T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-19T05:47:27.476608+00:00"
+  "ultima_comprobacion": "2026-12-19T11:41:30.154471+00:00"
 }
