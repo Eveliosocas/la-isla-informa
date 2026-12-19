@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-19",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-19T20:00:48.254526+00:00",
   "portada": "publicaciones/2026-12-19/resumen.png",
   "imagenes": [
@@ -17,5 +17,7 @@
     "El decreto de licencias facilita 454 expedientes a través de Gesplan",
     "Dos personas afectadas por el incendio de una vivienda en Granadilla"
   ],
-  "intentos": 1
+  "intentos": 1,
+  "instagram_id": "18127936832513364",
+  "facebook_id": "1390198787520133_122109725265575456"
 }
