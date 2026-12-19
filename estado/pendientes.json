@@ -6731,7 +6731,7 @@
     "imagen": "publicaciones/2026-12-18/5fbcff11d6.png",
     "historia": "publicaciones/2026-12-18/5fbcff11d6-historia.png",
     "reel": "publicaciones/2026-12-18/5fbcff11d6-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-concede-ayudas-por-valor-de-175-766-para-abaratar-el-agua-de-riego-agricola-en-el-hierro/",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTMtYmtqTnBfVy11NUtfNWVNdmFYdEFYTTFlWWxpRlBjS211dF9GZ2xyWElSa0VDMEp5UFFuaEJzU0xfQThDT3l0ajJLMHlKZlRDWWhwNXdLXzJfdk1oTHhaWm9qUmdvYV9GRkI2czlQX2RmZFVZdkVGNFVhOTlvY1FGSG1nRmU4d1JoYTU1OWdJWlYwUkFXdzVB?oc=5",
@@ -6740,12 +6740,15 @@
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMDFab2h4bkJXTjA3c2MzWFdweE5jMHpfcmJxLUNFT0VjNjFzRTdJS3VxZTF4VmR0SUFZbWJXY1pwWXBQUzlzZTdMeTU2R1E2dHNNM0lUbnlDT0FlMXVpUEdWZ1o4RVNfVTJiOWFIM3VlMHhWb25ieFZjMjFxSXlQYUNQN3E2YnppX3R0dWpXM1dLbFVXQTljSThUYVgyQkxGNVlXc0c5OHgxYkNfZEhUZVVNcEVXMTJnbjhWVXBIQ3FhYTV5WDh5RDV2ZUwxeGlFR0tKQklhUkc?oc=5",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0gyWUFmRmVpR0kwc3lXRkJoTkVsSWZsVUVqRmlhOVdVOXVyTGt4NHJOQnVlWFRsalZHSHQwOEY1U0ZJZ1hEN1I3YWhRYVhiMVNzY0tzTjJSRGZCUTBmcGowbjlXUjVldXU5MnRGdGlObGZsQXNEYjlGbHNWTm1uV0RVQkNpeHc5WmRMODgyS1dHZmNKSENjRkRhT1l4a1l0RzZXcjV3ZXBXVTc1QlZhUThXazVRWEc5WHlXTEVreXp4MF9lS25Z?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 841,
     "propuesta": "2026-12-18T13:04:26.242579+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-18T13:04:26.242600+00:00"
+    "aprobada": "2026-12-18T13:04:26.242600+00:00",
+    "instagram_id": "18079236404684946",
+    "publicada": "2026-12-19T12:28:36.831604+00:00",
+    "facebook_id": "1182396328023941"
   },
   "9ff9fb1c4f": {
     "publicable": true,
