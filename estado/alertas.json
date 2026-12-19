@@ -15,7 +15,18 @@
         "Oeste de La Palma"
       ],
       "fin": "2026-12-20T23:59:00+00:00"
+    },
+    "costeros|202612201700|202612202359": {
+      "rango": 0,
+      "zonas": [
+        "Norte de Gran Canaria",
+        "La Gomera",
+        "El Hierro",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife"
+      ],
+      "fin": "2026-12-20T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-19T04:46:46.353477+00:00"
+  "ultima_comprobacion": "2026-12-19T05:16:57.537472+00:00"
 }
