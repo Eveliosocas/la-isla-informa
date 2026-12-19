@@ -6618,7 +6618,7 @@
     "imagen": "publicaciones/2026-12-18/b7847890e7.png",
     "historia": "publicaciones/2026-12-18/b7847890e7-historia.png",
     "reel": "publicaciones/2026-12-18/b7847890e7-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-hospital-universitario-de-la-palma-celebra-un-encuentro-con-residentes-y-estudiantes-sanitarios-de-la-isla/",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlhYZkVsS2RmdnpLeUVDWS1ZRWFZV2ExdUJuZlRlNU9pTVJ6RE8wenoydk1QZjRDUFpmRmk4b2JjTlJhdkp6NzJjS3BnVC1aRmY3aGUyRFkwdnZwZlBKejZqb2wwYnVXYnZXaFpMaXlzWFNMSjNWVGhSb1BYdXREcU9UelFlRjN2NEFnaTNWRG8tSVVpbGFWZlFiSQ?oc=5",
@@ -6627,12 +6627,15 @@
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wbUNZcHNlRjQ3U3ZQY0dSdGgtN0NnMURPY0oxNHNMb1Mta29rb0ViNFZMVXBtSXpJWi00dTd0VXgwMmttQkRLZnoxRHUtU09ZV1RaR3BMQXo0QkFsNnRaZ0RaM0dPU3hGZEpkWFlUcXZlRklmNmhNRGstVQ?oc=5",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2ZpNFRFanoxSEsxODQ3cE1jVmF6TVhuWWcxdzkwUV9Zc202LU1tV0o1MUlMT3BVRk8tMFlyZ25FUFlVUmE3YV9SVDRCUW5uWFlhc04xTUZlVW1CN3JkSWlhR1RsY0VxbXdOdV9qRVcwVWpMZVRmTF9SeVF1aEUwdUlSemVtRXVUYTR3U3gyS0hfeUF1bFVlUTZhdHB5dTRwR05ua1hWNTkza24yaEVtcEUwT0pBLWIzMUJxVmtOUXhfRXFBc0laNWxNcDVTUnZFM2FXVDYxMS1wMmQ4NnFGag?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 846,
     "propuesta": "2026-12-18T15:03:42.520255+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-18T15:03:42.520277+00:00"
+    "aprobada": "2026-12-18T15:03:42.520277+00:00",
+    "instagram_id": "18119647865059912",
+    "publicada": "2026-12-19T14:13:29.392148+00:00",
+    "facebook_id": "1494629125974642"
   },
   "276ee2f3d2": {
     "publicable": true,
