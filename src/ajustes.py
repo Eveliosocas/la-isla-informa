@@ -31,6 +31,8 @@ HORAS_ANTIGUEDAD = int(os.environ.get("HORAS_ANTIGUEDAD", "24"))
 # Todo lo verificado entra solo en la cola de publicación; Telegram queda como aviso (con «Descartar»).
 TODO_AUTOMATICO = os.environ.get("PUBLICAR_TODO_AUTOMATICO", "si").lower() in ("si", "sí", "true", "1")
 ULTIMA_HORA_AUTOMATICA = os.environ.get("ULTIMA_HORA_AUTOMATICA", "si").lower() in ("si", "sí", "true", "1")
+# Reels de noticias: desde el 18/12/2026 no se hacen (Evelio quiere los Reels solo para leyendas canarias).
+REELS_NOTICIAS = os.environ.get("REELS_NOTICIAS", "no").lower() in ("si", "sí", "true", "1")
 MEDIOS_PARA_AUTOMATICA = int(os.environ.get("MEDIOS_PARA_AUTOMATICA", "3"))
 
 MODELO_IA = os.environ.get("MODELO_IA", "claude-opus-5-5")

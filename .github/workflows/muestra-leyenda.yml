@@ -1,0 +1,55 @@
+name: Muestra de leyenda (a Telegram)
+
+# Crea el Reel de una leyenda con la voz real (sin publicarlo) y lo manda a Telegram para revisarlo.
+on:
+  workflow_dispatch:
+    inputs:
+      leyenda:
+        description: "id de la leyenda (config/leyendas.yaml)"
+        default: gara-y-jonay
+  push:
+    branches: [claude/project-thread-4b6pxr]
+    paths: [.github/workflows/muestra-leyenda.yml, plantillas/leyenda.html, config/leyendas.yaml, src/leyendas.py]
+
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y ffmpeg
+      - name: Crear y enviar la muestra
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          VOZ_ELEVENLABS: ${{ vars.VOZ_ELEVENLABS }}
+          MODELO_ELEVENLABS: ${{ vars.MODELO_ELEVENLABS || 'eleven_multilingual_v2' }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LEYENDA: ${{ inputs.leyenda || 'gara-y-jonay' }}
+        run: |
+          python -m src.leyendas muestra "$LEYENDA" muestra.mp4
+          ls -la muestra.mp4
+          # Telegram no acepta vídeos de más de 50 MB enviados por bots
+          if [ "$(stat -c%s muestra.mp4)" -gt 49000000 ]; then
+            ffmpeg -y -loglevel error -i muestra.mp4 -c:v libx264 -crf 28 -maxrate 2500k -bufsize 5000k -c:a copy telegram.mp4
+          else
+            cp muestra.mp4 telegram.mp4
+          fi
+          ls -la telegram.mp4
+          curl -s -F chat_id="$TELEGRAM_CHAT_ID" -F supports_streaming=true \
+            -F caption="🎬 Muestra del Reel de leyenda: $LEYENDA (sin publicar)" \
+            -F video=@telegram.mp4 \
+            "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendVideo" | tee respuesta.json | grep -q '"ok":true' || { cat respuesta.json; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: muestra-leyenda
+          path: muestra.mp4
+          if-no-files-found: ignore

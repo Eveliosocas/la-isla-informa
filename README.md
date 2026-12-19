@@ -99,11 +99,35 @@ guardados y compartidos, el token necesita el permiso `instagram_manage_insights
 
 ## Muro e historias
 
-Para no cansar a los seguidores, al muro (Instagram y Facebook) van como mucho unas 12 noticias al día:
+Para no cansar a los seguidores, al muro (Instagram y Facebook) van como mucho 3 noticias al día:
 las más importantes de la cola, las de hora pico, la última hora y los avisos naranja o rojo de AEMET. El
 cupo se reparte a lo largo del día. El resto sale solo en historias de Instagram y de la página de
 Facebook. Los carruseles de las 8:00 y las 20:00 y la encuesta van aparte. Se cambia con la variable
 `MAX_MURO_DIA`.
+
+Las noticias ya no se publican como Reel (ni se generan sus vídeos): salen como imagen en el muro o
+como historia. Para volver a los Reels de noticias, poner la variable `REELS_NOTICIAS=si`.
+
+## Reels de leyendas
+
+Los Reels ya no son de noticias: son leyendas e historias reales de Canarias (Gara y Jonay, Guayota,
+San Borondón, el Garoé, Nelson en Santa Cruz, Timanfaya…), con dibujos planos animados por código
+(sin IA, `plantillas/leyenda.html`) y narrados con una voz de ElevenLabs (o, si no hay clave de
+ElevenLabs, de Google Text-to-Speech Chirp 3 HD). El texto sale palabra a palabra al ritmo de la voz.
+Salen los miércoles y sábados a las 18:00 en Instagram y Facebook, en el orden de
+`config/leyendas.yaml`; al acabar la lista se vuelve a empezar. Para añadir una leyenda basta con
+escribirla en ese archivo (cada escena dura lo que tarda la voz).
+
+- ElevenLabs: secreto `ELEVENLABS_API_KEY` y variable `VOZ_ELEVENLABS` (id de la voz). Plan Starter
+  (~6 $/mes); el uso previsto (~8.000 caracteres al mes) cabe de sobra. Modelo: `MODELO_ELEVENLABS`.
+- Alternativa: secreto `GOOGLE_TTS_KEY` (Google Cloud con Text-to-Speech habilitada).
+- Variables: `LEYENDAS=no` lo apaga; `LEYENDAS_DIAS` (0 = lunes, por defecto `2,5`), `LEYENDAS_HORA`
+  (`18`) y `VOZ_LEYENDAS` (`es-ES-Chirp3-HD-Charon`).
+- Música de fondo: 10 piezas propias en `musica/leyendas/` (creadas con
+  `herramientas/componer_musica_leyendas.py`, sin derechos de terceros), en cuatro ambientes:
+  misterio, épica, romántica y tradicional (timple). Cada leyenda indica su ambiente con `musica:` y
+  cada Reel coge una pieza distinta de las últimas usadas.
+- Muestra sin publicar: `python -m src.leyendas muestra gara-y-jonay salida.mp4`.
 
 ## Cambiar ajustes
 

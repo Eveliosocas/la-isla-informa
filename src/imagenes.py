@@ -8,7 +8,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from .ajustes import PLANTILLAS, RAIZ, ahora_local
+from .ajustes import PLANTILLAS, RAIZ, REELS_NOTICIAS, ahora_local
 from .textos import islas_de
 
 # Las ocho islas del logo, de oeste a este: (nombre, x, y, radio).
@@ -169,7 +169,8 @@ FUNDIDO = 0.6
 
 
 def crear_verticales(publicaciones: list[tuple[dict, Path, Path]]) -> None:
-    """Para cada (publicación, png de la historia, mp4 del Reel) crea ambos archivos."""
+    """Para cada (publicación, png de la historia, mp4 del Reel) crea ambos archivos.
+    El Reel solo si REELS_NOTICIAS está activado; si no, solo la historia."""
     if not publicaciones:
         return
     with sync_playwright() as p:
@@ -177,6 +178,8 @@ def crear_verticales(publicaciones: list[tuple[dict, Path, Path]]) -> None:
         pagina = navegador.new_page(viewport={"width": 1080, "height": 1920})
         for publicacion, historia, reel in publicaciones:
             _captura(pagina, rellenar_vertical(publicacion), historia)
+            if not REELS_NOTICIAS:
+                continue
             with tempfile.TemporaryDirectory() as tmp:
                 diapositivas = [rellenar_vertical(publicacion, texto="")]  # 1: titular y mapa
                 diapositivas += [rellenar_vertical(publicacion, titular=False, texto=b, mapa=False)
