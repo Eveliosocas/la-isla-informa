@@ -7053,7 +7053,7 @@
     "imagen": "publicaciones/2026-12-19/17d273a8b1.png",
     "historia": "publicaciones/2026-12-19/17d273a8b1-historia.png",
     "reel": "publicaciones/2026-12-19/17d273a8b1-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/vuelos-canarias-navidad-huelga-controladores/",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGszWVBwSi1PamhXOW1yTjFLZHRMYklBNGhKNE5GbDluUjU5SkM0ZHZDelQ0T0pHeUpybmIxWXRLWWN3UkF4dGh5OWE4Y0FaRHBnUTAyMW44ZWxfOTZkd1g1VkIzMHVLSFlvaEVYLXpCOVgxWU8xck9Tek5uRkFNZHQ3clpMb3ZOZ1piMTN3NG9EZjFn0gGaAUFVX3lxTE1rU0ZDYjZFeURUYWR0aEE5dHNvZDJwcFRRN2M2M3J1UzVqNGhLeXo4Yk94Mk1XMmhNZ0VwUnVya1NKNkRGSTFiLW9VX2kyWGFnZFJFVkowNVBPZGRyS0oyVVpneDNxbm05cHVvbTdXMnZOY01hdUI3Y0l2OHBlTnNCVW1RWDY5OG9nUEI1ZjNtMUhtajV5cmdaUEE?oc=5",
@@ -7069,12 +7069,15 @@
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc1BBNm5QVi1jaEMwUzJCd3Q2dDAzZnV1NjlMaldydmxtNGlJWWdHZ21zdEVLU1kyQ0tLWG82Vk1nQTlqd083QXRoYXNjSG56ak1uakdSY0xGSmF0Ykh0LUZYTjNCZUxBdkVzenNWTmM5T1M1Z0lhRzdEaDM2aVJHcWF3?oc=5",
       "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVWk0dnA3TUUzYnYyUkxpV1cyRnY0UndWVllkM3U2QThCeWxGVzF3RUJVWjcyNG54SUk4STRPWUJGUGpmRnVIWFpPWV8tcVVnX0YxRWVtQ0xYLWtkbDFfaHRMZ3Z4V0JLMWZ6U1RlTE0zMlpxNjJrWVBlQmQ1X0pmdkdqWUJTc0s4MzBKb1p3YUFKRmFPUFFSVHdZUkpVOVIyczZxRFpUYVYyS2RFanFicE9FQS13eW5nYzJ2dVpQQl8yVk9ITFJwZ2VUVzI4Rmt1RERKenE4Y1FRSXQyM2JmYWVKNC1fQVlSbk5jSF83RWJOcC10WVF0UW45V0xtSXNyZkwxZTdEVQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 874,
     "propuesta": "2026-12-19T11:41:18.719396+00:00",
     "puntuacion": 35.5,
-    "aprobada": "2026-12-19T11:41:18.719423+00:00"
+    "aprobada": "2026-12-19T11:41:18.719423+00:00",
+    "publicada": "2026-12-19T13:08:52.199409+00:00",
+    "instagram_id": "17877446040641696",
+    "facebook_id": "122109531603575456"
   },
   "339be6477c": {
     "publicable": true,
