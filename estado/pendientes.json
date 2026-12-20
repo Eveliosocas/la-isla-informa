@@ -1,43 +1,4 @@
 {
-  "aemet8a8ced77": {
-    "publicable": true,
-    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
-    "tipo": "noticia",
-    "plantilla": "ultima_hora",
-    "etiqueta": "AVISO AMARILLO",
-    "color_etiqueta": "#F2B705",
-    "color_texto_etiqueta": "#0B3A5B",
-    "titular": "Aviso amarillo por lluvia en La Palma",
-    "resumen": "AEMET activa el aviso amarillo por lluvia (lluvias) el domingo 13 durante todo el día.",
-    "isla": "La Palma",
-    "fuente_principal": "AEMET",
-    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por lluvia (lluvias) el domingo 13 durante todo el día. Zonas afectadas: Este de La Palma. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
-    "hashtags": [
-      "NoticiasCanarias",
-      "LaPalma",
-      "AEMET",
-      "Lluvia",
-      "LaIslaInforma"
-    ],
-    "alerta": true,
-    "imagen": "publicaciones/2026-12-13/aemet8a8ced77.png",
-    "historia": "publicaciones/2026-12-13/aemet8a8ced77-historia.png",
-    "reel": "publicaciones/2026-12-13/aemet8a8ced77-reel.mp4",
-    "formato": "historia",
-    "enlaces": [
-      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
-    ],
-    "estado": "publicada",
-    "automatica": false,
-    "telegram_mensaje": 532,
-    "propuesta": "2026-12-13T01:12:22.792895+00:00",
-    "aprobada": "2026-12-13T01:12:22.792907+00:00",
-    "puntuacion": 30.0,
-    "fin_alerta": "2026-12-13T23:59:00+00:00",
-    "instagram_id": "18105250007679170",
-    "publicada": "2026-12-13T19:48:30.621535+00:00",
-    "facebook_id": "1174761478437559"
-  },
   "dfad7263d6": {
     "publicable": true,
     "motivo": "Rescate confirmado por el Gobierno de Canarias y recogido por varios medios; se omite la fecha y la hora porque la fuente oficial da datos incoherentes, y se descarta el suceso de Lanzarote por ser un hecho distinto.",
