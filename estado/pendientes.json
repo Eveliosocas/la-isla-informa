@@ -6788,18 +6788,18 @@
       "LaIslaInforma"
     ],
     "alerta": true,
-    "imagen": "publicaciones/2026-12-19/aemet4a7726cb.png",
-    "historia": "publicaciones/2026-12-19/aemet4a7726cb-historia.png",
-    "reel": "publicaciones/2026-12-19/aemet4a7726cb-reel.mp4",
+    "imagen": "publicaciones/2026-12-20/aemet4a7726cb.png",
+    "historia": "publicaciones/2026-12-20/aemet4a7726cb-historia.png",
+    "reel": "publicaciones/2026-12-20/aemet4a7726cb-reel.mp4",
     "formato": "auto",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
     "estado": "aprobada",
     "automatica": false,
-    "telegram_mensaje": 883,
-    "propuesta": "2026-12-19T11:42:25.245117+00:00",
-    "aprobada": "2026-12-19T11:42:25.245131+00:00",
+    "telegram_mensaje": 996,
+    "propuesta": "2026-12-20T08:36:48.706387+00:00",
+    "aprobada": "2026-12-20T08:36:48.706403+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-20T23:59:00+00:00"
   },
@@ -6980,9 +6980,9 @@
     ],
     "estado": "aprobada",
     "automatica": false,
-    "telegram_mensaje": 985,
-    "propuesta": "2026-12-20T07:35:14.033539+00:00",
-    "aprobada": "2026-12-20T07:35:14.033554+00:00",
+    "telegram_mensaje": 995,
+    "propuesta": "2026-12-20T08:36:47.698138+00:00",
+    "aprobada": "2026-12-20T08:36:47.698153+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-21T07:59:00+00:00"
   },
