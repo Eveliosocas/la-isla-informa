@@ -8,9 +8,11 @@
       "fin": "2026-12-20T23:59:00+00:00"
     },
     "costeros|202612201500|202612202359": {
-      "rango": 1,
+      "rango": 0,
       "zonas": [
-        "Fuerteventura"
+        "Norte de Gran Canaria",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife"
       ],
       "fin": "2026-12-20T23:59:00+00:00"
     },
@@ -55,9 +57,10 @@
       "fin": "2026-12-20T23:59:00+00:00"
     },
     "costeros|202612210000|202612210759": {
-      "rango": 1,
+      "rango": 0,
       "zonas": [
-        "Lanzarote"
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife"
       ],
       "fin": "2026-12-21T07:59:00+00:00"
     },
@@ -98,7 +101,43 @@
         "Fuerteventura"
       ],
       "fin": "2026-12-20T14:59:00+00:00"
+    },
+    "costeros|202612201400|202612210759": {
+      "rango": 1,
+      "zonas": [
+        "Lanzarote"
+      ],
+      "fin": "2026-12-21T07:59:00+00:00"
+    },
+    "costeros|202612201500|202612211159": {
+      "rango": 0,
+      "zonas": [
+        "Este, sur y oeste de Gran Canaria"
+      ],
+      "fin": "2026-12-21T11:59:00+00:00"
+    },
+    "costeros|202612201500|202612210659": {
+      "rango": 0,
+      "zonas": [
+        "La Gomera"
+      ],
+      "fin": "2026-12-21T06:59:00+00:00"
+    },
+    "costeros|202612201500|202612210759": {
+      "rango": 0,
+      "zonas": [
+        "El Hierro"
+      ],
+      "fin": "2026-12-21T07:59:00+00:00"
+    },
+    "costeros|202612211500|202612212359": {
+      "rango": 0,
+      "zonas": [
+        "Este, sur y oeste de Gran Canaria",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-21T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-20T10:07:42.051771+00:00"
+  "ultima_comprobacion": "2026-12-20T10:37:51.235352+00:00"
 }
