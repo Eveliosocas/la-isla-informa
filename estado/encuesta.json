@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-20",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-20T12:00:40.253891+00:00",
   "imagen": "publicaciones/2026-12-20/encuesta.png",
   "apta": true,
@@ -11,5 +11,8 @@
     "Quizá algún día",
     "No me lo planteo"
   ],
-  "contexto": "Air Transat estrena vuelos directos entre Gran Canaria y Canadá, recuperando la conexión directa con Norteamérica tras 50 años."
+  "contexto": "Air Transat estrena vuelos directos entre Gran Canaria y Canadá, recuperando la conexión directa con Norteamérica tras 50 años.",
+  "instagram_id": "17921527983499855",
+  "con_encuesta": true,
+  "facebook_id": "122109967137575456"
 }
