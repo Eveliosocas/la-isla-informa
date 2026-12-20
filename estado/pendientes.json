@@ -6919,7 +6919,7 @@
     "imagen": "publicaciones/2026-12-19/7bc651980e.png",
     "historia": "publicaciones/2026-12-19/7bc651980e-historia.png",
     "reel": "publicaciones/2026-12-19/7bc651980e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/localizada-menor-desaparecida-tenerife/",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN3ByZk9tQUZfWTZabFlISHc4VU5DR2YzSVZpSlVuZnNNdm5wQmxXeTNFcGJjSXBqSXp2OEloa2JpdmNnRUxfN0JhTlJMLTJFZ0ZkMGtER1ZIbzhtNHdDWHlkeTFZTVNGQ1BndW9DYlNPS3ZYaFJLSlZCMVNEU09BTzhmMUdVTGdfRURwa1pXVUpHTlpFWjZOWEZsbFJwY2ItMm1CRnpzdmtNVW1pcUVyVjlKUldaQTlqdjVMNEhHelQwQ3VJb2E3S9IB0wFBVV95cUxNaE4wOHVMaGJxaVNLSXR6TzZnYTVmanJzaHNYWTVFb3hXNGRITG9MV2JIeVFSSnRrb1VLaUZUNlZoOTRoelZWSDRob2xGRzI2bGs0cnpkVjFjRno0eEFJMVpwQ2hxeGdESnUyNVRjTEZtR1c5V0FTcnh6cDBSem9BenFpTUlOZWVBZE96aGw5MkVxZnhrbFJ6MW1Ha1B5cE9QQ1luMUF1TzhHa0tZcjVSanBGbmRNSVZ6MXNucnpQUXczVWNjSk9XZURGRVJHa3JId05j?oc=5",
@@ -6927,12 +6927,15 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVpaLWNac3FUTEpNUnd3elFSYWNKWkUyckt0T0JSd052bXlMVlJpMXNIdGN3X3V0clBJdFZQZGJrVE40YkVBZ2Flc1ZKOUZ5SmxOMHNYSWlteXo3SDNDdjZWdnA3RG15TDh0Zm5pS29WWkV4dWgtYnVIQW9MVjhpY3B6QnNRVE1FQjFUUUlYQ1JvSEFiQkd0NE9GLU1hUjN6dkdaREdDYkl5Wnp2cmt0T1FrUjVNeHfSAbwBQVVfeXFMUGtLZnh6OGhWeUlkd0JSQWtjN1RPUkZGRWJpbGYyYllSUUIyVmo1bVB3OXptYTdWY0xrSjNWb0NrZTdOMUpFN3dvVmJVazBvU2pzOVNSSks5bFN5bk1uMDVwRzAyYlU1cWdBOHkxLVNHZkdYaTc4NFNlLXhMOGNfT090NVVTa0ZEWHNaclRPSWNiRGxZRjd4eUkwTkRIaXN2WjZoYV9PLTI1Z1B4bkcwaWsyNm0tN05XelZNTEE?oc=5",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQW1UeUxWQUg2WjRhZjBHZWlITWFwN3B0LXRRZGZYNFRlLXZ5U3FqajJZbUZLNEFhQ0pJdmpmbl9LYTRUMDQ2ZE5yY3NmUGFSS0JDTXd5Y1U1Rnc2ZnRjOWFxNGFEOUlSQk92cWRpdmw3QkRjdzJnWWJ1aGFmenlHTl83cHNONjZnaEJyd9IBkgFBVV95cUxOUWJWT3pMR1JXTGRWckEzYllRLTlGVnFyVGd2Yl84a0lKQUtRU2VhZTVIWjZFTF9EQkY3RmFFWVh6V2VWTVhlX0k5cDVILWRxMHBuVWR4LWFYUmR4N2hDQkUyb2t6UlVWVzlYY1B4M0xXT29iZlktY01ycXZPbTFvV3VBSmFMTDdTaWdDNzR1WkxfQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 938,
     "propuesta": "2026-12-19T17:03:13.882379+00:00",
     "puntuacion": 23.5,
-    "aprobada": "2026-12-19T17:03:13.882404+00:00"
+    "aprobada": "2026-12-19T17:03:13.882404+00:00",
+    "instagram_id": "18069600884797540",
+    "publicada": "2026-12-20T14:59:20.032240+00:00",
+    "facebook_id": "1807148040867561"
   },
   "47228390aa": {
     "publicable": true,
@@ -7300,7 +7303,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 990,
     "propuesta": "2026-12-20T08:05:55.858227+00:00",
