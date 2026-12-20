@@ -6384,7 +6384,7 @@
     "imagen": "publicaciones/2026-12-19/52ba758e37.png",
     "historia": "publicaciones/2026-12-19/52ba758e37-historia.png",
     "reel": "publicaciones/2026-12-19/52ba758e37-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/tiempo-canarias-lluvias-sabado-19-diciembre/",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWt2c1h2T2lsLXVtMXYtSFRGSHE0aGxQWUpTT3FYWHltcW00eVB6VnJtSXRudmlVMzRhTC1ORXAzeGZhaXVaR3l4UDN6ZWFiWV9YNEd5Z0RJei0zVzhxdzVFVWROV0ZFdEVCNGp0TlhXbk5SUzhMZlFSTTRybXNDNWUzWExYZFN3MWtrOGppQVhRT2vSAZgBQVVfeXFMT1FOLVFBLWJqeWZVa0Zickw0TXFLS1VSR1pXb1VNSlNoOXZBNnpOcF9RbHNOZlk2eXpjVW9JNHhmdnhQVjdURm94Q3Rfc3doazlFeFRGa0RRd1pLZkh4UzBNMHhFcTRNYUN4b2doRDY3alEzYWhpUmRUWWd3Z0YwUXN5YTdRZE5XeXI2bmlERkVPdXN2S0hIU1Q?oc=5",
@@ -6394,12 +6394,15 @@
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWt2c1h2T2lsLXVtMXYtSFRGSHE0aGxQWUpTT3FYWHltcW00eVB6VnJtSXRudmlVMzRhTC1ORXAzeGZhaXVaR3l4UDN6ZWFiWV9YNEd5Z0RJei0zVzhxdzVFVWROV0ZFdEVCNGp0TlhXbk5SUzhMZlFSTTRybXNDNWUzWExYZFN3MWtrOGppQVhRT2vSAZgBQVVfeXFMT1FOLVFBLWJqeWZVa0Zickw0TXFLS1VSR1pXb1VNSlNoOXZBNnpOcF9RbHNOZlk2eXpjVW9JNHhmdnhQVjdURm94Q3Rfc3doazlFeFRGa0RRd1pLZkh4UzBNMHhFcTRNYUN4b2doRDY3alEzYWhpUmRUWWd3Z0YwUXN5YTdRZE5XeXI2bmlERkVPdXN2S0hIU1Q?oc=5",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWt2c1h2T2lsLXVtMXYtSFRGSHE0aGxQWUpTT3FYWHltcW00eVB6VnJtSXRudmlVMzRhTC1ORXAzeGZhaXVaR3l4UDN6ZWFiWV9YNEd5Z0RJei0zVzhxdzVFVWROV0ZFdEVCNGp0TlhXbk5SUzhMZlFSTTRybXNDNWUzWExYZFN3MWtrOGppQVhRT2vSAZgBQVVfeXFMT1FOLVFBLWJqeWZVa0Zickw0TXFLS1VSR1pXb1VNSlNoOXZBNnpOcF9RbHNOZlk2eXpjVW9JNHhmdnhQVjdURm94Q3Rfc3doazlFeFRGa0RRd1pLZkh4UzBNMHhFcTRNYUN4b2doRDY3alEzYWhpUmRUWWd3Z0YwUXN5YTdRZE5XeXI2bmlERkVPdXN2S0hIU1Q?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 877,
     "propuesta": "2026-12-19T11:41:21.944397+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-19T11:41:21.944419+00:00"
+    "aprobada": "2026-12-19T11:41:21.944419+00:00",
+    "publicada": "2026-12-20T09:18:54.668048+00:00",
+    "instagram_id": "18227922106341258",
+    "facebook_id": "1177247584801067"
   },
   "43aa7ce7dd": {
     "publicable": true,
