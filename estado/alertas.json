@@ -8,9 +8,11 @@
       "fin": "2026-12-20T23:59:00+00:00"
     },
     "costeros|202612201500|202612202359": {
-      "rango": 1,
+      "rango": 0,
       "zonas": [
-        "Fuerteventura"
+        "Norte de Gran Canaria",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife"
       ],
       "fin": "2026-12-20T23:59:00+00:00"
     },
@@ -145,5 +147,5 @@
       "fin": "2026-12-22T08:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-20T12:09:20.662161+00:00"
+  "ultima_comprobacion": "2026-12-20T12:39:46.151285+00:00"
 }
