@@ -7446,20 +7446,17 @@
     "imagen": "publicaciones/2026-12-20/aemet28c26186.png",
     "historia": "publicaciones/2026-12-20/aemet28c26186-historia.png",
     "reel": "publicaciones/2026-12-20/aemet28c26186-reel.mp4",
-    "formato": "reel",
+    "formato": "auto",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "publicada",
+    "estado": "aprobada",
     "automatica": true,
-    "telegram_mensaje": 1030,
-    "propuesta": "2026-12-20T11:08:26.805547+00:00",
-    "aprobada": "2026-12-20T11:08:26.805563+00:00",
+    "telegram_mensaje": 1036,
+    "propuesta": "2026-12-20T12:09:46.279229+00:00",
+    "aprobada": "2026-12-20T12:09:46.279245+00:00",
     "puntuacion": 40.0,
-    "fin_alerta": "2026-12-20T23:59:00+00:00",
-    "publicada": "2026-12-20T11:09:01.469274+00:00",
-    "instagram_id": "18036643052683887",
-    "facebook_id": "1019886747373423"
+    "fin_alerta": "2026-12-20T23:59:00+00:00"
   },
   "aemetb7a44473": {
     "publicable": true,
@@ -8100,5 +8097,41 @@
     "publicada": "2026-12-20T11:04:15.373968+00:00",
     "instagram_id": "18363647098174907",
     "facebook_id": "1201685512376736"
+  },
+  "aemetbb643cd4": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por fenómenos costeros en Tenerife y Gran Canaria",
+    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el martes 22 de 00:00 a las 08:59.",
+    "isla": "Tenerife y Gran Canaria",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el martes 22 de 00:00 a las 08:59. Zonas afectadas: Este, sur y oeste de Gran Canaria y Este, sur y oeste de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Tenerife",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-20/aemetbb643cd4.png",
+    "historia": "publicaciones/2026-12-20/aemetbb643cd4-historia.png",
+    "reel": "publicaciones/2026-12-20/aemetbb643cd4-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1035,
+    "propuesta": "2026-12-20T12:09:45.328069+00:00",
+    "aprobada": "2026-12-20T12:09:45.328084+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-22T08:59:00+00:00"
   }
 }
