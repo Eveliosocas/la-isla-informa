@@ -1,23 +1,20 @@
 {
-  "fecha": "2026-12-19",
-  "estado": "publicado",
-  "preparado": "2026-12-19T20:00:48.254526+00:00",
-  "portada": "publicaciones/2026-12-19/resumen.png",
+  "fecha": "2026-12-20",
+  "estado": "preparado",
+  "preparado": "2026-12-20T20:01:01.358684+00:00",
+  "portada": "publicaciones/2026-12-20/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-19/aemete296cb15.png",
-    "publicaciones/2026-12-19/4531e48911.png",
-    "publicaciones/2026-12-19/17d273a8b1.png",
-    "publicaciones/2026-12-19/339be6477c.png",
-    "publicaciones/2026-12-19/94be6a5369.png"
+    "publicaciones/2026-12-20/a1a8822244.png",
+    "publicaciones/2026-12-20/aemet2bff5709.png",
+    "publicaciones/2026-12-19/b76a52cd91.png",
+    "publicaciones/2026-12-20/2ee95369a0.png",
+    "publicaciones/2026-12-20/6172e1c781.png"
   ],
   "titulares": [
+    "La Graciosa tendrá clases telemáticas este lunes por el fuerte oleaje",
     "Aviso naranja por fenómenos costeros en Lanzarote",
-    "La Aemet prevé lluvias débiles y nubosidad este sábado en Tenerife",
-    "Huelga de controladores afecta a tres aeropuertos canarios en Navidad",
-    "El decreto de licencias facilita 454 expedientes a través de Gesplan",
-    "Dos personas afectadas por el incendio de una vivienda en Granadilla"
-  ],
-  "intentos": 1,
-  "instagram_id": "18127936832513364",
-  "facebook_id": "1390198787520133_122109725265575456"
+    "Llegan a El Hierro dos cayucos con migrantes, entre ellos 31 menores",
+    "Alerta por mala mar en Lanzarote, La Graciosa y Fuerteventura",
+    "Quevedo cierra en Valverde su gira gratuita por los balcones de Canarias"
+  ]
 }
