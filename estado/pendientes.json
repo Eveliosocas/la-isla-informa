@@ -6981,7 +6981,7 @@
     "imagen": "publicaciones/2026-12-20/772e24f3a1.png",
     "historia": "publicaciones/2026-12-20/772e24f3a1-historia.png",
     "reel": "publicaciones/2026-12-20/772e24f3a1-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/herido-un-motorista-al-caer-a-un-barranco-en-tenerife/",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmZ5b0ZwMTdubUJIWUFpZVlSNzBLeF9vNXN0TlhiQTlJYi0zRzk5VHpPYUpnRFpKR3dsX2ZpRDB6YlVFdnRSMFVKZ040VkVHQkxyLWdDNWV2SkV0a1kzYmJ6b2l3MDY5Mjlyb1VLX2hTSDk1UldOc2VWamo0QlREbG5OUV9WM2tic0ZzOTdURUF1b3hEYktOdjBLOU0yb0NkczBqZ2NJaW85NVFteVHSAbMBQVVfeXFMUDBJT1VfZXlrbGpwbFBhZl9EOE5ZRmtCYW5fNGxQbEU3WFhCWElLWkVGYnY4Y0V3NkFzdUFtUTVldVpoTUZ4OW94MzQtRUtncUZEUDl3V3hzZ2R0UDJhdEM1dkNhU1g5TWxNeWZ5SjBFOXhPTWZLRC02aVIzUjktS1NscDZNYkFPTklmQXhqaUdjX2c5NUZNVWRta01aYmFMbXBqVHY5RHRtdG1MTFJEX1I4N0k?oc=5",
@@ -6989,12 +6989,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZEUzcUp4ejMzV1R6Mk1Ycl9MSmR5U3c1ODlqREx4SDV2bXRFYWN4anNScTJYM2ltMVJmeUN6VUh3TmpiZmp6QWdKUXlocy1iQndCN3FwQ0RiWE5mZlFKcjd4dTRycFZpVlM2YThyTUN3SlpjWTRzOG91Uzlnd1M0MGE3OXlsYVo0Qmx1TU9VLTUwR2VOMEx5RWdzN1pqOEZIeGpYeFE2NVozSnhjbUdNXzVDdVJBS2p2dmFFWjJuaw?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxalhaQWxybWVNdXVKNlhWMFB4V1V2QzhJbXFIa0FfblRFY2ZlWTJkMGxaWmE4ejl3YkJ3WVhpWUZlYm1OTVBqZFgySHBFdHdhTEZRVHd4Ylg1R3BMbGthaUJwdWIwZ1Q1S1lDeVEtb1NnU0FT?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 981,
     "propuesta": "2026-12-20T07:04:22.345871+00:00",
     "puntuacion": 22.5,
-    "aprobada": "2026-12-20T07:04:22.345895+00:00"
+    "aprobada": "2026-12-20T07:04:22.345895+00:00",
+    "instagram_id": "18118240853173351",
+    "publicada": "2026-12-20T16:59:45.286830+00:00",
+    "facebook_id": "1122677090758737"
   },
   "b70adf4025": {
     "publicable": true,
