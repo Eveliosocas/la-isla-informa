@@ -8169,7 +8169,7 @@
     "imagen": "publicaciones/2026-12-20/a1a8822244.png",
     "historia": "publicaciones/2026-12-20/a1a8822244-historia.png",
     "reel": "publicaciones/2026-12-20/a1a8822244-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/cabildo-lanzarote-recomienda-clases-telematicas-graciosa-lunes-20261220124107-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/la-graciosa-suspende-clases-presenciales-temporal/",
@@ -8186,12 +8186,15 @@
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzVjaGozX3FXZ1A3ZXo3NDNpZndjd1hyQ2k4bDlYdW1ETlVTT1JXQ2JhZUFrS2dTQWtPN2FMRUt2N2x5ZGQ1QW55eW5BOF9relRZblQzc2dQV296SzhvandqSUVHeEJTaXB3UFVJQy12UUhYZEI5djlqaVZRS2U1VWZZVW9SZHJTR3laejJXc0RLUGFWZFlGbDFMQdIBoAFBVV95cUxQRE9tSlktZ3haQXQ3dVBzX0pXdk0tZEs3V0xHQ1pEZHBHV1Nwby15eTVMaklnQ1Jpc3A3SVBKcmdfZE01em51eE1yRWVCV0h5dFhEaVB4UGF3UjZvVlJkVUVpejk3SkJyeGlndm1rRDg2bThGOG1USjYzWnJDQ005TDFRQ01jSFJwRm5UT1hRQUluQTIzT0M0ZGdZR3ZVdDI3?oc=5",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzVjaGozX3FXZ1A3ZXo3NDNpZndjd1hyQ2k4bDlYdW1ETlVTT1JXQ2JhZUFrS2dTQWtPN2FMRUt2N2x5ZGQ1QW55eW5BOF9relRZblQzc2dQV296SzhvandqSUVHeEJTaXB3UFVJQy12UUhYZEI5djlqaVZRS2U1VWZZVW9SZHJTR3laejJXc0RLUGFWZFlGbDFMQdIBoAFBVV95cUxQRE9tSlktZ3haQXQ3dVBzX0pXdk0tZEs3V0xHQ1pEZHBHV1Nwby15eTVMaklnQ1Jpc3A3SVBKcmdfZE01em51eE1yRWVCV0h5dFhEaVB4UGF3UjZvVlJkVUVpejk3SkJyeGlndm1rRDg2bThGOG1USjYzWnJDQ005TDFRQ01jSFJwRm5UT1hRQUluQTIzT0M0ZGdZR3ZVdDI3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1078,
     "propuesta": "2026-12-20T17:04:28.548123+00:00",
     "puntuacion": 46.0,
-    "aprobada": "2026-12-20T17:04:28.548144+00:00"
+    "aprobada": "2026-12-20T17:04:28.548144+00:00",
+    "publicada": "2026-12-20T17:05:07.398963+00:00",
+    "instagram_id": "18118681097136150",
+    "facebook_id": "930795703389608"
   },
   "29769ac4bb": {
     "publicable": true,
