@@ -6655,7 +6655,7 @@
     "imagen": "publicaciones/2026-12-19/dbf618ea40.png",
     "historia": "publicaciones/2026-12-19/dbf618ea40-historia.png",
     "reel": "publicaciones/2026-12-19/dbf618ea40-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/industria-concede-103-millones-a-106-proyectos-para-modernizar-y-diversificar-el-sector-en-canarias/",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEVEOFVnODlnZmc4TGs3VVNGalg5VjNWZmRvdzI3RjFVdXMwTE82MS1FYko2ZWNXZE8tQkt1NEFyTWVvVWxvblF3dElqUDBleDF5ZU9tM2UyUGhzUFlSVlNtV0pVTTI0VVJTM0FVWC1EaDkwdGNXNHZHYUNsR25RQUFSM1ZJUlVyMDhMZHlQVXQ0Q3diTGVlQk0yV1RnbjJjSUFtLXlIZVRUYUJab2ZoS2tEaFhWem9KX3ZxV1ZXd3JRSXRMVDNXYjdaTk54UDc4eG9MTS1VTHE1UFFPUVZmNm9RSFBFT05BMmxraw?oc=5",
@@ -6666,12 +6666,15 @@
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEVEOFVnODlnZmc4TGs3VVNGalg5VjNWZmRvdzI3RjFVdXMwTE82MS1FYko2ZWNXZE8tQkt1NEFyTWVvVWxvblF3dElqUDBleDF5ZU9tM2UyUGhzUFlSVlNtV0pVTTI0VVJTM0FVWC1EaDkwdGNXNHZHYUNsR25RQUFSM1ZJUlVyMDhMZHlQVXQ0Q3diTGVlQk0yV1RnbjJjSUFtLXlIZVRUYUJab2ZoS2tEaFhWem9KX3ZxV1ZXd3JRSXRMVDNXYjdaTk54UDc4eG9MTS1VTHE1UFFPUVZmNm9RSFBFT05BMmxraw?oc=5",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1I3RWNQT1pKaUd5UVBQN3pDUEV0RlZtNEFnUGZLQzljRjRrUmhUVjVvT1BrS2NPNV85T1VETksyQXE2ajUwM05OTWEtVXRwMEQ5Z2NOazlzalM5V1BvXzdRdllRSU1FVXBRYW1qNEVrM3V4M0wtMmprSk9Zbk0tS0k5dHlGbnV0NHY4cDFxWmtTMnp1VkcydEt2Nm4wTHgzc2xnSHlDaVhoaTdWa2IyckpZZDBvZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 901,
     "propuesta": "2026-12-19T13:04:29.654206+00:00",
     "puntuacion": 29.0,
-    "aprobada": "2026-12-19T13:04:29.654229+00:00"
+    "aprobada": "2026-12-19T13:04:29.654229+00:00",
+    "instagram_id": "18136695610685276",
+    "publicada": "2026-12-20T12:56:20.757947+00:00",
+    "facebook_id": "2478755356261442"
   },
   "992cf1cfc3": {
     "publicable": true,
