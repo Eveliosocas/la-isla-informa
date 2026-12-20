@@ -7851,5 +7851,173 @@
     "aprobada": "2026-12-20T08:05:55.858244+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-20T14:59:00+00:00"
+  },
+  "a53a8e53df": {
+    "publicable": true,
+    "motivo": "Es una noticia cultural de interés general en Canarias, confirmada por el propio artista según Diario de Avisos, aunque con pocos detalles.",
+    "tipo": "noticia",
+    "titular": "Quevedo confirma el final de su gira de actuaciones en balcones",
+    "resumen": "El cantante Quevedo ha confirmado que termina su gira de actuaciones gratuitas en balcones, con la que ha querido reencontrarse con el público canario.",
+    "isla": "Canarias",
+    "fuente_principal": "Diario de Avisos",
+    "texto_publicacion": "🎤 El cantante Quevedo ha confirmado que se termina la conocida como gira de los balcones. Esta iniciativa forma parte de una serie de actuaciones gratuitas con las que el artista ha querido reencontrarse con el público canario. Estos conciertos llegan antes de que Quevedo emprenda su gira internacional.\n\nFuente: Diario de Avisos",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Canarias",
+      "Canarias",
+      "Cultura",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-20/a53a8e53df.png",
+    "historia": "publicaciones/2026-12-20/a53a8e53df-historia.png",
+    "reel": "publicaciones/2026-12-20/a53a8e53df-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/quevedo-gira-de-los-balcones-canarias/",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUdHckxSQW9HMGtTSm1PMG81c1g2TnVZUU0yY01JYzF2anVyTzJMb2Q0LTNjeXdhUDZjZUhWcDB3VHFMc2o4Snp4Q1ZzdzM3WF9VTmQzTkM2MlY2RmxLZy1RdndDV0JTNDlRbTh6Z3E2SnhYLUlWc2YtRkUyY0tKdmMwLXRZNW0xVjFV0gGQAUFVX3lxTE1lYU5PRmxEc0F0RnZ6eDFYbXFfdlkwelRXMDdnNDFLMTdvNGJFMlZFQ3djR3NONFRJWGRxby1HMlJDUnplSU5OYllyWGIwbFpRa2JhRnBCZVREYlNWUUVqZ0ZtUTk1OERxNmU2OXJrX3BTbEEyd0xydWFrbGo3UHRZRzZEREFOeXhLVjlaVzVvLQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUdHckxSQW9HMGtTSm1PMG81c1g2TnVZUU0yY01JYzF2anVyTzJMb2Q0LTNjeXdhUDZjZUhWcDB3VHFMc2o4Snp4Q1ZzdzM3WF9VTmQzTkM2MlY2RmxLZy1RdndDV0JTNDlRbTh6Z3E2SnhYLUlWc2YtRkUyY0tKdmMwLXRZNW0xVjFV0gGQAUFVX3lxTE1lYU5PRmxEc0F0RnZ6eDFYbXFfdlkwelRXMDdnNDFLMTdvNGJFMlZFQ3djR3NONFRJWGRxby1HMlJDUnplSU5OYllyWGIwbFpRa2JhRnBCZVREYlNWUUVqZ0ZtUTk1OERxNmU2OXJrX3BTbEEyd0xydWFrbGo3UHRZRzZEREFOeXhLVjlaVzVvLQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUdHckxSQW9HMGtTSm1PMG81c1g2TnVZUU0yY01JYzF2anVyTzJMb2Q0LTNjeXdhUDZjZUhWcDB3VHFMc2o4Snp4Q1ZzdzM3WF9VTmQzTkM2MlY2RmxLZy1RdndDV0JTNDlRbTh6Z3E2SnhYLUlWc2YtRkUyY0tKdmMwLXRZNW0xVjFV0gGQAUFVX3lxTE1lYU5PRmxEc0F0RnZ6eDFYbXFfdlkwelRXMDdnNDFLMTdvNGJFMlZFQ3djR3NONFRJWGRxby1HMlJDUnplSU5OYllyWGIwbFpRa2JhRnBCZVREYlNWUUVqZ0ZtUTk1OERxNmU2OXJrX3BTbEEyd0xydWFrbGo3UHRZRzZEREFOeXhLVjlaVzVvLQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUdHckxSQW9HMGtTSm1PMG81c1g2TnVZUU0yY01JYzF2anVyTzJMb2Q0LTNjeXdhUDZjZUhWcDB3VHFMc2o4Snp4Q1ZzdzM3WF9VTmQzTkM2MlY2RmxLZy1RdndDV0JTNDlRbTh6Z3E2SnhYLUlWc2YtRkUyY0tKdmMwLXRZNW0xVjFV0gGQAUFVX3lxTE1lYU5PRmxEc0F0RnZ6eDFYbXFfdlkwelRXMDdnNDFLMTdvNGJFMlZFQ3djR3NONFRJWGRxby1HMlJDUnplSU5OYllyWGIwbFpRa2JhRnBCZVREYlNWUUVqZ0ZtUTk1OERxNmU2OXJrX3BTbEEyd0xydWFrbGo3UHRZRzZEREFOeXhLVjlaVzVvLQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUdHckxSQW9HMGtTSm1PMG81c1g2TnVZUU0yY01JYzF2anVyTzJMb2Q0LTNjeXdhUDZjZUhWcDB3VHFMc2o4Snp4Q1ZzdzM3WF9VTmQzTkM2MlY2RmxLZy1RdndDV0JTNDlRbTh6Z3E2SnhYLUlWc2YtRkUyY0tKdmMwLXRZNW0xVjFV0gGQAUFVX3lxTE1lYU5PRmxEc0F0RnZ6eDFYbXFfdlkwelRXMDdnNDFLMTdvNGJFMlZFQ3djR3NONFRJWGRxby1HMlJDUnplSU5OYllyWGIwbFpRa2JhRnBCZVREYlNWUUVqZ0ZtUTk1OERxNmU2OXJrX3BTbEEyd0xydWFrbGo3UHRZRzZEREFOeXhLVjlaVzVvLQ?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 997,
+    "propuesta": "2026-12-20T09:03:26.650570+00:00",
+    "puntuacion": 19.0,
+    "aprobada": "2026-12-20T09:03:26.650595+00:00"
+  },
+  "b3a15542f0": {
+    "publicable": true,
+    "motivo": "Es una noticia cultural de interés general sobre La Palma, respaldada de forma coherente por varios medios y sin contradicciones entre ellos.",
+    "tipo": "noticia",
+    "titular": "Una novela rinde homenaje a las bordadoras palmeras de la posguerra",
+    "resumen": "La escritora Guadalupe González Taño rinde homenaje en su novela «La Casa de los Cojines» a las mujeres palmeras de la posguerra.",
+    "isla": "La Palma",
+    "fuente_principal": "El Faro de La Palma",
+    "texto_publicacion": "La escritora Guadalupe González Taño rinde homenaje a las mujeres palmeras de la posguerra en su novela «La Casa de los Cojines». La obra retrata a las bordadoras que sacaron adelante a La Palma tras la posguerra. Varios medios de Canarias se hacen eco de este libro, que pone el foco en el papel de estas mujeres en la historia de la isla.\n\nFuente: El Faro de La Palma, tvlapalma.com, elDiario.es, El Time",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaPalma",
+      "Canarias",
+      "Cultura",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-20/b3a15542f0.png",
+    "historia": "publicaciones/2026-12-20/b3a15542f0-historia.png",
+    "reel": "publicaciones/2026-12-20/b3a15542f0-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmFYNnpYZW5YZURYUldTTERzcnVJWEJERjE0M09OeTVLVUdMRHNUc29fYk4xTzhIbFE1UWEzUmxadUo0WDJhQ1BOUXk0U0M4R3Vzay1ZWHdMWmpOLThBN1d4Y0FUdWh6QmJ2d294N0NmelRpV3A2eS0xRWp1c0x6QWtLcGMxNjBzQ2h0cHlIZDc?oc=5",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEJZZHFUOGZxMmY2amZPU1lvQlVFSktCV0E3S0czMUY5Z05yODVyRGRBLUc3enB0MGdpeV9SQVQ4R2N0czFmUGV2bzF3N096VUt5V1h3ZDNJYmRSVnpfcExlcUZta0d4U29icnVtTWtpRmZzUExKWkg0LTAwMWxRVmxxWnhvOGNZeU1JWDlpTm1aZ2ZXSjBUYl9CRQ?oc=5",
+      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObU5wRGhmdzB6Mnk0dXk2V0YyQjVOazRuQUxvYXp2MzVNYkdVVWdKdE9JT3N1YkZTV1gydlR6OFg3TDNfRFJYejFDaG1GQnBuT3lZVktjaUJBX2FWcVZ0S1cxX1o2NGJnT2Z1ZjZpYzM4Yk0taDlta19vSWNwYmh5azVnRW5fYVBtV3lmMF9ZWUl6MXh3TEhXYmd6WWVpVndYOE1JUFRiYnZ2TjNCOC1KSHZib1VGQ2FJNHNCZFZ6MXlubHMtRWtDc2ZxTWt5VGRlSXVTWnpITFFxVFZsaTlnRkVKbEYzZ2tPYzdaQnhGVmh1UdIB9wFBVV95cUxNMlZFU0xqTTZMT0NPb1RlTF93VXd0eW80N0FwNEhSN3BMZGV1X2VkRUJaS2s1cWcyOUlMZXJSeVFZTjg0bWhJYTZuWkpfX05GTC1waW44UzZybkZKLWFyQzlRNENvWTJId2VqQjJzSkpjOXh6MTNveVJNZ3ZGbFZwSm1FTWR5WmxFWVhqV0RsYXFTQTN4TG43bWU3RG5wTTJ5d3U1amtQcmgxdFlBQUZjY2FTdkUtRUlwdEhrZjhVRjN4Q3dxZll6cUxrSVVQLXc2ZjY4aVRlSklESHpUYmdTT200X3lVenhiMlJXcVBlMkNtVURfdFc4?oc=5",
+      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbXJjenZtdUNhMmd1VnN0bXRYU193UGo5R0VGeC1rMk9jYnJDV2ZDTkNRSU1scjFibWJYUUlHUzNXUGZuSUh6RnNGZEx3VUJOOVdaSEdoc2dobmpMd1hubTJSX0d0Q0NCYjhGYlhJb0xBTHhEaWlBRmh1V294WjYwLVpnMGNlcVIxWWNDMmx5dDE4VGI0MjVKejE3X25ob2dLcWZqQy1DckNMLWVucEtJMzZDMHJDclp0LVBfZzdUSC1KVk9IUW5VVDdoYWtVS0cyQW1Ydmtn?oc=5",
+      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObU5wRGhmdzB6Mnk0dXk2V0YyQjVOazRuQUxvYXp2MzVNYkdVVWdKdE9JT3N1YkZTV1gydlR6OFg3TDNfRFJYejFDaG1GQnBuT3lZVktjaUJBX2FWcVZ0S1cxX1o2NGJnT2Z1ZjZpYzM4Yk0taDlta19vSWNwYmh5azVnRW5fYVBtV3lmMF9ZWUl6MXh3TEhXYmd6WWVpVndYOE1JUFRiYnZ2TjNCOC1KSHZib1VGQ2FJNHNCZFZ6MXlubHMtRWtDc2ZxTWt5VGRlSXVTWnpITFFxVFZsaTlnRkVKbEYzZ2tPYzdaQnhGVmh1UdIB9wFBVV95cUxNMlZFU0xqTTZMT0NPb1RlTF93VXd0eW80N0FwNEhSN3BMZGV1X2VkRUJaS2s1cWcyOUlMZXJSeVFZTjg0bWhJYTZuWkpfX05GTC1waW44UzZybkZKLWFyQzlRNENvWTJId2VqQjJzSkpjOXh6MTNveVJNZ3ZGbFZwSm1FTWR5WmxFWVhqV0RsYXFTQTN4TG43bWU3RG5wTTJ5d3U1amtQcmgxdFlBQUZjY2FTdkUtRUlwdEhrZjhVRjN4Q3dxZll6cUxrSVVQLXc2ZjY4aVRlSklESHpUYmdTT200X3lVenhiMlJXcVBlMkNtVURfdFc4?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 998,
+    "propuesta": "2026-12-20T09:03:27.659756+00:00",
+    "puntuacion": 18.5,
+    "aprobada": "2026-12-20T09:03:27.659780+00:00"
+  },
+  "b624313c10": {
+    "publicable": true,
+    "motivo": "Es un hecho institucional verificable recogido por dos medios distintos que coinciden, aunque la información disponible se limita a los titulares.",
+    "tipo": "noticia",
+    "titular": "El Cabildo inicia el plan de ordenación de la Reserva de Los Marteles",
+    "resumen": "El Cabildo de Gran Canaria ha iniciado el Plan de Ordenación de la Reserva de Los Marteles, según han informado Canarias7 y Telde Actualidad.",
+    "isla": "Gran Canaria",
+    "fuente_principal": "Canarias7",
+    "texto_publicacion": "El Cabildo de Gran Canaria ha iniciado el Plan de Ordenación de la Reserva de Los Marteles. Este documento regulará la ordenación de este espacio de la isla. Así lo han publicado Canarias7 y Telde Actualidad.\n\nFuente: Canarias7, Telde Actualidad",
+    "hashtags": [
+      "NoticiasCanarias",
+      "GranCanaria",
+      "Canarias",
+      "MedioAmbiente",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-20/b624313c10.png",
+    "historia": "publicaciones/2026-12-20/b624313c10-historia.png",
+    "reel": "publicaciones/2026-12-20/b624313c10-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.canarias7.es/canarias/gran-canaria/cabildo-gran-canaria-inicia-plan-ordenacion-marteles-20261220061000-nt.html",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWFzcHdyUVJMTkpvYUtVT2hfVkhHU0RyUWdEM0lyUEREYklOdFhtSnE3dUNCWE9fRm85WFZjbmZsajR1NUVsWlp2dHN6dzdNaGxLMWhuZW5mMW5Bd3hqbE9wdDk5LVFtdzlhSzl0cW5qUFJpdXAwUHNiX3JfSFJJRkdoaUNNOHFDdk5LRXB1OFctN0M0Wml6eldXOTk0MUxJYlotNHNYZFZ3dVI5aFdWMTBZUUh3SEFyYWtVeEJWVdIBxAFBVV95cUxPYXhMUDVUYkVqdndramNyMHZlT0ZFci1hSzhMVklkZ0o5MHNXWlBtR1RndF9vOTd3aGFDOGluRDZOS1Y2SkM3ZU9Wc1EweWlVZzdPV2M3a0JRVHN3RVhFb3lyWmRwbGdibENDbjFfMkVjTHBIcVRzOXhYTGFTeWo0Q0U1Wk94bVlGQmM0U3d0d284OEJiZTEwdTdYYjBxaTJHenhIdnAyZFFlS1pXTEdqMXI2VWF2Y2J3WW5URFdEWlZfZGNN?oc=5",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWFzcHdyUVJMTkpvYUtVT2hfVkhHU0RyUWdEM0lyUEREYklOdFhtSnE3dUNCWE9fRm85WFZjbmZsajR1NUVsWlp2dHN6dzdNaGxLMWhuZW5mMW5Bd3hqbE9wdDk5LVFtdzlhSzl0cW5qUFJpdXAwUHNiX3JfSFJJRkdoaUNNOHFDdk5LRXB1OFctN0M0Wml6eldXOTk0MUxJYlotNHNYZFZ3dVI5aFdWMTBZUUh3SEFyYWtVeEJWVdIBxAFBVV95cUxPYXhMUDVUYkVqdndramNyMHZlT0ZFci1hSzhMVklkZ0o5MHNXWlBtR1RndF9vOTd3aGFDOGluRDZOS1Y2SkM3ZU9Wc1EweWlVZzdPV2M3a0JRVHN3RVhFb3lyWmRwbGdibENDbjFfMkVjTHBIcVRzOXhYTGFTeWo0Q0U1Wk94bVlGQmM0U3d0d284OEJiZTEwdTdYYjBxaTJHenhIdnAyZFFlS1pXTEdqMXI2VWF2Y2J3WW5URFdEWlZfZGNN?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnROSU10YVBHSlRJTkV4aklTWVZTMW1IRjFBTG9odFc3RklaS2d3U0N4U1ZldnIwTGZ3VzN0bUMzaFFaVzZnZ25MRTQ5SU1LcEtMRGtYVnZJSkFLd0hLcEdkSDJvTGJsNzBJeHZzS29VbGRMWmMwRWhkdWh6c2xPUXhxSl9OT0RPbDVn?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 999,
+    "propuesta": "2026-12-20T09:03:28.806338+00:00",
+    "puntuacion": 17.0,
+    "aprobada": "2026-12-20T09:03:28.806362+00:00"
+  },
+  "b938aea62e": {
+    "publicable": true,
+    "motivo": "Es una noticia cultural de interés general confirmada por varios medios, que coinciden en la cancelación, la denuncia de impagos de la artista y el concierto gratuito en Tenerife.",
+    "tipo": "noticia",
+    "titular": "L0rna anuncia un concierto gratis en Tenerife tras cancelar su show",
+    "resumen": "La cantante L0rna actuará gratis este sábado en Tenerife tras cancelar un espectáculo y denunciar que no le pagan, según publicaron varios medios el 19 de diciembre.",
+    "isla": "Tenerife",
+    "fuente_principal": "Diario de Avisos",
+    "texto_publicacion": "La cantante L0rna dará un concierto gratuito este sábado en Tenerife después de cancelar uno de sus espectáculos. La artista ha denunciado su situación durante la gira con la frase «Estoy harta de que no me paguen» y ha señalado presuntas irregularidades en su contrato. El anuncio llega después de pronunciarse sobre las críticas recibidas por su espectáculo en Gran Canaria.\n\nFuente: Diario de Avisos, Elplural.com, Odi O'Malley",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Tenerife",
+      "Canarias",
+      "Cultura",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-20/b938aea62e.png",
+    "historia": "publicaciones/2026-12-20/b938aea62e-historia.png",
+    "reel": "publicaciones/2026-12-20/b938aea62e-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/l0rna-concierto-gratis-en-tenerife/",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnZUMERPYV9CQmZUakZtMm5QQjB4WHdzeWozd2M3YmlyVTJnR1FCZ2s4a0RMWGpfZXZJS0FodExsT2ItSGxkd19xOGlyb2FBRVBCOVVnQ2ItTXJhRmRCbldobGV2VVpESU5xbEFFQWRUN2hlLVpXYUtKUVdJM2lnc3hDVFRWb0XSAYwBQVVfeXFMT1pSVWxWRDFaaFFNZVVPRndEYm9rMnVsc2xfdXhwU05VZWNOSGpxZmxqWlNSYWNtSXM2Q094bDRub1JPS1lBZ3VKT2E0eUREbG9SbWlmYnFfdnVHemttYmY1eDl4R3pURWdwcWlNdzY2STVWWENweHozQjR0OFpVUkRXWURFeTVodnBSRlM?oc=5",
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbmtzQjRxUi1YUlZZaU02TmVfVEVrRFpYRmU3ZlFwb1d1MVFZaHFxellzVHVPMTgwem5QS2lBVzNfUFFucDBEc3NXUFBpM05ZczYxZnU2S3VOTjVLZ1JpYUJyZng1OHJ3Q0J5amo4UXZhbGcxN3JmV3gzeUF6elJwOHhlLVpmQlkzcUU0eTJHMmdGV0hldk1OYWhwMUR6aVBEaHdDd0NEMklBS1BNdWYyWnBfTWJNZDRpZVJtU3otMG1jbUxVSzdTc3NqWVhRb0xTOElIZ2lhY0lCV2hpOHfSAeMBQVVfeXFMTXVJUkdKSjUzYkdObUFUQ2UtR3JlOHhBV0dsVjVYVlVSS0JSeEdqS3M2Z1BUMUdVRS1jb09LTzl5alhyLW1yNkR6TmRBTGg3clFjNGJJd2JJOU1NV1g2NjI0NnBWOUc0NVBtbm41Sm1jeXFvMmRvOVNjQnE0R1RSVEw4aE9rX1kxRzduRmxOZEdjbUNjTEF6MjJ5aVZuYkZzRjdlTDZTMjEtZ1ZUYXZQN09fS3ZfTmhwYUdPVUNaVFpTWEx4b2xINWFNT0VCazhhQ0NsWmVqcEdUcU4wZjNNbnozQ2s?oc=5",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVRZNUxFSVRJcFMxMnRsR1pLYmFlQ1hWRGt0cGZvaDZJaGFhUHJzMjc0Mk1ROHpEXzExMVNBSlR3eU55Tl9pUjh4aHJXRWVTSld1OU1kSnFRR3NfNUJ6T21vUEgxNEstci1wR3hseGxyVzh5VFh0c3M1RUZndjJET3laLVE2b0FZbVpITXFuaGhQWW5BLUdQRkI3cE9TSmdKSm5hdFlraGstVHFJ?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1000,
+    "propuesta": "2026-12-20T09:03:29.748237+00:00",
+    "puntuacion": 17.0,
+    "aprobada": "2026-12-20T09:03:29.748261+00:00"
+  },
+  "db3e01ed98": {
+    "publicable": true,
+    "motivo": "Varios medios coinciden en que la Audiencia Nacional ha autorizado la extradición a Estados Unidos de un hombre detenido en Tenerife por una presunta estafa con criptomonedas; es un hecho judicial verificable y de interés general.",
+    "tipo": "noticia",
+    "titular": "Vía libre para extraditar a EE.UU. a un detenido en Tenerife por estafa",
+    "resumen": "La Audiencia Nacional ha autorizado la extradición a Estados Unidos de un hombre detenido en mayo en Santa Cruz de Tenerife, acusado de una presunta estafa con criptomonedas de 650 millones de dólares.",
+    "isla": "Tenerife",
+    "fuente_principal": "Canarias Ahora",
+    "texto_publicacion": "La Audiencia Nacional ha dado vía libre a la extradición a Estados Unidos de un hombre de 43 años, de nacionalidad india y alemana, detenido en mayo en Santa Cruz de Tenerife. La Justicia estadounidense lo acusa de participar en una plataforma de inversión en criptomonedas con la que presuntamente se habrían estafado 650 millones de dólares. Según las autoridades judiciales de Estados Unidos, el reclamado habría participado entre diciembre de 2018 y abril de 2025 en la creación, promoción y funcionamiento de dicha plataforma.\n\nFuente: Canarias Ahora, Diario de Avisos, El Día",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Tenerife",
+      "SantaCruzDeTenerife",
+      "Justicia",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-20/db3e01ed98.png",
+    "historia": "publicaciones/2026-12-20/db3e01ed98-historia.png",
+    "reel": "publicaciones/2026-12-20/db3e01ed98-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/extraditar-detenido-macroestafa-tenerife/",
+      "https://www.eldiario.es/canariasahora/tribunales/via-libre-extraditar-estados-unidos-hombre-detenido-tenerife-estafa-millonaria_1_13748787.html",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkE1QUdmdzg4d3pRQTVYSGI2WkREWmFKaGZjUWN4c3NHN2ZIVF8zNUtKYUtCREpvT1hEY1ZQX05RdkhXS2hINElEa2FZQ2JRblI5MmpSZ3ZkTnIxWENXeTdfaUNCbEZOWVRKSlVLWlRtY1pnRWE2MTBsRnRGdUFBa0RpRjRUOG96RjhvZUppcGM5LXZZOFZWY2htbW1selRlWWszbTluUdIBrAFBVV95cUxNRDlQVXpqOEpmaGhSRzRSVmJIUGlUd2k3U2dQbjc5SUlfZUNsM29SZ0hYNGVhSDhObFJ1ZWVvMFVaWDk4U0VuQ3ZlT08xcU1CSElUNWE0WUJCME1aT0RNbk5oMHVGRndTOENsSWdDTnlnNVZVaGdUelM3d2ROTTJSZWc4Szc2SEFqYnU3d0lJdHVqeVlpc0RkSGlQckhmQnVHUEN1aEI4TzdRLVB2?oc=5",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGxnZUVWdnA4cWxsVnRtWERfZ1dlVEtvalJWSVQzVk5TcU5mV0lrZ1BHZ3Vjd3VsbExkdmQtb0FnR2J1NXJzaWEwaTF3N05jaVBKUVhOWWxxRWVlY2llaGJRNEtSWmoyTkhQZXItNXB2VkdQZElwSDluTGVpSFJmcVpaZnF5bk1FUWNZanRUd9IBlAFBVV95cUxQU0NBSGlUTHpGaVFBdlZVVXZkWDVRaTJnY2loOEFlMVpDV0R6UTdqX2cxOFNpRFJOakNyQVctTHFiNDhIclllQzFmQmlldnRJd3pZdlA2UlNleDRvWG1ZQm8zTk9fQ2FxaW9XOFFxQWRPc2pjSlIwX2s2anJIOUVBRmZlYUt5N1pfS1p4bG1nMnhxbHQz?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1001,
+    "propuesta": "2026-12-20T09:03:30.697136+00:00",
+    "puntuacion": 17.0,
+    "aprobada": "2026-12-20T09:03:30.697161+00:00"
   }
 }
