@@ -6827,20 +6827,17 @@
     "imagen": "publicaciones/2026-12-20/aemet2bff5709.png",
     "historia": "publicaciones/2026-12-20/aemet2bff5709-historia.png",
     "reel": "publicaciones/2026-12-20/aemet2bff5709-reel.mp4",
-    "formato": "imagen",
+    "formato": "auto",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "publicada",
+    "estado": "aprobada",
     "automatica": true,
-    "telegram_mensaje": 984,
-    "propuesta": "2026-12-20T07:04:41.613904+00:00",
-    "aprobada": "2026-12-20T07:04:41.613921+00:00",
+    "telegram_mensaje": 991,
+    "propuesta": "2026-12-20T08:05:56.797437+00:00",
+    "aprobada": "2026-12-20T08:05:56.797453+00:00",
     "puntuacion": 40.0,
-    "fin_alerta": "2026-12-21T07:59:00+00:00",
-    "publicada": "2026-12-20T08:01:25.434940+00:00",
-    "instagram_id": "18031280174870630",
-    "facebook_id": "122109883467575456"
+    "fin_alerta": "2026-12-21T07:59:00+00:00"
   },
   "aemet21ac1e4c": {
     "publicable": true,
@@ -7773,5 +7770,77 @@
     "propuesta": "2026-12-20T07:04:24.187924+00:00",
     "puntuacion": 21.0,
     "aprobada": "2026-12-20T07:04:24.187948+00:00"
+  },
+  "aemet28c26186": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "ultima_hora",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO NARANJA",
+    "color_etiqueta": "#F28C05",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso naranja por fenómenos costeros en Fuerteventura",
+    "resumen": "AEMET activa el aviso naranja por fenómenos costeros el domingo 20 de 15:00 a medianoche.",
+    "isla": "Fuerteventura",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso naranja por fenómenos costeros el domingo 20 de 15:00 a medianoche. Zonas afectadas: Fuerteventura. Extrema la precaución y sigue las indicaciones de 112 Canarias.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Fuerteventura",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-20/aemet28c26186.png",
+    "historia": "publicaciones/2026-12-20/aemet28c26186-historia.png",
+    "reel": "publicaciones/2026-12-20/aemet28c26186-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": true,
+    "telegram_mensaje": 989,
+    "propuesta": "2026-12-20T08:05:54.959215+00:00",
+    "aprobada": "2026-12-20T08:05:54.959231+00:00",
+    "puntuacion": 40.0,
+    "fin_alerta": "2026-12-20T23:59:00+00:00"
+  },
+  "aemetb7a44473": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por fenómenos costeros en Fuerteventura",
+    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 12:00 a las 14:59.",
+    "isla": "Fuerteventura",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 12:00 a las 14:59. Zonas afectadas: Fuerteventura. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Fuerteventura",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-20/aemetb7a44473.png",
+    "historia": "publicaciones/2026-12-20/aemetb7a44473-historia.png",
+    "reel": "publicaciones/2026-12-20/aemetb7a44473-reel.mp4",
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 990,
+    "propuesta": "2026-12-20T08:05:55.858227+00:00",
+    "aprobada": "2026-12-20T08:05:55.858244+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-20T14:59:00+00:00"
   }
 }
