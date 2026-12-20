@@ -6808,7 +6808,7 @@
     "imagen": "publicaciones/2026-12-19/00ab7c8391.png",
     "historia": "publicaciones/2026-12-19/00ab7c8391-historia.png",
     "reel": "publicaciones/2026-12-19/00ab7c8391-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/sucesos/fallece-matrimonio-accidente-trafico-tijarafe_1_13748220.html",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdjlLV0F5NzZ3Q1dRYktUeno4MlZYRE54TTZPY0dMUkdXWUFXbmVxZGtzTlpqYmZ1R25DZ3FKZUxVUHZzNWxuZVhHMFdWRklQOVhNTHowQnExUDJIc21TbWktaUtIdkJLcC00UjJWeGIxMW9Bc2RJMFZlRWNHZC1YdmNYbVQ?oc=5",
@@ -6817,12 +6817,15 @@
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdqcThtbVhnWm5pdWhYVkRSTm91UzhNczlCUTJ6WUllZkhBVUFjOXlnOFJaVF9EV2dfdXRHZGN3dGVOSHlFdzh4X2ZiZXBtOTIxNUcweThpRG1KajhhT3J6em1vRm9QZUQ5OXBnZy1Wak5jUW4ydTQtUy1BYXZENEJzWU9BSU5LelF6RnVtTDJOVDZaV3JWN1Y4RTQyU19wN1ZXVWZwbjNpV3hoRGtTSGhjYWxPLXBkMnN1StIBwgFBVV95cUxNZGVJY2dyT21fMjVLUDBDQkpzTzI4QUg4RXdrdTR1aURPVHY3Q3JpZmZQdjNGRUdYTmRzZkZQUUw1U19sLURTYU1LMkF2TGdRZU9zc05NbHFyMUtDN3k1a0swXzFObkIxWnpwMUNMaVZGcnRFOXBvMjUtY0tadHRLSWRYdUsyeHRmX0xheGJOaHpORjBlQmpCN0M3X19WUXFZWVJxQmZTYzMxQXR1R05lSDA1MXJ5SFFDZVg5YkdsemlxZw?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdqcThtbVhnWm5pdWhYVkRSTm91UzhNczlCUTJ6WUllZkhBVUFjOXlnOFJaVF9EV2dfdXRHZGN3dGVOSHlFdzh4X2ZiZXBtOTIxNUcweThpRG1KajhhT3J6em1vRm9QZUQ5OXBnZy1Wak5jUW4ydTQtUy1BYXZENEJzWU9BSU5LelF6RnVtTDJOVDZaV3JWN1Y4RTQyU19wN1ZXVWZwbjNpV3hoRGtTSGhjYWxPLXBkMnN1StIBwgFBVV95cUxNZGVJY2dyT21fMjVLUDBDQkpzTzI4QUg4RXdrdTR1aURPVHY3Q3JpZmZQdjNGRUdYTmRzZkZQUUw1U19sLURTYU1LMkF2TGdRZU9zc05NbHFyMUtDN3k1a0swXzFObkIxWnpwMUNMaVZGcnRFOXBvMjUtY0tadHRLSWRYdUsyeHRmX0xheGJOaHpORjBlQmpCN0M3X19WUXFZWVJxQmZTYzMxQXR1R05lSDA1MXJ5SFFDZVg5YkdsemlxZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 922,
     "propuesta": "2026-12-19T15:04:05.557945+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-19T15:04:05.557970+00:00"
+    "aprobada": "2026-12-19T15:04:05.557970+00:00",
+    "instagram_id": "18154438840571009",
+    "publicada": "2026-12-20T14:39:27.573225+00:00",
+    "facebook_id": "1527728355942547"
   },
   "a8552ac5f6": {
     "publicable": true,
