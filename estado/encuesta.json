@@ -1,19 +1,15 @@
 {
-  "fecha": "2026-12-13",
-  "estado": "publicado",
-  "preparado": "2026-12-13T12:01:00.993005+00:00",
-  "imagen": "publicaciones/2026-12-13/encuesta.png",
+  "fecha": "2026-12-20",
+  "estado": "preparado",
+  "preparado": "2026-12-20T12:00:40.253891+00:00",
+  "imagen": "publicaciones/2026-12-20/encuesta.png",
   "apta": true,
-  "titular_elegido": "Captan un bólido sobrevolando Canarias en la madrugada del domingo",
-  "pregunta": "¿Alguna vez has visto un bólido o estrella fugaz en el cielo de Canarias?",
+  "titular_elegido": "Gran Canaria recupera vuelos directos con Norteamérica tras 50 años",
+  "pregunta": "¿Te animarías a viajar a Canadá ahora que hay vuelo directo desde Gran Canaria?",
   "opciones": [
-    "Sí, varias veces",
-    "Sí, una vez",
-    "Nunca",
-    "No me he fijado"
+    "Sí, seguro",
+    "Quizá algún día",
+    "No me lo planteo"
   ],
-  "contexto": "Un bólido fue captado sobrevolando el cielo de Canarias durante la madrugada del domingo.",
-  "instagram_id": "18116708561207234",
-  "con_encuesta": true,
-  "facebook_id": "122104215387575456"
+  "contexto": "Air Transat estrena vuelos directos entre Gran Canaria y Canadá, recuperando la conexión directa con Norteamérica tras 50 años."
 }
