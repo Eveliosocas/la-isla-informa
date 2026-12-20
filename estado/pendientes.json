@@ -6766,7 +6766,7 @@
     "imagen": "publicaciones/2026-12-19/f3dc2e3488.png",
     "historia": "publicaciones/2026-12-19/f3dc2e3488-historia.png",
     "reel": "publicaciones/2026-12-19/f3dc2e3488-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTldpaF9aM1dicXIteHpmQnVBZWZScXZvQXV3TE5OaG5PdVR3cmJZWEVab1g3R0xoUWxZbjNFUzFjOE1leXFpbHBZRmZWc1BPLWo2cXEzOHpyV3oyeHlXLTZpeHBtenktTm9GRmhrQWF1WXJ4ZGR3QjlMNTA0VW5sT3VlaEVhczZSS2hjdW5SSTJRdllpZEpudHVDY0xWMzJhLXVaM2I3NWVaV3RwRVNfaG9TcFpXS2paT3fSAb8BQVVfeXFMTTFqUHE5dkh5TnBEOVQwdFYyb2tGZVhTdmliUDFmTUZhZ3laVURyS1Z1eFA0V1RGdmVfSzJ3NEFrcEg3NjJ4RVJUeWI1MUVjeEwtZEc0dnpzdE9MRXBzc1NWdHFHYklFWDEzUUxZTHFkSGJfbVJsU3hTTGxWTzM0UXpsOFIwV0k1NVpMYlhWRFBlUVhrVE5IZEFGYWNDLTBLb0phcUNhT01tdUx6ZmwtQWFfZTdwVXh0dURYYURoR0k?oc=5",
@@ -6779,12 +6779,15 @@
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1gyWEo3VEdfV1hZQWlWQm1ZbHNMa2M2WUk5bm9KLW8tWFZMRHQ0cDhXNTJGcE5YcDZvSWxuYjNfbmV1SmdLNGZCSldQVEZra1JRUEVhYXFrbEgxNE9NbVAtLVJXLWJoQVkxVXJncWRWb0pwNlJyRnFDQWFqR0dHR1JrZnFDRV8xbVY5VFdMMTV5SWU2azlTbVVLeWVWRVk2WGdxZ0pRSDNXMHp3dnV2NldVVXBvY1RPWjFvWXVuMVJlcWdHZHZad0NkM1BYSGlseWN4Tw?oc=5",
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmlWYlFmTEgxSmdLVDlFTkdEaDF5aEVNZnlYQ1lYdVlNV3RQd2ZSQjJxYzBDVW9pSHhYdDlmM0NhaklvWVBvZHg4a3hkUUc5TWp5TzJud2FqWXNzT090MVdNUV9jQXoyY1p4QjZsbWFzTGxnZDk0NHNfazAwMFJmcXdBMXBhdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 921,
     "propuesta": "2026-12-19T15:04:04.452888+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-19T15:04:04.452913+00:00"
+    "aprobada": "2026-12-19T15:04:04.452913+00:00",
+    "publicada": "2026-12-20T14:01:41.613884+00:00",
+    "instagram_id": "18038830661883847",
+    "facebook_id": "1139346695579634"
   },
   "00ab7c8391": {
     "publicable": true,
