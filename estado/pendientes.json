@@ -7744,7 +7744,7 @@
     "imagen": "publicaciones/2026-12-20/745a2ff245.png",
     "historia": "publicaciones/2026-12-20/745a2ff245-historia.png",
     "reel": "publicaciones/2026-12-20/745a2ff245-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/incendio-vivienda-en-santa-cruz/",
       "https://www3.gobiernodecanarias.org/noticias/trasladada-una-mujer-afectada-por-el-incendio-de-una-vivienda-en-tenerife/",
@@ -7759,12 +7759,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOENSMUMtbXh0V0J6RzZVakh0dVVHOEQ4TGQwU0RnS0hwcEVDSWV2WU1oTVc3QXlQNzVmZTZ1cjZieGtsYWZfZURBX25ibkVNdzdfb1NSRmlRQlc2S19XVjlDNjNGSDQ1clI5bC1ZXzJ4M19OT0Y4UklRUk9rNzFGU0VMc0lOTFJDR2tFM1BvUDZQMGNFeHdKT2lOR0ZjMS1nM0tLaEF1b1Nmc1dvclIzN1VjS0t1elRqU1E?oc=5",
       "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IbDhNRkxNYWdqeTlCZEJCemV1WnctMmk1aU9TUGVodWFQemVMSjV6YW1GQ0NyNnladk54VzRoRW1FX3hXcG5vZnlOTU1MLU1sTkltRi0ySmVibTd1RERRb1RIazNEYTVxNXl4Vi05R08?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1023,
     "propuesta": "2026-12-20T11:03:37.215688+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-20T11:03:37.215714+00:00"
+    "aprobada": "2026-12-20T11:03:37.215714+00:00",
+    "publicada": "2026-12-20T13:41:37.247594+00:00",
+    "instagram_id": "18129951590011493",
+    "facebook_id": "2091399068068225"
   },
   "5015ca1b5a": {
     "publicable": true,
