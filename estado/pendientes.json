@@ -6583,17 +6583,20 @@
     "imagen": "publicaciones/2026-12-19/aemetfe33d292.png",
     "historia": "publicaciones/2026-12-19/aemetfe33d292-historia.png",
     "reel": "publicaciones/2026-12-19/aemetfe33d292-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 894,
     "propuesta": "2026-12-19T12:13:16.144880+00:00",
     "aprobada": "2026-12-19T12:13:16.144895+00:00",
     "puntuacion": 30.0,
-    "fin_alerta": "2026-12-21T06:59:00+00:00"
+    "fin_alerta": "2026-12-21T06:59:00+00:00",
+    "publicada": "2026-12-20T12:11:11.773378+00:00",
+    "instagram_id": "18220529758317702",
+    "facebook_id": "1517397586998671"
   },
   "aemet1517f838": {
     "publicable": true,
@@ -7446,17 +7449,20 @@
     "imagen": "publicaciones/2026-12-20/aemet28c26186.png",
     "historia": "publicaciones/2026-12-20/aemet28c26186-historia.png",
     "reel": "publicaciones/2026-12-20/aemet28c26186-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1036,
     "propuesta": "2026-12-20T12:09:46.279229+00:00",
     "aprobada": "2026-12-20T12:09:46.279245+00:00",
     "puntuacion": 40.0,
-    "fin_alerta": "2026-12-20T23:59:00+00:00"
+    "fin_alerta": "2026-12-20T23:59:00+00:00",
+    "publicada": "2026-12-20T12:10:20.584029+00:00",
+    "instagram_id": "17922696759521228",
+    "facebook_id": "30182755754662271"
   },
   "aemetb7a44473": {
     "publicable": true,
