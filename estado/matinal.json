@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-20",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-20T08:00:30.686308+00:00",
   "portada": "publicaciones/2026-12-20/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Alerta por mala mar en Lanzarote, La Graciosa y Fuerteventura",
     "Quevedo cierra en Valverde su gira gratuita por los balcones de Canarias",
     "La Aemet prevé lluvias débiles y nubosidad este sábado en Tenerife"
-  ]
+  ],
+  "instagram_id": "18122657839803221",
+  "facebook_id": "1390198787520133_122109885429575456"
 }
