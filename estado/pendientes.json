@@ -6827,17 +6827,20 @@
     "imagen": "publicaciones/2026-12-20/aemet2bff5709.png",
     "historia": "publicaciones/2026-12-20/aemet2bff5709-historia.png",
     "reel": "publicaciones/2026-12-20/aemet2bff5709-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 984,
     "propuesta": "2026-12-20T07:04:41.613904+00:00",
     "aprobada": "2026-12-20T07:04:41.613921+00:00",
     "puntuacion": 40.0,
-    "fin_alerta": "2026-12-21T07:59:00+00:00"
+    "fin_alerta": "2026-12-21T07:59:00+00:00",
+    "publicada": "2026-12-20T08:01:25.434940+00:00",
+    "instagram_id": "18031280174870630",
+    "facebook_id": "122109883467575456"
   },
   "aemet21ac1e4c": {
     "publicable": true,
@@ -7595,7 +7598,7 @@
     "imagen": "publicaciones/2026-12-20/2ee95369a0.png",
     "historia": "publicaciones/2026-12-20/2ee95369a0-historia.png",
     "reel": "publicaciones/2026-12-20/2ee95369a0-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/rescatado-en-helicoptero-del-mar-en-fuerteventura/",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-alerta-por-mala-mar-a-lanzarote-la-graciosa-y-fuerteventura-al-tiempo-que-prealerta-al-resto-de-islas/",
@@ -7610,12 +7613,15 @@
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkF2bm1CUFd3Qk1GRW5kd3k5MWs5YWRsTUg1NncwUGFQX3FKbnVmOVg4NnlRbmJ2T0RnckJuWnhuYWE3Uk5pWVlQTDZvRWliN1lrQUlKVl8ybE5ZZFZONXYxRlV0VlFaWlQxMmVyZDNkZEhrbXZsb1V5M1gwMkUwQUhrX1gxTWNZQzN5T2pPOTllaDE1Nzd2LTFweFlHMlpNNTFHeUdVRjJHeWRSbTBCOHVqZ3dTMzMwdVF0MTA5TXg5aVRMUGxtT1lEc2FIRnQ0Y0tfRXo5R0huYUxPZWow?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2kyRzRVUWNVRmJqV3NSTVVOeEdaR1E3eDFCWTQyTGY3Zzc4aHhVdjd0Rl8zZm1LbU5CTzZMNm1hQnhuZzNYdmdMczk1YzgtOHJOcVhXNk1aLWE0OEEtcnMtLXpsQ1dMdDA0c1BQLWxNREt4Q080cFJRN3ZMYUgzcG54M0R3dmxnMDRzNGM5cHNTb2NKdmtLNk5oYTJMckwyblliVHEtNU1VNlptWWJFOElvTGFsMm5DNGhac3FWTjMxQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 979,
     "propuesta": "2026-12-20T07:04:20.431016+00:00",
     "puntuacion": 34.0,
-    "aprobada": "2026-12-20T07:04:20.431043+00:00"
+    "aprobada": "2026-12-20T07:04:20.431043+00:00",
+    "publicada": "2026-12-20T08:01:02.713920+00:00",
+    "instagram_id": "18477765946188871",
+    "facebook_id": "4714246745526357"
   },
   "6172e1c781": {
     "publicable": true,

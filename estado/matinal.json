@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-18",
-  "estado": "publicado",
-  "preparado": "2026-12-18T08:00:51.424788+00:00",
-  "portada": "publicaciones/2026-12-18/matinal.png",
+  "fecha": "2026-12-20",
+  "estado": "preparado",
+  "preparado": "2026-12-20T08:00:30.686308+00:00",
+  "portada": "publicaciones/2026-12-20/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-18/72db82fff2.png",
-    "publicaciones/2026-12-18/72e3daebe0.png",
-    "publicaciones/2026-12-18/fcc5b691b5.png",
-    "publicaciones/2026-12-18/9c34493a4f.png",
-    "publicaciones/2026-12-17/ec9e2efd30.png"
+    "publicaciones/2026-12-20/aemet2bff5709.png",
+    "publicaciones/2026-12-19/b76a52cd91.png",
+    "publicaciones/2026-12-20/2ee95369a0.png",
+    "publicaciones/2026-12-20/6172e1c781.png",
+    "publicaciones/2026-12-19/52ba758e37.png"
   ],
   "titulares": [
-    "El CD Tenerife se clasifica para los octavos de la Copa del Rey",
-    "Canarias reclama en Bruselas un Posei autónomo y con más financiación",
-    "Prisión provisional para un funcionario de la DGT en La Palma",
-    "Rescatan a 48 migrantes en una neumática al este de Lanzarote",
-    "La Aemet prevé lluvias, bajada de temperaturas y heladas en Canarias"
-  ],
-  "instagram_id": "17999334878847710",
-  "facebook_id": "1390198787520133_122108996997575456"
+    "Aviso naranja por fenómenos costeros en Lanzarote",
+    "Llegan a El Hierro dos cayucos con migrantes, entre ellos 31 menores",
+    "Alerta por mala mar en Lanzarote, La Graciosa y Fuerteventura",
+    "Quevedo cierra en Valverde su gira gratuita por los balcones de Canarias",
+    "La Aemet prevé lluvias débiles y nubosidad este sábado en Tenerife"
+  ]
 }
