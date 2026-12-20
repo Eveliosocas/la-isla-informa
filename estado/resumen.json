@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-20",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-20T20:01:01.358684+00:00",
   "portada": "publicaciones/2026-12-20/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Llegan a El Hierro dos cayucos con migrantes, entre ellos 31 menores",
     "Alerta por mala mar en Lanzarote, La Graciosa y Fuerteventura",
     "Quevedo cierra en Valverde su gira gratuita por los balcones de Canarias"
-  ]
+  ],
+  "instagram_id": "18029204027720264",
+  "facebook_id": "1390198787520133_122110114917575456"
 }
