@@ -7212,18 +7212,18 @@
       "LaIslaInforma"
     ],
     "alerta": true,
-    "imagen": "publicaciones/2026-12-19/aemet1517f838.png",
-    "historia": "publicaciones/2026-12-19/aemet1517f838-historia.png",
-    "reel": "publicaciones/2026-12-19/aemet1517f838-reel.mp4",
+    "imagen": "publicaciones/2026-12-20/aemet1517f838.png",
+    "historia": "publicaciones/2026-12-20/aemet1517f838-historia.png",
+    "reel": "publicaciones/2026-12-20/aemet1517f838-reel.mp4",
     "formato": "auto",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
     "estado": "aprobada",
     "automatica": false,
-    "telegram_mensaje": 964,
-    "propuesta": "2026-12-19T23:23:10.074669+00:00",
-    "aprobada": "2026-12-19T23:23:10.074684+00:00",
+    "telegram_mensaje": 966,
+    "propuesta": "2026-12-20T00:24:03.605844+00:00",
+    "aprobada": "2026-12-20T00:24:03.605860+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-21T07:59:00+00:00"
   },
