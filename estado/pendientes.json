@@ -7645,7 +7645,7 @@
     "imagen": "publicaciones/2026-12-20/6172e1c781.png",
     "historia": "publicaciones/2026-12-20/6172e1c781-historia.png",
     "reel": "publicaciones/2026-12-20/6172e1c781-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/cultura/musica/quevedo-cierra-gira-canarias-hierro-hoy-acaba-20261219210913-nt.html",
       "https://www.eldiario.es/canariasahora/cultura/quevedo-continua-gira-gratuita-canarias-concierto-hierro_1_13748737.html",
@@ -7664,12 +7664,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzBTVjdQYmh0eUo4alhuU0hNNHZwRXNySHIya05HdjhycWtrSUR0YlV6MVduN3dXOGRKTDNkRHNvb29TeUdDQlRld3JWRGl5elNYZUhILVlqM1lWMFpiUzUyeUlRY3VnSWVMQWJrRTVYTVJac2M0VGgxQmlXYTA4S0FMSkdhdUJYT1VPanNVN2l2VjllNUlqQkhBTVcwWlpwQmp4N0RsTndmUXFpeDZHMmo3UlJOTllnRkHSAb8BQVVfeXFMUFhmTkJvNzV3MC05ZW4yUHR4eU1KQ0RRbVVNOTJzQmlNWUhRWDlxNVlzQ2RzbTJFTUVZc0hUZi10Mm42c1R6VHRFeXo4NU9uZHdkT1hhWFFrNF9KTUluR3hpdl83b1h6MFJ6OHdTQlByM0VSRHF2am5GUUJsSzFmZ0MwRjRDU2JZR0s1T1pwYjBicjBWdklZMHVHY1NhSG16UExiTGRnbnFFWlZvUlA2SVZ0RWZFUXFCdlhyTk0tc1E?oc=5",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZlNFVml3ZjFDRFN4dWxSMVhDSEVIZk4tRzNQVmZOTTd2b21MR2JJZ0lNcG43NmlVZkJQQmlINVRtVFJ3WmdjMlZhX1J0S2NiaTBwUnRkTzNnYWxJUVl2Ui0tVjZ1QjJCRlQ0ckFQejVvazluVXZkYTctaDY0SUpkY1JYSmRibm5CZXhr?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 980,
     "propuesta": "2026-12-20T07:04:21.329689+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-20T07:04:21.329714+00:00"
+    "aprobada": "2026-12-20T07:04:21.329714+00:00",
+    "publicada": "2026-12-20T08:34:58.402009+00:00",
+    "instagram_id": "18099339860174792",
+    "facebook_id": "1069369606191608"
   },
   "772e24f3a1": {
     "publicable": true,
