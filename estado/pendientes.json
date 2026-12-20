@@ -7557,9 +7557,9 @@
     ],
     "estado": "aprobada",
     "automatica": false,
-    "telegram_mensaje": 1100,
-    "propuesta": "2026-12-20T22:50:53.137850+00:00",
-    "aprobada": "2026-12-20T22:50:53.137864+00:00",
+    "telegram_mensaje": 1102,
+    "propuesta": "2026-12-20T23:51:37.471572+00:00",
+    "aprobada": "2026-12-20T23:51:37.471586+00:00",
     "puntuacion": 30.0,
     "fin_alerta": "2026-12-20T23:59:00+00:00"
   },
