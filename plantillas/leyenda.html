@@ -59,8 +59,15 @@ function estrellas(t, n) {
   }
 }
 function astro(x, y, r, color) {
+  brillo(x, y, r * 3.2, color, .45);
   g.fillStyle = color; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
-  g.globalAlpha = .25; g.beginPath(); g.arc(x, y, r * 1.4, 0, 7); g.fill(); g.globalAlpha = 1;
+  const luz = g.createRadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r);
+  luz.addColorStop(0, 'rgba(255,255,255,.55)'); luz.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = luz; g.fill();
+}
+// halo de luz suave (sol, luna, hogueras, lava): degradado radial que se funde con el fondo
+function brillo(x, y, r, color, fuerza = .5) {
+  const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, color); gr.addColorStop(1, 'rgba(0,0,0,0)');
+  g.save(); g.globalCompositeOperation = 'lighter'; g.globalAlpha = fuerza; g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore();
 }
 function mar(y, t, c1, c2) {
   g.fillStyle = c1; g.fillRect(0, y, W, H - y); g.strokeStyle = c2; g.lineWidth = 6; g.lineCap = 'round';
@@ -259,7 +266,7 @@ function perro(x, y, t, s, dir) {
 }
 function hoguera(x, y, t) {
   brasas(x, y - 40, t, 10, 80);
-  g.fillStyle = 'rgba(255,160,40,.18)'; g.beginPath(); g.arc(x, y - 50, 190 + Math.sin(t * 9) * 8, 0, 7); g.fill();
+  brillo(x, y - 60, 300 + Math.sin(t * 9) * 12, 'rgba(255,150,40,1)', .55);
   g.fillStyle = '#5B3A24'; g.fillRect(x - 60, y - 15, 120, 18);
   for (let i = 0; i < 3; i++) { const h = 110 + Math.sin(t * 10 + i * 2) * 25; g.fillStyle = ['#FF6B1A', '#FFB01A', '#FFE08A'][i]; g.beginPath(); g.moveTo(x - 50 + i * 18, y - 10); g.quadraticCurveTo(x, y - h * (1 - i * .2) - 30, x + 50 - i * 18, y - 10); g.fill(); }
 }
@@ -276,6 +283,7 @@ function canon(x, y, t, s, dir) {
   g.restore();
 }
 function lava(y, t) {
+  for (let i = 0; i < 4; i++) brillo(W * (i + .5) / 4, y + 40, 360, 'rgba(255,110,30,1)', .4);
   for (let i = 0; i < 4; i++) { g.strokeStyle = ['#FF6B1A', '#FF9A1A', '#E23D1A', '#FFB01A'][i]; g.lineWidth = 30; g.beginPath(); for (let x = -20; x < W + 20; x += 30) { const v = y + i * 50 + Math.sin(x / 90 + t * 1.5 + i) * 14; x < 0 ? g.moveTo(x, v) : g.lineTo(x, v); } g.stroke(); }
 }
 function nubeLluvia(x, y, t) {
@@ -317,17 +325,11 @@ function subtitulo(texto, k) {
   g.fillStyle = AM; g.fillRect(60, y + 30, 12, h - 60); g.fillStyle = '#fff';
   ls.forEach((l, i) => g.fillText(l, 110, y + 40 + alto * (i + .75))); g.globalAlpha = 1;
 }
-function cabecera(etiqueta) {
-  g.font = '800 40px Inter'; const ancho = g.measureText(etiqueta).width + 220;
-  g.fillStyle = 'rgba(11,58,91,.88)'; g.beginPath(); g.roundRect(60, 90, ancho, 96, 48); g.fill();
-  for (let i = 0; i < 8; i++) { g.fillStyle = AM; g.beginPath(); g.arc(110 + (i % 4) * 26, 122 + Math.floor(i / 4) * 30, 9, 0, 7); g.fill(); }
-  g.fillStyle = '#fff'; g.fillText(etiqueta, 225, 152);
-}
 function rotulo(lineas, k) {
   g.globalAlpha = suave(k * 3); g.textAlign = 'center';
   const bloques = lineas.map(l => { g.font = `${l.peso || 600} ${l.tam}px Inter`; return { ...l, filas: partir(l.texto, 860) }; });
   const alto = bloques.reduce((a, b) => a + b.filas.length * b.tam * 1.15 + b.tam * .45, 0) + 90, y0 = 1180;
-  g.fillStyle = 'rgba(11,58,91,.92)'; g.beginPath(); g.roundRect(70, y0, W - 140, alto, 40); g.fill();
+  caja(70, y0, W - 140, alto, 40, 'rgba(14,20,36,.86)');
   let y = y0 + 45;
   for (const b of bloques) {
     g.font = `${b.peso || 600} ${b.tam}px Inter`; g.fillStyle = b.color || '#fff';
@@ -337,45 +339,114 @@ function rotulo(lineas, k) {
   g.textAlign = 'left'; g.globalAlpha = 1;
 }
 
-// Texto palabra a palabra al ritmo de la voz (estilo «kinetic»): grupos cortos, la palabra que suena
-// en amarillo y con un pequeño salto. palabras = [{p, t0, t1}] en segundos desde el inicio de la escena.
-function grupos(palabras) {
+// Subtítulo arriba, como en los vídeos explicativos: la frase se va escribiendo palabra a palabra,
+// lo ya dicho en gris claro y la palabra que suena en blanco y negrita.
+function frases(palabras) {
   const gs = []; let actual = [];
   palabras.forEach((w, i) => {
     actual.push(w);
-    const fin = /[.,;:!?]$/.test(w.p) || actual.length >= 4 || i === palabras.length - 1;
-    if (fin) { gs.push(actual); actual = []; }
+    if (/[.;:!?]$/.test(w.p) || (/,$/.test(w.p) && actual.length >= 3) || actual.length >= 7 || i === palabras.length - 1) { gs.push(actual); actual = []; }
   });
   return gs;
 }
-function cinetico(e, lt) {
-  if (!e._grupos) e._grupos = grupos(e.palabras);
-  const gs = e._grupos;
-  let gi = gs.findIndex(gr => lt < gr[gr.length - 1].t1 + .05); if (gi < 0) gi = gs.length - 1;
-  const gr = gs[gi]; if (lt < gr[0].t0 - .15) return;
-  const sombra = g.createLinearGradient(0, 1150, 0, 1800); sombra.addColorStop(0, 'rgba(5,10,25,0)'); sombra.addColorStop(.35, 'rgba(5,10,25,.75)'); sombra.addColorStop(1, 'rgba(5,10,25,.85)');
-  g.fillStyle = sombra; g.fillRect(0, 1150, W, H - 1150);
-  g.font = '800 92px Inter'; g.textBaseline = 'alphabetic';
-  const espacio = g.measureText(' ').width * 1.6, filas = [[]]; let ancho = 0;
-  gr.forEach(w => { const a = g.measureText(w.p.toUpperCase()).width; if (ancho + a > 900 && filas[filas.length - 1].length) { filas.push([]); ancho = 0; } filas[filas.length - 1].push({ ...w, a }); ancho += a + espacio; });
-  const entrada = suave((lt - gr[0].t0 + .15) / .2);
+function karaoke(e, lt) {
+  if (!e._frases) e._frases = frases(e.palabras);
+  const gs = e._frases;
+  let gi = gs.findIndex(gr => lt < gr[gr.length - 1].t1 + .25); if (gi < 0) gi = gs.length - 1;
+  const gr = gs[gi]; if (lt < gr[0].t0 - .1) return;
+  const vistas = gr.filter(w => lt >= w.t0 - .05); if (!vistas.length) return;
+  g.textBaseline = 'alphabetic';
+  const medir = w => { g.font = `${w.fuerte ? 800 : 500} 66px Inter`; return g.measureText(w.p).width; };
+  const espacio = 18, filas = [[]]; let ancho = 0;
+  gr.forEach(w => { const a = Math.max(medir({ ...w, fuerte: true }), 1); if (ancho + a > 940 && filas[filas.length - 1].length) { filas.push([]); ancho = 0; } filas[filas.length - 1].push({ ...w, a }); ancho += a + espacio; });
   filas.forEach((fila, fi) => {
-    const total = fila.reduce((s, w) => s + w.a, 0) + espacio * (fila.length - 1);
-    let x = (W - total) / 2; const y = 1480 + fi * 112 - (filas.length - 1) * 56 + (1 - entrada) * 40;
+    const enFila = fila.filter(w => lt >= w.t0 - .05); if (!enFila.length) return;
+    const totalFila = fila.reduce((s, w) => s + w.a, 0) + espacio * (fila.length - 1);
+    let x = (W - totalFila) / 2; const y = 300 + fi * 84;
     fila.forEach(w => {
-      const dicha = lt >= w.t0, sonando = dicha && lt < w.t1 + .08;
-      const salto = sonando ? 1 + .12 * Math.sin(Math.min(1, (lt - w.t0) / .18) * Math.PI) : 1;
-      g.save(); g.translate(x + w.a / 2, y); g.scale(salto, salto); g.globalAlpha = entrada * (dicha ? 1 : .45);
-      g.lineWidth = 14; g.strokeStyle = 'rgba(0,0,0,.55)'; g.lineJoin = 'round'; g.strokeText(w.p.toUpperCase(), -w.a / 2, 0);
-      g.fillStyle = sonando ? AM : '#fff'; g.fillText(w.p.toUpperCase(), -w.a / 2, 0); g.restore();
+      if (lt < w.t0 - .05) return;
+      const sonando = lt < w.t1 + .05 && (w === gr[gr.length - 1] || lt < w.t1);
+      const entra = suave((lt - w.t0 + .05) / .15);
+      g.font = `${sonando ? 800 : 500} 66px Inter`;
+      g.globalAlpha = entra; g.fillStyle = sonando ? '#FFFFFF' : 'rgba(225,230,240,.62)';
+      g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 18; g.fillText(w.p, x, y + (1 - entra) * 12); g.shadowBlur = 0;
       x += w.a + espacio;
     });
   });
   g.globalAlpha = 1;
 }
+// Rótulos de datos que saltan cuando la voz dice la palabra: cifras grandes, fechas y etiquetas.
+const COLORES = { rojo: '#FF4D4D', amarillo: '#FFC52E', azul: '#4FB6FF', verde: '#3DDC84', blanco: '#FFFFFF' };
+const limpiar = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ]/g, '');
+function momento(e, d) {
+  if (typeof d.en === 'number') return d.en * e.duracion;
+  if (d.en && e.palabras) { const clave = limpiar(String(d.en).split(' ')[0]); const w = e.palabras.find(w => limpiar(w.p).startsWith(clave)); if (w) return w.t0; }
+  return .3;
+}
+function caja(x, y, w, h, r, fondo) {
+  g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 30; g.shadowOffsetY = 8;
+  g.fillStyle = fondo; g.beginPath(); g.roundRect(x, y, w, h, r); g.fill();
+  g.shadowBlur = 0; g.shadowOffsetY = 0;
+}
+function dato(d, x, y) {
+  if (d.cifra != null) {
+    g.textBaseline = 'alphabetic'; g.font = '800 118px Inter'; const a1 = g.measureText(String(d.cifra)).width;
+    g.font = '700 54px Inter'; const a2 = d.unidad ? g.measureText(d.unidad).width + 18 : 0;
+    const w = a1 + a2 + 70, h = 160; caja(x - w / 2, y - h / 2, w, h, 30, 'rgba(14,20,36,.88)');
+    const color = COLORES[d.color] || d.color || COLORES.amarillo;
+    g.fillStyle = color; g.shadowColor = color; g.shadowBlur = 24; g.font = '800 118px Inter'; g.fillText(String(d.cifra), x - w / 2 + 35, y + 42); g.shadowBlur = 0;
+    if (d.unidad) { g.font = '700 54px Inter'; g.fillText(d.unidad, x - w / 2 + 35 + a1 + 18, y + 40); }
+    if (d.debajo) { g.font = '800 34px Inter'; const a = g.measureText(d.debajo).width + 36; g.fillStyle = color; g.beginPath(); g.roundRect(x - a / 2, y + h / 2 + 10, a, 52, 12); g.fill(); g.fillStyle = '#fff'; g.fillText(d.debajo, x - a / 2 + 18, y + h / 2 + 48); }
+  } else if (d.fecha != null) {
+    const w = 190, h = 210; caja(x - w / 2, y - h / 2, w, h, 26, '#F7F4EE');
+    g.fillStyle = '#E63B3B'; g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, 62, [26, 26, 0, 0]); g.fill();
+    g.textAlign = 'center'; g.fillStyle = '#fff'; g.font = '800 38px Inter'; g.fillText(d.mes || '', x, y - h / 2 + 46);
+    g.fillStyle = '#16181D'; g.font = '800 100px Inter'; g.fillText(String(d.fecha), x, y + 62);
+    if (d.anio) { g.font = '800 40px Inter'; const a = g.measureText(d.anio).width + 40; caja(x - a / 2, y + h / 2 + 14, a, 60, 14, 'rgba(14,20,36,.9)'); g.fillStyle = '#fff'; g.fillText(d.anio, x, y + h / 2 + 57); }
+    g.textAlign = 'left';
+  } else if (d.etiqueta) {
+    g.font = '800 40px Inter'; const texto = d.etiqueta.toUpperCase(), w = g.measureText(texto).width + 52, h = 70;
+    const fondo = d.color ? (COLORES[d.color] || d.color) : 'rgba(14,20,36,.88)';
+    caja(x - w / 2, y - h / 2, w, h, 16, fondo);
+    if (!d.color) { g.strokeStyle = 'rgba(255,255,255,.22)'; g.lineWidth = 2; g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, 16); g.stroke(); }
+    g.fillStyle = d.color === 'amarillo' || d.color === 'blanco' ? '#14161C' : '#fff'; g.fillText(texto, x - w / 2 + 26, y + 14);
+  }
+}
+function datos(e, lt) {
+  const lista = e.datos || []; if (!lista.length) return;
+  const grandes = lista.filter(d => d.cifra != null || d.fecha != null), chicas = lista.filter(d => d.etiqueta);
+  const filas = [[grandes, 640], [chicas, grandes.length ? (grandes.some(d => d.fecha != null || d.debajo) ? 880 : 800) : 620]];
+  for (const [fila, y0] of filas) fila.forEach((d, j) => {
+    const t0 = momento(e, d), k = (lt - t0) / .35; if (k < 0) return;
+    const enLinea = fila === grandes;  // cifras y fechas, lado a lado; etiquetas, una debajo de otra
+    const x = d.x ?? (enLinea ? W * (j + 1) / (fila.length + 1) : W / 2), y = d.y ?? (enLinea ? y0 : y0 + j * 94);
+    const esc = k >= 1 ? 1 : 1 + 1.7 * Math.pow(k - 1, 3) + .7 * Math.pow(k - 1, 2);  // salto con rebote
+    g.save(); g.globalAlpha = Math.min(1, k * 2); g.translate(x, y); g.scale(esc, esc); g.translate(-x, -y); dato(d, x, y); g.restore();
+  });
+}
+// polvo de luz flotando y, si la escena lo pide, lluvia: dan vida al plano fijo
+function ambiente(e, t) {
+  for (let i = 0; i < 26; i++) {
+    const k = (t * (.03 + azar(i + 300) * .04) + azar(i + 200)) % 1;
+    const x = azar(i + 100) * W + Math.sin(t * .6 + i) * 30, y = H * (1 - k);
+    g.fillStyle = `rgba(255,245,220,${.22 * Math.sin(k * Math.PI)})`; g.beginPath(); g.arc(x, y, 3 + azar(i + 400) * 5, 0, 7); g.fill();
+  }
+  if (e.lluvia || e.cielo === 'gris') {
+    g.strokeStyle = 'rgba(200,215,235,.28)'; g.lineWidth = 3;
+    for (let i = 0; i < 90; i++) { const x = (azar(i) * W + t * 120) % W, y = (azar(i + 50) * H + t * 1500) % H; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 8, y + 42); g.stroke(); }
+  }
+}
+function marca(etiqueta) {
+  g.font = '800 30px Inter'; const texto = `${etiqueta} · @laislainforma`, w = g.measureText(texto).width + 120;
+  g.fillStyle = 'rgba(11,30,50,.72)'; g.beginPath(); g.roundRect((W - w) / 2, 1690, w, 62, 31); g.fill();
+  for (let i = 0; i < 8; i++) { g.fillStyle = AM; g.beginPath(); g.arc((W - w) / 2 + 34 + (i % 4) * 14, 1709 + Math.floor(i / 4) * 16, 5, 0, 7); g.fill(); }
+  g.fillStyle = '#fff'; g.fillText(texto, (W - w) / 2 + 98, 1732);
+}
 function vineta() {
   const r = g.createRadialGradient(W / 2, H * .42, 300, W / 2, H * .45, 1250);
-  r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, 'rgba(0,0,10,.7)'); g.fillStyle = r; g.fillRect(0, 0, W, H);
+  r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, 'rgba(0,0,10,.6)'); g.fillStyle = r; g.fillRect(0, 0, W, H);
+  const arriba = g.createLinearGradient(0, 0, 0, 560); arriba.addColorStop(0, 'rgba(6,12,28,.78)'); arriba.addColorStop(1, 'rgba(6,12,28,0)');
+  g.fillStyle = arriba; g.fillRect(0, 0, W, 560);
 }
 
 // ---------- escenas ----------
@@ -401,23 +472,13 @@ function escena(i, t) {
   const e = GUION.escenas[i], lt = t - inicios[i], k = lt / e.duracion;
   HABLA = 0;
   if (e.palabras) { const w = e.palabras.find(w => lt >= w.t0 && lt < w.t1); if (w) HABLA = Math.abs(Math.sin((lt - w.t0) / (w.t1 - w.t0) * Math.PI * 2)); }
-  // planos: cada ~3,5 s se alterna plano general y primer plano del personaje (o del objeto) principal
-  const planos = e.rotulo ? 1 : Math.max(1, Math.round(e.duracion / 3.5)), p = Math.min(planos - 1, Math.floor(lt / (e.duracion / planos)));
-  const lp = lt - p * (e.duracion / planos);
-  const foco = (e.objetos || []).filter(o => o.tipo === 'personaje')[Math.floor(p / 2) % Math.max(1, (e.objetos || []).filter(o => o.tipo === 'personaje').length)]
-            || (e.objetos || [])[0];
-  let z = 1.10 - .08 * suave(lt / .5) + .06 * k, cx = W / 2, cy = H / 2;
-  if (p % 2 === 1 && foco) {  // primer plano
-    const d0 = foco.desde ?? foco.x ?? 540, d1 = foco.hasta ?? d0, av = suave((k - (foco.empieza ?? 0)) / ((foco.acaba ?? 1) - (foco.empieza ?? 0)));
-    const fx = d0 + (d1 - d0) * av, fy = (foco.y ?? 1130) - (foco.tipo === 'personaje' ? 230 * (foco.s ?? 1.4) / 1.4 : 120);
-    z = 1.55 + .05 * (lp / 3.5); cx = Math.min(Math.max(fx, W / (2 * z)), W - W / (2 * z)); cy = Math.min(Math.max(fy + 120, H / (2 * z)), H - H / (2 * z));
-  }
-  const sx = (i + p) % 2 ? -18 * k : 18 * k;
-  g.save(); g.translate(W / 2 + sx, H / 2); g.scale(z, z); g.translate(-cx, -cy); dibujarEscena(e, t, k, -sx * 1.5); g.restore();
-  if (p > 0 && lp < .12) { g.fillStyle = `rgba(255,255,255,${.35 * (1 - lp / .12)})`; g.fillRect(0, 0, W, H); }  // corte con destello
+  // plano fijo con un acercamiento lento y un leve vaivén (como los vídeos explicativos)
+  const z = 1.0 + .05 * suave(k), sx = Math.sin(t * .35 + i) * 10;
+  g.save(); g.translate(W / 2 + sx, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); dibujarEscena(e, t, k, -sx * 1.5); ambiente(e, t); g.restore();
   vineta();
-  cabecera(GUION.etiqueta);
-  if (e.rotulo) rotulo(e.rotulo, k); else if (e.palabras) cinetico(e, lt); else subtitulo(e.texto, k);
+  datos(e, lt);
+  if (e.rotulo) rotulo(e.rotulo, k); else if (e.palabras) karaoke(e, lt); else subtitulo(e.texto, k);
+  marca(GUION.etiqueta);
 }
 window.cargar = function (guion) {
   GUION = guion; inicios = []; total = 0;
