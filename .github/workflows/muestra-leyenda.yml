@@ -29,7 +29,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           # Para probar otra voz sin tocar la de producción: id de la voz a comparar (vacío = la de vars).
-          VOZ_PRUEBA: 851ejYcv2BoNPjrkw93G  # «Tony», catálogo de ElevenLabs
+          VOZ_PRUEBA: ""  # p. ej. 851ejYcv2BoNPjrkw93G («Tony», catálogo de ElevenLabs)
           VOZ_ELEVENLABS: ${{ vars.VOZ_ELEVENLABS }}
           MODELO_ELEVENLABS: ${{ vars.MODELO_ELEVENLABS || 'eleven_multilingual_v2' }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -47,7 +47,7 @@ jobs:
           fi
           ls -la telegram.mp4
           curl -s -F chat_id="$TELEGRAM_CHAT_ID" -F supports_streaming=true \
-            -F caption="🎬 Muestra del Reel de leyenda: $LEYENDA (sin publicar)${VOZ_PRUEBA:+ · voz de prueba Tony}" \
+            -F caption="🎬 Muestra del Reel de leyenda: $LEYENDA (sin publicar)${VOZ_PRUEBA:+ · voz de prueba}" \
             -F video=@telegram.mp4 \
             "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendVideo" | tee respuesta.json | grep -q '"ok":true' || { cat respuesta.json; exit 1; }
       - uses: actions/upload-artifact@v4
