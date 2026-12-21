@@ -145,7 +145,37 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-22T08:59:00+00:00"
+    },
+    "costeros|202612211000|202612211159": {
+      "rango": 0,
+      "zonas": [
+        "Este, sur y oeste de Gran Canaria",
+        "Norte de Gran Canaria"
+      ],
+      "fin": "2026-12-21T11:59:00+00:00"
+    },
+    "costeros|202612211500|202612221159": {
+      "rango": 0,
+      "zonas": [
+        "Este, sur y oeste de Gran Canaria",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-22T11:59:00+00:00"
+    },
+    "costeros|202612211000|202612212359": {
+      "rango": 0,
+      "zonas": [
+        "Lanzarote"
+      ],
+      "fin": "2026-12-21T23:59:00+00:00"
+    },
+    "costeros|202612211000|202612212059": {
+      "rango": 0,
+      "zonas": [
+        "Fuerteventura"
+      ],
+      "fin": "2026-12-21T20:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-21T09:57:07.446348+00:00"
+  "ultima_comprobacion": "2026-12-21T10:27:41.012514+00:00"
 }
