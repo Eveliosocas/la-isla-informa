@@ -8638,7 +8638,7 @@
     "imagen": "publicaciones/2026-12-21/f6a89744fb.png",
     "historia": "publicaciones/2026-12-21/f6a89744fb-historia.png",
     "reel": "publicaciones/2026-12-21/f6a89744fb-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/parlamento-canarias-aprueba-designacion-angel-victor-torres-20261221112042-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/angel-victor-torres-senador-canarias/",
@@ -8656,12 +8656,15 @@
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzRaVWVDUzhWb1RCcmlGbmxwNlIyR2RVaDBQY2RMcUFweExOSjJoNGVxV3VvMkc1Rm5CQTdPNkNOcmJXcW1xZWVoSVRjNVhRanY0WmlUTG5QM2poWjNBeEh3YlJfR2MxYWV3RkhDOGJwOFVvcEZ3UkZqaGNXRFUzSFd5eGJSLTJva3V3OWh3Z2hHR1ZOVUE1eDFVZ3N1QkhlOEp1QzV3X0ZfWlJKZjVTOTF5T2ZDMU9xaTZILTlaVElIbHo10gHKAUFVX3lxTE1OdHYzcXZlbGFNeVJlWnVlUjFTcUZaRUd0QnN5QTdCem5LUGluRlVvamljTFBsTFAyZFFGNmlOeXdDQmVtWnNybGNNRUpxVDBjNWpQTW5qcEp1TEk5WmxmTXVBZTFuWENLN3V1eGQwaVpPM3hpeDdqNUZHQzVESFNFd0lYZDFTYWt3WnJfclhOMmFub2hZNlB0UFh6QjMtbi1kamMyaVFQSEE3Z0JuZXZMcFNpZ1kyNGluRFRKX3dxWlZ4S0tud3lDeHc?oc=5",
       "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XNGliTDNBLW9OU0tacnN1LV9GNHg3MnJLRkxLSU9RQzJfQlBHcnI1c2xLME5hN3lPUVA4WER2Qk9ST3Zrbk91TVRQWTYtMnNDZXZ5TmlGUmEyX09jMHp2ZzU2NHd2Tkk3OXpHcW5SR2o1VGRRdm1na0pJbGs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1152,
     "propuesta": "2026-12-21T13:04:09.100443+00:00",
     "puntuacion": 43.5,
-    "aprobada": "2026-12-21T13:04:09.100466+00:00"
+    "aprobada": "2026-12-21T13:04:09.100466+00:00",
+    "publicada": "2026-12-21T13:14:51.242326+00:00",
+    "instagram_id": "18193262947412780",
+    "facebook_id": "1635625354536755"
   },
   "7cb70bf267": {
     "publicable": true,
