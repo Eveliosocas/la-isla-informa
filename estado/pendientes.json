@@ -8451,7 +8451,7 @@
     "imagen": "publicaciones/2026-12-21/9eb57be808.png",
     "historia": "publicaciones/2026-12-21/9eb57be808-historia.png",
     "reel": "publicaciones/2026-12-21/9eb57be808-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/politica/canarias-aprueba-presupuestos-2027-creibles-reales-13209-20261221144540-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/canarias-presupuestos-2027/",
@@ -8481,12 +8481,15 @@
       "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrSDJ3bTFXTWNoeFJyNWRUOWFFZkQ2dW0wb1R6X09sOGxwSE9oNS13UFNvcWhUbHN1NnB1d2tpZ3Z1eTg3MGc5M1dJSVZYR20tSXNqYVI1aVNHV245b2ZvNVV1WW9FMmJtQnRnSDdINHJsb1Q5UVBxdw?oc=5",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTTN6bkF1dG1RamlsSURvUGd5a0VYOXB1bzFwRmppcVJNYXJ3Z2lOTmN5bHlyWjdNOXEzaUhlekFrb0RjTm5lNjNKYXhuR0xha1dEYzBsWV82MTFlRU8wMXNWcTk2OEN2SFJOVzRMMWtiY3ZMcDV1REhqN205RjVrMXBuYzhIak00cGtaNGQ4R01mRkFGejlUY2U5N0tJdDVDN0RZWjRqb3phanI2OXJ0MjFONEx1TklGWTNCX3dNMXNLTVZI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1166,
     "propuesta": "2026-12-21T17:03:12.095893+00:00",
     "puntuacion": 51.0,
-    "aprobada": "2026-12-21T17:03:12.095934+00:00"
+    "aprobada": "2026-12-21T17:03:12.095934+00:00",
+    "publicada": "2026-12-21T19:02:36.073637+00:00",
+    "instagram_id": "18136761592794339",
+    "facebook_id": "1172254598740074"
   },
   "85f22d557f": {
     "publicable": true,
