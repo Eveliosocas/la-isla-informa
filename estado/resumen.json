@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-21T20:00:10.587110+00:00",
   "portada": "publicaciones/2026-12-21/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Tres heridos en un choque con vuelco en Santa Cruz de Tenerife",
     "Ángel Víctor Torres, designado senador autonómico por Canarias",
     "Herido moderado un hombre de 70 años tras un atropello en La Laguna"
-  ]
+  ],
+  "instagram_id": "18038105507913261",
+  "facebook_id": "1390198787520133_122110599717575456"
 }
