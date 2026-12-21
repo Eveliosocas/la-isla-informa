@@ -7629,7 +7629,7 @@
     "imagen": "publicaciones/2026-12-21/b56798a4f8.png",
     "historia": "publicaciones/2026-12-21/b56798a4f8-historia.png",
     "reel": "publicaciones/2026-12-21/b56798a4f8-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/evacuado-grave-helicoptero-parada-tenerife/",
       "https://www3.gobiernodecanarias.org/noticias/evacuado-grave-en-helicoptero-tras-una-parada-cardiorrespiratoria-revertida-en-tenerife/",
@@ -7638,12 +7638,15 @@
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnhEaHBWODBReks4bU5vT203NjBBemJnYnN4YnpqWUdYUEZOWGM0Z1hrMlFZcGE1SDk2UHRKTXhYM0VnZS13V0F2SmVBS0l3SlRYTGlVQ19ubmhXbFhTVkRjMkpNbDR1RzNtQ3VDOFFFMWFCRGk1d3Rjd0RVRmMtTkY3QlhPRFNaUk5WVDVnYi1EQdIBlwFBVV95cUxNWXkwa09GZEdBMWdTdTllby1QZC1JY1lZUTVmVVNrM0VyVVp5SzFoNzNCUGYzN2poX1I1cW1TNUNQZzhtSjRYckd4SkNQMlAwOFRNSklXMzhEMVBJdTV2UGYtMFRIZE0tTVJLOTBoNV9TUHBfU1VEYnA3THg1WG0tRW9wbjhyQTgwSnYzQ1BGc25FczZHbHBr?oc=5",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUYtb0Z6SVpuYVBXU0VGOS00SEdFTnpGQkFNXzJBYWNxX1FiSEdMNk9UUVdCajl2eU9WR1JSY1RwaXlmQlZRTnZmX2tfN2YtSjA1ZTRRNnZNamluVXpWQVozZ3NWQkZReVNMTjczaWhvQ3hIVlFHTmNOb0JkWm80NlJ6LXQ0Q3NoUW9ickN6UmpVV1loa2pYaHRuN0FtZVotbmZ2R2oyNFBTZC1sUkZ4TWt2bVlsWEFJdk4zRF91eFBSVTZMbEE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1109,
     "propuesta": "2026-12-21T07:03:32.294740+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-21T07:03:32.294765+00:00"
+    "aprobada": "2026-12-21T07:03:32.294765+00:00",
+    "instagram_id": "17923845588558297",
+    "publicada": "2026-12-21T17:16:47.507811+00:00",
+    "facebook_id": "1398432175592227"
   },
   "12e8a85e40": {
     "publicable": true,
