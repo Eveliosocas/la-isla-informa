@@ -7612,7 +7612,7 @@
     "imagen": "publicaciones/2026-12-20/b516f99d12.png",
     "historia": "publicaciones/2026-12-20/b516f99d12-historia.png",
     "reel": "publicaciones/2026-12-20/b516f99d12-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/herido-un-ciclista-por-un-accidente-con-un-automovil-en-fuerteventura/",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ2VFNExLX050VXdmU3AzajRicUFRMnNkR1NPdTUwa1JuRXdzSy1DLS1fQWNMV3VKdmNPOU1YY2tTXzFqaTM1aUszSDNPMU9YQzJkeEJrY3kwM1EweTZHaFVJelowVnJRWjZreVhaeU5XRGpGQi00NEhZRXpFbFhmQ2JYRWZVZnIzdExGdU9hMUhYb2lrR25uSklzNlJ4NVpLb3NHM3dJb3IyNUtGckgzZ1A5YkJXZWtrV1NkQm95UjdXanhzZ0JiWg?oc=5",
@@ -7625,12 +7625,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEVPck5tWEpSbzdadGl4RENXejZjaEROdmFaNklKT1pNcUs2ZDFXUEd0M19zenBlLV83WWRFTVdKTTFjMXp0enE1cVhnQmJ1Q2U1djh1UXlzR05hUEx5OVNZVDI0b2tnaS14Z2tNUURMc1k1TEdLTTlqREdKc1o0TkxQLTNxM0taa1YxSVRaajNKNmtWT2MxY3YySXVVUlNyQ2M4N284RXVJb1d0d1NRT3NwRjNaZkR4d2R2RnNPaw?oc=5",
       "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VTldiN205UllqYXBoemgybVlWSjZkQ3lQWnJBTXBsLWllX3ZvVzBBOHdtcWQ0d0FjZVlrNjdUYXdxRGxXSmFIQUwzYnYtQ00tb0ZLTWNxc0RvcHlWUWhXeTVjV183SURWNlBMMg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1064,
     "propuesta": "2026-12-20T15:04:11.731200+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-20T15:04:11.731225+00:00"
+    "aprobada": "2026-12-20T15:04:11.731225+00:00",
+    "publicada": "2026-12-21T14:28:10.689253+00:00",
+    "instagram_id": "17930859765204028",
+    "facebook_id": "2002210554281998"
   },
   "3706562ba2": {
     "publicable": true,
