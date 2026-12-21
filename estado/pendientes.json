@@ -7667,7 +7667,7 @@
     "imagen": "publicaciones/2026-12-21/12e8a85e40.png",
     "historia": "publicaciones/2026-12-21/12e8a85e40-historia.png",
     "reel": "publicaciones/2026-12-21/12e8a85e40-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/ciencia_y_medio_ambiente/residuos-tratar-pozo-ilegal-celda-no-autorizada-vertedero-hierro-borde-colapso_1_13745246.html",
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPczhiQkp3Z1A5QVVYRGRuUVpDWmR6S2tyMl96VmJTNHkzVVF4N1k2d3E1YVVfSV95RTdKTFA2UFY3Y0FlN2hzWEFPNU1zM0hFWGFyeWF1NmdMMS16ckFhRGIxR19jOFBycE1rOWlpb2l6Q2VPYzlmNGRrR3R5ajJjSGxjTndKUVcxRHpXU0FBaHhRUXU4bVFIeUdLVUVIRlJoSWVfdEFsZ1RxeWlOYllSTHhCb1Yxc3ZQTFFPNWZwU0UyckhieVlBNkQ5dnVLYk9vdDJPQ040OTJiQVNDMVJxUmdBSDF1QU5FUWYza0x30gHzAUFVX3lxTE5pVWlNaE9vWnBPYlctQ2pnOTA4Y3Izcm1vSkNQdjc3Q1VaRTQ1VzRJY285U2YtOTVWcWlPTlU1ZTlPb043XzZzYlJwNkRrSGVockhPbFRLeVpHN2Z2WG83SzVPS2U5OFNkUEEya3VzcUd1dThjRV9RR181M2VSTXRZLXlTNHU2a2lQa1o3b1FwLW50dHVoQWJwV0hiYmFoeUFhRzVNdVd1QXZVODhiaE9NUTl5MDdIVThPdzFRaU9jdnpGNkVlWjdoemYxSHB1SHdCaGN2cGk4d2pJM1VIakRYcmlHdkxkVVdkd0ZjZ0tYcXVkQQ?oc=5",
@@ -7677,12 +7677,15 @@
       "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Ynhwamw1czNvYUF3UWwxTTRPUkN4c0xTTmo4MlVwSzM5Mi1GTl85X25SWHhndFRmUVI0YnB1czJ2anVHNDA1R1dKNTdjN2RxejUwLU1EWENjUUpLcXFtUnVlcTF0dXJUZGpXZQ?oc=5",
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPczhiQkp3Z1A5QVVYRGRuUVpDWmR6S2tyMl96VmJTNHkzVVF4N1k2d3E1YVVfSV95RTdKTFA2UFY3Y0FlN2hzWEFPNU1zM0hFWGFyeWF1NmdMMS16ckFhRGIxR19jOFBycE1rOWlpb2l6Q2VPYzlmNGRrR3R5ajJjSGxjTndKUVcxRHpXU0FBaHhRUXU4bVFIeUdLVUVIRlJoSWVfdEFsZ1RxeWlOYllSTHhCb1Yxc3ZQTFFPNWZwU0UyckhieVlBNkQ5dnVLYk9vdDJPQ040OTJiQVNDMVJxUmdBSDF1QU5FUWYza0x30gHzAUFVX3lxTE5pVWlNaE9vWnBPYlctQ2pnOTA4Y3Izcm1vSkNQdjc3Q1VaRTQ1VzRJY285U2YtOTVWcWlPTlU1ZTlPb043XzZzYlJwNkRrSGVockhPbFRLeVpHN2Z2WG83SzVPS2U5OFNkUEEya3VzcUd1dThjRV9RR181M2VSTXRZLXlTNHU2a2lQa1o3b1FwLW50dHVoQWJwV0hiYmFoeUFhRzVNdVd1QXZVODhiaE9NUTl5MDdIVThPdzFRaU9jdnpGNkVlWjdoemYxSHB1SHdCaGN2cGk4d2pJM1VIakRYcmlHdkxkVVdkd0ZjZ0tYcXVkQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1110,
     "propuesta": "2026-12-21T07:03:33.027424+00:00",
     "puntuacion": 21.5,
-    "aprobada": "2026-12-21T07:03:33.027451+00:00"
+    "aprobada": "2026-12-21T07:03:33.027451+00:00",
+    "instagram_id": "18213199000374568",
+    "publicada": "2026-12-21T17:34:16.978153+00:00",
+    "facebook_id": "1021491507213710"
   },
   "030458710d": {
     "publicable": true,
