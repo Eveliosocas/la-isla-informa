@@ -8777,7 +8777,7 @@
     "imagen": "publicaciones/2026-12-21/5f06e3b221.png",
     "historia": "publicaciones/2026-12-21/5f06e3b221-historia.png",
     "reel": "publicaciones/2026-12-21/5f06e3b221-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/aemet-mantiene-avisos-activados-canarias-fenomenos-costeros-20261221070000-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/aemet-tiempo-canarias-avisos-21-diciembre-2026/",
@@ -8787,12 +8787,14 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMmhMbjQwZmFmbVVRU1U3TGVyMFRqUUdnc3FodENUcjd0Sm5oNGg3SEk4clNZUmR6bGI2UUxCV0FKRGlyUEFDQTk5YU9BMlRkX0QzUVkyTVhTbmNNa0h0Si1lanU4Qlg5YXVfZ2J1TXM4NHR1TFYzZTVJVUItZjhuSTRMcnlCdTFJX3U4bVZERzNjeHdfaF81Q05DU2FxSFVGY0p3ZFlVS29pcU5oamxtb090NHc1S2PSAbwBQVVfeXFMT2IzcjZwVHZWeXVEQWdReXRzNVgyOEtUcU85RUg1MmFnOS03cXNTaE9uTEI5bGtUVGw4VjJKMllHSGJOcVo3bG94V0ZQcFF6NEZVRkNDQmozaW5MWWY5ZTVFa2JBdzRJaXkwMi13NGYyVUNRaDBVZGcycDlyRTBuTkJvaXBSSDc3X0pmek9YVWd4RU5UWnlJZGtjN3QxOGZiQjQyNVVHSXNPWHloRnlYWXJPUFVGN0NuSU1CUGc?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMmhMbjQwZmFmbVVRU1U3TGVyMFRqUUdnc3FodENUcjd0Sm5oNGg3SEk4clNZUmR6bGI2UUxCV0FKRGlyUEFDQTk5YU9BMlRkX0QzUVkyTVhTbmNNa0h0Si1lanU4Qlg5YXVfZ2J1TXM4NHR1TFYzZTVJVUItZjhuSTRMcnlCdTFJX3U4bVZERzNjeHdfaF81Q05DU2FxSFVGY0p3ZFlVS29pcU5oamxtb090NHc1S2PSAbwBQVVfeXFMT2IzcjZwVHZWeXVEQWdReXRzNVgyOEtUcU85RUg1MmFnOS03cXNTaE9uTEI5bGtUVGw4VjJKMllHSGJOcVo3bG94V0ZQcFF6NEZVRkNDQmozaW5MWWY5ZTVFa2JBdzRJaXkwMi13NGYyVUNRaDBVZGcycDlyRTBuTkJvaXBSSDc3X0pmek9YVWd4RU5UWnlJZGtjN3QxOGZiQjQyNVVHSXNPWHloRnlYWXJPUFVGN0NuSU1CUGc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1142,
     "propuesta": "2026-12-21T11:03:29.480933+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-21T11:03:29.480958+00:00"
+    "aprobada": "2026-12-21T11:03:29.480958+00:00",
+    "publicada": "2026-12-21T11:04:03.760263+00:00",
+    "instagram_id": "17975654160200121"
   },
   "cb1a5f2f39": {
     "publicable": true,
