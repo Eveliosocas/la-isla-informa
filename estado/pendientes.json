@@ -7979,7 +7979,7 @@
     "imagen": "publicaciones/2026-12-21/68d7f3acfa.png",
     "historia": "publicaciones/2026-12-21/68d7f3acfa-historia.png",
     "reel": "publicaciones/2026-12-21/68d7f3acfa-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/atropellan-a-un-hombre-de-70-anos-en-la-laguna/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sucesos/herido-moderado-hombre-atropello-la-laguna_1_13749834.html",
@@ -7996,12 +7996,15 @@
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGN2QTF1ODY3S2Z2WHFyZ25BUDlkWEZlMVBvbDNDU0N2eERmNjQxS05IbGpVaHI5Zm9Eb01MMF9vNWRTZzBZNjFDZFc1OU5NQlFyYjhTSXUzdEVhNm9INDdTOWpUd1AxSG40ejl1Z0s0WHlzVFd2aUNYMGljWXIyZlM5ai1GR2lURnh1QmlUWlIxaGxUcUlJ0gGcAUFVX3lxTE1KQ3g3UGlENDE3bUswSnZmRHJqUWtVVFA1c1pLLUdnTzRWcGNuM3NJVHlNeWw5RldGQzNQZzdheDl3TlROQ0lxc0RqMTY5LUdWYjNENUx2azEzbjNUYkE2cUUxQjBlNUdZd3VrZTh3VmlQWFRQUVhRem9JeDJyYjNYTWUyTmFOdDQ5Z3VlMzV4dXhfZDJwN2JFRzJDRQ?oc=5",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWZsOUx6cV9Vck15LVdsd1hjNFZoaWNWTF9TOFhrYk93SzRpQ2JYSUxoM3JSMnNoRnJjZlZEVGVCTlFXYTNpUzZ5MHRibDd6WWM4MTNEZVp1S3VPMWxqMFBDdnp6LW5FcGlZbW1xVFQ5WUJDY1RDbG90U1ByVVFWSHFxYmpGWnhqU21zNnVtS25scmxsYjRLYW1pT0pCaFFZV2JpRVMyWEVNS0JE0gGyAUFVX3lxTE9McXBJUlMyNnQ2d0E1YVEtRFhNajl1dzlydXRDcXZ0NUI4ZlYxYUpEdE9yQ2tVNlBWVC1JcFlKTExsbjRYNWg3NG9Fc3VZcmhxVV9HZVRQZTJ3S3BnSk40b0lja2FzM1UyVHgwSW5idlhyU3o2OVJzWHRIZnhoaXF2cUx3c2JJMmozS1VMRDh5c0ZObXFXMkEzRkxkSVpMUnY0VzdkV0xBLUk5T3dFYVFRN0E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1108,
     "propuesta": "2026-12-21T07:03:31.586125+00:00",
     "puntuacion": 40.0,
-    "aprobada": "2026-12-21T07:03:31.586145+00:00"
+    "aprobada": "2026-12-21T07:03:31.586145+00:00",
+    "instagram_id": "17952838563072009",
+    "publicada": "2026-12-21T13:50:48.938471+00:00",
+    "facebook_id": "2105464480118679"
   },
   "b56798a4f8": {
     "publicable": true,
