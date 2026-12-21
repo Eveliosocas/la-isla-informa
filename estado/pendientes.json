@@ -8139,7 +8139,7 @@
     "imagen": "publicaciones/2026-12-21/6121333110.png",
     "historia": "publicaciones/2026-12-21/6121333110-historia.png",
     "reel": "publicaciones/2026-12-21/6121333110-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/accidente-vuelco-tenerife-tf4-tf1/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sucesos/personas-heridas-accidente-santa-cruz-de-tenerife-tf-4-tf-1_1_13749802.html",
@@ -8155,12 +8155,15 @@
       "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ySWw5OUZNbWU2bWJ0dnQyN3hNLWI2bVUxVGlPcVFnUVl4cFAyWm1UaTB5Y210OHN4UmhwQ1k4eVZheXJMTE1wTjNBQ2VhaVZib20zYjA5MWVsWmtnT3IzX0J5RGJpNlU?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTUZFSlhTaHlGY3VaZUo4dXlodVR4U010SmphZzVyYkQ0SDVHYzhXZlYwM3J2REtfR0diUVNmS2l6LWpwSFBFTWdwXzJJWU50OG9kcE85OTh0RG15LUhCM3l4aVB3cjVkVjBBOTItN3dVcy0tb21mZVl5aG95LXVmS2FaV2ZfblBRQ3JsMEVKMmVCZTAzc3JkRUlLQmlsU1YtV1djc3lkNzNOMHhHUlJVcVhleEdXbHhyYzNfbzVCN0cyU2I4SEdBUFRWRGpMX1lndmo3NDRBbw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1107,
     "propuesta": "2026-12-21T07:03:30.720332+00:00",
     "puntuacion": 47.5,
-    "aprobada": "2026-12-21T07:03:30.720369+00:00"
+    "aprobada": "2026-12-21T07:03:30.720369+00:00",
+    "publicada": "2026-12-21T08:24:55.282778+00:00",
+    "instagram_id": "17964180174277438",
+    "facebook_id": "122110369749575456"
   },
   "68d7f3acfa": {
     "publicable": true,
