@@ -7657,19 +7657,22 @@
     "imagen": "publicaciones/2026-12-20/b7abd2dc22.png",
     "historia": "publicaciones/2026-12-20/b7abd2dc22-historia.png",
     "reel": "publicaciones/2026-12-20/b7abd2dc22-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/fuerteventuraahora/policia-local-detiene-hombre-presunto-delito-exhibicionismo-puerto-rosario_1_13749570.html",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFc2SnQ0dWMyamdnUko3TU1HTDFfemRON25jaGhPOG1JTGJ6WEFGNGx4bm9USXowV081blo1LU9ISGtrS3B4bk5ORGFyVmFsdUVVNzA5Tkg2b0J3Ml8zMG1QTWtDMTZ6WGFHVER6Si1VbS1QcWN3bTNUbS1UTW5xV2wtZnN2X3RpTXhLRDlKNW03TUprZ29NQ0F6SHpjUUM0Q2lnTFhKMnA2SkJuaXVtVXgxUExKbFpk0gG-AUFVX3lxTE85RUZwWFJyM2JmNTNHMWhBX3lGV0V1Z2U0bHVjN2d4Q2RlTlhaMXpnZ0ZFRGRUeWFDc1htMVlHOG4tQzl5TUdRemNmbkhhektUMUpIa1luMElqTS0wY2RyTW0ybC1WNk1IQ1diS2NVY3BlRUJGdTg4OEVrMjNjWlhsLW01dnY5dWRCTFF0RU1Nd3U3a21Vb24wSTNPUUlXdk0yMnlIeTFha3JFTnpwX3hKb0duSmlKMDZQVzVEZ0E?oc=5",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX0lSVENpNk5PZmM2ZllhS3RYUF9kNzBRaUE3cGpZMmxoN1NYSlNPaDM4RDhPd3hYMVNGRU1QSWRoR2JOWGxaWHlibC0tQVh0TjZIeGJodkoyT0l4TENsR2FNTlBHZkQ3dFRXdmNYSjNHSy1TZEV0TjI2UWhadER1bjN1X29sa1hNUnlITE5DQlZsc3pzM0RISVB6Q05TX3JNaUhTMHJHMkk5Tmdoc3pmLXBNbW8teUJwR2pqenlOcDRPajhER1dsbDFFQ2VoRTVUUmZiemJJYkhuNF9IcHJnTdIB5gFBVV95cUxNc2R2TFY1eVgxZzJCbzRNT19FbjV5UFQ4Ry1KeUx5dXJHbEtWWlRSZ3ROM3FfaE10MDVQS3Z2eFBQV0tFSE9Jdm5MdWZITE1FaVdLWjJwLTJUNUVOUjZ6VXFvU1ZIdm5jYnNtajFuaWdiM1I0ZXlidFVXRVc5S2cxV3VRTGVOZWZIM0lJMnFWQ2JjYk54WWtZejlnYV9UUUNOUnJNZ2RLR0oxRm5HYTZEMU4tSEh6dW51MTdCT1ZrSllfYnVJZUh2clZ0UmVPUGJybjdad1R2Sm11VEIwVVp0dW5ReEYtQQ?oc=5",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1R1V0l4Tm1GcTA5SVlsVmFEdnduSWRGeTlkYjZReXB6cnR0LUtyYkRaR0ZsdzVOREs1SWFXY1YxTWRWUk13anczaDdneUFvSWZNY3paU29oT0RELTF0Z2VXdnFBOExCNmRtZ2xmRnFvaDVDVGFDMG1rQ0Z4a2tiV2R6YWdpcE9JT1hybGVTbWpqTU54azM2X210QkxucXpGT0Y3NnJZVzM0NFFCcFh0X3ZXaWxwZzNISWx2NjA4bUs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1080,
     "propuesta": "2026-12-20T17:04:30.423358+00:00",
     "puntuacion": 20.0,
-    "aprobada": "2026-12-20T17:04:30.423379+00:00"
+    "aprobada": "2026-12-20T17:04:30.423379+00:00",
+    "instagram_id": "18129714368319636",
+    "publicada": "2026-12-21T15:23:40.104845+00:00",
+    "facebook_id": "2010541233254180"
   },
   "760504365e": {
     "publicable": true,
