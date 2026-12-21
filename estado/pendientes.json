@@ -7741,7 +7741,7 @@
     "imagen": "publicaciones/2026-12-21/2cc7fc525f.png",
     "historia": "publicaciones/2026-12-21/2cc7fc525f-historia.png",
     "reel": "publicaciones/2026-12-21/2cc7fc525f-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbDA1OTR6M3c5QWhLdElSSk4wdjZtNXV3a19WMy1ZX3NYdWdFRktQNmYwbUYyRVhWTEdINHZOcUlWM0lXQzVFZl9Sc0I1SGp2QTB6cGx1M0NFTE94S1pxd2ZQbzFZZmp5Nk1PUWF6dnBvZGlZazRMclpTU0ppR0tSblhCYUliZkxLYTFLTW1pSFBlVEFFSHFEMFRZbVdfZHI5dU9RT042bEl1WnBCNDBlaDRVTjRmVlVhcE1md0VZWTNleDI1YVdNT1pWZnNFNHA1bF9GdGxVTVlwcEVUZGJJREdhV0wzTXMwUElhQjZuMmdKdVJEdmphaGhvUQ?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlJVS21uaE93ejFpZHFhZDVZMTNqTURmTEtsRWxDdGxDN1RORU5HS3ZEQ1hDNUxGbVlMUm9nNEVac2Y3X2lXVWpkOHNpdnBKRnAzMHdsUURNVWJXOHZlVlRXa0w1VzVfb1U4SXJXcmg3RE4teFNlaXBkRHJnRm5wRzhLTVpYdXBvTEptVFVHakZDUG5scmlvS2RMYm5xZ2NNSXcwYkc3dmZfUVg2d19KVVNaOUpRSHBvTUI3dFN4NkpEUjg3Wm9NczBsZzBrZw?oc=5",
@@ -7749,12 +7749,15 @@
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOEM3Z3hiX0tVNVdxbXlZeHBuU3drRzI0ajVRSW9Cei01LWJvTUVwUV9WOTRvcVZNWmFmczVvZEkycDdVaEZTQkZSYVRZNnRVUGlPSlVNZ3hGLWVaOUxFVXlNZ0FPWGRsZ2JHMHY4WjRubTBmRENCS09XYzFWUGlybVRrbndUbDFNb2FDWU80d2M5RnEwSTJIUTNQYzFHb045NDROUktrWWFoVjZvSVNKaUt4bG5rZ2NPTEQ3a3JmdXBaenJhUUczSWZJTF9DWnVySnBKVUZFZmR4dw?oc=5",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOEM3Z3hiX0tVNVdxbXlZeHBuU3drRzI0ajVRSW9Cei01LWJvTUVwUV9WOTRvcVZNWmFmczVvZEkycDdVaEZTQkZSYVRZNnRVUGlPSlVNZ3hGLWVaOUxFVXlNZ0FPWGRsZ2JHMHY4WjRubTBmRENCS09XYzFWUGlybVRrbndUbDFNb2FDWU80d2M5RnEwSTJIUTNQYzFHb045NDROUktrWWFoVjZvSVNKaUt4bG5rZ2NPTEQ3a3JmdXBaenJhUUczSWZJTF9DWnVySnBKVUZFZmR4dw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1119,
     "propuesta": "2026-12-21T09:03:34.551290+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-21T09:03:34.551316+00:00"
+    "aprobada": "2026-12-21T09:03:34.551316+00:00",
+    "instagram_id": "17983202772176534",
+    "publicada": "2026-12-21T18:30:37.749940+00:00",
+    "facebook_id": "3225785277752794"
   },
   "8c5758a9d2": {
     "publicable": true,
