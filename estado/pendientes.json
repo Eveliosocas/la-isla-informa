@@ -7602,7 +7602,7 @@
     "imagen": "publicaciones/2026-12-20/35f19c9b2b.png",
     "historia": "publicaciones/2026-12-20/35f19c9b2b-historia.png",
     "reel": "publicaciones/2026-12-20/35f19c9b2b-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/gran-cabalgata-papa-noel-en-santa-cruz/",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMTFnOXlXR2VoRWdTQnd2QUxVNkd4Mms4d2V3QWR2UXpSY2xjYzdFWVk2bUVLbmRNSTNmbldscWZJLW0xTm1sTy0tMWVwejRRbXFZOGlERXpBbU1RbGs0bDUxT2NiOV9GTGZZLUF0ZnBvQ0JtaFFDX1lUTG81VW5uaklHNDRubURTX29oMFEwcDI0MmFBUHB1bnNvcG5udHdDaVRoS0JvX3pyYTBKbFk3WEo0WTZMTG1sSXc?oc=5",
@@ -7612,12 +7612,15 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTako0aTRyQ2tPQV92ZG1USmtVRlRmelJTeTZZOW5ibjFNbENZSDhUdEsycjBMeHVhQ0tleU9OT3piSkc3NjhWQWRVUHhxektqMk1JQ2N2d1QyRmFwMFZzcEQ5WmN2WGplLWstZjgwZUFkXy1m?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVjVTVGx6a1dRbXlTNldnWE10RkJRaFV3NHliM0R1Nm9ySElzWnVQdFY1SlVVaVVWNm5JSkhpelZkM09IQnUxTWlZV1FmNU4xXzZKWFh5clVWaHZCc0tTWmVaRnVyVXg4S1VBUTQ0T1pjZWtHSmNFQnJnTUFFSzVIZnVoYWxzdjRnYTNscjdxT3FnNW1xMmxJS296aWlXaXVGSjZUWTlvdkpvTWFsRkhFWnJJOXJieTA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1041,
     "propuesta": "2026-12-20T13:03:38.430676+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-20T13:03:38.430700+00:00"
+    "aprobada": "2026-12-20T13:03:38.430700+00:00",
+    "instagram_id": "17986391829069878",
+    "publicada": "2026-12-21T11:46:11.388226+00:00",
+    "facebook_id": "1458591669691099"
   },
   "43c975827f": {
     "publicable": true,
