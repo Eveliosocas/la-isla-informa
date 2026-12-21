@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-21T08:00:12.284659+00:00",
   "portada": "publicaciones/2026-12-21/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Herido moderado un hombre de 70 años tras un atropello en La Laguna",
     "Herido moderado un ciclista al chocar con un coche en La Oliva",
     "Santa Cruz de Tenerife celebrará su primera Gran Cabalgata de Papá Noel"
-  ]
+  ],
+  "instagram_id": "18205000291391127",
+  "facebook_id": "1390198787520133_122110316013575456"
 }
