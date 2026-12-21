@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-20",
-  "estado": "publicado",
-  "preparado": "2026-12-20T20:01:01.358684+00:00",
-  "portada": "publicaciones/2026-12-20/resumen.png",
+  "fecha": "2026-12-21",
+  "estado": "preparado",
+  "preparado": "2026-12-21T20:00:10.587110+00:00",
+  "portada": "publicaciones/2026-12-21/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-20/a1a8822244.png",
-    "publicaciones/2026-12-20/aemet2bff5709.png",
-    "publicaciones/2026-12-19/b76a52cd91.png",
-    "publicaciones/2026-12-20/2ee95369a0.png",
-    "publicaciones/2026-12-20/6172e1c781.png"
+    "publicaciones/2026-12-20/094cf834b9.png",
+    "publicaciones/2026-12-21/9eb57be808.png",
+    "publicaciones/2026-12-21/6121333110.png",
+    "publicaciones/2026-12-21/f6a89744fb.png",
+    "publicaciones/2026-12-21/68d7f3acfa.png"
   ],
   "titulares": [
-    "La Graciosa tendrá clases telemáticas este lunes por el fuerte oleaje",
-    "Aviso naranja por fenómenos costeros en Lanzarote",
-    "Llegan a El Hierro dos cayucos con migrantes, entre ellos 31 menores",
-    "Alerta por mala mar en Lanzarote, La Graciosa y Fuerteventura",
-    "Quevedo cierra en Valverde su gira gratuita por los balcones de Canarias"
-  ],
-  "instagram_id": "18029204027720264",
-  "facebook_id": "1390198787520133_122110114917575456"
+    "Llegan a El Hierro dos cayucos con 296 personas, 31 de ellas menores",
+    "Canarias aprueba un presupuesto de 13.209 millones para 2027",
+    "Tres heridos en un choque con vuelco en Santa Cruz de Tenerife",
+    "Ángel Víctor Torres, designado senador autonómico por Canarias",
+    "Herido moderado un hombre de 70 años tras un atropello en La Laguna"
+  ]
 }
