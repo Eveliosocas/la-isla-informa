@@ -6036,7 +6036,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1007,
     "propuesta": "2026-12-20T09:37:46.197943+00:00",
@@ -7238,7 +7238,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1018,
     "propuesta": "2026-12-20T10:39:16.413413+00:00",
@@ -7274,7 +7274,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1019,
     "propuesta": "2026-12-20T10:39:17.395122+00:00",
