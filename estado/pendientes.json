@@ -8286,7 +8286,7 @@
     "imagen": "publicaciones/2026-12-21/85f22d557f.png",
     "historia": "publicaciones/2026-12-21/85f22d557f-historia.png",
     "reel": "publicaciones/2026-12-21/85f22d557f-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/clavijo-confia-en-que-el-nuevo-gobierno-defienda-los-intereses-de-canarias-en-el-marco-financiero-europeo/",
       "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMEdMbWpRaXRwa3VaNmFDbDdrTnNYVXJXTmoxNTk2UTRKTVRNSng2MjJzM1h5ZnBHa19CZjdydk9HNmdvSXloV3NISEtPaTdzVEwyZGxfRzFhSUdBbER3OWg4bDBZVjN5ZDF6TnJobktTd1R3cURXWnpGMU5VTTRaZU5GU3V4OXVhMlFlYTJWUkt3QVFPVEM2RnFtd1ZhV2NkRFZkcG5vcWJCNHo0Vm5IVjJYQTJaTE9jeWExMWVJWlppN3l2OHUyZmRLbUxyTG0wcGI4RXpIQ1o1eW4zV1JhYkU3X2V4N25pQ3pGMWVWN2xldXo0NXhOS9IBgwJBVV95cUxORndPemJzamdidlF2b1YweGdWT3UtQmNKbVBKOXRveFlqTDE4dnNJQThVX0xzcG1qMml0T2d4ZkxaU2lnLUlkWVRLRTBYWG1TNmZYTHZzQWZvaHBKUFFOVGUyR2FDQzQ4eE9BdThuZGtPNzlOMEZlZGNiRVhicmNfeW1WVnU0WkJ2VnJWVm5WekdZalplaHdSSzlXMkZ3UjdNX1U3X0tMSUhDbGk4aGJ3WjBOcktESjZ3Y0ZxUndtQ0pjWU5pVWk0bHAwRlh4d2JRY1FPb2pTaVk2dGRRNGJHZmNGYW5aYTA5dDJIcDctNFRQNDBqVXRfWVRZTnJqWU5sRHYw?oc=5",
@@ -8300,12 +8300,15 @@
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjlPWVJYX0NzWnJhYjdEVjJQak45ZW9NbXhUQ29LM3R5cUdzZmVkREVaSkN5cFhZY20zUTFjRUllUE5PQ1dKS2lDc3Y2Q08xcnVNblZ0WTYxR2NXeXMzenByTS1tRjlmUC1WWDBNM1FrUlFNaFNyRkNHZHVXNUk3c253YV9SRFBseExJUlY0SjlXS056STA0RUN3ckpZZVdvcVNlSWd0STZ5MDZmeFNtNnhXam5yZkhhTVBJY2FackloazTSAcgBQVVfeXFMTnBseDRiRk5BVHBlM0ZyTWhYSDN3UWZkZ2gybnEtU04yaGRZSThIOEJWSTFWSE54SWlfbDFVZXFqUXNicW5JZ0Flc2ZZaEx0ZFRNS2ZpODd6VXZ4dVZBRE9FcUF5OTdVWk9jVnNHY3U1Ukk5VXc1dV95UHg4N29wMnZNWWNLazlVUDV6dFhGRnRIVlV3VW80Rl9ObldtLXJ1OGdycU1xUUFjQUItdEtONlVZbXE4Um42OXFGLWU1SEx1WVI1al9DdG4?oc=5",
       "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbjZZWnd6T3haVXdYdmdfVG94azRlbWd4MndYOUEtbnMwZU5NQjJURUxRUmxUZmtnUW1GU1g2eFJBNWNYVGhfUDhlV04ycVFEX3FkN1MwNGQwbWU4OE8yOG83NjFXZFBkR3Iybg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1167,
     "propuesta": "2026-12-21T17:03:13.509537+00:00",
     "puntuacion": 37.5,
-    "aprobada": "2026-12-21T17:03:13.509564+00:00"
+    "aprobada": "2026-12-21T17:03:13.509564+00:00",
+    "publicada": "2026-12-22T08:21:06.224499+00:00",
+    "instagram_id": "18163361878520308",
+    "facebook_id": "122110799265575456"
   },
   "c07ff04671": {
     "publicable": true,
