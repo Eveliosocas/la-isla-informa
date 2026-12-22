@@ -8146,19 +8146,22 @@
     "imagen": "publicaciones/2026-12-22/f1e6cded5a.png",
     "historia": "publicaciones/2026-12-22/f1e6cded5a-historia.png",
     "reel": "publicaciones/2026-12-22/f1e6cded5a-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/mas-de-110-jovenes-se-forman-en-negocios-internacionales-para-impulsar-la-proyeccion-exterior-de-canarias/",
       "https://www3.gobiernodecanarias.org/noticias/proexca-alcanza-una-cifra-record-al-formar-a-mas-de-110-jovenes-en-negocios-internacionales-para-impulsar-la-proyeccion-exterior-de-canarias207705-2/",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxONE1TSmFIRlFMd2RUTHJOVWVuUEgzX2g1N0JneDZKUEhuWE9NdlNuZTZ6M2xySVZaUXNvbXJZMkRKU2NmYVVScUlLazN3RWFxTGVZQTQ2eWkyMmVSa0V3OWcwWDJhQ3pveUlfSTB4NlZtZlJlWGVXZnlDTzJSam9DYlFyVU5TZC1JclQ2Q19ZRG9jMDQ?oc=5",
       "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLWtaT09vUWRlbDZDZzI0MUw1aFBqTHdlNGRJSTZzZ3p3U2RweGdTdEhIVC1zdXdiNTN4bk1STjd4VmVPa1luNG1rMlA5MVZPM1V1ZUdLby05Z2ZjSE1qZm00UkNXSGhqN0NzOFN2RkxDTGg0YjdENWhqemZWTWZQY21JM1E5cmZCMmhmZzI3cGl5elRudGtIa25kaURGdDdpV2FJTEJJeU9tTUM5aEZFeU56Yjl6TXg1bi0xNlZfTzUtTE5yR2xGVUhnLXpndWYweXNFaEhYQkZQdHlpemE2X0MybHVOazl5UEZKUlQ1S2NoVHN0RWl5c3RHeVg3SWs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1203,
     "propuesta": "2026-12-22T11:05:24.128507+00:00",
     "puntuacion": 22.0,
-    "aprobada": "2026-12-22T11:05:24.128530+00:00"
+    "aprobada": "2026-12-22T11:05:24.128530+00:00",
+    "instagram_id": "18125891431972311",
+    "publicada": "2026-12-22T18:25:02.158720+00:00",
+    "facebook_id": "1898471514620190"
   },
   "f801cb96bf": {
     "publicable": true,
