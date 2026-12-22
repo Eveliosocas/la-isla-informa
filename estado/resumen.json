@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-22",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-22T20:01:00.605115+00:00",
   "portada": "publicaciones/2026-12-22/resumen.png",
   "imagenes": [
@@ -17,5 +17,7 @@
     "Clavijo pide al nuevo Gobierno defender a Canarias ante la UE",
     "Canarias aprueba renovar el alumbrado del túnel del Bicho"
   ],
-  "intentos": 1
+  "intentos": 1,
+  "instagram_id": "18118888712146638",
+  "facebook_id": "1390198787520133_122111050083575456"
 }
