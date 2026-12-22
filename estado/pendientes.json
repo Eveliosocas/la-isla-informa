@@ -8427,7 +8427,7 @@
     "imagen": "publicaciones/2026-12-22/c90c2cc6c5.png",
     "historia": "publicaciones/2026-12-22/c90c2cc6c5-historia.png",
     "reel": "publicaciones/2026-12-22/c90c2cc6c5-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/248-millones-euros-remodelar-aeropuerto-lanzarote-cesar-20261222151734-nt.html",
       "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbnRKMHJpQWlrVnpqa3ROeVY0WUxTLXJKVGdKeU9MdEt0bXNZZWh3ZVUyU1dLUU8yR2ZlMFhJS09SNkdKME82ZWhrSHctN1MwSkJ4aG9lbVZXZ3FTWlJyaWJ6Rm9qVmRlQTc2X0pocWM1dVUtWGhKNUdqMDliLXlWdUxkdHlRRk1RanpRdkxZRHRpMG9JT3lTOU9XaS1KazByT3M1TS1EUTZDdDAtdGxCQmlFMHVGTW16NzdmM1haRVVmbkMxeVMwaDZtWHV6SnQtRHpDeVJWSTdoWVdtWTZkSzFzck5UcHM2S0QyTXZRNXpKSm5qTklFcEtCeEZkejhKelRlcVl6WG9qelVweHp3REo5MFd4VHpJblRZWm1lUDBzVnlVb0NBcUx3U2hiM2FscE9SWVR5QTNhR3ZpRHfSAagCQVVfeXFMUG1GVmttNEhncU90Nk8yaXFuWjJVRDItbVgtS3E4d1JrVElMYzN1NDFaWmtISmVpdnZhWlZZS2EwMUpmSFNsazdmV19IUmV2ak5OQmVSWC1udlJVelZLNEgwWTlxYUMwS2lDVGQtbjZ6V240WU85bnk3MGpaQ3VyMkdxV1c0b1FlNzlJUWNheV9VQ3Z1UGQ2blhUTDBtTjB5STZxdW43aEFOaktTWUZQd3ZjQy1yM2pZdjdKbXk2RFR3cER1Z0tJTGxaRFRWQWpwOUJHelpjSFdPTmYwam5rZWY3ZXBPT0ctNU9rVHg2ZmNNQjFLY0VyaEM4bmhWZnhfVEZSVEtYYmk2LXR0eF9wbzlQS2JkZ3BjUXZUS1NDN2tXcXFMT2VEZV8?oc=5",
@@ -8454,12 +8454,15 @@
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNnZhd2dRQXFVWkNGVHBYYVc3X1I4MGROOFRGbk1WUXFUM0JzaFZRUlpVZzUwZnhRd3g1UlUxb1RzMXlJWElseXJvcjVsZDZ5aXljN3VhdWY1TTUzcVZQRUJQeDh2UFFWdGk0QUZMZDAwZ0daX0c5M3l6VFlOd0RXeDdWek1GUzFjYjBjSk1rLTN4Y21TX3NTSm9jRkpUNHJMMnBnUlY5MmxaWlA3eVh5WEN6RWJ6WW1rRmc4TW1MMll0THI0ZGRGdFFXRUZiakJGVlJpZ204anlXOEE?oc=5",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbDh2UFJZczZLZ2JsdUFHWDBQLWQ0R01RU1RXS2RvN3dqWDV5MC1nSmpNdWt4ZnpIaU9nY2EyTlYyR3N6VDVNSEJMcnJ4TDZSYWtTaUYtTTBoY0hRenRUY1h6M3k1SHY1UkwtME81UXpSSlhGZ3Rma2NCa09YYVlvT3NfYU5HaGVMQ09xZW4wQ19tbUF1Wk5UbnR6YlRiTF9aMEdpaWdqTUg5WG1rRXBxdnBla3dlVW1vcFItSmltcDJ0RDZpVXpHM0JiZHJpVHA3Z3o5QXZsNm9uRVYwdFhVN0RR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1224,
     "propuesta": "2026-12-22T17:03:54.292010+00:00",
     "puntuacion": 62.0,
-    "aprobada": "2026-12-22T17:03:54.292033+00:00"
+    "aprobada": "2026-12-22T17:03:54.292033+00:00",
+    "instagram_id": "18442991152149020",
+    "publicada": "2026-12-22T19:01:40.258260+00:00",
+    "facebook_id": "30323792990640466"
   },
   "6c9f885da3": {
     "publicable": true,
