@@ -8398,7 +8398,7 @@
     "imagen": "publicaciones/2026-12-22/00700fb5ba.png",
     "historia": "publicaciones/2026-12-22/00700fb5ba-historia.png",
     "reel": "publicaciones/2026-12-22/00700fb5ba-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-helicoptero-del-ges-rescata-a-un-senderista-accidentado-en-un-sendero-de-la-gomera/",
       "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lTUI0WDVubFA4RnlITzQxSnp4UDJoVkZWcDlEU2RIcUJ0Z0VPMkNEaDBNQnBwSTFJMXpQYVdQdHZydmNWUk5zYVRpcXd4bEhoYVZmT0YyYnoxU0wzNVBnOWItRkF5LTl5c3Aya09B?oc=5",
@@ -8409,12 +8409,15 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlNvVTNJMmkxRDlfMWpfVi1qVnJnV1FmUTJHc0p6TkZXaTVmWXVxYjFLRFNXT1Q4Snh1RmZlbkk0NF9WSVNTejAwZUdmS3BZLVE5SVJRVExuRzJ0MGVNbFdOb1cxYm8wUk1VNnlxcmVQeDBYalRGdUZGY2duelVrZzRZel9FWDVRdHdSSVk3Uzd2VUw4VUxTelB6U1lHUHFDRVA3VWtYblAzNVRGc2lVc1BB?oc=5",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHQ0REQ2VDg1aGdUbTBLZUxuSHoyVjNyRlAyMEpUb1REZG5EcjJoMEk1bTBPaUJCajRoYWFaTGNBWlg5VW9zNVFZQThxVkpuNzhIandrVUxvZ1JENkVxRDV1dGdDSGtUVnNDdTQwOUUxN2JIX2VLOFE1dWtaQ04zS0thRXktUkppWjZveEtKeFY0d3R3Uk9N?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1182,
     "propuesta": "2026-12-22T07:04:04.128611+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-22T07:04:04.128628+00:00"
+    "aprobada": "2026-12-22T07:04:04.128628+00:00",
+    "instagram_id": "18141351845503162",
+    "publicada": "2026-12-22T10:39:31.551789+00:00",
+    "facebook_id": "1966150214545282"
   },
   "47240a6962": {
     "publicable": true,
