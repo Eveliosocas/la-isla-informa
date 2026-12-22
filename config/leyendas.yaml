@@ -1,0 +1,414 @@
+# Banco de Reels de leyendas e historias reales de Canarias (narrados, dibujos sin IA).
+# Salen en orden; al acabar la lista se vuelve a empezar. Cada escena dura lo que tarda la voz.
+#
+# Cada leyenda: id, titulo, gancho (frase de la portada), isla, tipo («leyenda» o «historia»),
+# pie (texto de la publicación), portada y final (fondo de esas escenas), cierre (frase final),
+# musica (ambiente del fondo: misterio, epica, romantica o tradicional; cada Reel coge una pieza
+# distinta de ese ambiente) y escenas. Cada escena: voz (lo que se narra; también sale como subtítulo, máx. ~170 caracteres),
+# cielo (dia, tarde, noche, gris, oscuro, amanecer), fondo (gomera, teide, volcan, isla_niebla, sol,
+# luna), suelo (mar, mar_noche, campo, bosque, bosque_noche, monte, malpais, pueblo, puerto, caldera)
+# datos (rótulos que saltan cuando la voz dice la palabra «en»: {cifra, unidad, color, debajo},
+# {fecha, mes, anio} o {etiqueta, color}; colores: rojo, amarillo, azul, verde, blanco)
+# y objetos (personaje, corazon, barca, velero, nadador, fuente, garoe, drago, dragon, manzanas,
+# perro, hoguera, sol_preso, canon, lava, nube, ballena, cruz, casa, arbol, vinedo).
+# Un objeto se mueve con desde/hasta (x) entre empieza/acaba (0-1 de la escena).
+
+- id: gara-y-jonay
+  titulo: Gara y Jonay
+  gancho: El amor que dio nombre a una montaña
+  isla: La Gomera
+  tipo: leyenda
+  musica: romantica
+  pie: "Gara, princesa de Agulo, y Jonay, hijo del mencey de Adeje: la leyenda de amor que explica el nombre del Garajonay."
+  portada: {cielo: tarde, fondo: [{tipo: sol, x: 540, y: 760, r: 140}, {tipo: gomera, x: 300, y: 1060, s: 1.1}, {tipo: teide, x: 800, y: 1060}], suelo: mar}
+  final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 620, r: 120}], suelo: bosque}
+  cierre: "Desde entonces, la cumbre más alta de La Gomera lleva sus nombres: Garajonay. Y dicen que su amor sigue vivo en la niebla del bosque."
+  escenas:
+    - voz: "Gara era una princesa de Agulo, en el norte de La Gomera. Era tan hermosa como el mar en calma, y toda la isla hablaba de ella."
+      datos: [{"etiqueta": "La Gomera · Agulo", "en": "Agulo"}]
+      cielo: dia
+      fondo: [{tipo: sol}]
+      suelo: campo
+      objetos: [{tipo: personaje, desde: 200, hasta: 480, ropa: "#C8553D", pelo: largo}]
+    - voz: "En la isla había un lugar sagrado: el chorro de Epina. Decían que sus aguas mostraban el destino a quien se asomaba a ellas."
+      datos: [{"etiqueta": "Chorro de Epina", "en": "Epina"}]
+      cielo: dia
+      fondo: [{tipo: sol}]
+      suelo: campo
+      objetos: [{tipo: fuente, x: 540, y: 1080}]
+    - voz: "Las jóvenes gomeras iban a mirarse en el agua. Si la veían clara, encontrarían el amor. Si la veían turbia, les esperaba la desgracia."
+      datos: [{"etiqueta": "Agua clara: amor", "color": "verde", "en": "clara"}, {"etiqueta": "Agua turbia: desgracia", "color": "rojo", "en": "turbia"}]
+      cielo: dia
+      suelo: campo
+      objetos: [{tipo: fuente, x: 680, y: 1080}, {tipo: personaje, x: 260, ropa: "#8A6A4A", pelo: largo}, {tipo: personaje, x: 430, ropa: "#4E7FA6", pelo: largo, pelo_color: "#5A3A22"}]
+    - voz: "Cuando Gara se asomó, el agua se volvió oscura. Era un mal presagio: su amor sería como el fuego, que quema todo lo que toca."
+      datos: [{"etiqueta": "Mal presagio", "color": "rojo", "en": "presagio"}]
+      cielo: gris
+      suelo: campo
+      objetos: [{tipo: fuente, x: 680, y: 1080}, {tipo: personaje, x: 380, ropa: "#C8553D", pelo: largo, cara: triste}]
+    - voz: "Por aquellos días se celebraban las fiestas de Beñesmer, y a La Gomera llegaron invitados desde la isla vecina, Tenerife."
+      datos: [{"etiqueta": "Fiestas de Beñesmer", "en": "Beñesmer"}, {"etiqueta": "Invitados de Tenerife", "en": "Tenerife"}]
+      cielo: dia
+      fondo: [{tipo: teide, x: 860, y: 980, s: .8}, {tipo: gomera, x: 150, y: 980, s: .7}]
+      suelo: mar
+      objetos: [{tipo: barca, desde: 900, hasta: 360, y: 1120}, {tipo: personaje, desde: 900, hasta: 360, y: 1130, s: 1.1, dir: -1, andar: false}]
+    - voz: "Entre ellos venía Jonay, hijo del mencey de Adeje. Un joven fuerte, valiente y de mirada noble."
+      datos: [{"etiqueta": "Jonay · hijo del mencey de Adeje", "en": "Jonay"}]
+      cielo: dia
+      fondo: [{tipo: sol}]
+      suelo: monte
+      objetos: [{tipo: personaje, desde: 900, hasta: 560, dir: -1, ropa: "#7A4E2D", lanza: true}]
+    - voz: "Gara y Jonay se vieron por primera vez durante las fiestas. Y bastó una sola mirada para que se enamoraran."
+      datos: [{"cifra": "1", "unidad": "mirada", "color": "amarillo", "en": "sola"}]
+      cielo: tarde
+      suelo: monte
+      objetos:
+        - {tipo: hoguera, x: 540, y: 1180}
+        - {tipo: personaje, x: 330, ropa: "#C8553D", pelo: largo}
+        - {tipo: personaje, x: 750, dir: -1}
+        - {tipo: corazon, x: 540, y: 620, aparece: .45}
+    - voz: "Pero entonces, al otro lado del mar, el Teide empezó a rugir y a echar fuego. Para los gomeros era la señal: aquel amor traería la ruina."
+      datos: [{"etiqueta": "El Teide ruge", "color": "rojo", "en": "Teide"}]
+      cielo: gris
+      fondo: [{tipo: teide, x: 760, y: 1000, s: 1, humo: true}]
+      suelo: monte
+      objetos: [{tipo: personaje, x: 300, ropa: "#C8553D", pelo: largo, cara: miedo}, {tipo: personaje, x: 480, dir: -1, cara: sorpresa}]
+    - voz: "Las familias decidieron separarlos. Jonay tuvo que volver a Tenerife, y Gara se quedó sola en Agulo."
+      datos: [{"etiqueta": "Jonay: a Tenerife", "en": "Tenerife"}, {"etiqueta": "Gara: sola en Agulo", "en": "Agulo"}]
+      cielo: gris
+      suelo: monte
+      objetos:
+        - {tipo: personaje, desde: 440, hasta: 260, empieza: .3, acaba: .7, ropa: "#C8553D", pelo: largo, brazos: mano, cara: triste}
+        - {tipo: personaje, desde: 640, hasta: 900, empieza: .3, acaba: .8, dir: -1, brazos: mano, cara: triste}
+    - voz: "Pero Jonay no podía olvidarla. Una noche, se ató pieles de cabra infladas a la cintura y se lanzó al mar."
+      datos: [{"etiqueta": "Pieles de cabra infladas", "en": "pieles"}]
+      cielo: noche
+      fondo: [{tipo: luna}, {tipo: teide, x: 820, y: 1000, s: .7}]
+      suelo: mar_noche
+      objetos: [{tipo: nadador, desde: 960, hasta: 760, y: 1150}]
+    - voz: "Nadó durante horas, en la oscuridad, entre las olas del Atlántico, hasta llegar a la costa de La Gomera."
+      datos: [{"cifra": "~30", "unidad": "km", "color": "azul", "debajo": "A NADO ENTRE ISLAS", "en": "Nadó"}]
+      cielo: noche
+      fondo: [{tipo: luna}, {tipo: gomera, x: 180, y: 1000, s: .8, color: "#173A2A"}]
+      suelo: mar_noche
+      objetos: [{tipo: nadador, desde: 900, hasta: 330, y: 1150}]
+    - voz: "Allí encontró a Gara. Y juntos huyeron a lo más alto de la isla, al corazón del bosque de laurisilva."
+      datos: [{"etiqueta": "Bosque de laurisilva", "color": "verde", "en": "laurisilva"}]
+      cielo: amanecer
+      suelo: bosque
+      objetos: [{tipo: personaje, desde: 120, hasta: 520, ropa: "#C8553D", pelo: largo}, {tipo: personaje, desde: 20, hasta: 400}]
+    - voz: "Pero los descubrieron. Rodeados, y sin ninguna salida, tuvieron que tomar una decisión."
+      datos: [{"etiqueta": "Sin salida", "color": "rojo", "en": "salida"}]
+      cielo: noche
+      suelo: bosque_noche
+      objetos:
+        - {tipo: personaje, x: 460, y: 1180, ropa: "#C8553D", pelo: largo, cara: miedo}
+        - {tipo: personaje, x: 620, y: 1180, dir: -1, cara: miedo}
+        - {tipo: personaje, desde: -100, hasta: 160, y: 1230, s: 1.2, ropa: "#4A3221", lanza: true, cara: enfado}
+        - {tipo: personaje, desde: 1180, hasta: 920, y: 1230, s: 1.2, dir: -1, ropa: "#4A3221", lanza: true, cara: enfado}
+    - voz: "Abrazados en la cumbre, prefirieron morir unidos antes que vivir separados."
+      datos: [{"etiqueta": "Unidos para siempre", "color": "amarillo", "en": "unidos"}]
+      cielo: noche
+      suelo: bosque_noche
+      objetos:
+        - {tipo: personaje, x: 490, y: 690, s: .9, ropa: "#C8553D", pelo: largo}
+        - {tipo: personaje, x: 590, y: 690, s: .9, dir: -1}
+        - {tipo: corazon, x: 540, y: 430, s: .6, color: "#F2B705"}
+
+- id: guayota
+  titulo: Guayota y el sol
+  gancho: El demonio que robó la luz a los guanches
+  isla: Tenerife
+  tipo: leyenda
+  musica: misterio
+  pie: "Los guanches contaban que Guayota, el demonio que vivía dentro del Teide, secuestró al sol. Así lo recuperó Achamán."
+  portada: {cielo: tarde, fondo: [{tipo: teide, x: 540, y: 1060, s: 1.2, humo: true}], suelo: monte}
+  final: {cielo: dia, fondo: [{tipo: sol, x: 820, y: 280, r: 110}, {tipo: teide, x: 540, y: 1060, s: 1.1}], suelo: monte}
+  cierre: "Y desde entonces, cuando el Teide rugía, los guanches encendían hogueras para espantar a Guayota."
+  escenas:
+    - voz: "Los guanches llamaban Echeyde al Teide. Decían que en sus entrañas vivía Guayota, un demonio rodeado de fuego."
+      datos: [{"etiqueta": "Echeyde = Teide", "en": "Echeyde"}, {"etiqueta": "Guayota · demonio", "color": "rojo", "en": "Guayota"}]
+      cielo: gris
+      fondo: [{tipo: teide, x: 540, y: 1050, s: 1.1, humo: true}]
+      suelo: malpais
+      objetos: [{tipo: perro, x: 300, y: 1150, s: .8}]
+    - voz: "Un día, Guayota atrapó a Magec, el dios del sol, y lo encerró dentro de la montaña."
+      datos: [{"etiqueta": "Magec · dios del sol", "color": "amarillo", "en": "Magec"}]
+      cielo: oscuro
+      fondo: [{tipo: teide, x: 540, y: 1050, s: 1.1, humo: true}]
+      suelo: malpais
+      objetos: [{tipo: sol_preso, x: 540, y: 880}]
+    - voz: "La isla quedó a oscuras. Sin el sol, los guanches tenían frío y miedo, y suplicaron ayuda a Achamán, el dios del cielo."
+      datos: [{"etiqueta": "Achamán · dios del cielo", "color": "azul", "en": "Achamán"}]
+      cielo: oscuro
+      suelo: monte
+      objetos:
+        - {tipo: hoguera, x: 540, y: 1150}
+        - {tipo: personaje, x: 330, ropa: "#7A4E2D", brazos: arriba, cara: miedo}
+        - {tipo: personaje, x: 750, ropa: "#C8553D", pelo: largo, dir: -1, brazos: arriba, cara: miedo}
+    - voz: "Achamán bajó del cielo, luchó contra Guayota, liberó a Magec y tapó el cráter para que el demonio no volviera a salir."
+      datos: [{"etiqueta": "Cráter sellado", "color": "verde", "en": "tapó"}]
+      cielo: amanecer
+      fondo: [{tipo: teide, x: 540, y: 1050, s: 1.1}]
+      suelo: monte
+      objetos: [{tipo: sol_preso, x: 540, y: 600, libre: true, aparece: .4}, {tipo: personaje, x: 540, y: 1150, ropa: "#F4F1EA", pelo: canoso, barba: true, brazos: arriba}]
+
+- id: san-borondon
+  titulo: San Borondón
+  gancho: La isla que aparece y desaparece
+  isla: Canarias
+  tipo: leyenda
+  musica: misterio
+  pie: "Desde La Palma, El Hierro y La Gomera, algunos juran haberla visto. San Borondón, la octava isla que nadie ha pisado."
+  portada: {cielo: tarde, fondo: [{tipo: isla_niebla, x: 600, y: 1030, s: 1}], suelo: mar}
+  final: {cielo: amanecer, fondo: [{tipo: isla_niebla, x: 540, y: 1030, s: 1}], suelo: mar}
+  cierre: "Por eso la llaman la isla non trubada: la que nunca se encuentra. Quizá, un día despejado, la veas tú."
+  escenas:
+    - voz: "Algunos días, al oeste de La Palma, El Hierro y La Gomera, aparece una isla en el horizonte. Y al poco, desaparece."
+      datos: [{"etiqueta": "Al oeste de Canarias", "en": "oeste"}, {"etiqueta": "Aparece y desaparece", "color": "amarillo", "en": "desaparece"}]
+      cielo: dia
+      fondo: [{tipo: sol}, {tipo: isla_niebla, x: 760, y: 1030}]
+      suelo: mar
+      objetos: [{tipo: personaje, x: 250, y: 1250, brazos: saludo}]
+    - voz: "La leyenda cuenta que el monje irlandés San Brandán, o Borondón, navegaba por el Atlántico y desembarcó en una isla para celebrar misa."
+      datos: [{"etiqueta": "San Brandán · monje irlandés", "en": "Brandán"}]
+      cielo: dia
+      suelo: mar
+      objetos: [{tipo: velero, desde: 900, hasta: 500, y: 1130}, {tipo: personaje, desde: 900, hasta: 500, y: 1120, s: 1, sombrero: capucha, ropa: "#6B5B4B", andar: false}]
+    - voz: "Pero al encender el fuego, la isla empezó a moverse. ¡Era una ballena gigante!"
+      datos: [{"etiqueta": "¡Una ballena!", "color": "amarillo", "en": "ballena"}]
+      cielo: dia
+      suelo: mar
+      objetos: [{tipo: ballena, x: 540, y: 1080}, {tipo: personaje, x: 470, y: 970, s: .8, sombrero: capucha, ropa: "#6B5B4B", brazos: miedo}, {tipo: hoguera, x: 620, y: 970}]
+    - voz: "Durante siglos, desde Canarias salieron expediciones para buscarla. La isla llegó a dibujarse en los mapas, pero nadie logró pisarla."
+      datos: [{"cifra": "0", "unidad": "la pisaron", "color": "rojo", "en": "nadie"}, {"etiqueta": "Dibujada en los mapas", "en": "mapas"}]
+      cielo: tarde
+      fondo: [{tipo: isla_niebla, x: 700, y: 1030}]
+      suelo: mar
+      objetos: [{tipo: velero, desde: 150, hasta: 450, y: 1130, vela: roja}]
+
+- id: garoe
+  titulo: El Garoé
+  gancho: El árbol que daba agua a El Hierro
+  isla: El Hierro
+  tipo: leyenda
+  musica: tradicional
+  pie: "El Garoé, el árbol santo de los bimbaches, sacaba agua de la niebla. Y una historia de amor casi lo cambia todo."
+  portada: {cielo: dia, fondo: [], suelo: monte, objetos: [{tipo: garoe, x: 540, y: 1120}]}
+  final: {cielo: gris, fondo: [], suelo: monte, objetos: [{tipo: garoe, x: 540, y: 1120}]}
+  cierre: "El Garoé original cayó en un temporal en 1610. Hoy otro árbol ocupa su lugar, y sigue recogiendo el agua de la niebla."
+  escenas:
+    - voz: "En El Hierro casi no hay ríos ni fuentes. Pero los bimbaches tenían un tesoro: el Garoé, un árbol santo."
+      datos: [{"etiqueta": "El Hierro · casi sin agua", "en": "Hierro"}, {"etiqueta": "Garoé · árbol santo", "color": "verde", "en": "Garoé"}]
+      cielo: dia
+      suelo: monte
+      objetos: [{tipo: garoe, x: 540, y: 1120}]
+    - voz: "Cada día, la niebla chocaba con sus hojas y se convertía en gotas. El agua caía a unas pozas y daba de beber a toda la isla."
+      datos: [{"etiqueta": "Niebla → agua", "color": "azul", "en": "niebla"}]
+      cielo: gris
+      suelo: monte
+      objetos: [{tipo: garoe, x: 540, y: 1120}, {tipo: personaje, x: 220, ropa: "#8A6A4A", pelo: largo}]
+    - voz: "Cuando llegaron los conquistadores, los bimbaches escondieron el árbol, para que creyeran que la isla no tenía agua y se marcharan."
+      datos: [{"etiqueta": "Árbol escondido", "en": "escondieron"}]
+      cielo: gris
+      suelo: monte
+      objetos: [{tipo: garoe, x: 700, y: 1120, s: .8}, {tipo: arbol, x: 520, y: 1140, s: 2.2, color: "#3B6B3A"}, {tipo: personaje, desde: 150, hasta: 330, sombrero: casco, ropa: "#5C6B7A", barba: true}]
+    - voz: "Pero cuenta la leyenda que Agarfa, una joven bimbache, se enamoró de un soldado y le reveló el secreto. Los suyos nunca se lo perdonaron."
+      datos: [{"etiqueta": "Agarfa", "en": "Agarfa"}, {"etiqueta": "Secreto revelado", "color": "rojo", "en": "reveló"}]
+      cielo: tarde
+      suelo: monte
+      objetos: [{tipo: personaje, x: 420, ropa: "#8A6A4A", pelo: largo}, {tipo: personaje, x: 640, sombrero: casco, ropa: "#5C6B7A", barba: true, dir: -1}, {tipo: corazon, x: 530, y: 680, s: .6}]
+
+- id: drago
+  titulo: La sangre del dragón
+  gancho: El mito que explica la savia roja del drago
+  isla: Canarias
+  tipo: leyenda
+  musica: epica
+  pie: "¿Por qué la savia del drago es roja? Un mito griego sitúa en estas islas el Jardín de las Hespérides y su dragón guardián."
+  portada: {cielo: tarde, fondo: [], suelo: monte, objetos: [{tipo: drago, x: 540, y: 1150, s: 1.1}]}
+  final: {cielo: dia, fondo: [], suelo: campo, objetos: [{tipo: drago, x: 540, y: 1120, s: 1.1}]}
+  cierre: "Por eso a la savia del drago la llaman sangre de drago. Y algunos dragos de Canarias tienen cientos de años."
+  escenas:
+    - voz: "Los antiguos griegos hablaban de un jardín al final del mundo, el Jardín de las Hespérides. Muchos lo situaban en estas islas."
+      datos: [{"etiqueta": "Jardín de las Hespérides", "en": "Jardín"}]
+      cielo: amanecer
+      fondo: [{tipo: sol, x: 540, y: 700, r: 120}]
+      suelo: mar
+      objetos: [{tipo: arbol, x: 540, y: 1100, s: 2.4, color: "#3B8F46"}, {tipo: manzanas, x: 540, y: 880}]
+    - voz: "Allí crecía un árbol de manzanas de oro, vigilado por Ladón, un dragón que nunca dormía."
+      datos: [{"etiqueta": "Manzanas de oro", "color": "amarillo", "en": "manzanas"}, {"etiqueta": "Ladón · dragón", "color": "rojo", "en": "Ladón"}]
+      cielo: tarde
+      suelo: campo
+      objetos: [{tipo: arbol, x: 700, y: 1080, s: 2.2, color: "#3B8F46"}, {tipo: manzanas, x: 700, y: 880}, {tipo: dragon, x: 420, y: 1060, s: 1}]
+    - voz: "El héroe Hércules llegó para llevarse las manzanas. Luchó contra el dragón y lo venció."
+      datos: [{"etiqueta": "Hércules", "en": "Hércules"}]
+      cielo: gris
+      suelo: campo
+      objetos: [{tipo: dragon, x: 360, y: 1060, s: .9}, {tipo: personaje, desde: 950, hasta: 700, ropa: "#8C3B2E", barba: true, lanza: true, dir: -1}]
+    - voz: "Y donde cayó la sangre del dragón nacieron unos árboles extraños, de ramas como garras y savia roja: los dragos."
+      datos: [{"etiqueta": "Savia roja", "color": "rojo", "en": "savia"}, {"etiqueta": "Así nació el drago", "color": "verde", "en": "dragos"}]
+      cielo: amanecer
+      suelo: monte
+      objetos: [{tipo: drago, x: 540, y: 1150, s: 1.1}]
+
+- id: tibicenas
+  titulo: Los tibicenas
+  gancho: Los perros de ojos de fuego de Gran Canaria
+  isla: Gran Canaria
+  tipo: leyenda
+  musica: misterio
+  pie: "Los antiguos canarios temían a los tibicenas, perros enormes y negros que salían de las cuevas al caer la noche."
+  portada: {cielo: noche, fondo: [{tipo: luna}], suelo: malpais, objetos: [{tipo: perro, x: 540, y: 1150, s: 1.2}]}
+  final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 700, r: 110}], suelo: monte}
+  cierre: "Todavía hoy, en algunos pueblos se cuenta que al caer la noche es mejor no acercarse a ciertas cuevas."
+  escenas:
+    - voz: "Los antiguos canarios hablaban de los tibicenas: perros enormes, negros y lanudos, con los ojos rojos como brasas."
+      datos: [{"etiqueta": "Tibicenas", "color": "rojo", "en": "tibicenas"}, {"etiqueta": "Ojos como brasas", "en": "ojos"}]
+      cielo: noche
+      fondo: [{tipo: luna}]
+      suelo: malpais
+      objetos: [{tipo: perro, desde: 1200, hasta: 600, y: 1150, s: 1.1, dir: -1}]
+    - voz: "Vivían en lo más hondo de las cuevas y en las montañas. Se decía que servían a Gabio, un espíritu maligno."
+      datos: [{"etiqueta": "Gabio · espíritu maligno", "en": "Gabio"}]
+      cielo: oscuro
+      suelo: malpais
+      objetos: [{tipo: perro, x: 360, y: 1150, s: .8}, {tipo: perro, x: 760, y: 1170, s: .7, dir: -1}]
+    - voz: "De noche salían a buscar al ganado. Los pastores encendían hogueras y no se apartaban del rebaño."
+      datos: [{"etiqueta": "Hogueras toda la noche", "color": "amarillo", "en": "hogueras"}]
+      cielo: noche
+      fondo: [{tipo: luna}]
+      suelo: monte
+      objetos: [{tipo: hoguera, x: 420, y: 1150}, {tipo: personaje, x: 240, ropa: "#7A4E2D", brazos: miedo}, {tipo: perro, desde: 1250, hasta: 860, y: 1150, s: .8, dir: -1}]
+
+- id: dacil
+  titulo: Dácil y Castillo
+  gancho: Un amor entre dos mundos en Tenerife
+  isla: Tenerife
+  tipo: leyenda
+  musica: romantica
+  pie: "Dácil, hija del mencey Bencomo, y el capitán castellano Gonzalo del Castillo: el amor que contó el poeta Antonio de Viana en 1604."
+  portada: {cielo: tarde, fondo: [{tipo: teide, x: 800, y: 1050}], suelo: monte}
+  final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 650, r: 110}, {tipo: teide, x: 540, y: 1060}], suelo: monte}
+  cierre: "Así lo contó el poeta lagunero Antonio de Viana. Historia o leyenda, Dácil sigue siendo un nombre muy canario."
+  escenas:
+    - voz: "Durante la conquista de Tenerife, Dácil, hija del mencey Bencomo de Taoro, bajaba a menudo a buscar agua a un manantial."
+      datos: [{"etiqueta": "Conquista de Tenerife", "en": "conquista"}, {"etiqueta": "Dácil · hija de Bencomo", "color": "amarillo", "en": "Dácil"}]
+      cielo: dia
+      fondo: [{tipo: teide, x: 820, y: 1000, s: .8}]
+      suelo: campo
+      objetos: [{tipo: fuente, x: 700, y: 1080}, {tipo: personaje, desde: 150, hasta: 380, ropa: "#C8553D", pelo: largo}]
+    - voz: "Allí encontró a Gonzalo del Castillo, un joven capitán castellano. Él, sorprendido, solo pudo mirarla."
+      datos: [{"etiqueta": "Gonzalo del Castillo", "en": "Gonzalo"}]
+      cielo: dia
+      suelo: campo
+      objetos: [{tipo: personaje, x: 360, ropa: "#C8553D", pelo: largo}, {tipo: personaje, desde: 950, hasta: 680, sombrero: casco, ropa: "#5C6B7A", dir: -1}]
+    - voz: "Se enamoraron, aunque sus pueblos estaban en guerra. Castillo cayó prisionero de los guanches, y el mencey le perdonó la vida."
+      datos: [{"etiqueta": "Pueblos en guerra", "color": "rojo", "en": "guerra"}, {"etiqueta": "Vida perdonada", "color": "verde", "en": "perdonó"}]
+      cielo: gris
+      suelo: monte
+      objetos: [{tipo: personaje, x: 300, ropa: "#4A3221", pelo: canoso, barba: true, lanza: true}, {tipo: personaje, x: 700, sombrero: casco, ropa: "#5C6B7A", dir: -1, cara: triste}]
+    - voz: "Cuando terminó la guerra, según el poema, Dácil y Castillo se casaron."
+      datos: [{"etiqueta": "Boda", "color": "amarillo", "en": "casaron"}]
+      cielo: amanecer
+      suelo: campo
+      objetos: [{tipo: personaje, x: 450, ropa: "#C8553D", pelo: largo}, {tipo: personaje, x: 630, sombrero: casco, ropa: "#5C6B7A", dir: -1}, {tipo: corazon, x: 540, y: 660, s: .7}]
+
+- id: nelson
+  titulo: Nelson en Santa Cruz
+  gancho: "1797: el día que Tenerife venció al almirante más famoso"
+  isla: Tenerife
+  tipo: historia
+  musica: epica
+  pie: "En julio de 1797, Horacio Nelson atacó Santa Cruz de Tenerife. Allí perdió una batalla y el brazo derecho."
+  portada: {cielo: noche, fondo: [{tipo: luna}], suelo: puerto, objetos: [{tipo: velero, x: 760, y: 1110, s: 1, vela: roja}]}
+  final: {cielo: amanecer, fondo: [{tipo: sol, x: 820, y: 300}], suelo: puerto}
+  cierre: "El general Gutiérrez dejó marchar a los británicos con honores. Y Nelson le envió cerveza y queso en agradecimiento."
+  escenas:
+    - voz: "Julio de 1797. Una flota británica, al mando del almirante Horacio Nelson, llega a Santa Cruz de Tenerife para tomar la ciudad."
+      datos: [{"cifra": "1797", "color": "rojo", "en": "Julio"}, {"etiqueta": "Santa Cruz de Tenerife", "en": "Santa"}]
+      cielo: tarde
+      suelo: mar
+      objetos: [{tipo: velero, desde: 1000, hasta: 700, y: 1110, vela: roja}, {tipo: velero, desde: 1200, hasta: 900, y: 1150, s: .7, vela: roja}]
+    - voz: "La defensa la dirige el general Antonio Gutiérrez, con soldados, milicianos y vecinos de la isla."
+      datos: [{"etiqueta": "General Antonio Gutiérrez", "en": "Gutiérrez"}]
+      cielo: dia
+      suelo: puerto
+      objetos: [{tipo: personaje, x: 600, y: 1200, ropa: "#F4F1EA", pelo: canoso, sombrero: bicornio}, {tipo: personaje, x: 820, y: 1200, ropa: "#7A4E2D", lanza: true, dir: -1}]
+    - voz: "En la madrugada del 25 de julio, los británicos desembarcan. Desde tierra, los cañones responden."
+      datos: [{"fecha": "25", "mes": "JUL", "anio": "1797", "en": "madrugada"}, {"etiqueta": "Desembarco", "color": "rojo", "en": "desembarcan"}]
+      cielo: noche
+      suelo: puerto
+      objetos: [{tipo: canon, x: 280, y: 1180, s: .9}, {tipo: barca, desde: 1000, hasta: 760, y: 1120, s: .7}]
+    - voz: "Una bala de metralla alcanza a Nelson en el brazo derecho. Para salvarle la vida, tienen que amputárselo."
+      datos: [{"etiqueta": "Brazo derecho amputado", "color": "rojo", "en": "brazo"}]
+      cielo: noche
+      suelo: mar_noche
+      objetos: [{tipo: barca, x: 540, y: 1120}, {tipo: personaje, x: 540, y: 1120, s: 1.1, ropa: "#1E2A4A", sombrero: bicornio, manco: true, cara: triste, andar: false}]
+
+- id: timanfaya
+  titulo: Timanfaya
+  gancho: Seis años de fuego en Lanzarote
+  isla: Lanzarote
+  tipo: historia
+  musica: epica
+  pie: "Entre 1730 y 1736, Lanzarote vivió una de las erupciones más largas de la historia. Así nacieron las Montañas del Fuego."
+  portada: {cielo: oscuro, fondo: [{tipo: volcan, x: 540, y: 1060, s: 1.2, humo: true}], suelo: malpais}
+  final: {cielo: dia, fondo: [{tipo: volcan, x: 700, y: 1060}], suelo: malpais, objetos: [{tipo: vinedo, x: 300, y: 1110}]}
+  cierre: "Hoy es el Parque Nacional de Timanfaya. Y en la ceniza, los conejeros aprendieron a cultivar viñas, como en La Geria."
+  escenas:
+    - voz: "El 1 de septiembre de 1730, entre las nueve y las diez de la noche, la tierra se abrió cerca de Timanfaya, en Lanzarote."
+      datos: [{"fecha": "1", "mes": "SEP", "anio": "1730", "en": "1"}, {"etiqueta": "Timanfaya · Lanzarote", "en": "Timanfaya"}]
+      cielo: noche
+      fondo: [{tipo: volcan, x: 540, y: 1050, s: 1.1, humo: true}]
+      suelo: pueblo
+    - voz: "Así lo escribió el cura de Yaiza, Andrés Lorenzo Curbelo, que vio cómo el fuego avanzaba día tras día."
+      datos: [{"etiqueta": "Diario del cura de Yaiza", "en": "cura"}]
+      cielo: gris
+      fondo: [{tipo: volcan, x: 760, y: 1050, s: .8, humo: true}]
+      suelo: pueblo
+      objetos: [{tipo: personaje, x: 330, y: 1200, ropa: "#222", sombrero: capucha}]
+    - voz: "La lava sepultó pueblos y tierras de cultivo. Las familias tuvieron que huir con lo poco que pudieron llevar."
+      datos: [{"etiqueta": "Pueblos sepultados", "color": "rojo", "en": "sepultó"}]
+      cielo: oscuro
+      fondo: [{tipo: volcan, x: 540, y: 1000, humo: true}]
+      suelo: malpais
+      objetos: [{tipo: lava, y: 1000}, {tipo: personaje, desde: 700, hasta: 150, y: 1310, ropa: "#7A4E2D", cara: miedo}, {tipo: personaje, desde: 820, hasta: 280, y: 1310, ropa: "#C8553D", pelo: largo}]
+    - voz: "Las erupciones duraron casi seis años y cubrieron alrededor de una cuarta parte de la isla."
+      datos: [{"cifra": "6", "unidad": "años", "color": "rojo", "en": "seis"}, {"cifra": "1/4", "unidad": "de la isla", "color": "amarillo", "en": "cuarta"}]
+      cielo: gris
+      fondo: [{tipo: volcan, x: 300, y: 1050, s: .7, humo: true}, {tipo: volcan, x: 780, y: 1050, s: .9, humo: true}]
+      suelo: malpais
+
+- id: tanausu
+  titulo: Tanausú
+  gancho: El último rey de La Palma
+  isla: La Palma
+  tipo: historia
+  musica: epica
+  pie: "Tanausú, rey de Aceró, en la Caldera de Taburiente, fue el último en resistir la conquista de La Palma."
+  portada: {cielo: tarde, fondo: [], suelo: caldera}
+  final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 650, r: 110}], suelo: caldera}
+  cierre: "Hoy la Caldera de Taburiente es Parque Nacional, y el nombre de Tanausú sigue vivo en La Palma."
+  escenas:
+    - voz: "En 1492, Alonso Fernández de Lugo desembarcó en La Palma para conquistarla. Muchos cantones benahoaritas fueron cayendo."
+      datos: [{"cifra": "1492", "color": "amarillo", "en": "1492"}, {"etiqueta": "Alonso Fernández de Lugo", "en": "Alonso"}]
+      cielo: dia
+      suelo: mar
+      objetos: [{tipo: velero, desde: 1000, hasta: 650, y: 1110}, {tipo: personaje, x: 220, y: 1250, ropa: "#7A4E2D", lanza: true}]
+    - voz: "Pero en Aceró, la Caldera de Taburiente, el rey Tanausú resistía. Sus paredes casi verticales lo hacían inexpugnable."
+      datos: [{"etiqueta": "Caldera de Taburiente", "color": "verde", "en": "Caldera"}, {"etiqueta": "Rey Tanausú", "color": "amarillo", "en": "Tanausú"}]
+      cielo: dia
+      suelo: caldera
+      objetos: [{tipo: personaje, x: 540, y: 1100, ropa: "#4A3221", barba: true, lanza: true}]
+    - voz: "Lugo lo invitó a negociar la paz. Pero fue una trampa: al acudir, Tanausú y los suyos fueron atacados y capturados."
+      datos: [{"etiqueta": "Una trampa", "color": "rojo", "en": "trampa"}]
+      cielo: gris
+      suelo: monte
+      objetos: [{tipo: personaje, x: 360, ropa: "#4A3221", barba: true, cara: triste}, {tipo: personaje, desde: 950, hasta: 640, sombrero: casco, ropa: "#5C6B7A", dir: -1, lanza: true, cara: enfado}]
+    - voz: "Lo embarcaron rumbo a Castilla. Según las crónicas, se negó a comer y murió en el mar, repitiendo: vacaguaré, quiero morir."
+      datos: [{"etiqueta": "«Vacaguaré»: quiero morir", "en": "vacaguaré"}]
+      cielo: noche
+      fondo: [{tipo: luna}]
+      suelo: mar_noche
+      objetos: [{tipo: velero, desde: 500, hasta: 900, y: 1100}]
