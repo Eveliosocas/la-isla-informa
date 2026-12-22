@@ -7788,18 +7788,21 @@
     "imagen": "publicaciones/2026-12-21/3cf31b37c5.png",
     "historia": "publicaciones/2026-12-21/3cf31b37c5-historia.png",
     "reel": "publicaciones/2026-12-21/3cf31b37c5-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/cabalgata-papa-noel-la-laguna-cortes-trafico/",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUtZNFpEbXVKS1hSVHVTVThjdjFHcnNQMnJsMWI1dFZsdVBWSGlRcWhyMmQzR05nUDRuR0IwOXRjcnZudXMtakNPR3FfVWU4Zlk2UGphOWRSSHdWQnZMVXVIcVRpLVZmbGhMQUpPdlZGOHFmQ3pmMXJ5U0pHZExxOFRlOG5GS2I5REo0ZzktQWhPQ2dnOGZSUWVpd3Z3UWM1Tnk0WGJ5XzR1TVc1cXB30gG0AUFVX3lxTFAyTzR4dm54OFhDVW5SS2RXRmxSNGhhaFl1eWg3ZUhRMjV5QkRmQWs1Mi1rVE40QVNxOFF4TE1fUnc1Uk9tV2tWanNFTEJmbEJ3NkVxLXhBb0E3TWdOS2N3VzE5UnhFaEQ1TzFuUjExbXVwRHVBQzJ0N1c3a0dZWHRsbTliMWtVdC1xRGZkdGtxVjg3Tkd6Z2ttNDF0UVljamRJT0VsRzVESFFmeU5xT1lGUklVTQ?oc=5",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2bDlRUTVHX0w0cWhjSGtLZ01RRDQ1NzkxNlIzYnpOTURnQUplankyeDc1bnFUZ2p2YXk2Uml5cHZIODdIdnBIOEJCNXZLclZYNjJ2cHVDcS1CSGNOd3ZUdWFzRFU1MXd5U0Fwc2lTOFd6VktMX21WWXM4VEpzUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1156,
     "propuesta": "2026-12-21T13:04:11.651546+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-21T13:04:11.651570+00:00"
+    "aprobada": "2026-12-21T13:04:11.651570+00:00",
+    "publicada": "2026-12-22T12:05:24.681535+00:00",
+    "instagram_id": "18211478608388958",
+    "facebook_id": "122110915617575456"
   },
   "9eb57be808": {
     "publicable": true,
