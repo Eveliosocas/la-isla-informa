@@ -7708,7 +7708,7 @@
     "imagen": "publicaciones/2026-12-21/56e14c815c.png",
     "historia": "publicaciones/2026-12-21/56e14c815c-historia.png",
     "reel": "publicaciones/2026-12-21/56e14c815c-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/clavijo-niega-deslealtad-consejera-hacienda-limitar-compra-vivienda-extranjeros_1_13750627.html",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rbUYtS1BmYVRxaUNvNUQtS3NxbzJfSjlfR0o3QV85elQxYmVPejZvMGlfQTBmcDNaUm5aZnl2Mm1EUktWR2kyZTlaLXZYbUFURmdCZkhtbG15c2lwdDg0QWc5bWhpNW5MMnFESmZzYWpiN1E?oc=5",
@@ -7721,12 +7721,15 @@
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWUJXUW9DN2s2T09OSXdEaDFqTTF3S1Z5aXE2TURWd3B3RFNaUXdNb2ZBbEYtT0c3RGFHTTRyYmt2MVRWRHNSVi1yUFlZVkdmVmVPTW5UWU5sYlV0eUxaVFFla0VGWjdCQmRmbWJTbER4bXpYazVzVzdzTXNsSXRyVlRaN09CeVhRZDNYVTE1ejR1RWlfeHBiR3Q4eDJqcG5sNDJTN0ZGRDNycnZhVHNEMVQzemlockZaeTRMcktjRXFaYU1rVmQ5aGgwbktPRkRrckFUMURDRzQtczVHTzZz?oc=5",
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORi1NNGZlMm00RUw0bmtJMXhpV1dlZXlhTFlFLXJkTUR6bGNiREttX21FSXE2YUducUhEMGFuLVJxWUV1a1pIZnE0Z3dJS0Nkbmk5WUpyVmthQ0RIY2V6VnNQQmIxLVozR1RwbnE4OXJGeGlJZ2FaajRGSzhDelA4eTVSclNCamdiamZpbng0QW51M3poUE14b0plYmpQLXU2SXNtaWFSUmVrTDZFSE1OaGg4dnNXdjlhazF3R1hFYVFoTGs5cVZrdHowak1STGsya1hMdUVxeUdFX3YtX0RmOHFoUGl4Zw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1154,
     "propuesta": "2026-12-21T13:04:10.371302+00:00",
     "puntuacion": 29.0,
-    "aprobada": "2026-12-21T13:04:10.371328+00:00"
+    "aprobada": "2026-12-21T13:04:10.371328+00:00",
+    "publicada": "2026-12-22T11:10:08.347038+00:00",
+    "instagram_id": "18145712983629220",
+    "facebook_id": "1176781684943680"
   },
   "a1336cfd4f": {
     "publicable": true,
