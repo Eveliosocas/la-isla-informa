@@ -8216,7 +8216,7 @@
     "imagen": "publicaciones/2026-12-22/0b37e6f7b9.png",
     "historia": "publicaciones/2026-12-22/0b37e6f7b9-historia.png",
     "reel": "publicaciones/2026-12-22/0b37e6f7b9-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/gobierno-canario-cabildos-convenios-nuevo-fondo-desarrollo-2037_1_13754111.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-firma-con-los-siete-cabildos-los-convenios-del-nuevo-fdcan/",
@@ -8237,12 +8237,15 @@
       "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtUEpHUzIwb0tPQ1JPTG9LNHBmS05EbWZManhQb0tHdTROcTVmNTdMVEdCV1lRM2M0V1JKcTlOQ2xjaW5JekhhWUhXLVZXdTU2aDY2WlRDdEdYaC02QTlRbVh4MU9IalJrNXJIRA?oc=5",
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWlFTX05zUWlCMUtWQnNjTTZEb3VicGlmZFUzSnBoRF9WU2NrNW1PT1BfTmprc2pwV3JsbDB5ek5laHlSZTFjeG54VlAtV0VSU2hEM3hGMzllNW53aUF2RkJPRElfemh0eG1WSWZPUXlNS3N2RW1RUDU2SzVmZmFIOW5tck0wc1gzS2VLd0syWDhlQWpSbTZQd2k5N1pnTW84Y2N3bmpXTmhwMl9QSDVRa3c1RXlJR0VzOG9ialRveldyd1o5T0RnYzdSc25KMmx2cGxoZkR5cmU3djhKWHRKanJoNV9SY29uU3c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1216,
     "propuesta": "2026-12-22T15:05:03.308365+00:00",
     "puntuacion": 47.0,
-    "aprobada": "2026-12-22T15:05:03.308388+00:00"
+    "aprobada": "2026-12-22T15:05:03.308388+00:00",
+    "instagram_id": "18136808119814042",
+    "publicada": "2026-12-22T19:26:14.183427+00:00",
+    "facebook_id": "1731001268706852"
   },
   "706bc4f5b2": {
     "publicable": true,
