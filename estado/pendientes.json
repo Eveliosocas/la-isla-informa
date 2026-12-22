@@ -8163,7 +8163,7 @@
     "imagen": "publicaciones/2026-12-22/6665b104a4.png",
     "historia": "publicaciones/2026-12-22/6665b104a4-historia.png",
     "reel": "publicaciones/2026-12-22/6665b104a4-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/cabildo-gran-canaria-concede-274-ayudas-renovar-20261221194143-nt.html",
       "https://www.eldiario.es/canariasahora/politica/cabildo-gran-canaria-2026-renovacion-flota-taxis_1_13752242.html",
@@ -8175,12 +8175,15 @@
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTJucjZPWGNvSm51RDVPYzJTSW5ja3l3MGxGajU0ZHQ4aWdwQ05BaEF5c3RtOHVkWktJMWtKalNyN3dYVUZPeUxuRDZfVDNpT0ZqaTZZZnJINS04bTBra2RPcU5qRFNzZHFUaVdZeTR2ZEY1cEZoVlN4bHFZZjlKa1ZQU0h1bVo5WkpXbWhtbXktay1ENXpWWWhMOXc0YThKRzllalNSVTFnSFcySWtRM1BIZ1cxY0dRVWZDM9IBwgFBVV95cUxOd3UzeExodlN0ZWxzMmxBY1VONXlJNGg3c1BQU2hYQ21JQ0s5eDJKRUEwMzlDbEEzWlNFQ1VkMk8yM0RUUS1FbTh1eG5lS0JqaTlxdGpteGRIQkUwZ0NUMWduaTl4cXdNV2pzZzU0RXdSX3dFemRySnJXMUozOS1sckpJRUNIQWlURFpfYjVHZW5ZbmhUNnJidFVYNWNOWGFaaEFsNTJRRUthQUdOX3ZWZ1VBaWxMa2JTS3VGbFdZOXdmUQ?oc=5",
       "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd2NfWmliRFVhU29pbzZWczI3bmg3MnlRX0doN2t2ZHZFdHJJVkhGRk9pZ2JleEc2N0w1bGx5WkZXSFI1T3hSZ05iX0g0dk1uaVN5clItRkJVQ09ma3V2TTRrQUFUdElZdEpaQjRrZlZKZldQVVdsa3pfemdTVG9fcEN4bmJ5RFdSUjhvNnpQd1FlcDhiZGI0eUZMSkNnR09zQjlUeHZ4WHY2V3gzRTgxdDUtc0dGZGFpZnpOTEpDcDYxd0luWDBFZ1czWnpxT3hTekMySVMyclRGZlNBYlo5T01jb0VFcjZ0SDZnOHNCekNUbW1ZOVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1188,
     "propuesta": "2026-12-22T09:04:10.250044+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-22T09:04:10.250057+00:00"
+    "aprobada": "2026-12-22T09:04:10.250057+00:00",
+    "publicada": "2026-12-22T16:04:04.428714+00:00",
+    "instagram_id": "18124759879956676",
+    "facebook_id": "1151743841067226"
   },
   "69210a748b": {
     "publicable": true,
