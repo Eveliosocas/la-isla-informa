@@ -8066,7 +8066,7 @@
     "imagen": "publicaciones/2026-12-22/2e01eccabb.png",
     "historia": "publicaciones/2026-12-22/2e01eccabb-historia.png",
     "reel": "publicaciones/2026-12-22/2e01eccabb-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/herida-gravedad-mujer-anos-atropellada-santa-brigida-20261222090453-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/herida-grave-mujer-atropellada-santa-brigida_1_13752767.html",
@@ -8076,12 +8076,15 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzRoTlR4VDBuelJtcFFWM0drVlgwTm9VOHpxZ2RKay1zUXdPTlE4cElhWUdwV1hya19fUE5YeW1GYVczWjZPeV9IeXB0NzNXTXEwRkNnOElrUjZ0YWhPV0s0cUtZSGVkTUo1RW9YMk9vQlZvVEpjOVNDb0FHbFBFaERuTFcxckdKdXpPNFVfbEdSdkdCMGpQVllrTTY0WVBqU0NiVVZXTGdJNTdqNXNVRjVQdVVmNXJjZjRJcUU0eFBQVjFyQ3lud1lyTQ?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTlBBeUx4d0k0MGFOSVI5UFBfNHZ5TVR2YjFKX0xVQ01TVFAtRklyQVU3aVpDSWJMb3FxTEFKSjJFaHExTXF1RDFpaUpDel8yWXRoaDBIUlRaYVo5bnMwUXhxZUZGU0VTdzdtU1g1OF9zbWEyTGloY2huSTVtTUxmd0RUR1RicWNGVGF1UEJHLWpYLUdpMDRrVTNOSnd6XzkwQ3Q1bFRUNngzTW90bzZFenBLS2h4ZWRHLWp6Tm5uRU5hSGZCX3J6cXR6UmRfTGY5VHg5ekpIOA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1201,
     "propuesta": "2026-12-22T11:05:22.262738+00:00",
     "puntuacion": 23.5,
-    "aprobada": "2026-12-22T11:05:22.262761+00:00"
+    "aprobada": "2026-12-22T11:05:22.262761+00:00",
+    "instagram_id": "17965936374258045",
+    "publicada": "2026-12-22T17:36:57.058717+00:00",
+    "facebook_id": "1925120391928054"
   },
   "9fc0bfeed3": {
     "publicable": true,
