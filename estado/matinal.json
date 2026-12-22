@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-21",
-  "estado": "publicado",
-  "preparado": "2026-12-21T08:00:12.284659+00:00",
-  "portada": "publicaciones/2026-12-21/matinal.png",
+  "fecha": "2026-12-22",
+  "estado": "preparado",
+  "preparado": "2026-12-22T08:00:30.251015+00:00",
+  "portada": "publicaciones/2026-12-22/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-20/094cf834b9.png",
-    "publicaciones/2026-12-21/6121333110.png",
-    "publicaciones/2026-12-21/68d7f3acfa.png",
-    "publicaciones/2026-12-20/b516f99d12.png",
-    "publicaciones/2026-12-20/35f19c9b2b.png"
+    "publicaciones/2026-12-22/7abfc3fe95.png",
+    "publicaciones/2026-12-21/85f22d557f.png",
+    "publicaciones/2026-12-21/e997583c5e.png",
+    "publicaciones/2026-12-21/7cb70bf267.png",
+    "publicaciones/2026-12-21/c07ff04671.png"
   ],
   "titulares": [
-    "Llegan a El Hierro dos cayucos con 296 personas, 31 de ellas menores",
-    "Tres heridos en un choque con vuelco en Santa Cruz de Tenerife",
-    "Herido moderado un hombre de 70 años tras un atropello en La Laguna",
-    "Herido moderado un ciclista al chocar con un coche en La Oliva",
-    "Santa Cruz de Tenerife celebrará su primera Gran Cabalgata de Papá Noel"
-  ],
-  "instagram_id": "18205000291391127",
-  "facebook_id": "1390198787520133_122110316013575456"
+    "Vueling investiga a un piloto que no dejó embarcar a nueve migrantes",
+    "Clavijo pide al nuevo Gobierno defender a Canarias ante la UE",
+    "Canarias abonará 7,51 millones en ayudas POSEICAN-Pesca al sector",
+    "El Parlamento de Canarias debate y vota los presupuestos de 2027",
+    "Canarias aprueba renovar el alumbrado del túnel del Bicho"
+  ]
 }
