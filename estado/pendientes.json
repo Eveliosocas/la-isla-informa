@@ -7958,7 +7958,7 @@
     "imagen": "publicaciones/2026-12-22/c5f187bf0a.png",
     "historia": "publicaciones/2026-12-22/c5f187bf0a-historia.png",
     "reel": "publicaciones/2026-12-22/c5f187bf0a-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-insiste-al-estado-para-que-solicite-activar-la-solidaridad-europea-para-la-ruta-atlantica/",
       "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNX2MwQ2VESG5GUFByR1lVdE04SVp4bmVobmZOalFhN1FMUjhEVDRGZkVZR216VXo5Z1BCZFJYeV9RVHJhai00VDdDdXIyaXdiZEFLXzQwR2h1M0ZKMHFQN3RRSnAtNFROdW9vLXRJNkZab3dZZUx4b05helhHbU1HOEZEWnoxVUduMkdkMGVfaDVWaGl2M192cWk2Q2hMWnZjTGFkbWJwNjU2TUM5VGZ2WVlJNVVEdWNIVlhrR2dJckZMdjlHUG5SX1pxbGRNSVEtRDZjUmhxeHc4aFdiZU42NEFLSU9kbmhhdG0xWWluYm5HcWh3ZEh6SmF1N0M?oc=5",
@@ -7970,12 +7970,15 @@
       "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ2pwOEx4SER3dnljVm5rb1EzdFRHRzdYcUJLMGVNb2R0blJLRGNZOUNxeUNIdHgtUFlha2FKZFlRYUZTV0JUMGJUZU9qQzRwa0ZiM0RVVzRtY2FXOEIxRl9KQzhhS29rczJmQ0JoUFduaThQQ1haLU9zYzlVNHhBRjY4R3NpVl9uU2R3c3NjSnQ3WkxsWmsybTMxSmtBU0VaNkwya2cyal9KSFBwdXZwMkFURS1tallpWm1TdWFXMXIxODlXNWNuLWdaQl9zMjJtYVlIUzN3TnBxWVI5OE5Nb2tHcE1fRnA0M1VuRlBZWHpSOC15dnV2Qg?oc=5",
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjNuWE9pNlpBN0Y4ZU90eFZMTHRfZ1Y5ZG9pUHE5VjRFeXZzYnhINjVaRjEzUUVqbUFVQ3VYMURncHE4SkpYZGtZMC1FQi15YWhUSEp5LW5kTE1DaXhiYTFBNy1nRFF3a24wUmRtUzlDWFBweW81NjROQlNrbXNFcHNn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1181,
     "propuesta": "2026-12-22T07:04:03.394425+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-22T07:04:03.394443+00:00"
+    "aprobada": "2026-12-22T07:04:03.394443+00:00",
+    "publicada": "2026-12-22T14:09:23.209066+00:00",
+    "instagram_id": "17936687676163290",
+    "facebook_id": "2253254418737218"
   },
   "00700fb5ba": {
     "publicable": true,
