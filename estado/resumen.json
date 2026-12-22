@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-21",
-  "estado": "publicado",
-  "preparado": "2026-12-21T20:00:10.587110+00:00",
-  "portada": "publicaciones/2026-12-21/resumen.png",
+  "fecha": "2026-12-22",
+  "estado": "preparado",
+  "preparado": "2026-12-22T20:01:00.605115+00:00",
+  "portada": "publicaciones/2026-12-22/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-20/094cf834b9.png",
-    "publicaciones/2026-12-21/9eb57be808.png",
-    "publicaciones/2026-12-21/6121333110.png",
-    "publicaciones/2026-12-21/f6a89744fb.png",
-    "publicaciones/2026-12-21/68d7f3acfa.png"
+    "publicaciones/2026-12-22/c90c2cc6c5.png",
+    "publicaciones/2026-12-22/0b37e6f7b9.png",
+    "publicaciones/2026-12-22/7abfc3fe95.png",
+    "publicaciones/2026-12-21/85f22d557f.png",
+    "publicaciones/2026-12-21/c07ff04671.png"
   ],
   "titulares": [
-    "Llegan a El Hierro dos cayucos con 296 personas, 31 de ellas menores",
-    "Canarias aprueba un presupuesto de 13.209 millones para 2027",
-    "Tres heridos en un choque con vuelco en Santa Cruz de Tenerife",
-    "Ángel Víctor Torres, designado senador autonómico por Canarias",
-    "Herido moderado un hombre de 70 años tras un atropello en La Laguna"
-  ],
-  "instagram_id": "18038105507913261",
-  "facebook_id": "1390198787520133_122110599717575456"
+    "Aena licita por 248,5 millones la reforma del aeropuerto de Lanzarote",
+    "Gobierno canario y cabildos firman los convenios del nuevo FDCAN",
+    "Vueling investiga a un piloto que no dejó embarcar a nueve migrantes",
+    "Clavijo pide al nuevo Gobierno defender a Canarias ante la UE",
+    "Canarias aprueba renovar el alumbrado del túnel del Bicho"
+  ]
 }
