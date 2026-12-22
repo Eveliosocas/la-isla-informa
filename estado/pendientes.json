@@ -8231,7 +8231,7 @@
     "imagen": "publicaciones/2026-12-22/68ea6fc3fa.png",
     "historia": "publicaciones/2026-12-22/68ea6fc3fa-historia.png",
     "reel": "publicaciones/2026-12-22/68ea6fc3fa-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-y-madrid-continuan-en-la-busqueda-de-una-solucion-al-bono-transporte-del-alumnado-canario/",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEJ1S09XT3BSemZYbFo5Ri0xNjNwVWRSZ3NqTkZRQUN6dG1jY3VsZkswSktsd2R1YlJTUm1uS2xWandJRFhnZHVJSjNCV0dRcy14eHViTHJxR0RFU1ZZR1VSdkt6UWdjWnRMeUhRRDJRS1o4dHlLLXE5RTM2ODRLOVlOa25acGpTeXc?oc=5",
@@ -8243,12 +8243,15 @@
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYmVTcXpaNktRd0U1U285SGVOVHFjRDNkZzN2Q0FIRmx0ZGllSi1lUWJqYnl1M1dDaGhsT092REhrTEpjZ3lkakpwSDE3UjdoSUR5b0pLQnBJUmpMRXJ1ZWlvS3BmdzN3aDJIUDBDOG1KY21CdEhUbTFwcWh5RWhiMFNxOVU4SkM2SjlmZ1lXNXJYSFJWNWxNNVNJa2Q1SzhBUjNEd1ZnNlZjVDAyU2Fnc1hLbU9TUmZ4aXhxYV9QZEJEWm5NUTRFcU8xaWp2akNXZGJtUW5lbC1SdXRBQTB4bWcwcjV4WWZOazdmZtIB8gFBVV95cUxOc004cmdXNDNZZHBNNGhrTm9ROWRELUcxVElGeVlKeUNvSlBkZXFlRG5hdW9lcjhDYUcyaE16Z2RWVC04TkN1enIwYVJwSkNHSGpwUnZ4TGNfSElGelAyLUFiMWRTT0N3ZmNuSHVJRXZOcHNJZ1BISWtZN1kyd09IUWN5cmJwWG1xeWlxNFBBbzNlVEQwM2lsZG5DNXVEcEVHNEVfZ2lXQnA1ZVktQ3VjaVlyUXVsTEVpZFBTUFozRDhTN25RYXNLUXlpSzFYazRKcHdwa3pjVjlCMHB1UW5YcFBRM2RMWEotY1JyWkhXZzh3dw?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVZHOHhYcGpTcnIwdjNjYjh5Z2dHV2VqN2lvVVRLSWtHY0pUX1A2RnhlNkI3aF9YZ0RBU3BQVk1iRFAzNFJVMXpqVFl4V21BNDdqVzVjX2pfdjc1S1BPZXl1bFJJM194RlJyRFl0aFI5RTZqNXZuWWlJZi1pc3JfekpKNDQwaWk4ODNBOWVjaFZFQkhxTFBhVXhqcEpiRFc4SmxDRU9NU0FPV3Z3MHc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1200,
     "propuesta": "2026-12-22T11:05:21.558502+00:00",
     "puntuacion": 33.5,
-    "aprobada": "2026-12-22T11:05:21.558525+00:00"
+    "aprobada": "2026-12-22T11:05:21.558525+00:00",
+    "instagram_id": "18136358914698928",
+    "publicada": "2026-12-22T13:50:15.093333+00:00",
+    "facebook_id": "1190185073477795"
   },
   "2e01eccabb": {
     "publicable": true,
