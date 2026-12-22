@@ -8125,7 +8125,7 @@
     "imagen": "publicaciones/2026-12-22/edb05ee6fc.png",
     "historia": "publicaciones/2026-12-22/edb05ee6fc-historia.png",
     "reel": "publicaciones/2026-12-22/edb05ee6fc-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-viceconsejeria-para-la-recuperacion-de-la-palma-solicita-a-hacienda-que-prorrogue-los-beneficios-fiscales/",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWdiTnpSNlNfWkRNc3IzTmlpMGFWVFpJMWtaRUU4OVYtV1AwVGRaUWRwOHNUZ3JkS196eVAtazdGekpOcmtkVTM2NnZINGY3eG5ZbXhmallRVnVLekFxUGRUVno1RldOdUNraTBzUkJJUmRtelNnYVlGSnBpOG52eUtEVHBZUWhJNnRNbEh4Q2ZlM3pLU0pRZ205QQ?oc=5",
@@ -8134,12 +8134,15 @@
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaTlVSkpCUHR1cWNsZlFoSVZITDB2MTN2b2Z4VFhJM1FRWVhaSjg0Z2VaTG90R3IxM2tpbm9HMHNoMkVSOGVPNGRWSmZibHlqOGdGRzc3UTVBQjJRWTgzTmRDR2ZYMWJsc0t2aENDRVZoTDVmNlBidlFRUDhXQ1AybnBBU3BQQVA0ZEpRMGZBNjB2VFJuWXV0R0ZuckdHMkxrRnZiVFZUSlpNeGlnRUJ1YjFrSlloRmVISDdwQ0ZXOXBQN2V2b2VPc2I5ZVlxRllnMXl2enRFVzE?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDd0T21jV28wRk1KUDA1SmE2S3BCeTRTbHA0NVVyWDJiNjJtMUNBVno4eTBfcXdzS01vVDNGN1VibnFxTVc5VWNfTVpUMUxTdXRzc1lTaU9OVUV5ZkpMMFRHdUx3Y0FYc2xqdXlrVm9aX2gtNTRqNEpFMkxaMG00UnNPMTdqRVlkOTVERzl3bVl5SUxRU3pydHA4WkZhS0FqZlJFcHQzbVl5NXFSX0o4NU1IZXVUZV9hT09iY0xYcFRwRE51MWlSWkxudldyUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1187,
     "propuesta": "2026-12-22T09:04:09.607154+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-22T09:04:09.607167+00:00"
+    "aprobada": "2026-12-22T09:04:09.607167+00:00",
+    "instagram_id": "17919607428562978",
+    "publicada": "2026-12-22T15:48:12.082309+00:00",
+    "facebook_id": "2241211479825662"
   },
   "6665b104a4": {
     "publicable": true,
