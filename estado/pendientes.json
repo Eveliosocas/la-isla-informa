@@ -8443,7 +8443,7 @@
     "imagen": "publicaciones/2026-12-22/7abfc3fe95.png",
     "historia": "publicaciones/2026-12-22/7abfc3fe95-historia.png",
     "reel": "publicaciones/2026-12-22/7abfc3fe95-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/migraciones/piloto-vueling-niega-embarcar-nueve-migrantes-tenerife-forma-individual-autorizacion_1_13751426.html",
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdWtsczFBY1RPcnpaWXA2dUF2V19oMURDcE1xVnRsUGpiM3VyMVRsTXpEV0dfU1o4TkJ0b0JXeGxlRUZMWFRzQ1lWQmlIMmFFeUNSbkk0M0Jmc2Fzem14eGg2QVlsNjNMWF9QYlA3NVZnc1g5bFJLOXR5VndYYXYwdmw2cno3ekNyc1o5M2lpbFUyUUNrcjNnX3pmYWlIT2xoZWlOa0MxVUp1M0xSWjhldzJ0WFh2bEM5VG1YaDQyQ0ZzQ2dnTndpSzRIYnpfcFh4cDlMVjlTTGtGYkNTNVNqajJJUHXSAeoBQVVfeXFMT3ZqckYtNFNoQlZIZjV0Y1NGLTJQVEtBSEVlNWx3OFozcFZ0aHlwc3o4ZzBwSG5XQXJSWjBNeW5JNG5jdTBRTEdfZ0NhZVo2cHFpR3pSZkNSWER3QTRrRzRJQlFZMm5FRERHdVFHUDlIV0k0Qnp5WXRTSm9RVWFjVzZtaS1aVGhSdkJQLTFENEhiSVNxdW5fUlNxdktpQkJNX3U2VFNtdnhMYXdUN0ZzdThrNktSZHlBYmNNODNoOGhoelpfcWx4U2JfNFUyYV9vVW5GbDdPUi1NMHBvTHU3cTFUbG5Lc2JjRmp3?oc=5",
@@ -8456,12 +8456,15 @@
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3I3US01SGpLMEtybC02XzdSdFBFSk1la2NoQ3FSUUFHOHZPNEQydDNGZV9MOW9XYWhCTGgyZmFrWldYNmRmTDRIQkV2RE03eDBXMzl2N0hLRENJdDIyc1luSXhzLTZwTWVSV1ZrTGpTOFdGWFU2TmgzdDFMUzlQVFlDNFNYUWdFU0pxMFNQODRYSXJBdlVlU1Nn?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUmRXb2thWHo2OWR3QTRUOWJkaTdZWGlsb1A5QnIwVEZFQWthcHNsU3FrbE1HVHhvOWtmME55SGFYX0xYelJvMUdhb04zMTJvd1BoNjQ1WFVaYXVISGloa3NOdlRBU2RGSDRBeXk3WTZvSmdKQWRoTklBNHQ3MmRVNGhER1g1cWoxU2Y5TUhDZ1FzQnJZblZUQURpZG0tdGlWR2RHSUtscDdfQ3BXTEFDRFNQMGpSNk55eFVDV0YxN3pMbHVQU3RhVdIByAFBVV95cUxQRFFib3ZDRFZ3U3VmY3dPcGlPNlNRZVAyR1ZydzRkSlBLNWFPUDI3dXBhLTM4cDdlUUtmSllabVQ0Y1VjWWJBZHpJVUlTcm40bzJOX3Jac0VyTTBid3RVX1J1MWkzQlJ4dVhZZGZCYlk5dEwyTG9JN2FBVHVWVkUtZGl4a1R5bTRjX0lkZG1qU20wMHEzaS1feEVSUk0wcERGNElYbDVHNHJzeGczaF9mNmM0RlVWdVhRQUx5TEUycnNlYTEyOHlaOA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1178,
     "propuesta": "2026-12-22T07:04:01.106036+00:00",
     "puntuacion": 40.0,
-    "aprobada": "2026-12-22T07:04:01.106055+00:00"
+    "aprobada": "2026-12-22T07:04:01.106055+00:00",
+    "publicada": "2026-12-22T08:04:25.546305+00:00",
+    "instagram_id": "18511121044098131",
+    "facebook_id": "1375857554580891"
   },
   "883272f028": {
     "publicable": true,
