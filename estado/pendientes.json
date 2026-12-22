@@ -7985,7 +7985,7 @@
     "imagen": "publicaciones/2026-12-22/69210a748b.png",
     "historia": "publicaciones/2026-12-22/69210a748b-historia.png",
     "reel": "publicaciones/2026-12-22/69210a748b-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-area-de-salud-de-la-palma-celebra-la-xii-edicion-del-concurso-de-arboles-de-navidad-entre-sus-centros/",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkNncGw4MUxUZjZreTYtekFydHR6LUZILW1qazNiR2ZhbFdqZHFzU1hxbWtsZFRLTmZSeXVCRTdhSVMtODltMFUxQ1RaZ2NGX1pydUNQNjA3ZVRJSVczS1g0N242dWs0XzRWTnhEbUhPdUctaWtjWW9ycDJCSHAxemFkekVEWEFiRXdJTDB6VUc3cTVveEpaNUUxZm9ERVBCdE5VOGh2VXpnQzR2Mzd0Z1lMeGc?oc=5",
@@ -7994,12 +7994,15 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xTkhaLTdadFRhRENtb1FyZDVIYV9xUXZIQUE3bHgwZ2FOeUl3aF9McThlWUZ6M2I3UWtHOTVBdU5RcC1PZDBDMEtkSzZHMm5WUkNsVU0xVHNiVFdFWHphMUxSNFh6TW9YaVhpOXFqR01UaWZI?oc=5",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVC1uekxjUTNlLVdXdFNvaWV2eTB5NF9tYTNlT0YtQ1pxZmRHUnFjd0ltNVk3YVoweEZFWHdsMXVxMGZmekFfdmhqUklDZWxTREpZZW4zM1R1b2Jsb0VnamdCbW5KYXZ1SmlubzYza2taUm9YbHBmRXA4cHM1dWRlWW5uNGhOeFc2TkNkZ3lyQXRXaEw3OHNTS1lXMDJpd2lfcHJTZnpHeXM1UG4xLXVWMFhFeVpkRmdWUGNrQ041NmluRHNidHRqMzJCV3FUVkVyaUh5UFYyT1czWmFNRXdKSUZ4cTJtMlk4clhzNg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1189,
     "propuesta": "2026-12-22T09:04:11.117040+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-22T09:04:11.117053+00:00"
+    "aprobada": "2026-12-22T09:04:11.117053+00:00",
+    "instagram_id": "18139387132664530",
+    "publicada": "2026-12-22T17:17:32.436356+00:00",
+    "facebook_id": "1950748826288499"
   },
   "68ea6fc3fa": {
     "publicable": true,
