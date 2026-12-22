@@ -8089,7 +8089,7 @@
     "imagen": "publicaciones/2026-12-22/883272f028.png",
     "historia": "publicaciones/2026-12-22/883272f028-historia.png",
     "reel": "publicaciones/2026-12-22/883272f028-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/loteria/navidad/loteria-navidad-2026-hora-canarias-empezaran-cantar-20261221070000-nt.html",
       "https://www.canarias7.es/loteria/navidad/hora-puede-comprar-decimo-loteria-navidad-canarias-20261221090000-nt.html",
@@ -8106,12 +8106,15 @@
       "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPTmE4WV9IT1JJTDBxOUp6NkhMWE5zT01QZXhuVzd2bnh2WW4xblFSMVFCamR6aElKTTlXcUxISU1rR0dMTWJWeU91X3hra3R0amw0eWdmYWZhVzJla3BhYS1mR1BDbm1ycUZlS3gzRnY1NUtidnRrZkNSMA?oc=5",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWko1RFNKODdQanVCczNyck9rRzBYSWpTN2dicHZkZXRnTWpXd21BbmlkSXlHeFZydVZNQ2lqN05IZ3lMcTJOdWJXaXV0bTlBRkh0MEJ0SURFZW1vQm9vM3ZZVDRnSnVrdW9UOWpfaEt1RWM1V0tHNV9adG0xMFZ1cUl1X3hscG95MXVFaW9XMHBHSld5S2ozUlp4eDd1X2UyWkVqNEN3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1179,
     "propuesta": "2026-12-22T07:04:01.920085+00:00",
     "puntuacion": 34.0,
-    "aprobada": "2026-12-22T07:04:01.920101+00:00"
+    "aprobada": "2026-12-22T07:04:01.920101+00:00",
+    "instagram_id": "18086176592446732",
+    "publicada": "2026-12-22T12:37:38.168874+00:00",
+    "facebook_id": "1811459659911522"
   },
   "6af0f3cdcd": {
     "publicable": true,
