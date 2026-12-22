@@ -8039,7 +8039,7 @@
     "imagen": "publicaciones/2026-12-22/47240a6962.png",
     "historia": "publicaciones/2026-12-22/47240a6962-historia.png",
     "reel": "publicaciones/2026-12-22/47240a6962-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/consorcio-insular-agua-459-millones-euros-2027-20261222070100-nt.html",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUS1sMnBIV291MG9zZGQtSXpBVmQ3WWVrQXpXMHlQZjJNNUpqMDNJSlluYzhZRkdtamJxcEp3akFzS3BlN0VfZ0VlWnhJeXl1bVBhRlY3bXRkSnRxX0I1TE9FSW5wYjY2VlQ4akwtOWhBeldnVDdnZ19wS2J5dEtyS2Nqckt0eFNRejZUZjl3azFMTUdhVWZSVnpSUFJUbmVJRWV4V3gxZEXSAa4BQVVfeXFMUDhwYnVweE94X1VMSkFTQVBSaGJBN2VlMjNzZkt4Q3JrT0tMVm9kR0kyRUIxTmJnN3hsclFIYlJoRkRLX1l6QkdOZ2ZuZWtZbzMtWEFMT3RIY0hROF9aRXV3RlFOcURJRlRaaUlWVWJIdXpfRWhSUUJmM1o2Sm9TRjRVWGJfdndMUUFGTFl3NWgzV3hzTW1FbWpjSFlzMjBiQ0ZQeDJzRkEyMXZsNGR3?oc=5",
@@ -8054,12 +8054,15 @@
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxORnQyeXZiTUtJM2ktSlROcjRqanVGZEpSbXVlOGxqNWJNZkJvemNON2F0ejliS2pEV1U4SjNrWkhOTWx5SDVDeFB6UFZNRGNVY2d2SFRuRG9hV3FKNHN1TXZ2SEdwbEhQVTJqdmxPVFMwclZQZVhIWWhtMDdhVEkwalEtcWFxQVRpUm0yUEJXaGRZbDRDd1otQ0ZySzRtVnBWMmlkUGstU2hxalV4MFlra1BYaWE?oc=5",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxON3haeXFsQ2dRb1I5bDF2YUpkXzMzRENWSmttbDdKWUo3N1UwcVNxc0tYSFJaMHdhUkhlaVVGd2QxdlJOUEw5ZEg2aURvS29zbVc5TEU5eXVITTJCbi1SSlRmMDVVaTd3T3V5UHB0M3lUend1YTBEVnY1b2p4MlNTUG03aXdiMDhJa1o4X3pmZWNfMjhadzd3RVB3blk0aDRPTWpGaU5Wall3R1pnRnE5c3hXeHF3TmdBUnR0cElMQ00xb2hD?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1185,
     "propuesta": "2026-12-22T09:04:08.093106+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-22T09:04:08.093124+00:00"
+    "aprobada": "2026-12-22T09:04:08.093124+00:00",
+    "publicada": "2026-12-22T15:13:59.723486+00:00",
+    "instagram_id": "18295110487306635",
+    "facebook_id": "1207856468589544"
   },
   "a0b6e3399c": {
     "publicable": true,
