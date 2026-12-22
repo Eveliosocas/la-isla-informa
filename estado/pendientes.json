@@ -7750,7 +7750,7 @@
     "imagen": "publicaciones/2026-12-21/a1336cfd4f.png",
     "historia": "publicaciones/2026-12-21/a1336cfd4f-historia.png",
     "reel": "publicaciones/2026-12-21/a1336cfd4f-reel.mp4",
-    "formato": "auto",
+    "formato": "reel",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/titsa-horarios-guaguas-tenerife-navidad-2026-2/",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTZsZlVKM3ZMcS1UZFpkOG5VQjZTVW81RG0ta1BZNXo1YUo4bnowNFNndW04dHBNdjl5X1VlUUV5S1gzb0l1NWhPLTRvWkRGWng1ODJzS18yX1E2M0ZKQXZrX0ZqUTBYaG9VSGI0TGdMcWZhSkpuRk1YMnlCbDNITGhDb3g2XzJkOEJPeU9ZRXNyeERTV08w0gGcAUFVX3lxTFBlR3dNSDBURlJpcW9mcVdPUDJUczBOeTZxZ1Exa1FvcG5NcC1acFNic3g5ZEtabC1fbGxoYjJIQ0JsWjc0VEJZajNWdFFZSHlIb294dElVbnluNnUyZU1NXzVMUk5ySldMUmVVai10b0dOand4WTNDZFNJLUs3N0Izejd1c2NZUjFxSk1ab2QtYmdUNTNYNUVNU2lnVw?oc=5",
@@ -7759,12 +7759,15 @@
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTZsZlVKM3ZMcS1UZFpkOG5VQjZTVW81RG0ta1BZNXo1YUo4bnowNFNndW04dHBNdjl5X1VlUUV5S1gzb0l1NWhPLTRvWkRGWng1ODJzS18yX1E2M0ZKQXZrX0ZqUTBYaG9VSGI0TGdMcWZhSkpuRk1YMnlCbDNITGhDb3g2XzJkOEJPeU9ZRXNyeERTV08w0gGcAUFVX3lxTFBlR3dNSDBURlJpcW9mcVdPUDJUczBOeTZxZ1Exa1FvcG5NcC1acFNic3g5ZEtabC1fbGxoYjJIQ0JsWjc0VEJZajNWdFFZSHlIb294dElVbnluNnUyZU1NXzVMUk5ySldMUmVVai10b0dOand4WTNDZFNJLUs3N0Izejd1c2NZUjFxSk1ab2QtYmdUNTNYNUVNU2lnVw?oc=5",
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjBwYWFZZWxEd3loaEhTeXBidnF1ZUlLbzNRVm0yc29OQUJwdFNUSWZJTkJJY1Q2RXE3YUwwSW1MM1UxVnNQelBkOHhFRVlFcjlNTmFXc0NPOEdiVFB1MW00TkZTQ21QSHlxeHVGODVNMm1DNUVQX0VEVFVyUExQbFo3Z0RfVFdFNEJxcG9NQ2pDRk1fc1FFRURKVHpWNWlJZWtUcy1LNjZ4alZmUFBVeGY5UTBodEVRM1VzSi1XOVpFTWhlSG45VVJ6WXBtMDRGN3VRSkUxNE1tNC1sbG9oVGtPQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1155,
     "propuesta": "2026-12-21T13:04:11.042345+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-21T13:04:11.042370+00:00"
+    "aprobada": "2026-12-21T13:04:11.042370+00:00",
+    "publicada": "2026-12-22T11:29:09.225059+00:00",
+    "instagram_id": "17940230580145679",
+    "facebook_id": "1210401688310159"
   },
   "3cf31b37c5": {
     "publicable": true,
