@@ -8060,7 +8060,7 @@
     "imagen": "publicaciones/2026-12-23/de9f1e044c.png",
     "historia": "publicaciones/2026-12-23/de9f1e044c-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/policia-nacional-incauta-635-kilos-cocaina-ocultos-20261223093141-nt.html",
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/policia-nacional-interviene-kilos-cocaina-horno-industrial-pizzas-lanzarote_1_13755190.html",
@@ -8080,12 +8080,15 @@
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeEEwX3lmVWhQV2NFTU9oZFdqMVYyWk1JZGdzbGZtQ1JIU09BMElUWURtVmZUYjBxQ2FVUWZPdDJ0ZGRkVGVQa3MzaDFxNl9JaVhFYkFwY2xhYlRXUUJMRzlqa04xMHJjZDZ5cXpHRUlEUVRieHFxOEd2V2QxWUh6UnVncm9abzh0RjVuaWlPVUdDSjAxRTN5UzhIMUNVSHZkNXNDV3hwekRoRzNxTTNN0gG0AUFVX3lxTE5Lbm9sMkpucTI3N3YwWXFRUGxMN2xVRG5qQ0FvRkxKeGFnc0hpX1VrS0lnTTdiNDN4U0ZfYkpkWnMtajUtcmU4ZXVKM1dXQVYtaWZqVGwxbmQtazQyRC10VkdjbFczazkzZFFISGh5bDVMVkM2eVdmYU8xdTBRaDhwcEZEVm5zV285LWRDRC1OV0VTMlAxT3RjeDZFX2FqbmpOVllidWFBLXd4OExPU25GR0dPdQ?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTzNlcGx3eXU5NlRlZzRBUlp6MEtGZElTa1pZX0tVY2llQ0dNcUtUV25LQjRtU0x5SUVhZTh6Y0d1QnNYLWM4V3BGZk8zaFdvR0Naak1XckY1a2QyRjhmT2ZmMlNacHRZcjY5ZGg0MmtoUmdrVndjREJDTjkzZHhXZlVJa2tOZmNkSjU0VXlnOXBUTmdYRG5lb21Ca2FaVEkyNkxLQ2plN1g2LTlVRXZ2RFFIa3lhTjFFVDVMTVhCRUUxeFZHMGJNSnNB0gHeAUFVX3lxTE5lS2JLRk1VclNDVW9zdWNld01tMDR1bWctSllKUXpsSnYyNlRqRWtGcWtrNmcyanpGQ0dTZ1FEalk1SUp1MTMzb3huNzAwcnEydlJwWFJTYV84elZOWWExYVhlN25mRGY4emRCeGpPeThxek9BWTRReURoOXJCRkxSMENXMWV2blJsOFlYcDhVOW9LTlYxTmdSdDk1U1ROWTVEdjR1dEZsanc4ZDZRcS0yZ0pRTmlUVFJQOFpzOU80V01DZEttdFlib19UMWM1UE8tTEZYa2RLRjF2c20xZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1250,
     "propuesta": "2026-12-23T11:02:21.382218+00:00",
     "puntuacion": 47.5,
-    "aprobada": "2026-12-23T11:02:21.382244+00:00"
+    "aprobada": "2026-12-23T11:02:21.382244+00:00",
+    "instagram_id": "18160971985521722",
+    "publicada": "2026-12-23T13:35:38.598887+00:00",
+    "facebook_id": "4540616979527686"
   },
   "abd74912b6": {
     "publicable": true,
