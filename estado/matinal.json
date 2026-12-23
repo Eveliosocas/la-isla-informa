@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-22",
-  "estado": "publicado",
-  "preparado": "2026-12-22T08:00:30.251015+00:00",
-  "portada": "publicaciones/2026-12-22/matinal.png",
+  "fecha": "2026-12-23",
+  "estado": "preparado",
+  "preparado": "2026-12-23T08:00:39.507965+00:00",
+  "portada": "publicaciones/2026-12-23/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-22/7abfc3fe95.png",
-    "publicaciones/2026-12-21/85f22d557f.png",
-    "publicaciones/2026-12-21/e997583c5e.png",
-    "publicaciones/2026-12-21/7cb70bf267.png",
-    "publicaciones/2026-12-21/c07ff04671.png"
+    "publicaciones/2026-12-23/41f62e2f11.png",
+    "publicaciones/2026-12-23/ded039df5d.png",
+    "publicaciones/2026-12-23/25ade632b9.png",
+    "publicaciones/2026-12-22/40c87bf13e.png",
+    "publicaciones/2026-12-22/6c9f885da3.png"
   ],
   "titulares": [
-    "Vueling investiga a un piloto que no dejó embarcar a nueve migrantes",
-    "Clavijo pide al nuevo Gobierno defender a Canarias ante la UE",
-    "Canarias abonará 7,51 millones en ayudas POSEICAN-Pesca al sector",
-    "El Parlamento de Canarias debate y vota los presupuestos de 2027",
-    "Canarias aprueba renovar el alumbrado del túnel del Bicho"
-  ],
-  "instagram_id": "17982003072155868",
-  "facebook_id": "1390198787520133_122110795101575456"
+    "Meliá abrirá su primer hotel en La Gomera con Sand & Sea Resorts",
+    "Herido un hombre en el incendio de un edificio en Arona",
+    "La Lotería de Navidad deja cerca de 79 millones de euros en Tenerife",
+    "La Palma: avanza la protección de los nuevos paisajes volcánicos",
+    "Canarias prorroga las medidas fiscales de apoyo a La Palma"
+  ]
 }
