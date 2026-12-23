@@ -7836,7 +7836,7 @@
     "imagen": "publicaciones/2026-12-23/95c87dbfad.png",
     "historia": "publicaciones/2026-12-23/95c87dbfad-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/gobierno-canario-acuerda-renovacion-aiem-garantizar-proteccion-produccion-local-2028-2034_1_13754130.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-canario-acuerda-la-renovacion-del-aiem-para-garantizar-la-proteccion-de-la-produccion-local-entre-2028-y-2034/",
@@ -7848,12 +7848,15 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5TEdtZWdSN21uQzVwT0ZBX3prb2pqdGZ3R3NpekcwWVRNZXpjOXpWQnBXOHZxcmE5WW9VSmxzNWdkczZpeWtYWER2OUp5WFFqNDlOWHdUNUI1WUlGT3VvQVJRbkVSZTUwS2ZLMXJUMzRFYXR4?oc=5",
       "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PVkQ2WjM4WVJjN0x0X2xMblRJTjY3VS1mRGJYYUZWM1FzWXlXMEVfMHBlNzBHMzFCdGZsak14UFNUeTFpLWVzaUZLNFZZMFdMY3FBcGFYU3RGdnBYNU51U0xuMndxdTFObzdCcnM2QQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1241,
     "propuesta": "2026-12-23T07:02:10.008024+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-23T07:02:10.008044+00:00"
+    "aprobada": "2026-12-23T07:02:10.008044+00:00",
+    "instagram_id": "18123378416101453",
+    "publicada": "2026-12-23T16:43:32.869312+00:00",
+    "facebook_id": "1046108261888135"
   },
   "de9f1e044c": {
     "publicable": true,
