@@ -8023,7 +8023,7 @@
     "imagen": "publicaciones/2026-12-23/e930d7b9fa.png",
     "historia": "publicaciones/2026-12-23/e930d7b9fa-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/gobierno-canario-valida-nuevo-plan-general-arrecife-20261223123918-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-da-luz-verde-al-plan-general-que-marcara-el-futuro-urbano-de-arrecife/",
@@ -8036,12 +8036,15 @@
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc3RkcERCY1VTM3lSdE5uNWtJSHdmNG9ZQTdTUWZ5MHJpcDRIM3p4UVhteEFUTjlkaXlNa2QzV1BZdmQtTG10ODkwVTFWbzdIZEFDSFl1NVh3bmdhZUN1dHlra1YtaDgxbEkzMTZVcEpBaWplQV9KUE50bWtVelNQYTZDQkh1bFR3d3lkS2p1ZThSdExTQzhYeW1odDl0MF92UlpWR0dHSm5sTVVkaUcwbmdDSG1xdEpZeEpuVUJZbkJvUQ?oc=5",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Jeko1ZldfYnFYMFhHLXZRc285ZDhSNFc4ZE9QWjRxdFNXN01CWnl0cllwSWt3WVdLMVhfdDJqMUQ1bU5lNVdCNm1JTjhWUm9QM01iN25XLWdUWXFEbFc3NFFvUTlBbnR3ZWhfZEFxcHg4ckw1U3c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1263,
     "propuesta": "2026-12-23T13:01:58.721217+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-23T13:01:58.721240+00:00"
+    "aprobada": "2026-12-23T13:01:58.721240+00:00",
+    "instagram_id": "18363456565175680",
+    "publicada": "2026-12-23T18:58:39.127179+00:00",
+    "facebook_id": "1659939622815909"
   },
   "4f3eb60107": {
     "publicable": true,
