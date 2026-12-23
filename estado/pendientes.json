@@ -8501,5 +8501,77 @@
     "propuesta": "2026-12-23T15:03:03.952912+00:00",
     "puntuacion": 29.5,
     "aprobada": "2026-12-23T15:03:03.952936+00:00"
+  },
+  "aemet0fc51616": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por viento en Fuerteventura y Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por viento (vientos) el viernes 25 de 03:00 a las 13:59.",
+    "isla": "Fuerteventura y Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por viento (vientos) el viernes 25 de 03:00 a las 13:59. Zonas afectadas: Lanzarote y Fuerteventura. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Fuerteventura",
+      "AEMET",
+      "Viento",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemet0fc51616.png",
+    "historia": "publicaciones/2026-12-23/aemet0fc51616-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1277,
+    "propuesta": "2026-12-23T15:23:09.631694+00:00",
+    "aprobada": "2026-12-23T15:23:09.631711+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T13:59:00+00:00"
+  },
+  "aemet3be9319e": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en La Gomera y Tenerife",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el viernes 25 de 03:00 a medianoche.",
+    "isla": "La Gomera y Tenerife",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el viernes 25 de 03:00 a medianoche. Zonas afectadas: La Gomera, Norte de Tenerife, Área metropolitana de Tenerife y Este, sur y oeste de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaGomera",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemet3be9319e.png",
+    "historia": "publicaciones/2026-12-23/aemet3be9319e-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1278,
+    "propuesta": "2026-12-23T15:23:10.387263+00:00",
+    "aprobada": "2026-12-23T15:23:10.387280+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T23:59:00+00:00"
   }
 }

@@ -18,7 +18,25 @@
         "Fuerteventura"
       ],
       "fin": "2026-12-25T23:59:00+00:00"
+    },
+    "vientos|202612250300|202612251359": {
+      "rango": 0,
+      "zonas": [
+        "Lanzarote",
+        "Fuerteventura"
+      ],
+      "fin": "2026-12-25T13:59:00+00:00"
+    },
+    "polvo en suspensión|202612250300|202612252359": {
+      "rango": 0,
+      "zonas": [
+        "La Gomera",
+        "Norte de Tenerife",
+        "Área metropolitana de Tenerife",
+        "Este, sur y oeste de Tenerife"
+      ],
+      "fin": "2026-12-25T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-23T14:52:39.388884+00:00"
+  "ultima_comprobacion": "2026-12-23T15:23:05.333712+00:00"
 }
