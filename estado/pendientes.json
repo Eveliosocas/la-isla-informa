@@ -8594,5 +8594,113 @@
     "propuesta": "2026-12-23T17:03:31.569382+00:00",
     "puntuacion": 28.5,
     "aprobada": "2026-12-23T17:03:31.569406+00:00"
+  },
+  "aemete0a3262d": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "ultima_hora",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO NARANJA",
+    "color_etiqueta": "#F28C05",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso naranja por viento en El Hierro",
+    "resumen": "AEMET activa el aviso naranja por viento (vientos) el viernes 25 de 06:00 a las 15:59.",
+    "isla": "El Hierro",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso naranja por viento (vientos) el viernes 25 de 06:00 a las 15:59. Zonas afectadas: El Hierro. Extrema la precaución y sigue las indicaciones de 112 Canarias.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "ElHierro",
+      "AEMET",
+      "Viento",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemete0a3262d.png",
+    "historia": "publicaciones/2026-12-23/aemete0a3262d-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": true,
+    "telegram_mensaje": 1290,
+    "propuesta": "2026-12-23T18:27:49.442305+00:00",
+    "aprobada": "2026-12-23T18:27:49.442319+00:00",
+    "puntuacion": 40.0,
+    "fin_alerta": "2026-12-25T15:59:00+00:00"
+  },
+  "aemet1db5b809": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por viento en La Gomera y Tenerife",
+    "resumen": "AEMET activa el aviso amarillo por viento (vientos) el viernes 25 de 06:00 a las 14:59.",
+    "isla": "La Gomera y Tenerife",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por viento (vientos) el viernes 25 de 06:00 a las 14:59. Zonas afectadas: La Gomera y Área metropolitana de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaGomera",
+      "AEMET",
+      "Viento",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemet1db5b809.png",
+    "historia": "publicaciones/2026-12-23/aemet1db5b809-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1291,
+    "propuesta": "2026-12-23T18:27:50.441542+00:00",
+    "aprobada": "2026-12-23T18:27:50.441556+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T14:59:00+00:00"
+  },
+  "aemet150e22f5": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en El Hierro y La Palma",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el viernes 25 de 06:00 a medianoche.",
+    "isla": "El Hierro y La Palma",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el viernes 25 de 06:00 a medianoche. Zonas afectadas: Cumbres de La Palma, Este de La Palma, Oeste de La Palma y El Hierro. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "ElHierro",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemet150e22f5.png",
+    "historia": "publicaciones/2026-12-23/aemet150e22f5-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1292,
+    "propuesta": "2026-12-23T18:27:51.816759+00:00",
+    "aprobada": "2026-12-23T18:27:51.816772+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T23:59:00+00:00"
   }
 }

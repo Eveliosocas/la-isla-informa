@@ -36,7 +36,32 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-25T23:59:00+00:00"
+    },
+    "vientos|202612250600|202612251559": {
+      "rango": 1,
+      "zonas": [
+        "El Hierro"
+      ],
+      "fin": "2026-12-25T15:59:00+00:00"
+    },
+    "vientos|202612250600|202612251459": {
+      "rango": 0,
+      "zonas": [
+        "La Gomera",
+        "Área metropolitana de Tenerife"
+      ],
+      "fin": "2026-12-25T14:59:00+00:00"
+    },
+    "polvo en suspensión|202612250600|202612252359": {
+      "rango": 0,
+      "zonas": [
+        "Cumbres de La Palma",
+        "Este de La Palma",
+        "Oeste de La Palma",
+        "El Hierro"
+      ],
+      "fin": "2026-12-25T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-23T17:57:34.859923+00:00"
+  "ultima_comprobacion": "2026-12-23T18:27:44.079886+00:00"
 }
