@@ -8109,7 +8109,7 @@
     "imagen": "publicaciones/2026-12-23/abd74912b6.png",
     "historia": "publicaciones/2026-12-23/abd74912b6-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/Deportes/futbol/muestra-reyes-mundo-acerca-emocion-titulo-mundial-2026-gran-canaria_1_13754908.html",
       "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU0R1SXktZ0Z1bHhJaExPSnN2RXBOazlIekhYQjFNZ2d4ZlZYYXRLQTNaSDItcWRhTjhncVdjRm56SkxGTHpIdUJxTEd5NEVCSEJQdEVCZzBHN2lPNzdEdVdzVVdlQVlyLThmZ3o4STFfLWw2OTZiQmlkSVltYnN5a012MjBSZTlqWE90bG5yUENJd0U5cWJmRk83YktsT055SEdsaXZ2UnV3eThfa3BMZEdpTS1laVluTEtmS0hTNnlWOTJOcXVnOXFGeDFsaExYdmJydnNISzU2RlFxZDJhbUM1aVpManVfaUU3UFVLRTJRcEh5Q2p5VDZnVQ?oc=5",
@@ -8125,12 +8125,15 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVVcxU2I1YWRrcHJkZDVoWjhsLTlob19nLXluQzhuZXZHaEI0aWZyX0lzYXZ6ZUp6VDNGNk5BZV9JRExHQmV6NExIVkp4ZVpMa0VubXFMSU1IdkFMdVE3TEROWnBwUWZwRXFicnBDaml0VVdMNzk5dGV0ZnJuUVYtaWF3b2lRMkNCOTB1RjJSSGI4QlNoNVFib3J0SlkxLV9iSGt4NER3aEhKNmxsU2xrYkpMZVd6Q1RWLXBfdlhaNjM4ckN4eFBXM3NDcFBpN1hFMk1F0gHYAUFVX3lxTFBTcjJjYUlZVTVMVVY1dG9UdlR5dUNkMWFzRFlyMXUzRllmdVZjWFhhOGIwbEZaaEJZTnRfT2xQTGlZc1czTkdjM1gxR085Yk1FaHNxT0RieHdxSXZ3Mml2WlpENU5QSV9WVVVIZndicFBkWFZXSlZ5dGJqSDdockw1UFdGVnYzX3FZdEtqV0FKcG56VklIQ2FHb1AtY2hoZExqOUYxZnRKblhWZDI5X3k5SlE0Y05DcExxbHdQc1BSVDlQU205NXVGblN6Tm13aHFueWVoRl9McA?oc=5",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWktiMlRBa0paVTVWNjVpVV9iUmZocDJiSzNsdXh3a1I5UVZrUjhyWXRQWl9wM09oR3o4Tk9kRVpoZGI2cS1NRjNlNlUzcHRVX2paekpBdTF3ZEVZekwwb0FXa0xzMVB4VmFoeTlJRE9NYkxnbzdwREMwX2VOcGZZNlJReEs3TTN4OW9CbVRhS2l2MkVBcEJwZTlIaHBMMElEVzRuNGhmVzJ6LTNEOGZoY3I2X2d6MXQ3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1251,
     "propuesta": "2026-12-23T11:02:22.335703+00:00",
     "puntuacion": 46.5,
-    "aprobada": "2026-12-23T11:02:22.335728+00:00"
+    "aprobada": "2026-12-23T11:02:22.335728+00:00",
+    "instagram_id": "18668308648050954",
+    "publicada": "2026-12-23T13:54:09.612787+00:00",
+    "facebook_id": "2164486287637090"
   },
   "624f6cb1f3": {
     "publicable": true,
