@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-23",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-23T08:00:39.507965+00:00",
   "portada": "publicaciones/2026-12-23/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "La Lotería de Navidad deja cerca de 79 millones de euros en Tenerife",
     "La Palma: avanza la protección de los nuevos paisajes volcánicos",
     "Canarias prorroga las medidas fiscales de apoyo a La Palma"
-  ]
+  ],
+  "instagram_id": "18478023388184957",
+  "facebook_id": "1390198787520133_122111260233575456"
 }
