@@ -7951,7 +7951,7 @@
     "imagen": "publicaciones/2026-12-22/0e38438d4b.png",
     "historia": "publicaciones/2026-12-22/0e38438d4b-historia.png",
     "reel": "publicaciones/2026-12-22/0e38438d4b-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/aena-licita-remodelacion-aeropuerto-tenerife-sur_1_13754197.html",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVlYV1ZnVjg2RGdXRW00T25KWnlQMUkxTW9VNW9ra3pfVVRhc2F1TERlTnp6NUpfem5VZlNUUS1mWHh0Si1NUGJ0NUdsY0hXc3lTY0lWelZTMUJKdV9aNm55ZERTQmpnUlphVkVKNjdGUWp3MnM1MFFieEJ6QS1lSDNEbWxaYnhpSXhEendFR055U2ZWODVuVG5oQWxNVWswckQ4Z1JZTTFSRUk2UUdHTkUwcUtzOFnSAbwBQVVfeXFMTXhUeTY5MXNfcXA1dUV6bkJIVUk2TnpMdXdaZUxZZ1U2czJKNDFBLWd2LWFyaTZ4Nnl4LUV1VnBRZzNHQ0FxMEZ3cm83LS13THJfc3YzSm5tcm9zSWJXbTJzdWlQRTRaWnFrekEwSDJ4VDFLYlFCR3E2WlpUemlJRWZUWGZRQjBkTm44Rmg5NlpqVU0tSE11aUxuaDlCWE92dmowdHVxQjN2RHQtZkhpR0xhaHlLb1o3VVlfa1A?oc=5",
@@ -7961,12 +7961,15 @@
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMDBnaEF2TktsaklEOEdtb1VlMmd0NW4wUHhJYXFDRjNjeERBc054RmgzZUo0MDNKQjVPWkdyRjdGcEZmeklfM3h3dlVzVlJzeGp2VGJvR3JhM3NIaldoQTgxajB1R3hmOXRMaXlsenFmUUNvRlB3TU92aGR3dlJBMFZpYU9qODVMSExyV3MydElxOGUtQTlSMWNHTEpBbUhSTmJKTG0yUVkxYVVFaHR5YW0zWXhkRkF2amZhRzUzQ0ZjUdIBxwFBVV95cUxPMmdybzhJNGkzVW15V0NjaG5DdWJ6TGZNQlo4VXV6LWtLaTJURzNmWmY5dWFFOUVXQUZhN0ZWNFQ2TzNfaERjaERIYlhqMFNwQTR5RnJ4dDRxdlY1cEN4M08wWW5GQTlXSUM2d1dZNzVxTGRfcDJhRThWaW1TLWhUNXRLdmJJOHJSeTU5eFZUM0tPd0FJRy1SeEJkNkxVZ3pPM0w3cmV5aXUtQXk0eHk1bGZRb3JzdjJnTldSZWdwYlRtSUxRR2Nv?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVlYV1ZnVjg2RGdXRW00T25KWnlQMUkxTW9VNW9ra3pfVVRhc2F1TERlTnp6NUpfem5VZlNUUS1mWHh0Si1NUGJ0NUdsY0hXc3lTY0lWelZTMUJKdV9aNm55ZERTQmpnUlphVkVKNjdGUWp3MnM1MFFieEJ6QS1lSDNEbWxaYnhpSXhEendFR055U2ZWODVuVG5oQWxNVWswckQ4Z1JZTTFSRUk2UUdHTkUwcUtzOFnSAbwBQVVfeXFMTXhUeTY5MXNfcXA1dUV6bkJIVUk2TnpMdXdaZUxZZ1U2czJKNDFBLWd2LWFyaTZ4Nnl4LUV1VnBRZzNHQ0FxMEZ3cm83LS13THJfc3YzSm5tcm9zSWJXbTJzdWlQRTRaWnFrekEwSDJ4VDFLYlFCR3E2WlpUemlJRWZUWGZRQjBkTm44Rmg5NlpqVU0tSE11aUxuaDlCWE92dmowdHVxQjN2RHQtZkhpR0xhaHlLb1o3VVlfa1A?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1227,
     "propuesta": "2026-12-22T17:03:58.446149+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-22T17:03:58.446168+00:00"
+    "aprobada": "2026-12-22T17:03:58.446168+00:00",
+    "instagram_id": "18123556541007086",
+    "publicada": "2026-12-23T12:53:53.461807+00:00",
+    "facebook_id": "1906416624115564"
   },
   "767d4d1b4d": {
     "publicable": true,
