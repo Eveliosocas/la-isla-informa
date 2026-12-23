@@ -7910,7 +7910,7 @@
     "imagen": "publicaciones/2026-12-22/309d67f127.png",
     "historia": "publicaciones/2026-12-22/309d67f127-historia.png",
     "reel": "publicaciones/2026-12-22/309d67f127-reel.mp4",
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/canarias-destina-32-millones-adaptar-edificio-auditorio-sede-judicial-tenerife_1_13754099.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-autoriza-una-inversion-de-32-m-de-euros-para-convertir-el-edificio-auditorio-en-sede-judicial/",
@@ -7922,12 +7922,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1UyckNlS3BsVkJ3ekpPS1hFb3VDbG50Q0x1NUZ3SGlwUlNlaElYTTZaYmdtd1NtSzNDQ0xmZFV3bVpzOWNsdTB1cmk1M0N4VnZnakY5U3NEc1Rkc2ZnUGRqQmtmTE1lM1JDQVpWLTNhdnI4QU45dWtwUFN4cmxzcnlIb1pnREVIMjFHQjlGQkIwYTFCYW43TGp3Ujd6ZVBRbjZNck5rTmE2bE9TcENpT2pDT1IxcHoyMjYtdVlRMA?oc=5",
       "https://news.google.com/rss/articles/CBMiggJBVV95cUxQckpvMU5IVnBodGFNM1R1OE1kZndIUHJfREZfeHJmSi1HUkVTZFUwci1zeEF6ZUxfOGdkT2QzeUl5cGJaV3RYcWxIajZURDlOZV94OTE3bDdVX3JjaWxuQWNyOGo2a1dfalRSVTctbmtnRjNzRVBhdDlCM3ZNSTZfQ0hvNFI1VXhwLVhKZWtXU2lWVE9wY2M4eUdaWkpiQnoxX3F2WU1NNENmcFBHUlhxRC1feWg2Snl6M3VxUHprT3ozZjRXS20zdGpPem5DWmdoWWMxUWlHa0pHZ2ZtbWNUNkdSME5CdTN0R2xWT21ObXFUbmR2V08zdDFJY3JpRENwUEE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1226,
     "propuesta": "2026-12-22T17:03:57.440166+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-22T17:03:57.440188+00:00"
+    "aprobada": "2026-12-22T17:03:57.440188+00:00",
+    "publicada": "2026-12-23T12:29:16.558015+00:00",
+    "instagram_id": "18123395054277381",
+    "facebook_id": "122111336019575456"
   },
   "0e38438d4b": {
     "publicable": true,
