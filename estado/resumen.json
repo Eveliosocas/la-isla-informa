@@ -1,23 +1,20 @@
 {
-  "fecha": "2026-12-22",
-  "estado": "publicado",
-  "preparado": "2026-12-22T20:01:00.605115+00:00",
-  "portada": "publicaciones/2026-12-22/resumen.png",
+  "fecha": "2026-12-23",
+  "estado": "preparado",
+  "preparado": "2026-12-23T20:00:29.338842+00:00",
+  "portada": "publicaciones/2026-12-23/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-22/c90c2cc6c5.png",
-    "publicaciones/2026-12-22/0b37e6f7b9.png",
-    "publicaciones/2026-12-22/7abfc3fe95.png",
-    "publicaciones/2026-12-21/85f22d557f.png",
-    "publicaciones/2026-12-21/c07ff04671.png"
+    "publicaciones/2026-12-23/de9f1e044c.png",
+    "publicaciones/2026-12-23/abd74912b6.png",
+    "publicaciones/2026-12-23/624f6cb1f3.png",
+    "publicaciones/2026-12-23/aemete0a3262d.png",
+    "publicaciones/2026-12-23/41f62e2f11.png"
   ],
   "titulares": [
-    "Aena licita por 248,5 millones la reforma del aeropuerto de Lanzarote",
-    "Gobierno canario y cabildos firman los convenios del nuevo FDCAN",
-    "Vueling investiga a un piloto que no dejó embarcar a nueve migrantes",
-    "Clavijo pide al nuevo Gobierno defender a Canarias ante la UE",
-    "Canarias aprueba renovar el alumbrado del túnel del Bicho"
-  ],
-  "intentos": 1,
-  "instagram_id": "18118888712146638",
-  "facebook_id": "1390198787520133_122111050083575456"
+    "Intervienen 63,5 kilos de cocaína en un horno de pizzas en Lanzarote",
+    "La exposición ‘Reyes del Mundo’ llega a Gran Canaria",
+    "Tortugas liberadas en Cofete recorren más de 800 km en dos semanas",
+    "Aviso naranja por viento en El Hierro",
+    "Meliá abrirá su primer hotel en La Gomera con Sand & Sea Resorts"
+  ]
 }
