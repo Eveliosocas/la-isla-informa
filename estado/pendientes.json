@@ -8550,7 +8550,7 @@
     "imagen": "publicaciones/2026-12-23/624f6cb1f3.png",
     "historia": "publicaciones/2026-12-23/624f6cb1f3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/ciencia_y_medio_ambiente/tortugas-liberadas-fuerteventura-recorren-800-kilometros-semanas_1_13755334.html",
       "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldU5KQWtwNHZqckMzQTVreVhtNFNzaHYzWHRFQUZwUUNLdXBBSWxvbUt0OW9Gakw5Q200OEY3SWlZSXFNa1hjdFVHcDdmWFNRRzBHb2wxM0NlLWxIbUx1RzVYTDM?oc=5",
@@ -8565,12 +8565,15 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY3BHVzJNUjhoWXowVms0OGxXa1dzQnZlcU1Tbld2b2VCNElObHNnVVpURXRySzNwYnIxcDVWWTdOZUxKR0RUbzBiS0VjVTRSWG1fZDE5WFpsLVhaM0xza1hFSFU4WHVqQ0lhaFRUazg0UGNaNE9IVFpkQUh3Qjk5bjdfaEtWZXVJdlBaamNzQTc1RG9IX2dqM0Z1a3ZlSXZjMWVpcktQU3FfeWEtN1FyYWY4blpVMG9RRTlkSDV6NXR1Ujk5cUo5dmJfbEhLU2UxUUlz?oc=5",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRmVtbW52ekMwSFVlODk1WWtKTzZfNE1YdEZOb1hLbjJxWHVLeEtrRXY0VW93c25rdm14RkJ6TDRwMUZDYUpQOTB6NXRwSmdUc21NSlJhYnBubzZZamhjV2JWVVZEa1VlRXRzOWlyQlF4dVc1MFRPTjZaR1p3TkM5X2Q2SS1vcUE5T096djFDNE5jMjBGMDYxLXZacmg1RERya0ZrOHU3cHpyc2JYWDBieU53a2xEVm8xa1hzWWZPbUQxd2FraEpudWxFMm9hOWJZRERMdnI5cFdDdGfSAeABQVVfeXFMUDRYX3JmWWw1ZFRhd0RnN0ZLcDFXTjRBS0s2Z2lSRWZCRTBQMU9CNGp3OHVlcklSaW1LM2N5bmVGdFQzNUZSUVlDVTFWaElJT1A3eDA1aUc5U3dBZWItX203WEZxQmdXLXhFVUhiN3phZFFoOWRyUFhiYjdMeDRRTVZzNWlhQ00yUHc2S01fWm1NalRjQlZBRWFuZGc1YWJMMWItRG1kRXZVN1NOZ0Z3YlB2QWRFZTMwS3M2YnltVHNBaTVIdWt0enh4SlRyUVV6dkEzeDZjMWg0ckVmX3ZzQkY?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1252,
     "propuesta": "2026-12-23T11:02:23.183821+00:00",
     "puntuacion": 42.0,
-    "aprobada": "2026-12-23T11:02:23.183845+00:00"
+    "aprobada": "2026-12-23T11:02:23.183845+00:00",
+    "instagram_id": "18089887883715898",
+    "publicada": "2026-12-23T11:02:35.670371+00:00",
+    "facebook_id": "2697986430648783"
   },
   "d562b2ca64": {
     "publicable": true,
