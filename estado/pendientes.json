@@ -8500,7 +8500,7 @@
     "imagen": "publicaciones/2026-12-23/ded039df5d.png",
     "historia": "publicaciones/2026-12-23/ded039df5d-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/sucesos/hombre-trasladado-quemaduras-hospital-incendio-edificio-tenerife_1_13754341.html",
       "https://www3.gobiernodecanarias.org/noticias/una-persona-afectada-por-el-incendio-en-un-edificio-en-tenerife/",
@@ -8513,12 +8513,15 @@
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUtlb2IwOG9kak5pQ3VUY08tWmJmU3JtWXNsX0hmXzlxS0RVRnh3NUIyQUpGUTBYWkNLWVlILTYtNGNMb3R6OVdzblh5cTY0U2Y3VUlpYnhfb1Rzc3kySFlPWTZQeThxOFFsMWNLMk51ZjFlb0hjeWdWWEVyLXZTV2I1ZkVRMzhLYmVEMjRuRDBZNTlTcU1jQ2ZPZWdweDljU01sN3lzaDNVUQ?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkJyTmpVY05JOWt5M05ESTN2M3NJMXNOVnNMTW82em0tSlBXcVMwY3hsOUJMTjlUdUo5ckdBamZjU1o5dW5mZGZFM092TVFVaVBkSUlBNEU3WGlzQjNwek5vLW9WTzZwN0RmYnNsZTdPZmg1RzB4OXdIX1c1S0sxcnVBMFhmeTVwZlBKT2t5WWtGUGlhWkRfNlRrdjZHdHZEeHFTWjl1UzQ0ald1R2ZqQXNQRXZGWTB6UDBRQw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1238,
     "propuesta": "2026-12-23T07:02:06.734225+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-23T07:02:06.734245+00:00"
+    "aprobada": "2026-12-23T07:02:06.734245+00:00",
+    "instagram_id": "18124374503059192",
+    "publicada": "2026-12-23T08:47:46.363889+00:00",
+    "facebook_id": "4346648305573757"
   },
   "25ade632b9": {
     "publicable": true,
