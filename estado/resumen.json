@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-23",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-23T20:00:29.338842+00:00",
   "portada": "publicaciones/2026-12-23/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Tortugas liberadas en Cofete recorren más de 800 km en dos semanas",
     "Aviso naranja por viento en El Hierro",
     "Meliá abrirá su primer hotel en La Gomera con Sand & Sea Resorts"
-  ]
+  ],
+  "instagram_id": "18342491326263358",
+  "facebook_id": "1390198787520133_122111462475575456"
 }
