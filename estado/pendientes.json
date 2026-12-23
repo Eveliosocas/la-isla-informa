@@ -7815,7 +7815,7 @@
     "imagen": "publicaciones/2026-12-23/d562b2ca64.png",
     "historia": "publicaciones/2026-12-23/d562b2ca64-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/loteria/navidad/tercer-premio-loteria-navidad-2026-comprobar-decimo-20261222080000-nt.html",
       "https://elpais.com/loteria-de-navidad/2026-12-22/comprobar-loteria-de-navidad-consulta-la-lista-de-numeros-premiados.html",
@@ -7830,12 +7830,15 @@
       "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCRU1CVWtyQ01rODZuaERYcnhYazNFaTVVdUtvcS1vSFBrQTB6c3ZhdHBVRDhSYU5hdXN1NDlqRmowbF9tZnF6cWdaZGJwVmhwNmN1U3BsQkE3Uk1URG1vcWRJd0J0UEZIODA1ZzJGUm51LXRnYVRCcUlzdXRGdw?oc=5",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0xEeHNVcWJCRVI0R0wwM2ttX1RMbUhvMXdXbVd5WGxHdkphWEs4Z29nVVh3aUFsQ1VsRFpqNjUxY2FxbzVRSUlIR25KZjZjYzBMb2ROd1NfajhoZTNOWXhDcGxfX0xKLThxYzFPRDFpbWhBLVB0RGw1bkpvR1BTMGlZYVBaZkxQT0RyMi0temw1NEFzSkdSNW56bjVXSEdNamtGV2JOcWJIQTQ1QVVkaGVkWFfSAboBQVVfeXFMTVZFYUtVQVE5b1p5eGlOWXoyTUlSN3hZeTZMbXhuMkZGYWVrcmd2eFZHb2I0VnNnZENVeGkyN1Z4QTh4cGhOT2RtR0NZc0NGX1Q0SGk2VjN2Nkp2NjZMdWN6WTFoYUtfQkN5eWFRMHBETnQ5akh3R01VOEJIdVFsNWVNWVpuTEQzaGR4X2hzYmY2SnNULTJfcUdCVWZIT2M5NDM0azNMV1lpWENDeUN0bE5aWUkxd1F3UmtR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1253,
     "propuesta": "2026-12-23T11:02:23.843056+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-23T11:02:23.843081+00:00"
+    "aprobada": "2026-12-23T11:02:23.843081+00:00",
+    "instagram_id": "17962722222081746",
+    "publicada": "2026-12-23T17:26:05.575955+00:00",
+    "facebook_id": "30108726225412605"
   },
   "88c1badd16": {
     "publicable": true,
