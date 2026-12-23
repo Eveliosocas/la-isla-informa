@@ -7829,17 +7829,20 @@
     "imagen": "publicaciones/2026-12-23/aemete892dd97.png",
     "historia": "publicaciones/2026-12-23/aemete892dd97-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1236,
     "propuesta": "2026-12-23T01:10:22.740041+00:00",
     "aprobada": "2026-12-23T01:10:22.740055+00:00",
     "puntuacion": 30.0,
-    "fin_alerta": "2026-12-24T23:59:00+00:00"
+    "fin_alerta": "2026-12-24T23:59:00+00:00",
+    "instagram_id": "18158850124552600",
+    "publicada": "2026-12-23T15:03:40.019582+00:00",
+    "facebook_id": "1827652558506219"
   },
   "41f62e2f11": {
     "publicable": true,
@@ -8515,7 +8518,7 @@
     "imagen": "publicaciones/2026-12-23/9deec81252.png",
     "historia": "publicaciones/2026-12-23/9deec81252-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/tranvia-tenerife-suspension-servicio-miercoles/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sociedad/tranvia-tenerife-vuelve-suspender-servicio-miercoles_1_13756709.html",
@@ -8528,12 +8531,15 @@
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2FRXy1LMEZaV1VyTHo3R1gwOXp3OENYQXp2TlUxOFZETTRYUGNobjBQbU9weEFJTlYySUdSSkFGZjIwZ2Yybmpia3g4VVliT1FZM2FsaVJHZ2Z3Uk1nRDVDYVRwc2NlSXJGNDVHYk80SEhkLXQzZGIwMzNkLWdONGcxTkdDV3ZiME4xdHpEY2UzeXpxdUpR0gGrA0FVX3lxTFBlRk8yMFZ2M01YeVhCWFVfTGZQZGRVNTdRY09pejIyRDU2dU44cWZVc2xCR0VTc2J4SmtnQ3dzM0FjZ1owUEFKUTlnTnRvV2pvaC1hSmp5ZWRHUERBNWVCT3c3R3c1ZXZWZDZYOWwwa3p4R0g5bUpZeVBGTUZwbG5fTm95UlRlM2dqX2tYZFRUUk9BY19HNDhVWkNKZU5aeUtlMHBUN2tyUVNEdHc1ejVCdG5PeUthR0FNM0l2a0k0eXNrcC1JTDhXZXFCQnlBVFVzbmhhMGtwNGQ1NTQ2alFWbWRyVV9ja3JXcFdPZnZ1bWVXVjJsSktzZGotbFl0SmVMMTlGdklSdk85Z2NRTDlmVW52Vlg3X1ZNVHdvTE5EYnB0U3dBcjhQSk51dHBBVFp3T0NuUnJLLVZpVk5ocHVub1BqalFZTWFtSjIyT3F3M2t4dXUwRUhwc0s3ZFVuSktCalZRV04xTzA0QzdvM3o1WlRJZVlUZVNkTjhKZUJ3R3o2elp6bTFLWVA5SG9BS1VQckhKRlRfZC1ZdUtzX2RGVFA4M0pFMURpMDQ?oc=5",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTVZQ1BFdl9QLVZDRlRhUy1DVnNLUVNyM0MydEIyREpwRVVDV3JKSXpWWnhIbFpXSmF5UFdIT3hZcWxZUl9vb1ZRMDNDQ1BFNjJuUDVCUjhCMnVCR1BDZmE1b1N2ZmUyYWRsSS05Sjdtb2xJQjl0STN2N3VHSFR6VGJDcDFGWDFVTzdLS05OS0JWdzMzcGdTVVU0aGJobFhkVGfSAacBQVVfeXFMUHNoMUc3dHBhVGRvNlEwN3Y4aXBlNExHdXlmRXZlbWF0VlVrb2h0Ym5KQm51UzZLN2c5WUw1bnhualBjaWx2WXA5TEhFblpBOTZFWHZYa1hVM1R6aUhsM29fR0N6Zm9PYkpFTGFvNGVQNzNFVEpXck56aTFBRGF6aV9XVmRQbzZDTDhXUXNsTUZ6Tl9vN3FUaGpmMXlZS0ptV3N5bUVZQ1E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1270,
     "propuesta": "2026-12-23T15:03:00.655662+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-23T15:03:00.655689+00:00"
+    "aprobada": "2026-12-23T15:03:00.655689+00:00",
+    "publicada": "2026-12-23T15:03:19.058629+00:00",
+    "instagram_id": "18114426173626988",
+    "facebook_id": "122111382825575456"
   },
   "8ca26f2b0b": {
     "publicable": true,
