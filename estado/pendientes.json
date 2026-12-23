@@ -8621,5 +8621,41 @@
     "propuesta": "2026-12-22T17:03:59.437168+00:00",
     "puntuacion": 31.5,
     "aprobada": "2026-12-22T17:03:59.437190+00:00"
+  },
+  "aemete892dd97": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en Fuerteventura y Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el jueves 24 de 13:00 a medianoche.",
+    "isla": "Fuerteventura y Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el jueves 24 de 13:00 a medianoche. Zonas afectadas: Lanzarote y Fuerteventura. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Fuerteventura",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemete892dd97.png",
+    "historia": "publicaciones/2026-12-23/aemete892dd97-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1236,
+    "propuesta": "2026-12-23T01:10:22.740041+00:00",
+    "aprobada": "2026-12-23T01:10:22.740055+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-24T23:59:00+00:00"
   }
 }
