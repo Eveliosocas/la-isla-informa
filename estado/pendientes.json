@@ -7885,7 +7885,7 @@
     "imagen": "publicaciones/2026-12-22/40c87bf13e.png",
     "historia": "publicaciones/2026-12-22/40c87bf13e-historia.png",
     "reel": "publicaciones/2026-12-22/40c87bf13e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/politica/gobierno-solicita-dictamen-consejo-consultivo-proteccion-nuevos-paisajes-volcanicos-palma_1_13753881.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-solicita-dictamen-al-consejo-consultivo-para-proteger-los-nuevos-paisajes-volcanicos-de-la-palma/",
@@ -7899,12 +7899,15 @@
       "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYjZ5MEI0elByOTd6ckFQbVNWU2JBTG1jUV9CMGF0UWJ3Z2RaMXNGY0tURnJ1aExrQU9GSFRJcURoZk5jY1pZckNOQ0ZycXEwUGs0XzBRVHBCTmt4emtIeTFGeEdpYUVvRHF5NGR3cVVjSzVDdFo5Q2xsaGFGbmlXRDRCXzdGVW9sQ2llYldFV09tYVlyeGh3VDFvVnBEVjVVckNTeUhRTDRqWndPaXV1SmdLUjJnM2M5OW1HUE1RZjZuYml2VGdEX2tNbjNjb2RsRmlHb2hRTVdxQjk0aGt1NmJIeFZzZU9aXzJuYVlSRWpMbHdtQThnd9IB_gFBVV95cUxNQW1tLU1Qc3dSRU90c1QwSTFfTV95ZDA5Zm52UkpJTnM4bm1pbC1mMGRQdDBrLTZpUVZXS0J1REYwMkdaYzZqUnhSWWFqNVFGZExiakZuRU1YUFBCenJSOVFyejRza2xFYTFVdUlpSElUWXo1M013UUtpRHlLZ2U0TnZidExQR00wRndkYzk2Y2Z3c3FhX0dGMEk0cXdLRlR0X3BjdTBCRkNzc3NtaVJ0RVVlSFh2RjBPVlliR096LXRWOXE3bXY1OC0zR3lQb2dhUHNxTlNzWDZrR3R2Z3oyVVpFLWt2V3RsdWxZLXhoRWRkS2E5dFRjZG44Z2FOdw?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZnRXUXJXR1VzLU9fQnhrb3ROUTFWUVlkVGMtOTZLa1E5VUZPUXIzS3V2TzZJbVowSm9lOTZaaGFOMzJCZS1mN1Ytc3RFSGxOME1QSmlxZS1aUC1lQ3BCYnYzOHVia2VCWC1MRDdVLVVQbzBzQ0Yxb0FDcmRyc19pUDZXMFZ4UU9MY0o5VTlNME9IOW1hMHB5QlYwUjlYNGxSMU1UZzFKNXVYU25VcGNXeXJNVUhvX1BkZmVidlJ5d1JVYjVfZl9OZklB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1218,
     "propuesta": "2026-12-22T15:05:05.684801+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-22T15:05:05.684825+00:00"
+    "aprobada": "2026-12-22T15:05:05.684825+00:00",
+    "instagram_id": "18123537716116487",
+    "publicada": "2026-12-23T10:05:10.759186+00:00",
+    "facebook_id": "999423846582956"
   },
   "801e27d564": {
     "publicable": true,
