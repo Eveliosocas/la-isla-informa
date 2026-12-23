@@ -7755,18 +7755,21 @@
     "imagen": "publicaciones/2026-12-22/f801cb96bf.png",
     "historia": "publicaciones/2026-12-22/f801cb96bf-historia.png",
     "reel": "publicaciones/2026-12-22/f801cb96bf-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/horario-guaguas-canarias-tranvia-nochebuena-navidad-diciembre-2026_1_13740712.html",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb212WGxjYzNySS0zM1dGVGpHelBaMmxkd0VSTTlpZE5BbHN3bDI5Y0VxX25nazlBcWhOUXVCV1J3NC1DMEdfUFU2YzJsT3hrYlZXX3ZQeWI3eERvcF96WXRycWxhaDhBRVVCaWlESEJxR2tSYU5pUGNFQ1dQMDEySDN4TkV3dkpHWEdsb0RxSXliR1FVX0oydkJTeFQ5M0lXS2Y4aHNn?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVFtXzY0eExVSnlVbGNIV0M3ZEJZMXhTTVR1aTFfd1hwcDgxalpNMS1EN2Y4anUyaFdUYUphLUZxeWVKeVRSTXlWTVJJWVlGSXlkYm1oaFNLcGhCY1llT1g1dS1MQVBZSE1JOG5MQkF1OUh4TkRHRWhBYW1WR1JLZ18xZkYwcnMtNVF5SklTaDZpS1FacFFrNWQ4dUlCZFBUMzdXYk4zTU1LT2FZWXhTaEZ1V2pZeURrdDNwRUZqdHlaNnNZWjZiMNIBzgFBVV95cUxPU3VuSDlMQWEyNENZdkdtb0UyS3Z2YTFCanJydk1FU2NnSW9vcHROV3BkOUJNNlZSVEpOXzFuNHpPbEd2cE12NlFnZGF5cGc4Tmw4TW5hU1JiU2M0bTlUX09VRm0zWGFRVi01M0YyemROdFlPLVVFU1p6b2c5ei1QWXM2MEtCQkljV2JETU1jbDRvZmQ4MW91OUtJMl9Ic1YwOUxFVmZKRnBfdnllZmM1RlFaS0dXdlctdDVKWGVXb0N3Yld2aU9CUjJzbGFzQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1204,
     "propuesta": "2026-12-22T11:05:24.942955+00:00",
     "puntuacion": 21.5,
-    "aprobada": "2026-12-22T11:05:24.942981+00:00"
+    "aprobada": "2026-12-22T11:05:24.942981+00:00",
+    "instagram_id": "18040373435666447",
+    "publicada": "2026-12-23T09:19:22.598666+00:00",
+    "facebook_id": "1466839012330368"
   },
   "0b37e6f7b9": {
     "publicable": true,
