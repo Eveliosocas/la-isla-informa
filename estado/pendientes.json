@@ -7859,7 +7859,7 @@
     "imagen": "publicaciones/2026-12-23/88c1badd16.png",
     "historia": "publicaciones/2026-12-23/88c1badd16-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/detenido-tenerife-pintadas-racistas-centro-menores-20261223103414-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/detenido-investigados-pintadas-racistas-centro-menores-tenerife_1_13755586.html",
@@ -7870,12 +7870,15 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxNak9sZWtkbEhYeGR0bWFjdFlRcElRNjF4dVl3cWJsYXZSSDIyZlRZdVoyS0JjMVVDUy1IcE5DSklOSWRoQThKYk5KYmNmS0FqbGR3YWJVSDJWUEJySEFwRUl1NlNyemtUaVlpZ3MtSGExdms5aURwNUZBOHh3OHRrU0lVNEJxSlhYVnRlMzJxeDNOYXpTc2RTS3RHNHZvWFZ1YzNGSnBHVm5kM3BhZlk0R0xKWHBFeEHSAbwBQVVfeXFMTk4wekt0R29MQTJWbWV3SEoxeDJoNGdWNXFQaG9nSUJnSjRrcGZlbEV2eGdJeUJCY29fWW0yQ0RweGhrYkdfRFpfVTd0X25Xb1ZfdWVWWGNjN1dwbEVMYjRTbGlFMzc2WC1lTVJtaG1XU3lWazhrZ3RGenlkS3N5dUszdjFFSndOSVRwWmdvbVhmcDh6MVVHcFRfR09pVWhvbjNxS05qeDFvandrZ2JrMGZkaWN6SkdSLVQtNmU?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM3VvNXB3dF9lR0lyOUtYcDkyZnlOM181Sm14YllYOGh4ZEh0Tkg1YWFlYnJBUXZXQWRncFluYkRYd3g1RXVLdHEwWmNrTW4wZERNR1ZFUUxVSHM4cV80RkJodFk2bU9hdTNpTUZoUnRncFdZbXZUakY5SlZZdWFUM1ZJT1F1MTBCSHlNamFXSHlTWTFwYzhzbnBqS1o1X2dXM2tnWkJwZUpPVnRtUXVGQnpPWXZvMGdHbGJGM1k5bk1mR3fSAcgBQVVfeXFMTjFaUzVWZll3TmZidlZUNmNHTUFvSmVtaENJSTJ4UUNtVWEyVzV4Z2JQVXJaUzAtc1FyZS1MMkhnM192Z1BlVHVZenRYcDIzbk8tT1FjZUZTQXc4SDdqRWllU2txY2NrUzNUaWVMMFdPQkhJWlEwcVg1YW04SlUxUVN5ckpDMGhZYUtiMFpzVVl5T0RtUTY4VkREVS1kbzFSejNOVUZEU0l4Y3dmZnFtU1F1N29EUklpcHJDY3ZtcW9HdVhKOE4tUDI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1254,
     "propuesta": "2026-12-23T11:02:24.616222+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-23T11:02:24.616247+00:00"
+    "aprobada": "2026-12-23T11:02:24.616247+00:00",
+    "instagram_id": "17916169809305003",
+    "publicada": "2026-12-23T18:09:38.080791+00:00",
+    "facebook_id": "4717200485193915"
   },
   "aemet7fab2530": {
     "publicable": true,
