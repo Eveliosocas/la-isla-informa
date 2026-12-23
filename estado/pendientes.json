@@ -8451,5 +8451,41 @@
     "propuesta": "2026-12-23T11:02:24.616222+00:00",
     "puntuacion": 27.0,
     "aprobada": "2026-12-23T11:02:24.616247+00:00"
+  },
+  "aemet7fab2530": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en Gran Canaria, Fuerteventura y Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el viernes 25 durante todo el día.",
+    "isla": "Gran Canaria, Fuerteventura y Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el viernes 25 durante todo el día. Zonas afectadas: Norte de Gran Canaria, Cumbres de Gran Canaria, Este, sur y oeste de Gran Canaria, Lanzarote y Fuerteventura. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "GranCanaria",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-23/aemet7fab2530.png",
+    "historia": "publicaciones/2026-12-23/aemet7fab2530-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1258,
+    "propuesta": "2026-12-23T12:19:01.331203+00:00",
+    "aprobada": "2026-12-23T12:19:01.331214+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T23:59:00+00:00"
   }
 }
