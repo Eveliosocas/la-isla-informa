@@ -7795,7 +7795,7 @@
     "imagen": "publicaciones/2026-12-23/9e6eae345a.png",
     "historia": "publicaciones/2026-12-23/9e6eae345a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/sociedad/museo-insular-palma-abre-espacio-expositivo-dedicado-ambar-gris-cachalote-varado-nogales_1_13754209.html",
       "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQ3lkS2dWdm83b1F2b0padmN4Rk5qVWJoaFhtM2pLSThjZktyN1MwenRrS3RRYVM2c1RsWWJpRjdEcnd2UEN6aHQwdTdoMVJxLUpFclhJYnYxTElyUnNHNVhHWE5sVjVIWEE2MTVaeFVNVDlvbEd2dy1tbUJMN3dQQmd3bFlObW5qYWFLSGd0ZWdlRFZwRHNPb2VKRDU4cl9aVVVEYVd6YmgyemxCamI2dWc3MnFZNjZzQXpFMnFtbzZKMGRtY3JQQ3U1MGZpVWxvaEdrTU51TVF5TmZvMFBPZUZoVF8xS3Nzdllpa18wZHVjUEl0MmVwTmJtbHI4ZXlKT1VYdlp0MNIBhwJBVV95cUxQQ3lkS2dWdm83b1F2b0padmN4Rk5qVWJoaFhtM2pLSThjZktyN1MwenRrS3RRYVM2c1RsWWJpRjdEcnd2UEN6aHQwdTdoMVJxLUpFclhJYnYxTElyUnNHNVhHWE5sVjVIWEE2MTVaeFVNVDlvbEd2dy1tbUJMN3dQQmd3bFlObW5qYWFLSGd0ZWdlRFZwRHNPb2VKRDU4cl9aVVVEYVd6YmgyemxCamI2dWc3MnFZNjZzQXpFMnFtbzZKMGRtY3JQQ3U1MGZpVWxvaEdrTU51TVF5TmZvMFBPZUZoVF8xS3Nzdllpa18wZHVjUEl0MmVwTmJtbHI4ZXlKT1VYdlp0MA?oc=5",
@@ -7807,12 +7807,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPalFLTDFpdlM1YW5TZ0g4Q29FWlNwaWYtdTRQTnVpSUtDYlBnVWRJUTNRVlJjc3BlTWZPZlF6R1dXTmVqbFhRZmZDVzZYNFktRkhjemo4OERIbjVmX013MWdZM2NnM0RnWnpnWkk4SjBha0Rxa29GYjlmbHdVbUI0ek1vTG5JVzNJUG51TVR4M1BYOEt0d2h0VlhwdkFkSkZESTBSMTNleXRCanZQcEVkQU9vX3lpSWJZVU9OODJWeXJsOTQwZzhKaV9wUWJCNGh5emdtclpKLWM2dWphd19XaDZDMzE?oc=5",
       "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSGhVLXM3dTlPSGtCdzFIWUN3dTFINmZ1Yk5WRlhVREtpaE1uM1dRVngyTmlUMEtadkFPcW5rT2kxTFFvTDB3NzQ0RE9MSG02U1kwS25xT0hsV2RVaDB0SDUyRzByWm9iVDhKR1N6MTNsajA4Q1VieW5LTVNGSElDNGdwVGJCVDBuajF6UGJSNjRyZkZvamI1Uks2dFZYT3FmQU82N3BOY3JUdS1INXJyOWlKNHNwU1g5aDY4bE4xSlhwTkgxMlkyQjl6cWkzUV9ieERQaGpZQTROY1IzeV83X3NfREtRYmlCcnowV2hYQko2UjJ0UWw40gH8AUFVX3lxTE5xajNiRlFDalZXTTVsWktuVnh6Um9BcGJya2tXbXhyeDRWaWhFMlF2VVdPN0hCOHJnRUIzT09hczQ0R1FfQUwtWlpwQ1pxWWEwVUt5ZUZLakU3dlJDVG03OUs5a3JNYWRIbldvNmMtM3lOZE0tZzMwU3RGUzdmUi1jQTBRUDR3QnBjSXhfck1xZnQxVWNndURyendaYVEzeGNVbVZ0cWhYSmpCaXdfOWUyeWRmV25MNDRtZVRHMVF5Y2dkSXdwenF1Wkk2WDgyUjFhWmc5MXJUbTQ0M3FVVUR1OUJzdVZxNVo3b2dMc3QyVVhXYm15ZDRqTFFUUA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1240,
     "propuesta": "2026-12-23T07:02:08.093832+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-23T07:02:08.093854+00:00"
+    "aprobada": "2026-12-23T07:02:08.093854+00:00",
+    "publicada": "2026-12-23T16:08:32.693653+00:00",
+    "instagram_id": "17960683536284970",
+    "facebook_id": "122111398707575456"
   },
   "95c87dbfad": {
     "publicable": true,
