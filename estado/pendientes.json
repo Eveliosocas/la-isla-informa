@@ -7869,7 +7869,7 @@
     "imagen": "publicaciones/2026-12-22/6c9f885da3.png",
     "historia": "publicaciones/2026-12-22/6c9f885da3-historia.png",
     "reel": "publicaciones/2026-12-22/6c9f885da3-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/politica/canarias-prorroga-medidas-fiscales-apoyo-reconstruccion-palma-extiende-2027-bonificaciones-combustibles_1_13753961.html",
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-prorroga-medidas-fiscales-apoyo-reconstruccion-de-la-palma-y-extiende-en-2027-bonificacion-combustibles/",
@@ -7881,12 +7881,15 @@
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUURJQ0JZa1FpZWswc1pwQzQ1R2VsOHlVbEdtenJXRWhRdzVSaW9XbjVzTTFhUFp1aWV1b29pMjM1T2JESDdfT0tLXzA3SDFENnNxeW1OWlE3cV9tenhHZlVsRy1RSjY1TjByYWNwZ1pZZmNhTHhrNlRpNlZNdTNOVXRJVEpoNUhVZnV2dThEYmRSQm82X1U5OUZHRG1OTlZKdDJGUS1wQkNNZ1RVa3ZUbU9aQTE3cWJPWDBnTWxkdm9oX25NTG1QVFhxV0xjQ1ZFUERtdk13?oc=5",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxOclk5eXJlYldHc29HU2dRWU80cHNaWEJ1ZEFtVS1KZTBodEVTMXlCQi1KMnVEMkozcl8wUC1RUWw5SEM4NEw1dTZfdzVBX1h5OXRvY21wUGFiS3dSVlcyWUc5UUZuVjNNS202QjZ2Nk94V0FiQzNsNlFRZUtxdUtpUHdQOHp0MWhoUFdFdWxkV2RFbXphVzhwY1lsVTFoWnA5LVHSAaIBQVVfeXFMTnJZOXlyZWJXR3NvR1NnUVlPNHBzWlhCdWRBbVUtSmUwaHRFUzF5QkItSjJ1RDJKM3JfMFAtUVFsOUhDODRMNXU2X3c1QV9YeTl0b2NtcFBhYkt3UlZXMllHOVFGblYzTUttNkI2djZPeFdBYkMzbDZRUWVLcXVLaVB3UDh6dDFoaFBXRXVsZFdkRW16YVc4cGNZbFUxaFpwOS1R?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1225,
     "propuesta": "2026-12-22T17:03:56.436297+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-22T17:03:56.436320+00:00"
+    "aprobada": "2026-12-22T17:03:56.436320+00:00",
+    "instagram_id": "17963804541292499",
+    "publicada": "2026-12-23T11:45:34.994466+00:00",
+    "facebook_id": "29499772223027411"
   },
   "309d67f127": {
     "publicable": true,
