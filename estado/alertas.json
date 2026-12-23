@@ -1,13 +1,5 @@
 {
   "vistos": {
-    "costeros|202612220000|202612220859": {
-      "rango": 0,
-      "zonas": [
-        "Este, sur y oeste de Gran Canaria",
-        "Este, sur y oeste de Tenerife"
-      ],
-      "fin": "2026-12-22T08:59:00+00:00"
-    },
     "costeros|202612211500|202612221159": {
       "rango": 0,
       "zonas": [
@@ -25,5 +17,5 @@
       "fin": "2026-12-24T23:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-23T08:44:27.988759+00:00"
+  "ultima_comprobacion": "2026-12-23T09:15:10.540547+00:00"
 }
