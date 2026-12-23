@@ -8556,7 +8556,7 @@
     "imagen": "publicaciones/2026-12-23/8f6030cb1e.png",
     "historia": "publicaciones/2026-12-23/8f6030cb1e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/alerta-sanitaria-aceite-semillas-toxicas-canarias/",
       "https://www.eldiario.es/canariasahora/sociedad/alerta-consumo-aceite-oliva-canarias-semillas-altamente-toxicas_1_13756001.html",
@@ -8567,12 +8567,15 @@
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaXBFdjF5T2htdFBTNGNGSlU4YVd1UnJnY0dLN2FpNllDMjltdWM4REZpaTBldk5YTTh5Tzd6dGtxWEUzVkYwa2VrNklBc2dQZE9BUWZJNjdmVEQtdU1qT1EyaE4wOHVLSnEyNC0tblZjZXA2QUs0TWg4UDZ5SThuUFQyQmNOODBZdkViVFIwS3YzUGhjUzNKTTRCYUFXdmVVUWE4MmoyZkY3aWhJV05zNEd4SEZ1VDFKSm1XakR5b0VGc3ZTQXhlazQ3UHVtRElUcFM0dmF4MlNFS3c?oc=5",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdTlIc1hzcE1hN1NYVjNmY3dReG9uZWV2RHhXcklrVlJHdkZMUnJHQUFVTjVBQklVcWE1OWl0THdzWWYzY2k4ZWd1MUpqeUwxdXpXU1BsaVpGZU84SEptblc2ckpLWGQxVzBBaGJkcXRrSTFTZk1mN0pPTDFIS05iOF9aOVVFTk5BclFneWNtZ2lGTUlOd3c3d090enZkeWd6dlBraGVmNHlWVlQtaS01bFctV1F6cDd0LUZHbGpITm1QeFZ60gHKAUFVX3lxTFBvQnpDVTRJUFRZSl9RRGVyZ3N2SzllSnAxS09RNjJYSmtObGM3UmxwT1ZaQ2UydDhTZ1REYWJZRUZSRGFoTUgzWG9UTWhDTFFDVkFXSkpncmNUa0txZXdhZnl5cnlNT0NZRTA3OUZoWEtnS1BfWS1ibW13OXdDaWNxanJtVHgtV28zOGtya0xidjNiTFpBdDNjS1Z3SGdyUEh5VkFGTFlzMXdvN3BZM0xwc1cxNGVVOWx5MjZzYi04MEVfcXM5WjlQZ3c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1262,
     "propuesta": "2026-12-23T13:01:57.702695+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-23T13:01:57.702720+00:00"
+    "aprobada": "2026-12-23T13:01:57.702720+00:00",
+    "publicada": "2026-12-23T13:02:14.063282+00:00",
+    "instagram_id": "18120328079155880",
+    "facebook_id": "122111344455575456"
   },
   "e930d7b9fa": {
     "publicable": true,
