@@ -7975,7 +7975,7 @@
     "imagen": "publicaciones/2026-12-22/bf1ed7462e.png",
     "historia": "publicaciones/2026-12-22/bf1ed7462e-historia.png",
     "reel": "publicaciones/2026-12-22/bf1ed7462e-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/consorcio-insular-agua-459-millones-euros-2027-20261222070100-nt.html",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUV3bXRnbC1PaXpnc19SOVZqRkF3WXcwQ0swRGFlTXkwY294UWxWb3EwS09ZWHo3VWVzQVZJR2xQWkxpVHVBV0xTZTB5aVlhYW85UmQtRkRKOWhiZm1NUkJXTzZ1S0pEWkNpa204c2s5LTZJYktYb0k1Q3N3UncyMFNKVHZqUTkzVHRyTUZ0elktMk1UMWc3bHB2MGREdFhNaWswck12ekhDNHlneC10RE5qcEpIdDZyN3J3MA?oc=5",
@@ -7986,12 +7986,15 @@
       "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjLUpZb3Y2MHpYa09vUEFWaFgyZDFkeEVHbmlFdVBPcU9vRVZteEQ5bUdPMWZyYkxfSFFOXzQyQTVyd3Z4aHFJUld0T2NpU3F5QkRKTkF4YllCUW9scDFsLW0xVTVhcWExS3hvWHZFcHBCR0czVVRUSVV3ZjXSAYIBQVVfeXFMT1hYY0hoNlFpRFN1UF8wdmVnLUpGYmtvc0k4bi1seTNzR292UVdVUTZaeVJ3NU1weXZBOE03VEt2SXpFY2dBTXpaYjVXaDJuc05wb1VkWU1kbDhoREUzUkpuS3UzbGFYalk3Q1htM3FDMDhlYy11YmlMWU5iNkpCQU9xZw?oc=5",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wWHFQeXBaNTBHbVRYd1dzQUZQREhWYUlUMmZLbFlkSjJiV2dONkt2Z0FtSThoX1RrMXFoVU5UcG1xUF9paW1OTWhYUUpfam5hOE83cTlwQVliSDlqZ09BdU5Zbnp1ejBwSW9rQnFXZjc5UTRUbTZjbA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1220,
     "propuesta": "2026-12-22T15:05:07.875776+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-22T15:05:07.875800+00:00"
+    "aprobada": "2026-12-22T15:05:07.875800+00:00",
+    "instagram_id": "18215565001373431",
+    "publicada": "2026-12-23T10:34:40.418681+00:00",
+    "facebook_id": "1799520314473339"
   },
   "c90c2cc6c5": {
     "publicable": true,
