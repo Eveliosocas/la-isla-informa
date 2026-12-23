@@ -7783,7 +7783,7 @@
     "imagen": "publicaciones/2026-12-22/767d4d1b4d.png",
     "historia": "publicaciones/2026-12-22/767d4d1b4d-historia.png",
     "reel": "publicaciones/2026-12-22/767d4d1b4d-reel.mp4",
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-garantiza-con-mas-de-400-000-euros-el-servicio-de-bomberos-en-puerto-naos-y-la-bombilla-en-la-palma/",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2FGakZCUEJ6MVNlN21uRVA2a29ZdXNxSkFKOWtqZnYzOHg2aS1HSWpXQUdTVGRlWjZmWUE0OHhaTjVZXzlETGNoZ1lOOGdTbWdTd05YaHVVN0NfM29qQmI0WEYxZU9HUjE5MjVVbEdFNW1VSW5lNnFuSEtITFlwY2JYVHh3ZDlPLXJodXBEY9IBlAFBVV95cUxNc3lTeTJUZGx5b1FCS3NJVElnaTd6MkJVc2NwTmNHN1FaR0M2TlBWT09HSTlnSzVMYXNNZFZOMy1STDM3NlNOY0F6Q1c5Zl9tdEE1UDJ4M0tBeUFPWFJpeVlqOU5tOWFRX1pNUGl2Tjh4Zjk4S0kyQ3FUWGRCaWEyVFBpbnB4NmgwbW5kemtILUx5VnVR?oc=5",
@@ -7795,12 +7795,15 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMVgwOS1TRk80LTNtU0RDTnB1R2hJeTRmSk95MlpkVnRlaERGdEpLZ1U5Ui1mZTdOT0V5X2dESUhFak5reVplbXZac1VpaUNBc2ZaREhKSG50WU9Mai1kVHFDTDRqZGQtYkxJd29td2JpOTdxQmtqVjB5V1ViRGtMbTlXR0NFSS1nVUZEcUw4elE1SmVzenc?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzlGVGtuSjhZb2I4Ulh6bUFyREdBbTMwLTN2MnVRTGg1MDA5b04xZVgyQWFYMFlBUm55MGIwNFpNRkxSZWo0VW16V29Tcmp4bzlKcFJ0VVNmSWR1ZDlRbE1LZmRZd19iWlppTzVsR2hZNllOSmRpakJJTTUyZFVXM0VUdjdmNl9KbXE5ci1LOWhsWEdiRkpvcjJIcXZvbHlQSVpZR1hBTnY0dXVnazNwd2JKeHU2bjZHTGc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1228,
     "propuesta": "2026-12-22T17:03:59.437168+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-22T17:03:59.437190+00:00"
+    "aprobada": "2026-12-22T17:03:59.437190+00:00",
+    "instagram_id": "18139325041775863",
+    "publicada": "2026-12-23T14:37:24.545707+00:00",
+    "facebook_id": "1245768024679612"
   },
   "aemete892dd97": {
     "publicable": true,
