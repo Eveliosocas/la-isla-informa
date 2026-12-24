@@ -8827,7 +8827,7 @@
     "imagen": "publicaciones/2026-12-24/09f9968274.png",
     "historia": "publicaciones/2026-12-24/09f9968274-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-declara-la-situacion-de-alerta-por-viento-en-el-hierro/",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxQalJHTWZId0w1ZDFRNVR0enNGb0pEN085NDNvT1FpaGh2aHdNUkZpZHlWbE40VlpLWmFQMng5OHRXVHUzdHZZcGlaX3VmcXJlRDNxbDlOM29nSU5FaWVQcG5MYkxmY1hOQ253UVA5R2xIcTdOODFudXhoRDZ2WF82bF9lMVl5cEJER1ZsekY5LUwzS0szck54REF5amtpdw?oc=5",
@@ -8851,12 +8851,15 @@
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnVqREM1RWRjcGs1MUFtN1MtNlI5T1F6cXlidzcxdGs3VFhPOVQ3UGwwb09pU0pTVFVaVHJtWE53RVNUVDRSX2p6MUplYzlUNXVBVmxJZDhoZzNqRXJ3YkFXSEFsbExJN3VWOUZ4ZDhmWHFQbVBRb0sxTGE2S1NuUFZRNS02VzdIRm9R?oc=5",
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGt0MUFBWmNfQ3FxYm5hZzJQRVlzYnFQY2ExRzY3cTgxNmNYRGdNZHlpdDZQS2lTMUNDTUdMUlZibldZUV94TFdMOTlFWG1GdHBkRWpwX1FuMG5JZHBrc1oycmRtWTAtMDFjMVp3MmZmR3VnM0dCTGdPaWxYVkVaTG00eEo2R3hGdDQ3aDRpamFyZ3RjTXRuZGpyem1Bajhyd1Z6TzJka1VhZ1BKYXN1SA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1334,
     "propuesta": "2026-12-24T15:03:34.944828+00:00",
     "puntuacion": 56.0,
-    "aprobada": "2026-12-24T15:03:34.944853+00:00"
+    "aprobada": "2026-12-24T15:03:34.944853+00:00",
+    "publicada": "2026-12-24T15:03:49.479796+00:00",
+    "instagram_id": "18031031567940765",
+    "facebook_id": "122111759193575456"
   },
   "55e09f9e47": {
     "publicable": true,
@@ -8914,7 +8917,7 @@
     "imagen": "publicaciones/2026-12-24/29da6091c1.png",
     "historia": "publicaciones/2026-12-24/29da6091c1-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/canarias-alerta-prealerta-navidad/",
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3NWRExLSkU2TURLREdUNnBWLXJubm9GQ0ZYdkNVMXJtanY4cTFzSDVqdjNZRTNVcnptQkp0MldBRWNiY2Q4cUFpLUdyelpwWWR5RTh6b29yNl9KUWV2THpjVnVibkp6WVFOYndKZEFlZUdOXzdaM01MOWxadFFhM3VILWlqUdIBiwFBVV95cUxPZEFNSGpERHd2WUpaaVNQc29POXMtYWd4N3dYMUtKOVNaQTdRNEVyRkxwQ0tZSkdNOFUwdlZORHhTOXZlQ19WeVhjemt4UDlIQzNRNUJwUUdIRXZndS1qbmRGM0tMTzZfQ1ZBV05wb2xRMVpGeUJMNll2NllyaWNiMWZlQmdVZktKTjVR?oc=5",
@@ -8926,12 +8929,15 @@
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd3NWRExLSkU2TURLREdUNnBWLXJubm9GQ0ZYdkNVMXJtanY4cTFzSDVqdjNZRTNVcnptQkp0MldBRWNiY2Q4cUFpLUdyelpwWWR5RTh6b29yNl9KUWV2THpjVnVibkp6WVFOYndKZEFlZUdOXzdaM01MOWxadFFhM3VILWlqUdIBiwFBVV95cUxPZEFNSGpERHd2WUpaaVNQc29POXMtYWd4N3dYMUtKOVNaQTdRNEVyRkxwQ0tZSkdNOFUwdlZORHhTOXZlQ19WeVhjemt4UDlIQzNRNUJwUUdIRXZndS1qbmRGM0tMTzZfQ1ZBV05wb2xRMVpGeUJMNll2NllyaWNiMWZlQmdVZktKTjVR?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkhyZWwxRktQU1ZVV0pDLVFoa0U5ZTdEV0lEV0xuZmxoMENxZE5sZy1Vcl9MbGpoYzhub2lkMjMwVGJPX3lLTGQ1QjMzdU5IMFFlSGx4NmZLZnNVTnllTEN5TTlfcEpDc2pabm9IVXBHNVYyWlVFQkptQnMwVTlxVTJHMVJIVFYxRWd1MXM0RdIBlAFBVV95cUxNbXVoN0JmUjBINTBVdkZrS2cycGplOG94dTVqQWZoX0xjWGFBaHM1LXc5akhZY1lNcnZ1dUlsQ0owWDJMU0NzNUR6VHRocGJpQzFXRnU4NlNsQU9nZUlodjN3UE16UVYtRVRzNGE3cXBtZG1reFpJUl9JY1Nyb2syUFczNHdPdjcxUi0xSkdJanB1Qjhu?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1336,
     "propuesta": "2026-12-24T15:03:36.727590+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-24T15:03:36.727613+00:00"
+    "aprobada": "2026-12-24T15:03:36.727613+00:00",
+    "publicada": "2026-12-24T15:04:11.335698+00:00",
+    "instagram_id": "17924355294557562",
+    "facebook_id": "122111759391575456"
   },
   "903fffdedc": {
     "publicable": true,
@@ -8988,7 +8994,7 @@
     "imagen": "publicaciones/2026-12-24/74fe037f92.png",
     "historia": "publicaciones/2026-12-24/74fe037f92-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tiempo-canarias/alerta-isla-canarias-fuertes-vientos-alcanzar-90-kilometros-hora_1_13758304.html",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcnFyT3RlVGVscm40cExNbTF1M0hfQkZDSVlDWUQ0bWF0OEloSUR4UXpRUEE5UElkZmNmNTI4b29nX25rYXd6OUU3bFIxWkx6dlBVTXk5QnpqR0QtU2padHhuZzNxNl9GdVJCYTFSSmhzYUV6d0FncGJ1bHdkbjdyM25CXzlobkxUbERsWTgyWnVsdjQwalRGOEJfTU5qTFE5SHNkdkw2NWpmSkp2WUp4eDRDYXQza0NwRWxGVmlqQmVnOVBFMzJiN2FDQ2NCUVHSAdQBQVVfeXFMTkMyUFk1N3pibHV1aEhaMHFGeERPX1Q2bDUtV3JYcDhYR0RjUHQ1eXJBN2p2Q2VOTE8xcVVZWG1Kb1RTTWVPM0pMNW1jVXpUbHIwUVI1RmFDVTA4R3ZuM0VhRWYxeWRNSUdwNkZWNFNrNDUyTDZTOFMxbUNUWnJEbzhfM2pjdDJXR1M3U1lYLUxIMGtXSm9nOS1VMWZDNDhrZHZGR29uQVlyODAtZ0ZuN2NqTkZCaXJoV3hTYXc1QllHWnNvQzZ3OVk2UUlsRkNmR3R2STI?oc=5",
@@ -8998,11 +9004,14 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcnFyT3RlVGVscm40cExNbTF1M0hfQkZDSVlDWUQ0bWF0OEloSUR4UXpRUEE5UElkZmNmNTI4b29nX25rYXd6OUU3bFIxWkx6dlBVTXk5QnpqR0QtU2padHhuZzNxNl9GdVJCYTFSSmhzYUV6d0FncGJ1bHdkbjdyM25CXzlobkxUbERsWTgyWnVsdjQwalRGOEJfTU5qTFE5SHNkdkw2NWpmSkp2WUp4eDRDYXQza0NwRWxGVmlqQmVnOVBFMzJiN2FDQ2NCUVHSAdQBQVVfeXFMTkMyUFk1N3pibHV1aEhaMHFGeERPX1Q2bDUtV3JYcDhYR0RjUHQ1eXJBN2p2Q2VOTE8xcVVZWG1Kb1RTTWVPM0pMNW1jVXpUbHIwUVI1RmFDVTA4R3ZuM0VhRWYxeWRNSUdwNkZWNFNrNDUyTDZTOFMxbUNUWnJEbzhfM2pjdDJXR1M3U1lYLUxIMGtXSm9nOS1VMWZDNDhrZHZGR29uQVlyODAtZ0ZuN2NqTkZCaXJoV3hTYXc1QllHWnNvQzZ3OVk2UUlsRkNmR3R2STI?oc=5",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcnFyT3RlVGVscm40cExNbTF1M0hfQkZDSVlDWUQ0bWF0OEloSUR4UXpRUEE5UElkZmNmNTI4b29nX25rYXd6OUU3bFIxWkx6dlBVTXk5QnpqR0QtU2padHhuZzNxNl9GdVJCYTFSSmhzYUV6d0FncGJ1bHdkbjdyM25CXzlobkxUbERsWTgyWnVsdjQwalRGOEJfTU5qTFE5SHNkdkw2NWpmSkp2WUp4eDRDYXQza0NwRWxGVmlqQmVnOVBFMzJiN2FDQ2NCUVHSAdQBQVVfeXFMTkMyUFk1N3pibHV1aEhaMHFGeERPX1Q2bDUtV3JYcDhYR0RjUHQ1eXJBN2p2Q2VOTE8xcVVZWG1Kb1RTTWVPM0pMNW1jVXpUbHIwUVI1RmFDVTA4R3ZuM0VhRWYxeWRNSUdwNkZWNFNrNDUyTDZTOFMxbUNUWnJEbzhfM2pjdDJXR1M3U1lYLUxIMGtXSm9nOS1VMWZDNDhrZHZGR29uQVlyODAtZ0ZuN2NqTkZCaXJoV3hTYXc1QllHWnNvQzZ3OVk2UUlsRkNmR3R2STI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1338,
     "propuesta": "2026-12-24T15:03:38.470590+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-24T15:03:38.470615+00:00"
+    "aprobada": "2026-12-24T15:03:38.470615+00:00",
+    "publicada": "2026-12-24T15:04:29.981780+00:00",
+    "instagram_id": "18122004182017938",
+    "facebook_id": "122111759757575456"
   }
 }
