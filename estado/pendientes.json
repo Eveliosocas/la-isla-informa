@@ -7714,7 +7714,7 @@
     "imagen": "publicaciones/2026-12-23/75af8b8ee3.png",
     "historia": "publicaciones/2026-12-23/75af8b8ee3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-canario-moviliza-1118-me-para-respaldar-al-sector-primario-de-la-palma/",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGhLSTk2TzdVUlFwZ2RvYUtQQzU4bXV3X1Q4d1lEaUpUYUMtV3NKUFlkeDNPNWRCZFpMSDVoRHJvYW51bUR1aEFUR3EyNUVZOV9XWUlURHJSeDFBY2FqNlNBczNwWDZDa0lOdXhKYk9JMGVpaldCZ09jU0xhTzNMX0dJeUJwY3E5eWp4VGYweDNMUUV0dnB6SzVMb3JHYng2RHktVXBlekwzamRCM19yV3R5elBITDhxcDY5ckNwZmREMDRVU25yS3Utcm1lOXRHa002VjBBWdIB3AFBVV95cUxNNno2WXZ3ODBTWFEyQmRrVDgtLWlZTVc0V28tMWdlckJmOW1acWsyc09Ld0QxWmJpSlQxUWZVSXJSRDZwQkx5R2U1R01WTnJ4bjJDN1F5eXl4Y2lra0FPRmxaWVBmdlB0QlM0SEJ2d1BHMlFpOXFkOEUzTUQ3djNycDVRemVucVktQV9DSGhOemg4eWhyMmw0QWI4RzZoc1laNDZad2F4by1xTE5wT211aHBtRGpyVVlnZVhjSW55RTRBNDkzRWZONmtBZko1a2FUZktkZk1UZmN0Nk5f?oc=5",
@@ -7726,12 +7726,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnVSdlAxang0YXlwMmR5M3JBbnU2bXpPeWtvcGRWMUxfS2p4ZHBmemdXVm5TM0NtQkI2N0pWZUNObEVReVo5TGJxMENLT2FPcDVDeTFIUEtzQWFOVzVRYUx4Q0pBNU93ZzNmY08tWUktd0lRTG9yc1dTTkJzVjhUVmZab2hWNHBuQXZZTnhlQjNMeXdaU3l1Tk9Sc2JBMEFoR0tKRGt6R3pscUV3ZHFUcVg4YmFMMjIyb2c?oc=5",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaFNReEllUTdnUUpsS05ETHFSVm1TVEdiNlBrckVMUEIxbFdnOVN4M21iZ3E0YXhUaElIMWlXdHBUQW1qWWNIMktCOGw1ZEV0dnNRUm14R0JpSkNhOHoxdVVLSDhxMjNLMWpBejVBZ1dyUUU0MmVNVDlhR3RRM3VpMkt1QjlabmpXSFRSZG1MLUZvYmRnLWUwSHBuZ3FWOHpubzBOcUtFWFRLMXlyVmkyQmdCbmNhTnJ0aGsyNDF2LUxiYXJISVQtS2lxWVEtdElV?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1273,
     "propuesta": "2026-12-23T15:03:03.249399+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-23T15:03:03.249423+00:00"
+    "aprobada": "2026-12-23T15:03:03.249423+00:00",
+    "instagram_id": "18120854957117688",
+    "publicada": "2026-12-24T12:54:36.369844+00:00",
+    "facebook_id": "1741705990724660"
   },
   "0c9e11127f": {
     "publicable": true,
