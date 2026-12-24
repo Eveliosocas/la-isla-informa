@@ -7690,7 +7690,7 @@
     "imagen": "publicaciones/2026-12-23/4f3eb60107.png",
     "historia": "publicaciones/2026-12-23/4f3eb60107-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/eleva-asignacion-presupuestaria-fuerteventura-encima-166-millones-20261222163335-nt.html",
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmVibGNpb0QzeC1xbjJUa2ROeU9adkJ4TkVoaFVYbk90Mi02dGFId3ZCdkxqenBkS085eWZqMG94c013MVF1UjhxS2FuRVNhamRWc3U5VU1Vc1Iyd3lWemlacUFEZHlad0ZHa2otaHRTU1g5cU1kR3RnZTFiejFVZUFNWnlDemw0UFdad0pnY1k3RExudXJ1SWN5U190TEE0UVNjdUhhaDZXZFFORHdzckhZMzVHZkU1dUJRMXlLOGN1Q3I3Uk1mNHVwZE83RW9WREdjVWpPVDJDdW53YWR0bdIB5gFBVV95cUxQNnZadk8tSFRfektITHJrUHZyR0hrQUhEeEoxRHlnM1FUbVlNVGdHSnpGZlZjbkh3OVVFZXctRktoU3Z6cDhtVkJWVmI3dkFYcmtrNGw2Q0NpdWhnMXZGV21HNWNnY2hoNVQ2QWNKYnVtQmpfTkJYQ01jejJ3NWdBTUFaMW5OQU1rWWFIWTduZHpXYUdmYkM1MWN3ek5razBuenQ1TGZHd0twUVl5Nm1GU0tXQzZMUjVHdkp1MldmODdyVTZfX0t1Rmc2YVFxcTZqWktpbW1BalJpYzV5TEJlUzhjYWl6Zw?oc=5",
@@ -7702,12 +7702,15 @@
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYVBqWkJQWnNONHRma1BOTkVoTDZodm9kVFdNUXNxQUdISjF2UzMxczZUblM2b29KZ2IxRlQzZnVwM2xPS1h0X090NWxiaG5qbWFpRGFtU1VvWUFGTy16c0tNME1FX2xVMFRJRHgyVEd6VTdfd004bmVta0I2Nkp0NzJ1OElPajR1MzdWRkxMYkNpMFdLSFF1bndWd1ZXWUwzOXJ1ckkxTXNjb0d5SmhKR2lKai1KYjJlSW55RXJwNHBuWmxDZzVubVhRSGpLbmV1UkI0d0xVaDJuMXhFdEUyWl93?oc=5",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEhxU2gteVRpaGJhVGpZOUc5Sm9uSmlxTm5BdWtsMFR6LWhUeGlmNmRhZ2R2cjY0WFNuTUljaUFGM2dpUUR3S3BPc1o1OU1FaEg0TTd0bXFLRHR5R0NjSnVKdXBBcVRaYk5wTThzQi0ydEJUNFJKMnNxNXhpNzVCYkZJMVJKUklRclNRVWI3RXJSakYwQS1hSWxoOGpZbHJHNi1HMmd5N2h2TmpVNldFUWdlaVA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1264,
     "propuesta": "2026-12-23T13:01:59.401200+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-23T13:01:59.401225+00:00"
+    "aprobada": "2026-12-23T13:01:59.401225+00:00",
+    "instagram_id": "18125879344983209",
+    "publicada": "2026-12-24T09:19:44.645035+00:00",
+    "facebook_id": "1651071449552746"
   },
   "5645a3b1b5": {
     "publicable": true,
