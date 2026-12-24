@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-23",
-  "estado": "publicado",
-  "preparado": "2026-12-23T08:00:39.507965+00:00",
-  "portada": "publicaciones/2026-12-23/matinal.png",
+  "fecha": "2026-12-24",
+  "estado": "preparado",
+  "preparado": "2026-12-24T08:00:15.302622+00:00",
+  "portada": "publicaciones/2026-12-24/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-23/41f62e2f11.png",
-    "publicaciones/2026-12-23/ded039df5d.png",
-    "publicaciones/2026-12-23/25ade632b9.png",
-    "publicaciones/2026-12-22/40c87bf13e.png",
-    "publicaciones/2026-12-22/6c9f885da3.png"
+    "publicaciones/2026-12-23/b5007395cb.png",
+    "publicaciones/2026-12-23/0ffb8afcc0.png",
+    "publicaciones/2026-12-23/6d71ac4ca3.png",
+    "publicaciones/2026-12-23/d34269e342.png",
+    "publicaciones/2026-12-23/1cbfc2dac7.png"
   ],
   "titulares": [
-    "Meliá abrirá su primer hotel en La Gomera con Sand & Sea Resorts",
-    "Herido un hombre en el incendio de un edificio en Arona",
-    "La Lotería de Navidad deja cerca de 79 millones de euros en Tenerife",
-    "La Palma: avanza la protección de los nuevos paisajes volcánicos",
-    "Canarias prorroga las medidas fiscales de apoyo a La Palma"
-  ],
-  "instagram_id": "18478023388184957",
-  "facebook_id": "1390198787520133_122111260233575456"
+    "Detenido un pasajero en Gran Canaria con más de medio kilo de droga",
+    "La Palma tendrá 16 MW de baterías de emergencia contra apagones",
+    "El nuevo Fdcan destinará 164 millones a La Palma en diez años",
+    "Canarias firma con CaixaBank y Cajasiete los acuerdos de la Hipoteca Joven",
+    "El Cotillo recupera su punto de recarga rápida para coches eléctricos"
+  ]
 }
