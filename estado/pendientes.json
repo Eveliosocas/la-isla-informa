@@ -7617,7 +7617,7 @@
     "imagen": "publicaciones/2026-12-23/8c3f414c10.png",
     "historia": "publicaciones/2026-12-23/8c3f414c10-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-abona-cuatro-millones-de-euros-a-68-entidades-para-proyectos-especificos-de-lucha-contra-la-pobreza/",
       "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWVBvWVBtYU96OUlGTlB1RnVkeFZDSFlFcFZGbWkwQjZLTF93b3lVQ1ZpX1hZUE5LbUpMaTllcWJ3bHFyUnhhVlRsdlcwSzRjc3VuTFRVZmFXREJTX05TZ0NlUEZzeUtKcFJ6S3A2Y2l0UGxKVTNQUFZBZkJwakNtOTM0YnRxemV5Z3JTVXF1WnVfbmwxQ1pZU28yLXlzSFRFNDdZcm9IVGM4MlJaVWJZRUxtb1hPMF9RSXVsODN4cEJJbmFVZ2xRWGhteGRTeGNNaEV6UkR0UnhpRmdMX2ZHMm1KYzFuaTlTWUZ2X181SzlGZWVUSVNHM3Q2aFJKYVd4ZVpsbkFNZUFBNTJ2V2U4RFNzQlZWMWc?oc=5",
@@ -7627,12 +7627,15 @@
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeEpobmFieFh3RUgwSGFEd0ZSdWhfdzZXV1VPbEdpci1HbmU3WFphdnNKV3VDUE9scWUzZzFHRF9Bbi1abFR1bGdRMnlDdHdkdmFMX1VPcWxfOEhqcHR4QVZEd2dITDJlSnJZQzQ1LWVJTEVCQUxIeEFrT3prZTAxX3gzdDh6Sm0xSVZSVkR4Q1lDNV9FcDB4TmVTUFVLUWJlSU9veDZNNVJaM1pkN3A2VzdrWmpOR0piRXI0UzZQbEZGOWYzanpmX3k3S0dsSkp2bkFId2hFZG1zemN1XzdOWlpFbGVtem9sMFQ0N25n0gH4AUFVX3lxTFB6R3Y1d0VqNEgzM1F1NUIyYVB3T0hjMGlsVEhYT09OZUl6TlNDZktxY2xFcGQwRmhoR2xaamt1Skp1V2FfX3FuYUY3TkRrb2JROHJGaG1lUHBnei1rRXVRREZMVlRiY3Bla0NOUVJKSVhfM084RjVFWWdYaEZGTW9WRGxpUFRKSkxJVWI4a29IdllnNm1FNzdnS3R6RzNsZS13MjBNTnEyRk1EMTdHVVhpeXZOaWxxdEoyXzZIVXB0WW9jaENZZEtaNzBkY1NzOWV0b1JBTVdIQVprMDlYd1BhLV90bnRfbkhVT1ZkZXp2ZElIVmI1cGVM?oc=5",
       "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wMlBvNGlSU2c3MU1oenlXeG9MZjBCd0pUNWlTclJpd0Vva09yWmpEamU4dHV2aWdzUnpEXzk5V3BEejctTXNUMVFicmU1MThKQ1N0S0RLaTNyQnQwbFhoT2JnZFJDOWYzdGRKU3BYZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1285,
     "propuesta": "2026-12-23T17:03:29.946130+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-23T17:03:29.946154+00:00"
+    "aprobada": "2026-12-23T17:03:29.946154+00:00",
+    "publicada": "2026-12-24T16:08:55.132467+00:00",
+    "instagram_id": "17972978751231257",
+    "facebook_id": "122111777475575456"
   },
   "8b52c0a7de": {
     "publicable": true,
