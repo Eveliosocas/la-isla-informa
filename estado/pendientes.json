@@ -8568,5 +8568,113 @@
     "propuesta": "2026-12-24T07:02:47.728941+00:00",
     "puntuacion": 26.0,
     "aprobada": "2026-12-24T07:02:47.728967+00:00"
+  },
+  "aemetc0a92fad": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en Fuerteventura y Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) desde el jueves 24 a las 13:00 hasta el viernes 25 a medianoche.",
+    "isla": "Fuerteventura y Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) desde el jueves 24 a las 13:00 hasta el viernes 25 a medianoche. Zonas afectadas: Lanzarote y Fuerteventura. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Fuerteventura",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-24/aemetc0a92fad.png",
+    "historia": "publicaciones/2026-12-24/aemetc0a92fad-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1309,
+    "propuesta": "2026-12-24T10:39:23.682121+00:00",
+    "aprobada": "2026-12-24T10:39:23.682135+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T23:59:00+00:00"
+  },
+  "aemetadffdc35": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por fenómenos costeros en La Gomera y Tenerife",
+    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el viernes 25 de 04:00 a las 15:59.",
+    "isla": "La Gomera y Tenerife",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el viernes 25 de 04:00 a las 15:59. Zonas afectadas: La Gomera y Este, sur y oeste de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaGomera",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-24/aemetadffdc35.png",
+    "historia": "publicaciones/2026-12-24/aemetadffdc35-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1310,
+    "propuesta": "2026-12-24T10:39:24.596089+00:00",
+    "aprobada": "2026-12-24T10:39:24.596102+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T15:59:00+00:00"
+  },
+  "aemet75a2b811": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por viento en El Hierro",
+    "resumen": "AEMET activa el aviso amarillo por viento (vientos) el viernes 25 de 16:00 a medianoche.",
+    "isla": "El Hierro",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por viento (vientos) el viernes 25 de 16:00 a medianoche. Zonas afectadas: El Hierro. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "ElHierro",
+      "AEMET",
+      "Viento",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-24/aemet75a2b811.png",
+    "historia": "publicaciones/2026-12-24/aemet75a2b811-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1311,
+    "propuesta": "2026-12-24T10:39:25.300002+00:00",
+    "aprobada": "2026-12-24T10:39:25.300014+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-25T23:59:00+00:00"
   }
 }
