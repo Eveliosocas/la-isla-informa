@@ -8679,5 +8679,113 @@
     "propuesta": "2026-12-24T11:04:08.164968+00:00",
     "puntuacion": 24.0,
     "aprobada": "2026-12-24T11:04:08.164991+00:00"
+  },
+  "aemet18b26012": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por viento en El Hierro",
+    "resumen": "AEMET activa el aviso amarillo por viento (vientos) el sábado 26 de 00:00 a las 18:59.",
+    "isla": "El Hierro",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por viento (vientos) el sábado 26 de 00:00 a las 18:59. Zonas afectadas: El Hierro. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "ElHierro",
+      "AEMET",
+      "Viento",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-24/aemet18b26012.png",
+    "historia": "publicaciones/2026-12-24/aemet18b26012-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1320,
+    "propuesta": "2026-12-24T12:11:35.118364+00:00",
+    "aprobada": "2026-12-24T12:11:35.118377+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-26T18:59:00+00:00"
+  },
+  "aemet5ac9e666": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en Canarias",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el sábado 26 de 00:00 a las 11:59.",
+    "isla": "Canarias",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el sábado 26 de 00:00 a las 11:59. Zonas afectadas: Norte de Gran Canaria, Cumbres de Gran Canaria, Este, sur y oeste de Gran Canaria, Cumbres de La Palma, Este de La Palma, Oeste de La Palma, La Gomera, El Hierro, Norte de Tenerife, Área metropolitana de Tenerife y Este, sur y oeste de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "ElHierro",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-24/aemet5ac9e666.png",
+    "historia": "publicaciones/2026-12-24/aemet5ac9e666-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1321,
+    "propuesta": "2026-12-24T12:11:35.979580+00:00",
+    "aprobada": "2026-12-24T12:11:35.979595+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-26T11:59:00+00:00"
+  },
+  "aemet65de657e": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por calima en Fuerteventura y Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por calima (polvo en suspensión) el sábado 26 de 00:00 a las 05:59.",
+    "isla": "Fuerteventura y Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por calima (polvo en suspensión) el sábado 26 de 00:00 a las 05:59. Zonas afectadas: Lanzarote y Fuerteventura. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Fuerteventura",
+      "AEMET",
+      "Calima",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-24/aemet65de657e.png",
+    "historia": "publicaciones/2026-12-24/aemet65de657e-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1322,
+    "propuesta": "2026-12-24T12:11:36.753880+00:00",
+    "aprobada": "2026-12-24T12:11:36.753893+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-26T05:59:00+00:00"
   }
 }
