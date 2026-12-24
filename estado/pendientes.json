@@ -7542,7 +7542,7 @@
     "imagen": "publicaciones/2026-12-23/5645a3b1b5.png",
     "historia": "publicaciones/2026-12-23/5645a3b1b5-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/palmas-gran-canaria-aprueba-mapa-estrategico-ruido-reducir-contaminacion-acustica-ciudad_1_13755803.html",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYklDeEE1dnB5QlA5RURrYno1QVBrVXV5MDNKLWduTHVvMTM5ZllpVWdVOG5Ya1hKRi1CLWR0RHFzd1Vac2hpSHhyQWU3WTI3UHZqcXB2RFlTWnM5VkNSRWxjY2d1RW0xVUtiN29qd0tuUzVuNDRpR0lzcmVDMkQtUFl0UUw2SmQzLVl2UURDZi0xNFF3VHR2dExUTzg3OWJWVExieGZNeWp1SEVRVU5OcmRPNUdEbVl0YXVuWXB1cWQ1REpseDNyOFhqNW1EWjlsMUdLM3N5TGRkYk9KdlhDVFBEVXplSXhfQ3o00gHrAUFVX3lxTE43VXZpVlJ1MWM5ZU9YTUptenlBZGxzM1ItVlJQNlBKYlV5c19LSVpTcnpRalRxXzN4NHZxLXFtSkRUejB1cVVuZVBQTWhqTG1KWDk0RU41S0loWEhscnNsQU9JaTBwS0tKMjN5bU8wQ3MxOFBsXzZJempQTVRfa0lKWmFHa1c1R0RRLVBzOW9xcG1vbWY4N1dOWk9uREkzd21zU0hYQVducWswYVU2VWo5S0xnLVpZaGN6LVZfV3ZDUUcyd3ZmcDZxXy1YRnNvMkpBUlRlLThfb2V4Tzh5NXhVc2UteFV1TVJmNTA?oc=5",
@@ -7554,12 +7554,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYW84WExXREs1QUNTNjM0NGtwSGhncG5TV2EzM3luMGdCbXZFQjBmd1d2dEFXbGJXSzBzYW1lV1NUSzFMdlBjY0ZyWVFxbUxjV28wVnZqTmtTT1RmaGQtY0NLRGp5RmxZRGhvVk56WkxyZlNxX2d1RUtpT0hTQWVCY3AtcEp4TVlGenk2NUUwZmFjNjRHOFR1VWtRYmVJdktGeXhXaEFTNFdfY282LUx4MGxrNU5LTTc1dU9DMWRKMDAtMlpQaUhIVERGR2syQ1F1ZHZSRXJkdklGUHByek56dG1IRUo?oc=5",
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTjFkTzFERmVVbHlWSlBFT0dtb3ZKY1BrR1ZDX0tCRWFtV0NvTWJ5bzVKX3UwbHJ6T2FRZkQzRnBFX0JzaGtXcktHTThyNXlvd2ZXaWl5RjJPZHA0UHNDMFZoeHQ0WkE1cXRuTlZiWmxRWDQtemZFQmVLN1E4WC1nVkhIbVNKLVB0RTY2bHlDODRTbHRHcnBjdGxQaldyVlN4Mm96UVlqQjAyZmRSUUtIQUkzeDhFQVBhTmlnUzZISmlxTE5XZjNndlk4ZWJDbkVWbEo4S0RfTDhXang2TUVPbzdVc19YZ9IB6wFBVV95cUxOLTlkOFBUUWxTazZjTjZzUVZ5YktjLXoyMEhYcHp6dkdfR1NoSklKYUZCa2h4Q0hUVFczRVZpRk5LejR2TWZqUW5OVHd4VS13TERscm1Kb2RjWU4zc2NpdDQxMU9kcGV0TkdzR2Z0ZFVEZnNjSWJGWmxkdlZSWERjRHdLNUV5dGhYY2N5S3hzTzR4MEQ2aU1EQkVhR1k1UDQzUEhZYjkxT0lwTm4zSHJCVFdSR25Kc1ZkaFJHekV4d0FMdUxucGkyYlpVSnhlS0hxMkV2Wkp5SDNsUU9Gb0dTU3VLMENTWTZkOUI0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1265,
     "propuesta": "2026-12-23T13:02:00.179315+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-23T13:02:00.179340+00:00"
+    "aprobada": "2026-12-23T13:02:00.179340+00:00",
+    "instagram_id": "17916640929569236",
+    "publicada": "2026-12-24T12:08:21.154955+00:00",
+    "facebook_id": "1431066885535471"
   },
   "9deec81252": {
     "publicable": true,
