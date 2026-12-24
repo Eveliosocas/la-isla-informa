@@ -8204,7 +8204,7 @@
     "imagen": "publicaciones/2026-12-23/0ffb8afcc0.png",
     "historia": "publicaciones/2026-12-23/0ffb8afcc0-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/sociedad/zapata-palma-solucion-frente-apagones-activacion-baterias-emergencia_1_13755842.html",
       "https://www3.gobiernodecanarias.org/noticias/zapata-la-palma-ya-tiene-solucion-frente-a-los-apagones-con-la-activacion-de-las-baterias-de-emergencia/",
@@ -8219,12 +8219,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaGo4SVR4ZFJTSXJQb1lpd1FYbnV0NHNTSEtYWlFPT2pSQlJFVG9pTm1XM3FncWVQZWZ3cEl3NzhTbHZ3d2VOQURZYUZMYTFsc19yMmVNTEk1UllQUUJBVlRyUW8tZWZ1WE5WRXQ0TENvazBsbF8zemc3R3JPNlRyZXhzaE5MVGNpX0dWNDA0MVR6VTJPVzVrT2V2Q1ZvV0RGXzlfMWJabjRkQVg1SDFnc0hvLThIVUEzUi1QdDJ2T2lhUUMwMUF0Tk1iYTZjLUZ2YzlVdks3S0lCb1RE?oc=5",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzBtRkFxX0N1ZHVYdjZVek54ZHkxLTJ2am9LU1lwUklwQTNFbGEwU0JIWVc5bnp3bjBQNHRySGF5T3lPcTZlQ3MwU1E3dTY0bDhQM0JkdWR2dGNwcDM4dU5qZnBDV3F4NXA3UmNYWHlGdkxfdVJXX3JDbnlZcnd0eXA0Qlk5dllqekYtQ2ctckZTd3FVc1JQcnhfaXhYdTJwU1hLN2FJS2d0ZXcxV2FSSENic0NLd1BQcjQ0dW9RRGJmYlpDWGtR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1282,
     "propuesta": "2026-12-23T17:03:25.960415+00:00",
     "puntuacion": 43.0,
-    "aprobada": "2026-12-23T17:03:25.960459+00:00"
+    "aprobada": "2026-12-23T17:03:25.960459+00:00",
+    "instagram_id": "18114966347246821",
+    "publicada": "2026-12-24T08:46:58.884662+00:00",
+    "facebook_id": "1710604490511502"
   },
   "6d71ac4ca3": {
     "publicable": true,
