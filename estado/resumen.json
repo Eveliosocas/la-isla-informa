@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-23",
-  "estado": "publicado",
-  "preparado": "2026-12-23T20:00:29.338842+00:00",
-  "portada": "publicaciones/2026-12-23/resumen.png",
+  "fecha": "2026-12-24",
+  "estado": "preparado",
+  "preparado": "2026-12-24T20:00:04.481803+00:00",
+  "portada": "publicaciones/2026-12-24/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-23/de9f1e044c.png",
-    "publicaciones/2026-12-23/abd74912b6.png",
-    "publicaciones/2026-12-23/624f6cb1f3.png",
-    "publicaciones/2026-12-23/aemete0a3262d.png",
-    "publicaciones/2026-12-23/41f62e2f11.png"
+    "publicaciones/2026-12-24/fa918e8228.png",
+    "publicaciones/2026-12-24/bf32be9348.png",
+    "publicaciones/2026-12-24/09f9968274.png",
+    "publicaciones/2026-12-24/368cce4ec7.png",
+    "publicaciones/2026-12-23/b5007395cb.png"
   ],
   "titulares": [
-    "Intervienen 63,5 kilos de cocaína en un horno de pizzas en Lanzarote",
-    "La exposición ‘Reyes del Mundo’ llega a Gran Canaria",
-    "Tortugas liberadas en Cofete recorren más de 800 km en dos semanas",
-    "Aviso naranja por viento en El Hierro",
-    "Meliá abrirá su primer hotel en La Gomera con Sand & Sea Resorts"
-  ],
-  "instagram_id": "18342491326263358",
-  "facebook_id": "1390198787520133_122111462475575456"
+    "Avisos de la Aemet por calima y viento fuerte en Canarias en Navidad",
+    "Un hombre de 29 años, crítico tras chocar contra un muro en El Hierro",
+    "Alerta por viento en El Hierro y prealerta en el resto de Canarias",
+    "La calima obliga a desviar al menos 18 vuelos en Lanzarote",
+    "Detenido un pasajero en Gran Canaria con más de medio kilo de droga"
+  ]
 }
