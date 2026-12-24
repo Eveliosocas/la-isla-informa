@@ -8904,7 +8904,7 @@
     "imagen": "publicaciones/2026-12-24/33e7028571.png",
     "historia": "publicaciones/2026-12-24/33e7028571-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/sanidad-recomienda-extremar-precauciones-calima-canarias_1_13757156.html",
       "https://www.eldiario.es/canariasahora/tiempo-canarias/canarias-prealerta-entrada-significativa-calima-jueves_1_13756331.html",
@@ -8915,12 +8915,15 @@
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjFUd1hqZ3hzcmQzWXozX09kZUZGX2t2b3o3akplNGZOdm9fV1I2ek9HVmgtbVN4dEhoT2ROQ2tseVVyVXlaUHNlZ1dmWG5lUnJuQjZQeWFETFd4UzFrY2ptWk9wd2pQVzM5MjgtOU4yR002clFIWTcyV2pKSE9pYXV0dXEtU1AzM3ozYW9kWndMcGg5Mmo4NHJWVkpTZVNWdDZRbmNMZkNsN0NEWl9Mb0lsd25WbUF0bWxiSzNkampTd9IBxwFBVV95cUxOTk9zOUlwQ3hRdHl2NGlFaGpjS1RFWnVBWEZzZ0FVUjZoTTJfbFJ6a1dELW9PMlQyTHVrZ3J5b01UMHZFVl9ORHR0QXFDWHJBZFBpYzVIc053ZlZvRms1dW1Yc3ZJa2NMYXpNazdObE9FeG9CN0JTQk95UkljZ0ZjSUpoT0lRX2FZTXJnUldWZjBNMGN1bkdUaXVXTDN4RjZQVG5YaE1SazBRSEJTWWctSExRVEtzT0tKdlg4UVprVGxJU2VZZ1Vv?oc=5",
       "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wTTdsaGpEWHRsVGliYjg1cEx3dEVfVWZfVVA2c25tVDBVSUZPVzJBZkM3SU1uYXhfb3p3b1VQU212TFctZlBqS1VhY2xyNGxRZmFkQV9vN1BDUm9yWnFtcGxsVVVOM21TZzFYdFFVOWU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1327,
     "propuesta": "2026-12-24T13:03:27.138813+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-24T13:03:27.138836+00:00"
+    "aprobada": "2026-12-24T13:03:27.138836+00:00",
+    "publicada": "2026-12-24T13:03:46.527297+00:00",
+    "instagram_id": "18135757744865096",
+    "facebook_id": "122111721723575456"
   },
   "c534e485ca": {
     "publicable": true,
