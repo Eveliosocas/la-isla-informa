@@ -8612,7 +8612,7 @@
     "imagen": "publicaciones/2026-12-24/bf32be9348.png",
     "historia": "publicaciones/2026-12-24/bf32be9348-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/joven-anos-estado-critico-tras-chocar-muro-20261224115646-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/accidente-critico-muro-el-hierro/",
@@ -8639,12 +8639,15 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNME1TTzJ1cW1wRXdLenJBN0lFeElkMDJxdGxUcS1selQxNF8tY2FkWF9GSGRYd0VfNUotUlp1NWVENUtyV3d2VXo2b0M3cXE1VjNiaEhJN0RWaGhiWTdjWXFRVF9ZYlRaNkF1eTJQRlJ1M25DY1NEbzZxS3VBNUFkUUhnYWNfODd4RnlzR3paR3h5cHFzdFFhc2NQQVZNSG5DbTcwOUVqZWRwTG5uT0pzVWJHdzNQdV9VTzVIS1ZlVGQtOWRlS3RlSkViQUl3ZFhzWnEzOWdVWmFocy00NUE?oc=5",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLUFteERzWG5Ka2JISjhFLTd0ajZvTkFiWmdFVm1tSjdtQUlyQkNkdWNlRXhIVHdtQ1RxMjhER2dGUUVHbWgyLUt2M2s2RjdfX3hUdEU0T2x2Z2lYeXkwMUF0UGxtSmcyYzdoTGpEbXVhNFJNMEYxSEZBQWR1M1BUSDNzdEVuMUVaZm9CUWtEZmMxdVhQdUY4NG9aVGY3NFRncE5xY0x2bXM4NlZaSWw4S05GYV9hUXJic3ZoaUM4ZGR6cTEwZkE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1325,
     "propuesta": "2026-12-24T13:03:25.608767+00:00",
     "puntuacion": 58.0,
-    "aprobada": "2026-12-24T13:03:25.608789+00:00"
+    "aprobada": "2026-12-24T13:03:25.608789+00:00",
+    "instagram_id": "17950349541390978",
+    "publicada": "2026-12-24T13:34:52.108257+00:00",
+    "facebook_id": "1752549966514347"
   },
   "3ea664679e": {
     "publicable": true,
