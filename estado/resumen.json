@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-24",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-24T20:00:04.481803+00:00",
   "portada": "publicaciones/2026-12-24/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Alerta por viento en El Hierro y prealerta en el resto de Canarias",
     "La calima obliga a desviar al menos 18 vuelos en Lanzarote",
     "Detenido un pasajero en Gran Canaria con más de medio kilo de droga"
-  ]
+  ],
+  "instagram_id": "18117513299241779",
+  "facebook_id": "1390198787520133_122111833995575456"
 }
