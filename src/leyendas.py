@@ -235,13 +235,21 @@ def main() -> None:
         with tempfile.TemporaryDirectory() as tmp:
             video = Path(tmp) / f"{leyenda['id']}.mp4"
             musica = crear_video(leyenda, video, [p.get("musica") for p in estado["publicadas"][-4:]])
-            ig_id = instagram.publicar_reel(video, pie(leyenda, "instagram"))
-            fb_id = None
+            ig_id = fb_id = None
+            fallos = []
             try:
+                ig_id = instagram.publicar_reel(video, pie(leyenda, "instagram"))
+            except Exception as error:
+                fallos.append(f"Instagram: {error}")
+            try:  # Facebook va aparte: si Instagram falla, la leyenda sale al menos ahí
                 if facebook.activo():
                     fb_id = facebook.publicar_video(video, pie(leyenda, "facebook"))
             except Exception as error:
-                print(f"No se pudo publicar la leyenda en Facebook: {error}")
+                fallos.append(f"Facebook: {error}")
+            if fallos:
+                print("No se pudo publicar la leyenda en " + "; ".join(fallos))
+            if not ig_id and not fb_id:
+                raise RuntimeError("; ".join(fallos) or "no hay ninguna red activa")
     except Exception as error:
         print(f"No se pudo hacer el Reel de la leyenda «{leyenda['titulo']}»: {error}")
         if estado["intentos"][hoy] >= MAX_INTENTOS:
@@ -250,7 +258,8 @@ def main() -> None:
     estado["publicadas"].append({"id": leyenda["id"], "fecha": hoy, "publicada": ahora().isoformat(),
                                  "instagram_id": ig_id, "facebook_id": fb_id, "musica": musica})
     guardar_json("leyendas.json", estado)
-    telegram.avisar(f"📜 Publicado el Reel de la leyenda «{leyenda['titulo']}»" + (" en Instagram y Facebook." if fb_id else " en Instagram."))
+    redes = " y ".join(r for r, i in (("Instagram", ig_id), ("Facebook", fb_id)) if i)
+    telegram.avisar(f"📜 Publicado el Reel de la leyenda «{leyenda['titulo']}» en {redes}." + ("" if not fallos else f"\n⚠️ {'; '.join(fallos)}"))
     print(f"Publicada la leyenda: {leyenda['titulo']}")
 
 
