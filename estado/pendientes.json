@@ -7656,7 +7656,7 @@
     "imagen": "publicaciones/2026-12-23/8b52c0a7de.png",
     "historia": "publicaciones/2026-12-23/8b52c0a7de-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/politica/cabildo-tenerife-gobierno-canario-convenio-invertir-infraestructuras-turisticas_1_13756843.html",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQamxrY3pvQVJ3SFhMakJwWVA2SFVvMGxsTk0tS1o3SzZyWE9qdUJiY094SV94bnhoRUVhU2tyeFBkajM2a3dEdmo5MnQxaTJINko3WFVGcXF0YzRCLXFfZzNLOFpyRnQycDhwS0JNMmlGUWJHYk95VlpjdWpJZTlFNklDSmVEWnFLOVlzRjUyTC1aT2pVdXc5Y3AtQTlQdlJ4MWNKUnZMQTIzZzhKTTRLNFdZRFgzaHdsbUJ5R1NBTV9LRVBvRldfSzBKZ2lBYXlKU0IwY2s1WklYY3M?oc=5",
@@ -7668,12 +7668,15 @@
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQamxrY3pvQVJ3SFhMakJwWVA2SFVvMGxsTk0tS1o3SzZyWE9qdUJiY094SV94bnhoRUVhU2tyeFBkajM2a3dEdmo5MnQxaTJINko3WFVGcXF0YzRCLXFfZzNLOFpyRnQycDhwS0JNMmlGUWJHYk95VlpjdWpJZTlFNklDSmVEWnFLOVlzRjUyTC1aT2pVdXc5Y3AtQTlQdlJ4MWNKUnZMQTIzZzhKTTRLNFdZRFgzaHdsbUJ5R1NBTV9LRVBvRldfSzBKZ2lBYXlKU0IwY2s1WklYY3M?oc=5",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzhLNDNEa3lPS2t6cmhpeWpxVVdiNURxNGREcW5IRzlTM3hvSmF1Q3NTck1pV0x4Y2Y5T3EwbHBUYzUzUnJqbHNRLXRRY2c3RzRWOXRhMlhNR0E4eGJSTHE0a0V4Nk15dGlMSDJjWTUzcWxUSG1oN1g5cF85cGo0NkpLaGlfMmxLczJPY1M2ZGpQR0NFaU9aVWNYTmIxOVhDSW5KWGRyZXU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1286,
     "propuesta": "2026-12-23T17:03:31.569382+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-23T17:03:31.569406+00:00"
+    "aprobada": "2026-12-23T17:03:31.569406+00:00",
+    "instagram_id": "17900454141504619",
+    "publicada": "2026-12-24T16:49:40.408725+00:00",
+    "facebook_id": "1567549095226542"
   },
   "aemete0a3262d": {
     "publicable": true,
