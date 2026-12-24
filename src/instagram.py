@@ -41,8 +41,9 @@ def _comprobar(respuesta: requests.Response) -> dict:
     return datos
 
 
-def _esperar(contenedor: str, token: str, intentos: int = 40) -> None:
+def _esperar(contenedor: str, token: str, intentos: int = 40, pausa: float = 6) -> None:
     """Instagram procesa la imagen o el vídeo; esperamos a que esté listo."""
+    estado: dict = {}
     for _ in range(intentos):
         estado = _comprobar(requests.get(
             f"{base()}/{contenedor}",
@@ -53,12 +54,12 @@ def _esperar(contenedor: str, token: str, intentos: int = 40) -> None:
             return
         if estado.get("status_code") == "ERROR":
             raise RuntimeError(f"Instagram no pudo procesar el archivo: {estado.get('status')}")
-        time.sleep(6)
-    raise RuntimeError("Instagram tardó demasiado en procesar el archivo.")
+        time.sleep(pausa)
+    raise RuntimeError(f"Instagram tardó demasiado en procesar el archivo (último estado: {estado.get('status_code')}).")
 
 
-def _publicar(contenedor: str, token: str, usuario: str) -> str:
-    _esperar(contenedor, token)
+def _publicar(contenedor: str, token: str, usuario: str, espera: tuple[int, float] = (40, 6)) -> str:
+    _esperar(contenedor, token, *espera)
     return _comprobar(requests.post(
         f"{base()}/{usuario}/media_publish",
         data={"creation_id": contenedor, "access_token": token},
@@ -128,7 +129,8 @@ def publicar_reel(video: Path, texto: str) -> str:
         data=datos,
         timeout=300,
     ))
-    return _publicar(contenedor, token, usuario)
+    # Un Reel largo (las leyendas duran ~2 min) puede tardar más de 4 minutos en procesarse: hasta 15 min.
+    return _publicar(contenedor, token, usuario, espera=(90, 10))
 
 
 def mostrar_cuentas() -> None:
