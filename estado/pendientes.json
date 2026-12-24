@@ -7571,7 +7571,7 @@
     "imagen": "publicaciones/2026-12-23/d34269e342.png",
     "historia": "publicaciones/2026-12-23/d34269e342-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-sella-con-caixabank-y-cajasiete-un-acuerdo-para-la-primera-vivienda-con-la-hipoteca-joven/",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWGlPZ3FGeDNrVGlQOFVzX2FyaGxzWnlVOTlwRVNQOFUxdElESnZuakc4WWtieGxYanc2cC1sRmNHcWdCVXNSeGdpSHRIZUxNY1d0UjRqcHppTTFxbDN5VjlDODN0VVRwUno1OFVIZlBVNzkxd0RIZ05ZZTYxeWtSTDNXOWVyYTFEMERwN1ZB?oc=5",
@@ -7586,12 +7586,15 @@
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ0tHTGY3cGdULVJ6NHBJN29IRVJVVzVWLWhlaHNSd1RuYU1GQmoyWkFiZ09jUTRtcVJoN0VXRWdaM29qVmlNWEx5M0hSYkZzb3hrRHFMaXN3OVJFWW5aZlpKLWt4Rkt0dWFzbURWN1gwUHFEOFRlWGdvUU9GTmNqak13?oc=5",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRnJIMGI0ekdOcWtmdXlvS0E1amxpalkxTENvYndOX3FndWRYZEpScGNObGZ5V3d0UkZJNXZXVmpnM0ZoNGp6R2tnR0J5bEFEb3VKdWhGTy0wOTFNeGxWVmFUTExuOXdaWWV2S1VjcUZ2RTFyQjEtTExxcTJyZVBmYXMxUllkOXU1MmdNTTF1dlY2bFdBTjQ4S2w5enZGZlZrU2VHOElITC1kQ0p3SERra0VpNEZsQ2paOWdVb0kteGVFVDlOYko4Y0pWb0h2cnN0Yy1oM2UwdWNyemxfODVXY3pR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1284,
     "propuesta": "2026-12-23T17:03:28.476466+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-23T17:03:28.476488+00:00"
+    "aprobada": "2026-12-23T17:03:28.476488+00:00",
+    "instagram_id": "17982068982165629",
+    "publicada": "2026-12-24T15:43:27.475654+00:00",
+    "facebook_id": "3887543644731002"
   },
   "8c3f414c10": {
     "publicable": true,
