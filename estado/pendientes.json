@@ -7625,7 +7625,7 @@
     "imagen": "publicaciones/2026-12-23/8ca26f2b0b.png",
     "historia": "publicaciones/2026-12-23/8ca26f2b0b-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDlsNDVjVUJkT1Q4WW9LdTltUEtNQ1h1dTJKcDJTUU5ZTzNNdXl5eXR4QUl6U3pNeFV0QjBLVzhybnpMUXo0NlhJblhpcDJlcVo4MndtalNWc1RHVUdMRjl2T3R5cm9TNjBUc2wzNGNpZUhOY1UzVlNORjhONnBELThrQk1LcGU3S01LQ1Q3cHhXcF9ZUUVxQ2dodGJPOVpyMGEwR1hUSVhGOEplcjczbE1WS0NRMjdFcHViUTNNcGpSVXlVMmRmdVJR?oc=5",
       "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNFJGYzlPb0I4OFh4UVNBVWQxWGRUZTRFel9Sb01Sd1dGYk41bDZxaVB1bW9BbVFwRmx6RXpzX2I4Wk5xNkVEd1JSV1NrMEpJbld6UUxmMG5vUElQMGlOTEdoYlNLWWo4cUVNYklBQk9EaHlfcENyRTUwSE5rYjFFTG1WY0dKUEdicmpzbVQ1eTgxaU5qY0dFN2tmeGcwaEVZQXlyaXRnQTk2UVU4bGlfZlZ6ZG9UaTlVWk1raXlrN0U1YTY0UGNGX2VISUFyUmFUcFJmVGt4VEdxWS1fRlJBQ1BpY3l2cm5ENk9lTzl2c1Q?oc=5",
@@ -7641,12 +7641,15 @@
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDlsNDVjVUJkT1Q4WW9LdTltUEtNQ1h1dTJKcDJTUU5ZTzNNdXl5eXR4QUl6U3pNeFV0QjBLVzhybnpMUXo0NlhJblhpcDJlcVo4MndtalNWc1RHVUdMRjl2T3R5cm9TNjBUc2wzNGNpZUhOY1UzVlNORjhONnBELThrQk1LcGU3S01LQ1Q3cHhXcF9ZUUVxQ2dodGJPOVpyMGEwR1hUSVhGOEplcjczbE1WS0NRMjdFcHViUTNNcGpSVXlVMmRmdVJR?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3JqcVBIdFZWT2lodkFzeURQRGwxY3pIdXNrX3BlbVRHNHBoeFA4WHRmdTFOdVhFemhlUk1xTVNlamlJcnpZb1pnY2dOekljMzQxVzNOYVZCeS1nWXdIY2dZdUg5YVo1NlRsTWhwTmdsQWsxNW5fcjFuRXVzczVSSnVoM1dpOEJCMDEzX05sX3VGX0JBRlBSRkhXTGlOT2xCOWU3VUNsOWNmZkNPZVJGZHZnUU9HUFdNbnBPOHdIN3FMZkFtRVcwbg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1271,
     "propuesta": "2026-12-23T15:03:01.325936+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-23T15:03:01.325960+00:00"
+    "aprobada": "2026-12-23T15:03:01.325960+00:00",
+    "publicada": "2026-12-24T12:31:56.439464+00:00",
+    "instagram_id": "18346663504272623",
+    "facebook_id": "122111712867575456"
   },
   "1cbfc2dac7": {
     "publicable": true,
