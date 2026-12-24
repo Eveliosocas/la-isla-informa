@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-24",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-24T08:00:15.302622+00:00",
   "portada": "publicaciones/2026-12-24/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "El nuevo Fdcan destinará 164 millones a La Palma en diez años",
     "Canarias firma con CaixaBank y Cajasiete los acuerdos de la Hipoteca Joven",
     "El Cotillo recupera su punto de recarga rápida para coches eléctricos"
-  ]
+  ],
+  "instagram_id": "18197303095393704",
+  "facebook_id": "1390198787520133_122111643219575456"
 }

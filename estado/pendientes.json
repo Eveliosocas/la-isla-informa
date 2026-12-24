@@ -7723,7 +7723,7 @@
     "imagen": "publicaciones/2026-12-23/b5007395cb.png",
     "historia": "publicaciones/2026-12-23/b5007395cb-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sucesos/detenido-aeropuerto-gran-canaria-ocultar-drogas-equipaje-20261223111910-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/detenido-pasajero-gran-canaria-medio-kilo-drogas-sinteticas-polvo-mono-equipaje-mano_1_13756254.html",
@@ -7740,12 +7740,15 @@
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZjBFa1FENUNmODBkenJvZmpHX2x3SnpWSElvY3dtTDZZUTJNelFMb0tUako0VElXY0tTVGkwVHE5WnIwc1gwWVU5emJIT2p0NGJJbFRPaVF0U3pLdVBLWmZHVEZHS0E3LU9jTVljb0gwZ3NQZ1NPZGx1N0FWRXJxUTBoVWh3WWtVZ2pMeEQxREFkc09KaHo4Z1N2X2xXWXVIRUlqYnEwX1RCYlFEdXp0aHdqUFhlZXpHUXIwOWRWVXFnU0hvWkhfejFZMHBmOFZVMTQwbGxBMA?oc=5",
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFhaUEMtRVdIbGk3UE1reUswdUdxWW9xZG9LY09SdWMwUW81c3ZZNDY0R0QtZGhqanQ5X2dFYjFoZVBwQXc4U2VsTHl3SGJsOVU4NzhIaGVCT184Wm9HaTdZaElIdGc2clBfaGtxZkJuSmNkZzFMdkticU56cjhJM19vVXh2MmhPVEZTUnpGcDNqTHlTdHF6cnpxcE1kVTQxbGFIdS02V3VCM2xCZWxBdHRQUmVrSGFjZmJIV1QyNmRQUGV6R1V5ZWdDZXk4VUt5bjdDcGVGdjZhM3UzWnRj0gHkAUFVX3lxTE5lTlNyMllXRUdsd21QVGlJcVc3YVlWMzZjcm5qVmdNQ05WNFhVbU1KdUVXMDlRbzN4UlNPNlVOcnN2dWYyY2MzdXY0eEdialZDUTRXYzkyLXlrRFNORW1ZWS1DS2llLUNzX3RXUU9SM2lpLVFrTzJfZTBRejUzTUVKcWo5dWtiTC1IS1UwV2NaUjBsOFR4d1NvdHlvN0hFdUFlTE4wVWFrLTBPVUs4M0ZhLTJ2RnAtZ3ItUDBSWHlDT2N6Q1BYcFIyanFCZ1FKUjBzNWNWWkptWGFiQzlCTW5QVG1NZg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1261,
     "propuesta": "2026-12-23T13:01:56.880251+00:00",
     "puntuacion": 46.0,
-    "aprobada": "2026-12-23T13:01:56.880276+00:00"
+    "aprobada": "2026-12-23T13:01:56.880276+00:00",
+    "publicada": "2026-12-24T08:03:13.537022+00:00",
+    "instagram_id": "18082053692584853",
+    "facebook_id": "122111643681575456"
   },
   "8f6030cb1e": {
     "publicable": true,
