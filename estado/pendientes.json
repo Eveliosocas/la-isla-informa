@@ -7619,7 +7619,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1296,
     "propuesta": "2026-12-23T20:30:25.629691+00:00",
