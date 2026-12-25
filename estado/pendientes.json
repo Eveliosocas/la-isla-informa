@@ -7567,7 +7567,7 @@
     "imagen": "publicaciones/2026-12-24/5a136fb6b8.png",
     "historia": "publicaciones/2026-12-24/5a136fb6b8-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemtvQ1ZkUl9wUlRtUm5UNGhfUXhFaUZwcXQxNzNpSUFqOU5QZHVUY1BhTkt5QlNfYVpZNFZuT3NrMEREZnJaYzd3b21aQW52eUxlbnRMdXRCQU90Umc5bE5hZjBrbkJjSFVkcnJPRFZDRXNxR3BNRWF5Y3RQcUotQ3VwQnczVktLeVVuMWpiMWNTVmVXX3I3ZlliaGxNaWROSXJsOHB6ODVZRzZ3RTVCWU5jdWsxRGdOdFprak5wRTFzRWVmaEE?oc=5",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemtvQ1ZkUl9wUlRtUm5UNGhfUXhFaUZwcXQxNzNpSUFqOU5QZHVUY1BhTkt5QlNfYVpZNFZuT3NrMEREZnJaYzd3b21aQW52eUxlbnRMdXRCQU90Umc5bE5hZjBrbkJjSFVkcnJPRFZDRXNxR3BNRWF5Y3RQcUotQ3VwQnczVktLeVVuMWpiMWNTVmVXX3I3ZlliaGxNaWROSXJsOHB6ODVZRzZ3RTVCWU5jdWsxRGdOdFprak5wRTFzRWVmaEE?oc=5",
@@ -7578,12 +7578,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSjZ5bVVZRDduRGNSNFllVk44VzVFWnJSZnptX0RRdXd0b3ZVVU5ocXlqLWhwb01HS19BODNQV3RxNXlKQ3h5U1QxZktDVWRhUXlFanoxaE1ZWVZOZ1hRSFlESDJOY1FfWUpmV012Qlo3dTNWX1RyN2pZMlhzT1ZpM1dTdmdITDVWTi1BSzY0SFNrcjI0Q3EwRDZWU0RfZEtlUGg1WV8yNVBacjlkTHl2TjVzN3hnQWdiaGxucURlaw?oc=5",
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0xUY252ZFlFSklQTzN2QmZjeXFGbXlISHg4YXNKZ1V3dk56VE1zX1VIeVBiMjRwV2lGbnN2LWItZ25XZFF3UHVaYjFKZnpMQWxITlpVMm81V3M2MG9MekxfV29DcnNJNXRNSU9pb3dPQ0YyQUZKaGc3d3U5Vl80Q2tvN2VxSzZlSDlGQmcyaW1QTGQ0SkttT1lrZzNHeGdsY2hZYW5ONDF2UTM2MktaclI0a0FadGhpcXdBNHlMaGxORVdYS3oxTU42a0VfQW9hZ3Jr?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1314,
     "propuesta": "2026-12-24T11:04:05.102417+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-24T11:04:05.102439+00:00"
+    "aprobada": "2026-12-24T11:04:05.102439+00:00",
+    "instagram_id": "17922155370265937",
+    "publicada": "2026-12-25T10:58:11.982013+00:00",
+    "facebook_id": "1878052680002202"
   },
   "0564d1603a": {
     "publicable": true,
