@@ -7767,7 +7767,7 @@
     "imagen": "publicaciones/2026-12-24/c534e485ca.png",
     "historia": "publicaciones/2026-12-24/c534e485ca-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/roblox-elige-la-palma-star-island-como-primera-experiencia-de-un-destino-europeo-en-su-hub-educativo/",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcTI2Z1JBNHdLRjBpeHFVa2JJQVdTeFFaYUJyYTVMMVlUWEJ2VDFHMFVwZ0llVDJ0anVSc1ZIWEc0SERNSzd2bXhaYUtHTGg1UEFqM3FmczQwTkhYVWtDUDhOeC1TajRibW9CUlBiY2luLVlmc2pmMWlqbVdEUUgtMEsxV3JBbzI3M0NEbXlhcjdRQVlJcDk5cnlXbE1XWTBsb043RC1jdm1RQXlwUWJyMUxiQkU0OHEwR2c?oc=5",
@@ -7777,12 +7777,15 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmJteDFzMGUwTFd2SlFCSFBDeUZjREFjVmFVcVZfR01qZUZFSElEZTlaOUxwdjBaclFVUko4bFdLTDhOSTloYzluby1rSkFtQ2xqYS1RQXJhcDUxRFlvSmlDdzdMQ0hkeGZXQjMyeVNyRUFZd0o4Mkd4bjlEUGdjV0lmeF9FOFQ5QUs0ak5Ra2UwZE5EcXpBcGVwbzRFY0hjSmsyRnByZlhzSC1rSmtZOUxSTjJ2ajhnZi1DUWVvLUNNZVJqTEkwdTN6VQ?oc=5",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUE3VWZXS2RGZGJfV2p4QWRNcjRjQU5VZnkzSjg2RzJoWm9id1VDVlVkM0xBZ1BscnBVcFo2bmY0STFteHRYQ0dzUnE5ZjBDSnRORzVRNXVKYjVOLVFrNEFUc2dSVjJZSTJQMU5rMlZ2dzNJSXh3VkJXN0Rud0hNb3JtNW9oTjRxcHdWWXNFeThsX0UzYXRnWmVfMnNTVzVCTjFJSWZ3UXVRc21sYW9NbGEyRW4?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1328,
     "propuesta": "2026-12-24T13:03:27.957657+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-24T13:03:27.957679+00:00"
+    "aprobada": "2026-12-24T13:03:27.957679+00:00",
+    "instagram_id": "18154402816559549",
+    "publicada": "2026-12-25T11:45:09.717648+00:00",
+    "facebook_id": "4694816107422031"
   },
   "82fcfbcfd9": {
     "publicable": true,
