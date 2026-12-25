@@ -7982,7 +7982,7 @@
     "imagen": "publicaciones/2026-12-24/903fffdedc.png",
     "historia": "publicaciones/2026-12-24/903fffdedc-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/mujer-herida-caida-poste-tendido-electrico-lanzarote_1_13758505.html",
       "https://www3.gobiernodecanarias.org/noticias/una-mujer-en-estado-critico-tras-la-caida-de-un-poste-en-la-via-publica-en-lanzarote/",
@@ -7992,12 +7992,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTYxVE44LVhYRkNSS3BRZG5Fb0JaZGlud3lzaWp2ZUYyWEpaRWMzc1VzLUE5OGlmUW9lNUtsSWpMMEVfRDlBOWlYZnpUMG92el9SSlkwQjdrOFVZUmZuc2xlVXNtNldzazdzOXhfUFlXLWx5R0s3TTNUOHozQW9xaHlkZVlOMGtaOTBvZ0xaUFZWRUF3b0NmSGtIRU00d2hGM2drTXd2MW51VlRxOWt6NDRoWmFoSzdza2JTZ1Vwb9IBxAFBVV95cUxQTVZWTjFVckJmX016cXhReDFMeUhUVk9DWHV5VFBOWjBUdEVmbHRDY2gwSjF1ZXBnTHNORXN6MnVkNVZjcExIRDluY2U4Y3BCRE0yS0hCNmI5Sk96Nlo3bERiWFZMZVBocmFvS1kxSUo1WUVpWU9vQVhvRnQ2Y2owZjhUREtVSFo4ZHhEemJfSjAzX0ZPVzRXbHdYMnEwVFRRX2hFanJ6ZEF5ZHFmVDJLS255MTFydnNNZGtWSmFUT3VtTUZH?oc=5",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOajZvYi1oNkQ1a1haa0IwQzdxRFJBd09ZRlE3SmtESHk1QmRON01oWDREWHdHMVpaT1JVZzdDNk9oa0lIRHhIX0ZwQmM2RGpaSHR2RGxlZUF4NVEzTU5RMzVqUWZFWnNJY01GYkxvNWIzUXJQQW1aVjFuODlZZ2g3Mm9OVXJza1k3cFk2RElhX09LdjVIUDMzNUNBQW50cjhocjBOUVk5SzXSAa4BQVVfeXFMUFlndlQtVG90dUo1dXJDTlVTcC05NXpMMkE5a0xKcC1aSlJaX0NxX1NTVWNMaTV6bk52WlNySXpBOGVlRWVadVA4WU9nSmwtNE1yLXNWMU9uVjVleHE5a190eTVJd2ZpS3g5WE1NTGlhRzdGTDVTb3EyeWp5TDZzQVhvRE54QmttOHpXakQ5Y0puVmNhWDVVN21iMFZqVkZZSU90NURhenQ2QnczM2xB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1337,
     "propuesta": "2026-12-24T15:03:37.636259+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-24T15:03:37.636284+00:00"
+    "aprobada": "2026-12-24T15:03:37.636284+00:00",
+    "instagram_id": "18027567377951748",
+    "publicada": "2026-12-25T12:32:06.518819+00:00",
+    "facebook_id": "30300545782887041"
   },
   "74fe037f92": {
     "publicable": true,
