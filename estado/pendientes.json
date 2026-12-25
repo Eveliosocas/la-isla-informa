@@ -8641,7 +8641,7 @@
     "imagen": "publicaciones/2026-12-25/8e59924eb8.png",
     "historia": "publicaciones/2026-12-25/8e59924eb8-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/calima-lanzarote-vuelos-desviados-nochebuena/",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1M2WF9qZkFHUWl4cXo0M1gwVUpBbE5HS29zUUo3eWl4YVY3bU1iaXFQZ2lPNk1KOVZRM09tb1hJYkd1M1B4OVE5UjRhR25WZkpub1B6RU9iY1dia2xmZkVaMUsxU0tJUExYdlhWdzEyMnQzM3VlTXNoNmNZWC1vYTlSUQ?oc=5",
@@ -8660,12 +8660,15 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcFEyV1NtdUFxX09BODlJNmlnbVZXQmI2NHFMMEw3dlQ0N1BjOURGTUlIMDAyMzVVTlotc3FyV1RLbGgzQUlBOWs0ZGdjSHJmVWEzeEttOWxCQmljYmQ5TGhoc2NwNklIOC1aTzZuT3BpV1k4RThlakd3c3UyYnNyQTBUY2k0WS1GR2Y2TFNzZEFqdGNzbWRkeUE2bFpGdXp6NGlwV3hEYWNqUFR0Nk1oYy1SWkhKc1hONTNVLW9Lb3pyUTM5THp1VnY2RQ?oc=5",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGUxQnRkUDZzUzYzVmRJdDJBZVlnUW9DdDJPb0pQUUZkdmZoZlFKYUZwRDVOQkhkb19rcExCbnFXU29oLXJDMGRJSkRpejJrVkFoVDFRUlpvNlltSlBNdmswUDVGbzY0ZkpxRXdyc3MtZ0MtMzdabVJ4OFM2YXE2Vk9ua0c5cWF0WE5peURUNTA4QkRI0gGaAUFVX3lxTE5pVDVfWkRTM0VVTWhMVnJTaWlBcXEwN1psZXVEWVVqbVpaY0E1M2QtMHZPSDhmZ3dLNm4tTXdsY1hlTXB3dE5icjV1V1V4WXg0NlBfb2RzSmt5MDNuS05iN2ZkNVB1SDd1SkQxc3QtTmZOM0lCTjZabkVONnlQTkZHVG9wSXF4RUJRV3RWR3UyREE0elJKVzBKRWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1357,
     "propuesta": "2026-12-25T07:02:47.338974+00:00",
     "puntuacion": 40.0,
-    "aprobada": "2026-12-25T07:02:47.338995+00:00"
+    "aprobada": "2026-12-25T07:02:47.338995+00:00",
+    "publicada": "2026-12-25T08:04:41.036764+00:00",
+    "instagram_id": "18141470920776638",
+    "facebook_id": "122112005877575456"
   },
   "4d4cf31776": {
     "publicable": true,

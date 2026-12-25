@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-25T08:00:28.814786+00:00",
   "portada": "publicaciones/2026-12-25/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Avisos por calima y viento en todas las islas de Canarias en Navidad",
     "Herido grave un motorista de 54 años tras caer en la GC-1 en Arinaga",
     "Aviso amarillo por calima en Fuerteventura y Lanzarote"
-  ]
+  ],
+  "instagram_id": "18113152976361652",
+  "facebook_id": "1390198787520133_122112005361575456"
 }
