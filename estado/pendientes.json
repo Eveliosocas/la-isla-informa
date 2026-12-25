@@ -9087,5 +9087,41 @@
     "propuesta": "2026-12-25T11:02:40.051315+00:00",
     "puntuacion": 16.5,
     "aprobada": "2026-12-25T11:02:40.051334+00:00"
+  },
+  "aemetb16ee3d9": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por viento en La Palma",
+    "resumen": "AEMET activa el aviso amarillo por viento (vientos) el domingo 27 de 00:00 a las 05:59.",
+    "isla": "La Palma",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por viento (vientos) el domingo 27 de 00:00 a las 05:59. Zonas afectadas: Cumbres de La Palma. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "LaPalma",
+      "AEMET",
+      "Viento",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-25/aemetb16ee3d9.png",
+    "historia": "publicaciones/2026-12-25/aemetb16ee3d9-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1401,
+    "propuesta": "2026-12-25T12:29:56.346034+00:00",
+    "aprobada": "2026-12-25T12:29:56.346046+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2026-12-27T05:59:00+00:00"
   }
 }

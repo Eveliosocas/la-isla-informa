@@ -194,7 +194,14 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-25T15:59:00+00:00"
+    },
+    "vientos|202612270000|202612270559": {
+      "rango": 0,
+      "zonas": [
+        "Cumbres de La Palma"
+      ],
+      "fin": "2026-12-27T05:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-25T11:59:22.277153+00:00"
+  "ultima_comprobacion": "2026-12-25T12:29:53.180127+00:00"
 }
