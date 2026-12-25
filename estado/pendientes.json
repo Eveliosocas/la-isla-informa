@@ -7806,7 +7806,7 @@
     "imagen": "publicaciones/2026-12-24/82fcfbcfd9.png",
     "historia": "publicaciones/2026-12-24/82fcfbcfd9-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/politica/canarias-supera-300000-migrantes-llegados-pateras-cayucos-20261224104113-nt.html",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNXZ0RDJVWF93NnBzQklYY2Q4UlVhUkFPcENzOGpjbEFmeDl2Ykt1d2xFYUxJZUlWNDNNd0NMN25zUmtacmg2V3J0M000cGVYVDRsNTV1aXhsd0FIUVh3NGJvTUpDMXR6OFExdUhwRVB6Z0dVdUY3X3o4ZTJqWHF6QThhOVNEaXU5R3E3c2tkUmpxd3JUYkx2bzNaTWU0R192Q1ZpeF80WDVLMVZJV2d2ZllWY2FGTmdYU2tYVzFlQTdBeWJtTmxEM19fVWxod1dwLVZ0MGZUbGsyQU9WcGlzX0ZhNzFZRFJsVVhR?oc=5",
@@ -7819,12 +7819,15 @@
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXzRxV21VaE9IemZLdG9RbHlGRDJqZXlhbk9yTFJFamVleEd5Y2N2VDlDQWhnRV9VUDBseU52R2g0cHdVdjdKWjhxMjhwdnRyRDYxSXJSaGg3LVJrSmMtVXQ1SFZZYzd2R2ZJendGdFhmVHBWV1oteTV3alAwQkczOVlJNTR4MnJIUnRBY0x3aDliQW5HMTdjcFRaU1hqbENEblRHZVMzNkhObWZzd3pSVzRXQWF4X0pqY3A4YWRGU2ZkT3JFODZmOWpCS2VLRTZVbnBjQTAwZWRjaFBmU281OA?oc=5",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVNSbVNEZE9lV0ZVTkJXRVpmdWtXMHpkU2ZycUsySmRkVlJ1ZWZCSTNyX0tZc0RQNmhCQTRSZHZFcmFMMTBQU0Y4OGhtV2NuTEloN195R3h2MXROR254TmhWc3lwR1hpRUgtc05Jb1g0WmVtSVNlck16QkswTjNzcXdiUTdBRzJwc0Vhdy1R?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1329,
     "propuesta": "2026-12-24T13:03:28.806917+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-24T13:03:28.806938+00:00"
+    "aprobada": "2026-12-24T13:03:28.806938+00:00",
+    "publicada": "2026-12-25T12:15:31.894871+00:00",
+    "instagram_id": "18022732113002350",
+    "facebook_id": "122112166893575456"
   },
   "09f9968274": {
     "publicable": true,
