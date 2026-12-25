@@ -8050,7 +8050,7 @@
     "imagen": "publicaciones/2026-12-25/ac9fe7eaea.png",
     "historia": "publicaciones/2026-12-25/ac9fe7eaea-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/cultura/museo-bellas-artes-gran-canaria-luz-dialogar-goya-millares-mubea-entrada-gratis_1_13758514.html",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLTNRWmE2MkNseHEya3kzaUp6emREOWZEcTFMYmFtdzUtMDZEQkpaWld5d1dqVVozQ012ZTlZajFITVk0Ym5iSmNleDd2cnNKczBxbVF3X3NHU0FpSF9yUnNpenBCcFZ4M3JVN3o5ZXdjQlRwczBuZEpPUElzdHRrdlJ4V2VTX091bExtenVUT0dZeHRib3ljQlExUnRoYkQ2dnR4Rmp2Q3NnWFNHWFZiQVlwQjNuWG5RelZZaFV1VXdLRkI2YWVrWHJyRUozWkZBWHhSVkNGbVfSAd4BQVVfeXFMT1ozX2RVREFVdkhlWVl6SnAxNENNcVdobFNhbF9TQTREeGItT0xzaE1aUEl6UUpNR1J5OWhCZG1JZm9GakY2d01RSTJUb0tzMEVJRmVrNzlRZEhfem9ScEhqYk9JNGtIblhraTJtUWp0cUxGWFlvT3Y1UnlMWUlJeW9mM1NTdWZkRXliZm1STHdJMEVSekJGMnJTZFJjTXNDa3lwbDBBcnVfYnhGVC1relVNM2t3a0x4NF9qbFpESEdYd0pNNzdxa1ZXbUw0aUV0cElTTUJJdmREZE81cVpR?oc=5",
@@ -8061,12 +8061,15 @@
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLTRublAyWWZ6d3E5c1ZYVTJRd3VUQ0piMkF4Y002U1FidnlMTnpBTnNhLWZGMFYxdEhGRUpEcHpsUkhhNVlZd1VZd1dLWTRnb0FGZG5RYkZBLThxVG5tRTRYcE9fOGhVRURFelFKV0tmTG1VVGNELThmdmY5dWRBaHFOVUJ3R0UzYW5mUWRSNFE1VGtL?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTFxWHlzS3hTcVBEYW9rTlR0Vkw0T3J6TWhjaXl1ZlB2bm1DNDdXQk5Xa0kwOGk2Sk5qSzNrcUZtYW1ueU9fSkxEckNMRWxLeG9fQWVWcXJncFppd1ljc2tWc19rTHAtMWZPUzFJbTZaTFVncVhDUjBKbUFOeFhSRk5hYmJYQl9OcERwWGsxRk50dUxuLU1fVExObDY?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1361,
     "propuesta": "2026-12-25T07:02:51.245628+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-25T07:02:51.245648+00:00"
+    "aprobada": "2026-12-25T07:02:51.245648+00:00",
+    "instagram_id": "18065965082547079",
+    "publicada": "2026-12-25T15:32:47.048324+00:00",
+    "facebook_id": "1177099798550821"
   },
   "54245c22f3": {
     "publicable": true,
