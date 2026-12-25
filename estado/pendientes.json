@@ -7567,7 +7567,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1321,
     "propuesta": "2026-12-24T12:11:35.979580+00:00",
