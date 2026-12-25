@@ -8961,5 +8961,169 @@
     "propuesta": "2026-12-25T15:03:21.189537+00:00",
     "puntuacion": 24.5,
     "aprobada": "2026-12-25T15:03:21.189561+00:00"
+  },
+  "e7505588eb": {
+    "publicable": true,
+    "motivo": "Es una prealerta oficial declarada por el Gobierno de Canarias y confirmada por un medio, con interés directo para la población.",
+    "tipo": "ultima_hora",
+    "titular": "Prealerta por contaminación marina en San Bartolomé de Tirajana",
+    "resumen": "El Gobierno de Canarias ha declarado la prealerta por un episodio de contaminación marina en Gran Canaria desde las 16:30 horas de este viernes 25 de diciembre.",
+    "isla": "Gran Canaria",
+    "fuente_principal": "Gobierno de Canarias",
+    "texto_publicacion": "⚠️ La Dirección General de Emergencias del Gobierno de Canarias ha declarado la situación de prealerta por un episodio de contaminación marina en Gran Canaria a partir de las 16:30 horas de hoy, viernes 25 de diciembre de 2026. La medida se adopta en aplicación del Plan Territorial de Emergencia de Protección Civil de la Comunidad Autónoma de Canarias (PLATECA), en base a la información disponible. Según La Voz Canaria, la posible contaminación afecta a San Bartolomé de Tirajana.\n\nFuente: Gobierno de Canarias, La Voz Canaria",
+    "hashtags": [
+      "NoticiasCanarias",
+      "GranCanaria",
+      "SanBartolomeDeTirajana",
+      "Emergencias",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-25/e7505588eb.png",
+    "historia": "publicaciones/2026-12-25/e7505588eb-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-activa-el-plateca-en-prealerta-por-un-episodio-de-contaminacion-marina-en-gran-canaria-2/",
+      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTXJBNHVxcHQ2NG90VG1vVEdpRkRpTXd0bWk3ZXNqdEotcjJYT3RCaUhkUXBHNVllS0NqTHFkeXBfeTBZZ3BhblZKLWJQYmtINjNaNkpRV2RvMG9DYkVHUUJJRVNBUHZwYnE5M3BxR0tYMmkyNGJDTVp0Um5YQnRKV2MzUjgyT0FldmR4WjBZU3VndWFQeXJXRlBpNEE5NXJ1QXg3YkthZzV4VTJjM0htdE1nWlJPZmVHWlA0MFdZSXFnUnEyNFdWTkY2aWZNWmFxX29BTnBRbXZPVC1ybnUyc0hoYVZCY2VCd3BZbTJB?oc=5",
+      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTXJBNHVxcHQ2NG90VG1vVEdpRkRpTXd0bWk3ZXNqdEotcjJYT3RCaUhkUXBHNVllS0NqTHFkeXBfeTBZZ3BhblZKLWJQYmtINjNaNkpRV2RvMG9DYkVHUUJJRVNBUHZwYnE5M3BxR0tYMmkyNGJDTVp0Um5YQnRKV2MzUjgyT0FldmR4WjBZU3VndWFQeXJXRlBpNEE5NXJ1QXg3YkthZzV4VTJjM0htdE1nWlJPZmVHWlA0MFdZSXFnUnEyNFdWTkY2aWZNWmFxX29BTnBRbXZPVC1ybnUyc0hoYVZCY2VCd3BZbTJB?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": true,
+    "telegram_mensaje": 1423,
+    "propuesta": "2026-12-25T17:03:33.423079+00:00",
+    "puntuacion": 24.5,
+    "aprobada": "2026-12-25T17:03:33.423127+00:00"
+  },
+  "6eaa48fdac": {
+    "publicable": true,
+    "motivo": "Es una previsión meteorológica de interés general con avisos que afectan a Canarias, publicada por Europa Press y recogida por Infobae, aunque solo se dispone del titular, por lo que se evita detallar qué aviso corresponde a cada zona.",
+    "tipo": "noticia",
+    "titular": "Avisos en Canarias este sábado por calima, frío y oleaje",
+    "resumen": "El tiempo será estable este sábado, aunque habrá avisos en Canarias, Castilla y León y Cataluña por calima, frío y oleaje.",
+    "isla": "Canarias",
+    "fuente_principal": "Europa Press",
+    "texto_publicacion": "El tiempo será estable este sábado en general, aunque se mantienen avisos en Canarias, Castilla y León y Cataluña. Los fenómenos que motivan estos avisos son la calima, el frío y el oleaje. Si tienes previsto desplazarte o acudir a la costa, consulta la información oficial actualizada.\n\nFuente: Europa Press, Infobae",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Canarias",
+      "Canarias",
+      "Tiempo",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-25/6eaa48fdac.png",
+    "historia": "publicaciones/2026-12-25/6eaa48fdac-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT1RYM3pNZ25ZUEZyY1NXeEQzaTVXS0lwMW5iNHhjUWZueWMwYko4WWhNbzU4bHNLT1d3aVpuU2RZaEVucU5mODFaampGYXd4Ui1tR09DRjNVZU9mbW0wVk1uLWp1M1V0SjVaLWxCRTdPYmZJMGp0VURhLTFnSXpQQlhNZnNKdkhUSm9SY2ZzN2hxN21YY3pvWktZTC11d0pmRFFRb2N2dGZwY3RELUkwU2d2TldJY1ZzMmFyWEJwNVJGZWpOUHVwNXA0dS1vWDhUNjhvR2w0QzhXc0E?oc=5",
+      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT0ZsV3ZhRHBuakpNdXd0QXdrMUFrXzE3X2QtOHdwUDR3cEhiS29xYUdNZmhKVFFVVXYtU2plVkI2ZUh2Ml91N2JrZkZURGhNQlpfbWIzLTFUQ0hkbmNvYzB0eHdWOFdpSU56bWl0NGhXZEFzOEUwZ1M2cXVDSm04WGhaTE9fZzBNdFJ4ZHhSTzYwUDd6Ynd3amptaEZYMWRKUXRZU3RsMUNjSEpPd1BGcWtjSTBCTV9tRk9FOE5hRnBYSUpEZ0h2aEZkTlRCSDlGbFBBdlRlZUY5TzJtOFQ0S3hCMUdjaHhUdlHSAYQCQVVfeXFMT3piQ1JtRHd0LWZqMVFMel9JRnZuSUUtWWQ1SGlweDRlMTdnOUhOUzdmNFRyS1c0N1JOWXVKTEdyeHNjUEVvWUJJTldaY3FMMktBaUE2cDZQeUs2MzYtTGdySU56dEloNm1jVEllQmk0RHhXc3RPYVR2MV8xaVpMZV8wU0d3d1EzZTRna1g2b2V0S0ZDdmhzU28xYkZIbmszcG9tN2E1UFVWclo2TGptTHlMNFF2SW9DMmxtZEE0bVdXaFhDNV96TldkTy1KaUdwRTdjQnBFYXVSaWlvZXF2VjVWN0NXcnBUU0RnMm5jMklKaTJJaHVUNVYyYmZIeEphc0MxWTk?oc=5",
+      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT0ZsV3ZhRHBuakpNdXd0QXdrMUFrXzE3X2QtOHdwUDR3cEhiS29xYUdNZmhKVFFVVXYtU2plVkI2ZUh2Ml91N2JrZkZURGhNQlpfbWIzLTFUQ0hkbmNvYzB0eHdWOFdpSU56bWl0NGhXZEFzOEUwZ1M2cXVDSm04WGhaTE9fZzBNdFJ4ZHhSTzYwUDd6Ynd3amptaEZYMWRKUXRZU3RsMUNjSEpPd1BGcWtjSTBCTV9tRk9FOE5hRnBYSUpEZ0h2aEZkTlRCSDlGbFBBdlRlZUY5TzJtOFQ0S3hCMUdjaHhUdlHSAYQCQVVfeXFMT3piQ1JtRHd0LWZqMVFMel9JRnZuSUUtWWQ1SGlweDRlMTdnOUhOUzdmNFRyS1c0N1JOWXVKTEdyeHNjUEVvWUJJTldaY3FMMktBaUE2cDZQeUs2MzYtTGdySU56dEloNm1jVEllQmk0RHhXc3RPYVR2MV8xaVpMZV8wU0d3d1EzZTRna1g2b2V0S0ZDdmhzU28xYkZIbmszcG9tN2E1UFVWclo2TGptTHlMNFF2SW9DMmxtZEE0bVdXaFhDNV96TldkTy1KaUdwRTdjQnBFYXVSaWlvZXF2VjVWN0NXcnBUU0RnMm5jMklKaTJJaHVUNVYyYmZIeEphc0MxWTk?oc=5",
+      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT0ZsV3ZhRHBuakpNdXd0QXdrMUFrXzE3X2QtOHdwUDR3cEhiS29xYUdNZmhKVFFVVXYtU2plVkI2ZUh2Ml91N2JrZkZURGhNQlpfbWIzLTFUQ0hkbmNvYzB0eHdWOFdpSU56bWl0NGhXZEFzOEUwZ1M2cXVDSm04WGhaTE9fZzBNdFJ4ZHhSTzYwUDd6Ynd3amptaEZYMWRKUXRZU3RsMUNjSEpPd1BGcWtjSTBCTV9tRk9FOE5hRnBYSUpEZ0h2aEZkTlRCSDlGbFBBdlRlZUY5TzJtOFQ0S3hCMUdjaHhUdlHSAYQCQVVfeXFMT3piQ1JtRHd0LWZqMVFMel9JRnZuSUUtWWQ1SGlweDRlMTdnOUhOUzdmNFRyS1c0N1JOWXVKTEdyeHNjUEVvWUJJTldaY3FMMktBaUE2cDZQeUs2MzYtTGdySU56dEloNm1jVEllQmk0RHhXc3RPYVR2MV8xaVpMZV8wU0d3d1EzZTRna1g2b2V0S0ZDdmhzU28xYkZIbmszcG9tN2E1UFVWclo2TGptTHlMNFF2SW9DMmxtZEE0bVdXaFhDNV96TldkTy1KaUdwRTdjQnBFYXVSaWlvZXF2VjVWN0NXcnBUU0RnMm5jMklKaTJJaHVUNVYyYmZIeEphc0MxWTk?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1424,
+    "propuesta": "2026-12-25T17:03:34.174698+00:00",
+    "puntuacion": 24.0,
+    "aprobada": "2026-12-25T17:03:34.174723+00:00"
+  },
+  "ff098c8fca": {
+    "publicable": true,
+    "motivo": "Es un aviso de seguridad costera de interés para la población, respaldado por Diario de Avisos, sin contradicciones entre las piezas.",
+    "tipo": "ultima_hora",
+    "titular": "Cierran las playas de Radazul por el oleaje y Tenerife, en prealerta",
+    "resumen": "Las playas de Radazul, en Tenerife, se han cerrado por el fuerte oleaje. El litoral de la mitad sur de la isla está en prealerta por fenómenos costeros desde este viernes.",
+    "isla": "Tenerife",
+    "fuente_principal": "Diario de Avisos",
+    "texto_publicacion": "⚠️ Las playas de Radazul, en Tenerife, permanecen cerradas por el fuerte oleaje. El litoral de la mitad sur de la isla se encuentra en situación de prealerta por fenómenos costeros desde este viernes. Se recomienda seguir las indicaciones de las autoridades y evitar acercarse a zonas expuestas del litoral.\n\nFuente: Diario de Avisos",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Tenerife",
+      "Canarias",
+      "Oleaje",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-25/ff098c8fca.png",
+    "historia": "publicaciones/2026-12-25/ff098c8fca-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://diariodeavisos.elespanol.com/2026/12/cierre-playas-radazul-oleaje-navidad/",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbFVNd1BicGRMNTY4WjRhVDd2aWsyLWJUZVZ5SnpTRlZucjNuanpjZGJRNktPcm1RUTB4c25qVFQyRmZYM2t6bWgxT0l1X1l3bFVuU18xNzBiSDR1SWxZSWM3OC01M3FNZDZsZThySWJWbkNYa0ZWbVc1VUtxUVAxWkNnRTB3WkRGQmfSAY8BQVVfeXFMTk1ndEstTklTT1JvbmhWOFMxSF9ITnN3a3VmMm9vWW1tcFkwTDFrTEVSanVsQV9hQ1dZeVlGanNVTDZrZzVTcjY2MjFwQ2ZmN2E4TksyWkxhbHhwa09NTVVOLWUwaVVZNG11MFBiRmpMV3BrbE9nbVczS29YX3pNVXRwMVhXTkZhUVZEZXhNc3M?oc=5",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbFVNd1BicGRMNTY4WjRhVDd2aWsyLWJUZVZ5SnpTRlZucjNuanpjZGJRNktPcm1RUTB4c25qVFQyRmZYM2t6bWgxT0l1X1l3bFVuU18xNzBiSDR1SWxZSWM3OC01M3FNZDZsZThySWJWbkNYa0ZWbVc1VUtxUVAxWkNnRTB3WkRGQmfSAY8BQVVfeXFMTk1ndEstTklTT1JvbmhWOFMxSF9ITnN3a3VmMm9vWW1tcFkwTDFrTEVSanVsQV9hQ1dZeVlGanNVTDZrZzVTcjY2MjFwQ2ZmN2E4TksyWkxhbHhwa09NTVVOLWUwaVVZNG11MFBiRmpMV3BrbE9nbVczS29YX3pNVXRwMVhXTkZhUVZEZXhNc3M?oc=5",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbFVNd1BicGRMNTY4WjRhVDd2aWsyLWJUZVZ5SnpTRlZucjNuanpjZGJRNktPcm1RUTB4c25qVFQyRmZYM2t6bWgxT0l1X1l3bFVuU18xNzBiSDR1SWxZSWM3OC01M3FNZDZsZThySWJWbkNYa0ZWbVc1VUtxUVAxWkNnRTB3WkRGQmfSAY8BQVVfeXFMTk1ndEstTklTT1JvbmhWOFMxSF9ITnN3a3VmMm9vWW1tcFkwTDFrTEVSanVsQV9hQ1dZeVlGanNVTDZrZzVTcjY2MjFwQ2ZmN2E4TksyWkxhbHhwa09NTVVOLWUwaVVZNG11MFBiRmpMV3BrbE9nbVczS29YX3pNVXRwMVhXTkZhUVZEZXhNc3M?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1425,
+    "propuesta": "2026-12-25T17:03:34.999940+00:00",
+    "puntuacion": 23.0,
+    "aprobada": "2026-12-25T17:03:34.999965+00:00"
+  },
+  "18f08452de": {
+    "publicable": true,
+    "motivo": "El hecho lo recogen tres medios, coincide en los datos esenciales, procede de Salvamento Marítimo y tiene interés general por la prealerta por viento.",
+    "tipo": "noticia",
+    "titular": "Dos embarcaciones fondeadas acaban varadas en Canarias sin heridos",
+    "resumen": "Dos embarcaciones fondeadas en distintas zonas de la costa canaria vararon la noche del jueves y la mañana del viernes, con el archipiélago en prealerta por viento. No hubo heridos.",
+    "isla": "Canarias",
+    "fuente_principal": "Canarias Ahora",
+    "texto_publicacion": "Salvamento Marítimo ha informado de que, durante la noche de este jueves y la mañana de este viernes, dos embarcaciones fondeadas en diferentes zonas de las costas de Canarias han acabado varadas, con el archipiélago en prealerta por viento. A la primera se le rompieron las amarras y la segunda garreó hasta la costa. En ambas había personas a bordo, que se encuentran en buen estado. Salvamento Marítimo recuerda que la maniobra de fondeo del ancla «es delicada» porque debe garantizar que la embarcación no se desplace.\n\nFuente: Canarias Ahora, elDiario.es, Canarias en Pleno",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Canarias",
+      "Canarias",
+      "Sucesos",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-25/18f08452de.png",
+    "historia": "publicaciones/2026-12-25/18f08452de-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.eldiario.es/canariasahora/sociedad/embarcaciones-fondeadas-costas-canarias-terminan-varadas-danos-personales_1_13759363.html",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPek1pckF5WkRuUy1laGljNFpKTWswVmFHd0dGU2YzV3luX2xaRWxHenZOenZMaXdtUEwtUVl0d2ZpSGI5LXJkN0QxeFhjMS1rQUpicTNjZ0Q5c3hGc3JidEYwYlkyS1ZEdXRmQ0ZxdXFnYkIxejJIakRPVFZYbk4ySlRoTG1pYXNGZFVDQXlNMmlXZ09veW9kYzRRQnNZQ2oxMjl1bndIc3BIYUJMQjhWSVhLQ0tzRm5qNmpGcjVGbHV2SHhvbHlBNFQwczV2eC1kd1HSAdcBQVVfeXFMTUd3NnFKWERrWFBCWDFfVlRqeEtwMkJsX2F3SEI3LVNsdlZGRXhnd0ZYT3NoTVlUQ0JpMnQwaTlNaTM5ZFZnYnY3WHE1NTNZTkczSXRnY3pTT2E4Uy1makpWT0t4VkJhLXJ2clp4WXJDNUVlYkVLOVFwVlktd2ZZZExoN215ell0XzdwejJodm85ZzU1a0NGN1NmRWxRbE9EanZ6NzZOQllCeWxUMExkVXVjVmhleU1XZjRQa01xYkQ5d2J6SWxqeHNyQWtQYnQzVWE5OURvM0E?oc=5",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zd3FpVzBxZGNJZmFwWUFLVlVtMy1kZGpWTmQ3QWZQUzNpeWtGQlhMRElHUXJsdENFRTJJcEZLcGN1Ry1MeUhMNTVQYUlMZ0x0ZHlIYWlQdW5rXzdPV2RTNkVPNlg1bGhWZnRha3FjTlNqdjRwemJ4cV9R?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1426,
+    "propuesta": "2026-12-25T17:03:35.811012+00:00",
+    "puntuacion": 22.5,
+    "aprobada": "2026-12-25T17:03:35.811036+00:00"
+  },
+  "a7674f1f4d": {
+    "publicable": true,
+    "motivo": "Varios medios coinciden en la detención de dos personas y en la recuperación de 600.000 euros. Se omite la cuantía total del botín porque La Vanguardia habla de 800.000 euros y el resto de 600.000. El hecho ocurre en La Palma de Cervelló (Cataluña), no en la isla de La Palma.",
+    "tipo": "noticia",
+    "titular": "Dos detenidos por el atraco a un banco en La Palma de Cervelló",
+    "resumen": "Los Mossos han detenido a dos personas por el atraco a un banco en La Palma de Cervelló (Cataluña) y han recuperado 600.000 euros, según informaron este 25 de diciembre.",
+    "isla": "Cataluña",
+    "fuente_principal": "EL PAÍS",
+    "texto_publicacion": "Los Mossos han detenido a dos personas como presuntas autoras del atraco a una sucursal bancaria en La Palma de Cervelló, en Cataluña. Según publicaron varios medios este 25 de diciembre, los agentes han recuperado 600.000 euros. La localidad catalana no tiene relación con la isla canaria de La Palma. La investigación sigue abierta.\n\nFuente: EL PAÍS, El Periódico, El Caso, La Vanguardia, www.moncloa.com",
+    "hashtags": [
+      "NoticiasEspaña",
+      "Cataluña",
+      "LaPalmaDeCervello",
+      "Sucesos",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-25/a7674f1f4d.png",
+    "historia": "publicaciones/2026-12-25/a7674f1f4d-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVk9weWtwVUZON0Y1dHg5dWFiZVZnek15VExSNF9jLXlZT0FwU3ZrbFBDQW5GXzdIN0N2b292SS1vekJyc1ZOLUItdXI0M2hScW1oRTd2SUhhVUV5TS1jQ0xmWDN3YWg1WFJiUTlQWHRFbG1vRWNfUEtEMF80cUloclljY3E4UFNVZHNKUHY1RW9teklpR3BpWGV1MDlwUERzMEV4ZWZsR20xU24yeGtuZE9ZZG5CdDdlaWc0NVV0bjdna3p3YTB6U05LV1BYekhQTTNr?oc=5",
+      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQ2NUNXRGOXNlRW1PU2gwelFEUlhzNS1VenItb3ZxSVNrRm04OVE1SGpvY0tEa1gxNWI5dS1vaGRsRTFTWWZ6STl5MFJfNThMZUFIb05vV1NCLXNVa0ExUHRDN3l4em1QTkloTWx4UWJudENNV2hWQXlaSkxCNnZTLXowdllOMExyRzM5b1Q1ZHlOQjNQakw1cG1aNDBWUjNyeC1JX3BXcFlvdTExOWJ0THE4WUtRUFF3OEtidlQwTFNtZEtYLUhzcGFQcVJza2ZWLXZYdVA4STFSQTZyVlJmT1k1d2N6SUJBTjdsMk53SW9KUdIBhgJBVV95cUxPc2hrMlFpNmJiQUhiYzFNX1g4eXBtVE5TZWlxN3ZaZzhFcHkxeUpKS25xbS1tM2tWN2otWDlQclFsS1l5MnJQd1FDYl9hWDVCOWJadVJvUzdRSWp6XzFuRGhYeUdMLUsxRk0yU3F6ancyNF94ckNMeXdqM3dwV3hXVU9yZElWOU5YX1hySGc4V1diWHdFV0M3cC1lMk1BZEZ6bDJqQzAxbTVCTkJUTGh2UU5aQ01mR2NSOXNkNE5aTDl1czh1a3pKYkROT1NfS2dnS3BIeFdaYW9iYjRRV3Btd3U3ZlF5al9nSDcxbUdRUU90UTE0WnlvNWRqT3JnQklaeEsyY2Rn?oc=5",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaF9KdkROUEl6d2N5TjByb3ZPRHVPQUk1NUpnSGhHd2IzSEo1M3RvbHdBNzIyZE9TcjVxU0tFYUJocGs1OThKRkF2eVJUX3B3djEwcGlaMUJKOTlGZDRtcWcxT1pQbzFnVVc5cW9NMkxscFRDaGtYdWMzeDZiNmlkZjByR3JjUGJLMkxmMk9WVWF0Wllm0gGUAUFVX3lxTFBsX21BcllRYklOTDBHSzc5bFVYblBDa1NlSEJCbUVTWXd1aDFyZTloN1JTLTUycWN6dkhPNGE2aDdSMWRJdy1TdUhpeFl1QWxuRHk4UlRxNFUxUlp4ZTEyVnFSdlBLYlh2bklaZFp3dVExZ0g1WFVoQ3V1ZE1fY013eVg2OW9rX2lzTENXRzNKT0ZoQm4?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3Y3cy02aEZtWnZBaXM2T3VzZEpsbzdDQUVnNUpWd3phRzBXSmlsOHVHQ29yQlhON3lOTTI2N0pKOV9iZUlBb0hQaHI0YkJWVXVrZzVEQ1VYb0lUaXVlMm9Renp4STVBQWltdXFIUlg5Qk85OEVMVEo1T3JEZlprZEc1Q3A0RHhK?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTZCREpxbUVkaUNUTHdKa1BnZVRQNWJ6bU1xQlBXaG9VUE9LbVU5MFRMMDBBTmZkMmJuQ0hTc2RoMlQ3SVpFSEZpTk9Saks3WnNGc3kwTURDM2Z6d2JPaTJaTnVVMjc4R2IxXzl3TlI1WDdrNjd4OW1IQVpCbGRfeGQwSFF1OUcza05vMlNZdW93ekJxVkt4OWhxWEtHT1dVWFN0SVlFRF8yVFVoR0w1ZUtYT3VGQdIBuwFBVV95cUxNcnF0YW5EVkxKMG5FYWZvWktneE5OcXdLUzNmekRfcV8zdzk0d20zWlFFeW14MllxSlFHblcteDMyN2xsTmRkUkNKODRzNHNNNnlNRTh1R0VPd3FlMzVpeDdjUFJtZXVVNE1YMmI3aDZ4ZzBkTDFQdG1RQ1A4NWVfWVZqQlVBZENncG13TTBKOGlnQ0E2TnhMNVNoMzVjZ3VRaWE5YUQzSjZwMEFkTnZPaU44M0JVbkpXdkI0?oc=5"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1427,
+    "propuesta": "2026-12-25T17:03:36.627891+00:00",
+    "puntuacion": 22.5,
+    "aprobada": "2026-12-25T17:03:36.627916+00:00"
   }
 }
