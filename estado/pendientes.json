@@ -8680,7 +8680,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1384,
     "propuesta": "2026-12-25T10:27:48.263435+00:00",
