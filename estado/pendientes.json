@@ -7449,17 +7449,20 @@
     "imagen": "publicaciones/2026-12-24/aemetadffdc35.png",
     "historia": "publicaciones/2026-12-24/aemetadffdc35-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1310,
     "propuesta": "2026-12-24T10:39:24.596089+00:00",
     "aprobada": "2026-12-24T10:39:24.596102+00:00",
     "puntuacion": 30.0,
-    "fin_alerta": "2026-12-25T15:59:00+00:00"
+    "fin_alerta": "2026-12-25T15:59:00+00:00",
+    "instagram_id": "18222576031353873",
+    "publicada": "2026-12-25T09:13:11.156702+00:00",
+    "facebook_id": "3485890011592911"
   },
   "aemet75a2b811": {
     "publicable": true,
