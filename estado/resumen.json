@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-25",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-25T20:00:18.689994+00:00",
   "portada": "publicaciones/2026-12-25/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Hallan un cadáver en un edificio en llamas en La Palma del Condado",
     "Avisos por calima y viento en todas las islas de Canarias en Navidad",
     "Aviso amarillo por calima en Fuerteventura y Lanzarote"
-  ]
+  ],
+  "instagram_id": "18141319291710983",
+  "facebook_id": "1390198787520133_122112354351575456"
 }
