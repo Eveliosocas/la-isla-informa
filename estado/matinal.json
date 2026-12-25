@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-24",
-  "estado": "publicado",
-  "preparado": "2026-12-24T08:00:15.302622+00:00",
-  "portada": "publicaciones/2026-12-24/matinal.png",
+  "fecha": "2026-12-25",
+  "estado": "preparado",
+  "preparado": "2026-12-25T08:00:28.814786+00:00",
+  "portada": "publicaciones/2026-12-25/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-23/b5007395cb.png",
-    "publicaciones/2026-12-23/0ffb8afcc0.png",
-    "publicaciones/2026-12-23/6d71ac4ca3.png",
-    "publicaciones/2026-12-23/d34269e342.png",
-    "publicaciones/2026-12-23/1cbfc2dac7.png"
+    "publicaciones/2026-12-25/8e59924eb8.png",
+    "publicaciones/2026-12-24/55e09f9e47.png",
+    "publicaciones/2026-12-25/4d4cf31776.png",
+    "publicaciones/2026-12-24/3ea664679e.png",
+    "publicaciones/2026-12-24/aemetc0a92fad.png"
   ],
   "titulares": [
-    "Detenido un pasajero en Gran Canaria con más de medio kilo de droga",
-    "La Palma tendrá 16 MW de baterías de emergencia contra apagones",
-    "El nuevo Fdcan destinará 164 millones a La Palma en diez años",
-    "Canarias firma con CaixaBank y Cajasiete los acuerdos de la Hipoteca Joven",
-    "El Cotillo recupera su punto de recarga rápida para coches eléctricos"
-  ],
-  "instagram_id": "18197303095393704",
-  "facebook_id": "1390198787520133_122111643219575456"
+    "La calima obliga a desviar más de una decena de vuelos en Lanzarote",
+    "Hallan un cadáver en un edificio en llamas en La Palma del Condado",
+    "Avisos por calima y viento en todas las islas de Canarias en Navidad",
+    "Herido grave un motorista de 54 años tras caer en la GC-1 en Arinaga",
+    "Aviso amarillo por calima en Fuerteventura y Lanzarote"
+  ]
 }
