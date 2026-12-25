@@ -8167,7 +8167,7 @@
     "imagen": "publicaciones/2026-12-25/95610af67e.png",
     "historia": "publicaciones/2026-12-25/95610af67e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-motorista-herido-de-caracter-grave-en-un-accidente-de-trafico-en-tenerife-7/",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb0R5bXlHT1VkNUFMam5GX0tmR3oxS25aNFBiZEVFUjU3OHctcU1ZTl9IZGZXNGVCRWIwTFU1U0l4WTNmenIzamZRNGZXdm16QXMtby01MFFuUFhyNUdGRE96R0NIbTBQdm8wajdoRl8tekNfUlVvWkhGZlZJVjBHWDMzUFBDZnQ2dEw4MnZUQjlLeDBZRTVaU3Q4OWlYbE14cExGelBWSHYyalk4NUU1bFg2OA?oc=5",
@@ -8176,12 +8176,15 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPendGWnVMU1FqSzdMV1BoQk1KTW5FR0xTM3FKR09tNGRPa25FQ3Y0b0xFU2tiQmlTMDdDa24xWVo0ek5oclFidjlkNWdqQlR2YkJKM0dQX1hXbWdnMHdxZUlzNUQwNjg4Q3dKdXhqd1NrZTlDRk10ZkJEM1Y3Y1ZFQUlWNnVhaC1LUTROWmU5LXhfVllYeVNlZ3hiS2w3NHB4VllWcFRycDJKODBJdEQ5RFZR?oc=5",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUEY3UWNzallyWGotSlhHY0Y0dlNDUHZmUE10eGdpSE5QY1VSMXIycjFvMzJUelAxNFU2dkxUNWZMeWN0c0hCZ1NCTU5CWFB1NDlLc2dNWlVGWmFOS0s1STQ4aDMtSjB5SjEwOGpXbDRmOHA0MFNVQndsaHZyaXlGNVE3bWFyaDUtSXM1V0FabVBqVDRXTDZ0SkVjTFprZGt3UkY3NzhjSDc1SDM2dmFxZHlNY3BiMzZBQUd3Nk56eFZGd0kxelJGWHlrWC0yUzF6YTBCbGtwVDU3QQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1359,
     "propuesta": "2026-12-25T07:02:48.768861+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-25T07:02:48.768879+00:00"
+    "aprobada": "2026-12-25T07:02:48.768879+00:00",
+    "instagram_id": "18146465323626998",
+    "publicada": "2026-12-25T14:31:04.317570+00:00",
+    "facebook_id": "4573136669614331"
   },
   "b86af618df": {
     "publicable": true,
