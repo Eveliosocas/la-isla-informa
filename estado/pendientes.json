@@ -8178,7 +8178,7 @@
     "imagen": "publicaciones/2026-12-24/debaebf67d.png",
     "historia": "publicaciones/2026-12-24/debaebf67d-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/tranvia-tenerife-trabajadores-decreto-rosa-davila/",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0hQMVU5c0x5V1htWlVhSVBidFRBa1UwZ2hsS2pOSGx4anlDcVlsSnBZam9YNDVIVGpKVHdhWDBfbnpmekhpdWVPOVZiY1VfUXBFQTdLbXpNcU43YnRZRkJJZWhTVXhIbDJlUXJNUTJoRDRIbHM1X3N6YVBEeFprQ1hULTBwY1luRnNoazdWcDB5X3E2d2JYOWFLVTdRdkNDdGNZNQ?oc=5",
@@ -8186,12 +8186,15 @@
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLW5qLWZFdngzNE5MV29ELTh6SXAtVUtvUmxjMlFDNHBJWlJrZkgxWVpRb21UR0VYbmRKcnVHNzM5TjFlVDFDWmFrZUpfeUdSQWhnbGoyNG9ST3lzUXh4WGZtdUxaeS04NnVtOFJuZmhwVlQzZGF4OHMwcVJsTTR5Qms2Slh6bkhVYlFXWll3WmdqTEFCUFJ2bzV3TGhjVmJyM3lsU21ha01MVjJxTUVqNzRCUGwwZTJpRlNJTGRLVFRaUEg3WG9TX1plam1nbU5fSzIwNkdUX2FkQUNuckZTWDlqU29rZzQ2dnpkakFISQ?oc=5",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OWmRQcDBESTJibktfaXZkNVpQMVd0TkRfQ0lUUGU5N1VJWS1acW5MaURPM3Z1TFBzZnNIbzV1a053MWl4N0VxeEVRN2JyM2lPNWh1cWFQVFJtTGctNVA5bHIydWhSbXR4NzRqZW1NdS1QdWRVTVY0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1348,
     "propuesta": "2026-12-24T17:03:18.703803+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-24T17:03:18.703828+00:00"
+    "aprobada": "2026-12-24T17:03:18.703828+00:00",
+    "instagram_id": "18488326966113094",
+    "publicada": "2026-12-25T12:53:35.916160+00:00",
+    "facebook_id": "2123867245397506"
   },
   "941600a50b": {
     "publicable": true,
