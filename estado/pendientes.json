@@ -8090,7 +8090,7 @@
     "imagen": "publicaciones/2026-12-25/54245c22f3.png",
     "historia": "publicaciones/2026-12-25/54245c22f3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/denuncia-tranvia-tenerife-horas-extras/",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdU9DbG5LakRDbmt0TzFjakR5MzJRSXVDaG1xbEJPSlFFMGhTbVdIdy14V3JpdkE2U0NMemY3cUV6MnUxaWh1eV9zRVBqeGNRS2V2UFU1SXhGYmgtRklQNGZ3c2NFTmRCU3lUM2g4YXpkNTJZdS1lcmg3SXpTaEs4elJIMUNBbktzOHVPeEgtdEdweXd5V0JRRGtUQ2JlNFHSAaQBQVVfeXFMT3dBbG9rYTJicGpTOE4tRjBLdTNqWkFmX2loeFZHZHdPbEFtMlR1YlJqUlRXdm4tMXpuXzZTVll1cWZ6ZUNFYnFuVnlRaVFMVHRENDZIMjNGRDdYX1pmMGJkLTJUUkJQRHhfMERlYXZwVm1kYTFpVXRIZ0dHeGFJRVZrNjBpR3EyUUJ1VHlaOGJxVDBHbC1PRVQwYXdDbzJuMWdQMl8?oc=5",
@@ -8099,12 +8099,15 @@
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUU9kMjNBV2s5eTRZNzBCaG5aSy03RWdwSEhEdmE4YXJhVkltY1o4ZUstX2lSZVRZS3lzTXE3MkIzblJvQ2k4dHhBTFpnZ1RlbFNzeWtBZTJFc1ZISHEyOGlMeno3T1lYdzh1Q3p2Z2hEZFBUbDd2S1prc0dKeGlFd0tkektSeXJmSkUtbNIBkgFBVV95cUxOWDZLbEpSUm9RQklqM0RCV3pJSVVGUzV5dW1KUUI1aUxlQVRqVEdLSWdKRktwcDBGNi0xbU04Tm5sMHhVS0FsbEJRRkExT0dZQmFPMDVULVAwbVF1RFBTdm5sS3h2SWpkeDRyalhPZl9LWUVGY2g3SXZKOXVzYnR4dFpSbnFQT0lad3FhajFLMUVZUQ?oc=5",
       "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMXVtR3ctekN5RVlLTE1qQ3JZbEY5YzYwUFR2YnR1SHhqSVFBRWF3djkxUVJYUHRhTVFYU0ozSG83cFVKcmtXa2VaY1p6UlRlT0R3aE4tZXUxTFdTNFVUa2hLaWZ2blRnTW42MnNneFl4RjFQNnRzSVZwMl92VE9FMTZoTUJLcjJibUVCOUFUT2t6TnhIZWprdnVRNlF6b0YxN1RZeXBydnpTX2ZsTUV2a0xpdWhEN1l2WGhEcmtGenV4ZUtRdjN6RG1fdlJXalpoYWZsQVNscnhYV3NIYm90YzBrQjhYQUpWV1ZYZHBkbXRvUzF2Tk1jZ3JBSk5RNm8y?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1370,
     "propuesta": "2026-12-25T09:02:51.459063+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-25T09:02:51.459081+00:00"
+    "aprobada": "2026-12-25T09:02:51.459081+00:00",
+    "publicada": "2026-12-25T16:02:25.392437+00:00",
+    "instagram_id": "18109788458021181",
+    "facebook_id": "122112271857575456"
   },
   "e971504b3a": {
     "publicable": true,
