@@ -8002,7 +8002,7 @@
     "imagen": "publicaciones/2026-12-24/941600a50b.png",
     "historia": "publicaciones/2026-12-24/941600a50b-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/politica/cabildo-inicia-pago-cerca-3-millones-euros-propietarios-afectados-expropiacion-carretera-laguna-norias_1_13758546.html",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajRrX2RRZC13N2pfYURocC1zOFRqX2lVWjRQZm9ndHdEMXBZSFFuNzkxd0tYNDFnQVNkRW1tSXhOMllNaUdhSnVVWWpaT2t5cmh1VFk2WTFUVGZ5NUU5TnlJbHFrSEFxQWhuNExWWWhtVTFXSVpHTDZrMk5IZjRpSER3MlNta0tvcGlpRGtiSWFqckxMZVlXZEtjb1dZYjYxS0hDdklIYmpfemRNZEFWQ1pOWlBYd1RYUmtET1NWYlI3REJjM1FSSTRockxWYnBD?oc=5",
@@ -8010,12 +8010,15 @@
       "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ1BMRjJMdmp0YjR5dVdyX1dxazBZVjBjTTBLUFlkX0hYV3BFU2kyd1h4LWtaOTEzMkdYMHRTTC1Cbnk1VEdpUUQ1dGFzUl90VWNwUmZCS0ZMWjlfRkFiRFhFZkR2Vk9fYTh4RVFYQ051YU9KQUJ1UkpBOXJ3cjNoa3lwa0NfOFJSNjFNaDJFX0hIeERSLUlpSmF4MlN6U1YyaE8tR2dFRHEtZElaTkFoVWoybE1KSlpVdHJpdkVSSnI4VXNjSk1kdzVtdWswcHVvSVVMTVZ2X3pUQ1F5b3pHWmlaSE1GVDh0dnpBeXJpdVNkLU56eExBNk1ya3R2TVdUTXpfVmlqTFBUUdIBjwJBVV95cUxQb3ZEMnZfczZFWEpNdXdzVzJvXzh2U0ZJelZ5VkxDSXhpazEyTXZBR1oxdHFkR0pJZmttSW9JV1h0cnVhbW5FYWRtajgzZDRZVy10dFk3UFQtSXEzZ0prRVE2Z0V6eU05eHFTc1ltbFZsbVFjYkdIaW5CNmZSUGx6RF9QQUJrQndSWHhWQUwxZ0hHRG9mN2dBd1hEOTc0R1FVY2ZYQ3BmTHNtY2lpRlJ4WGZkdkowa095NnVDc212bmJSbGdvSjJuY2ZPRlFNNDJuaWdjdGU3a1hOMHRhdVNPLUQ4dHZuTUFKbUdNVHVFbHFYX2hZZ0o4STFqSlBqUHhfTDhsS1BOdTZfNXJoTXhF?oc=5",
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNWRzVEZhYnlCT2lUR2RlMENJRElhMlBnbTAwajRSdW1ybmNMS3BLbkFFTWpYODhRdWtSVmVwTkd1dWFKR1ZkQTQtUW96NEdDY0ljNi11UjJUeWdTdy1LNlVZWkVWRlpLc2tIWkNFandkb041Z0N4YkxQTWxUYkZUaU5DdGZmZEtXVEk3bkh2U2hKUlNZZmIyZ21uejVjVlJEei0xblpDa3NWQ1hCOEFjNmQ0VW1SeGpxMC1zRVM2NGZGUnQ1M2VCWHFURDF2ck04Tktj?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1349,
     "propuesta": "2026-12-24T17:03:19.590682+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-24T17:03:19.590706+00:00"
+    "aprobada": "2026-12-24T17:03:19.590706+00:00",
+    "instagram_id": "17893508130621079",
+    "publicada": "2026-12-25T14:12:40.236356+00:00",
+    "facebook_id": "1213158781397056"
   },
   "931040a432": {
     "publicable": true,
