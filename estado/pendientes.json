@@ -7673,7 +7673,7 @@
     "imagen": "publicaciones/2026-12-24/7200df682b.png",
     "historia": "publicaciones/2026-12-24/7200df682b-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/energia/repsol-adquiere-14-gasolineras-canarias-comprar-canary-green-corner_1_13757815.html",
       "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xcnZJYi1tZ2xnakxrWmd5YmF5ei1OS05NQVAyTXVTWXVSc2hFVXI4S1Q1WXJPRlFQOFAxR2wxQ3VNV0lFMS1tcGNEQjh4UTRUWGtPVTBwNVRvZVN2RWR3NF9ZNA?oc=5",
@@ -7682,12 +7682,15 @@
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZDVKUTFJUGhYdVZxbHpKaGh0ZXU0VTAxUHZmYWUyYldTLUw3MF9ZM2xRUjg3N3R6YnVMZU1lZXFrWVkxUTBfQnM4VmdRWXdsaGo1Nk9ZM01xQllPeWZneTVhMkdjS0pNdDVwT1ZtSTJfWHZFNTVRdWtrNUh1OEpjd0NMTQ?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlVJYkRraWJkRXNrejZLd2txbkZsRVEtaFlwZWlhUEgzVTktNWJ1UTBWQXZzQ1M4QVNyeTExWUNsaGJyZ1hFTXBQRmdwTTVrblNINkJtX21NMmR0TXM2bjVmUXVqeXNvVnA0REhjX2prUnM5UW1FZkpCMjQwcGkyNXdjdmxJMDhJblJRWDhMUFl5Z0c0ckJVWUJ0QmxaNDc1SGhYWDBlZG1tTk9qZU41dHpqLW5KeHdGU0RBeHNHU2swWS02bDZZadIBzgFBVV95cUxOcDk5TkZ3RG5fblJHaTM1cXNoTjVydkFjLWVfbWlpLWpKcmVWR3gwSWFqckRZMkVZODVTMWEtWERjcnlHNG5fSnpMcmM4eHpNLUpPUDQ5elJkWnBkV0FYdTlsdGJyUkZQSVJLajItc21mWlZWWk1zeG1BellkaGZDbjl6cUMyZVc4Z2l0RlpTMWliOHN6YmhqOWlVSlZmNzdNc2I3YjhsbU5XZkRlZGNsbG9uMnJQdXA2WWxITW5RajYyNlVGRkE1V3EyVE5WZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1317,
     "propuesta": "2026-12-24T11:04:08.164968+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-24T11:04:08.164991+00:00"
+    "aprobada": "2026-12-24T11:04:08.164991+00:00",
+    "instagram_id": "18188448151386325",
+    "publicada": "2026-12-25T09:41:45.908274+00:00",
+    "facebook_id": "1721796269455329"
   },
   "aemet18b26012": {
     "publicable": true,
