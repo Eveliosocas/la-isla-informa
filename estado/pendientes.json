@@ -8128,7 +8128,7 @@
     "imagen": "publicaciones/2026-12-25/e971504b3a.png",
     "historia": "publicaciones/2026-12-25/e971504b3a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1V0RFbkttRTBmT3RUNXZkWG5PeDNRN2FNY3N3bFN4TzRRRmFxWXhKOHp6aXJCNlZGMUNNZVVEMXlpeUlsQmF6NW1yaGpNYlAzV0V5MmNZRkUyaDF2cUFVcENIRnNWbk9DYmE2bFphY1BwRzN1bndMcWFIYVkxNVNn?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2pWQmhVOHZkeHplc2VRTW1PbVFHSXh3bWN3VlJ2aWJTR2VhZl9vem5vVFVuTGhVay1aMVliUE5aMDF2cEM3RUJxRzZzT0dGZ09Ya18tSnB2NmRTTGF1Z3N0aDdIRDk1TWNWcU1lR1U3d3VZdGZlMGV5N2lURDZabHNqbnVVeXJPQWxwOW11eUJzV25iSDVNWnJKUE90VU4wWGFzTEQ5N1FzQVotMFFzYklQSWtVZGRENEJIYW9oMUNMLWgzYXJyMHUwWTZUeGxZQ0FkY1Y5QQ?oc=5",
@@ -8136,12 +8136,15 @@
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1V0RFbkttRTBmT3RUNXZkWG5PeDNRN2FNY3N3bFN4TzRRRmFxWXhKOHp6aXJCNlZGMUNNZVVEMXlpeUlsQmF6NW1yaGpNYlAzV0V5MmNZRkUyaDF2cUFVcENIRnNWbk9DYmE2bFphY1BwRzN1bndMcWFIYVkxNVNn?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWdxV2hnRHlfbnpKYXdsMk5Ra0c4Ny1UQnFtYWs3MFZSMUVCdkdwOXRHdV94ZzJQNjV4Y21iYzNScjNBYko0RWhPd0FpUjFXNFI3REllYXJfQ1planBTSEF6X3lfUEJ2dU45ZEVuYzlidnBCOEU0MU5lOFJwaDZuVUlFSFVhN1ZsNkJhVS1BXzRxVmI5NmtaeU0zLUpaMV85Sk1ncHczODF0eEZkbVHSAbMBQVVfeXFMTXBYUWVFSERNNW95a0VtQWgtcVdtUTNXdnltTWRTV1VsQ084RHVuTUUwQzZvOTRXT0tGSzFtakcxdUJYSi1jRmtQSldxNmRRWnJEOGV1a1czYTFKM1hiN0Z6T1A1U0FsVU5xbmk0WXR2R2g1ajhxa1o0RE5NNVhZZE1rTWxkc0FjY3F6SWdlVWRDOGlTWEctdzludmhCbGhFcHd3c24zRFdnXy1YV2V3Uk5sQXc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1371,
     "propuesta": "2026-12-25T09:02:52.197888+00:00",
     "puntuacion": 20.5,
-    "aprobada": "2026-12-25T09:02:52.197907+00:00"
+    "aprobada": "2026-12-25T09:02:52.197907+00:00",
+    "instagram_id": "17959328991305985",
+    "publicada": "2026-12-25T16:47:26.569707+00:00",
+    "facebook_id": "1165410156464792"
   },
   "361f9415cd": {
     "publicable": true,
