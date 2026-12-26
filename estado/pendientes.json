@@ -8441,7 +8441,7 @@
     "imagen": "publicaciones/2026-12-26/082c5a0d41.png",
     "historia": "publicaciones/2026-12-26/082c5a0d41-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tiempo-canarias/canarias-sigue-prealerta-fuertes-vientos_1_13759368.html",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa25rTGtVV3NTSHVIUHR0QlVZMDZIWTNES3pEdDFGamdpdEhEY0ZfWU1HaDhqU3BFMXhCWFZlWDRDS3NSeGg0bWhKS2hIOTZRckt0QXVONGxhMVo1eGNXa0g5cjVhRFZqNVBoWnZ2MzVIekZvckRhRVZ2WUYzSi1IUVlOc1VtdHhXR2RzWjF2NGF3SWI1WFFNakJrTG9fYU1nMVhQeFo0b0loS1FHOEMxcXk2RVFGYko3SlM3TlZ4ZkMwS2I2aHdpMjRGZmh0eF93WnJYdw?oc=5",
@@ -8454,12 +8454,15 @@
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzBtSnNNb3R6bjA2akhDN0Y5ZzNTU21JNHhjTm5jVy1Ub1o5ZkJZNXhXUjdoa1JmdDBUM1VnbDFYRGJiYUpSNmR6MHhaYmk4S0lCcW96Q0ZpRHcxUnZ4LUV5ZVZCWkVWM3R2M2ZWRzE1QjZpekxPN0Y5Q2hUa3lQZ3lBemJnZ29DdFEzd0NydnBmYVV0a3FHUE1mbDVPNWVQXzEyX3VzV0xTc3BDTkNR0gG0AUFVX3lxTE00SklIeER3SnNBU05sOG1XM0x6ek1ybW81clptOEQ0emwxVWp4VFZfck9Gc1VPTk1iQmJ5UHpPTHVZSC1kWnFSLUNLQ2g4UzJ2ajJURHI0OGpUUTBaR3lZYmx1eVQxSEZZenhYRzB4XzI0c3pkM3lhMjMwQmZoTGpzcW9vVkVJWFdURHhZeURFMlUyZVBSQ0NibVdWU1VLSmJlZmxKeDJZY25MSHh6RjZLMUF5aA?oc=5",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMGlHUTRidHV3cTB0UURTenlTWXNkclEtTHRGQ3d1YWVNNnF0YXlrcm41ZW1HaU5FV0wtaHV5N1lVYlV3Z0VkY3Jud0d6TTAyX2ozeHN2MUdvbVctU3BWWU81eHFvWUVIbUs4akl5Yy1URUV3bnRSWnZ2ckFYYTk4NEtZc19IdWlDUTV0QTRHcmg2RS1pR1VTLUNTcFdUS05FM0tNR2t4SUc0Q0JNWWhFdDNLYnZqVTZ3TUs4ZUYzR3FvZWRUVzM0YkZqYmVuRkZxZXRyMTdJUFRsSlp5akp5cjB4VGtFZ0YwY2o4SQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1437,
     "propuesta": "2026-12-26T07:02:26.538183+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-26T07:02:26.538205+00:00"
+    "aprobada": "2026-12-26T07:02:26.538205+00:00",
+    "instagram_id": "18225595117345186",
+    "publicada": "2026-12-26T13:46:44.744751+00:00",
+    "facebook_id": "1096745776789341"
   },
   "da83d40110": {
     "publicable": true,
