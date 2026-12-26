@@ -8987,7 +8987,7 @@
     "imagen": "publicaciones/2026-12-26/72e9aacc10.png",
     "historia": "publicaciones/2026-12-26/72e9aacc10-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmpyUzZZN2thN3ZJSUpQVE5iRDlPeTRXb3FZa3NMWlJKU0pSelNua0I3OU9GZDE2ODVwdnBFZ0ZmcGZjczZCWm5wek4zYWxMUUx3MmpRWDFGNlFSMkcwcEFOZ1JhSDRadjZLSGtrNkpyWnJucnl2bUR1YjdFTDUtNEpvMA?oc=5",
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE52OTBLallCVHJwZXVFVERqSE5EMllsYkp6azlxZGhtQXNqa0xmV21QbFdJNS01OWFTbGxfNlFCeVRiZUNFaVhnNjZ2SnZyc0JHOE4yVVo5YTdyelgxTWpNU0JBd2c5QnAwcnJvb0plbE01ZGV1bHBpeW56SlpQdXM?oc=5",
@@ -9007,12 +9007,15 @@
       "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDLVdFSmM1eHBuX2VkRXkwaWdRV2R5WDNCaTQzUFhmQjdUNzl3X2N6TzhVY0pEV2p0cmNHa3dpMWxwemoyX0pManpfY1U2YllSdHl5TzJVUjhqUDlfN3JKX0xrWlNGNlVnS1dVcHo1TGxZTmM?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVRwUjNJRUt3bk43T1p1OGctekVHY2NQeFNTRGFTNUJrRGtiZDhFbW1rSlk0MHV5ZXhiaVlObjk4ay1DdmdhM3hoZncyVmd6S01WUWZmeVBVZzU0aU00eGtaZFdLcFBxc3BoR0RsOUR5Z09raUtadjlQaUJNZHYzMllaR0pOalpFMHQyTWJ1SFFpYjhBaTFacXZ5aEs?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1435,
     "propuesta": "2026-12-26T07:02:24.630394+00:00",
     "puntuacion": 41.5,
-    "aprobada": "2026-12-26T07:02:24.630418+00:00"
+    "aprobada": "2026-12-26T07:02:24.630418+00:00",
+    "publicada": "2026-12-26T08:00:16.747230+00:00",
+    "instagram_id": "17939884197143509",
+    "facebook_id": "122112531951575456"
   },
   "96f4da063e": {
     "publicable": true,
@@ -9033,7 +9036,7 @@
     "imagen": "publicaciones/2026-12-26/96f4da063e.png",
     "historia": "publicaciones/2026-12-26/96f4da063e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-actualiza-la-situacion-pasando-a-prealerta-por-viento-en-el-archipielago/",
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWVhVVZUcDhsb2N5Q2Z0QnJtWWZsdl84Q1h1TDRUOV9zVmdrZHluam9NRHY4d3MwWjR3dnp5eHR1dXVfZGRtTWY4bkRPaTJuY094TGwzdDRYQjBpN1lPMTRCVkRTSTFJLVd6UFhjYV9FekZJeTBSRlZMSmtYUU80SjRlQUlLRE1xVk04R1FSN3lGYlhET0dzQmktR0xmTHE3YjZV?oc=5",
@@ -9048,12 +9051,15 @@
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS21aVGtPRUlzRkxRelQtdnVVY3hrMVVJVlJhcjR3NThMNjZwLURtT1NUZmJ3TmlMQ0pwX0pLU3AtWkNjaXFxOFRrSjFaZHd2TXdPV1RQdzU5MjVNTi0wYzM3TS1zY3RlNDE4dW5keXBFT2hwNU9ZTE15ZjFWU1U2NGFKWk1jQ0hiUFhUSDMySnZua3BCNGJiNjAwWEp1ak0?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFo2dHoxWlRrcjhkQ3d4NFpzMmwyd19pUFRTTWJfZWpTbF82eFpFUjNfaFdxMUhKNV9WdXhBay1laXJTcExZeWN3UnE2cFF1UnV5ZnpXbWpNVEpuQ19PMHduWnZyRzBBckpBcmdjVU9KcWV1cE9tRVA5NGtnV19VaGtkT1NSVmZHbXVpdm1zakZmdTdyTjRrc3dZdmJKSS0wZzVYTHdPQkpYWkZXZjc4RDM4YkNxTHNqRlNMUG9vYllyRUtMUENGdA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1436,
     "propuesta": "2026-12-26T07:02:25.583030+00:00",
     "puntuacion": 40.0,
-    "aprobada": "2026-12-26T07:02:25.583056+00:00"
+    "aprobada": "2026-12-26T07:02:25.583056+00:00",
+    "publicada": "2026-12-26T08:00:39.409955+00:00",
+    "instagram_id": "18126784393943272",
+    "facebook_id": "122112532095575456"
   },
   "082c5a0d41": {
     "publicable": true,
@@ -9113,18 +9119,21 @@
     "imagen": "publicaciones/2026-12-26/da83d40110.png",
     "historia": "publicaciones/2026-12-26/da83d40110-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnpCakNXYXZpWWdPcHhXZ0I2dnVUa1lYZFVPWjRSbHRpUEdsSW5WN2hxcF9KZXkxN1BVMUw3ZmhISms4ME5mczEtUDRiTmJFU29qRW5uUjNFbm9ka1BRQ182UXUyQjFsMFFpN0ZEMms4cUJ1SF9GYUowMzhkY003MC1SRWlBMnRPQWNLUmVyN3ZISzRsall3NzRKTU5wVTZDa1hMczlvWThTWlJrbjlQVUk5LTJLOGdV0gG-AUFVX3lxTE5wVnpNeVBKM3lBSDlVVkg5Skd3aDJFNUVFYi1WVkgxaUtHUHNUMkpJQUdJOGwwOFJoT2ZPU01IY1JfT0sxUzdtS2E2NkItcE1IVkt3Z3RZTFk3RnllUjIyemI1Z3lxY1lNUEkyXzdsbHVVZDd2WkNISlZqMFQxZDBzeHZXLWJNLUpuTktSeUhpR2pBSFBfX0V0MGtZUllBb1RBWUxwM3FUMjFqVlRBZUQyT091RFoyLUJVUjZZRnc?oc=5",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnpCakNXYXZpWWdPcHhXZ0I2dnVUa1lYZFVPWjRSbHRpUEdsSW5WN2hxcF9KZXkxN1BVMUw3ZmhISms4ME5mczEtUDRiTmJFU29qRW5uUjNFbm9ka1BRQ182UXUyQjFsMFFpN0ZEMms4cUJ1SF9GYUowMzhkY003MC1SRWlBMnRPQWNLUmVyN3ZISzRsall3NzRKTU5wVTZDa1hMczlvWThTWlJrbjlQVUk5LTJLOGdV0gG-AUFVX3lxTE5wVnpNeVBKM3lBSDlVVkg5Skd3aDJFNUVFYi1WVkgxaUtHUHNUMkpJQUdJOGwwOFJoT2ZPU01IY1JfT0sxUzdtS2E2NkItcE1IVkt3Z3RZTFk3RnllUjIyemI1Z3lxY1lNUEkyXzdsbHVVZDd2WkNISlZqMFQxZDBzeHZXLWJNLUpuTktSeUhpR2pBSFBfX0V0MGtZUllBb1RBWUxwM3FUMjFqVlRBZUQyT091RFoyLUJVUjZZRnc?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQjMzZEdxM3cwOEIzSVRKX01XTXh4Zlp3WWlQZ0ZNM1kxWlUyckl5RDVnbmdpbmZfYmNKRU11b2NJcUhfRzJtSExrVnJXQm9uREh6N0dHdmVrVmdCa2o5cW5XZTBVY1k4ODhUNmFVaHpabUVQNE9rWXdiWkdvSDNyamg0M0ZXd1g3dDJGYWhDenBuajhGdE1wcHJiM29XWXQ5VFVybDFUU3FSNFk2TFgxdi16TEZ1R1dzR3hlSQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1438,
     "propuesta": "2026-12-26T07:02:27.511500+00:00",
     "puntuacion": 20.5,
-    "aprobada": "2026-12-26T07:02:27.511523+00:00"
+    "aprobada": "2026-12-26T07:02:27.511523+00:00",
+    "publicada": "2026-12-26T08:01:11.845245+00:00",
+    "instagram_id": "18090690974568067",
+    "facebook_id": "122112532305575456"
   },
   "73581f9329": {
     "publicable": true,

@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-25",
-  "estado": "publicado",
-  "preparado": "2026-12-25T08:00:28.814786+00:00",
-  "portada": "publicaciones/2026-12-25/matinal.png",
+  "fecha": "2026-12-26",
+  "estado": "preparado",
+  "preparado": "2026-12-26T08:00:06.414362+00:00",
+  "portada": "publicaciones/2026-12-26/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-25/8e59924eb8.png",
-    "publicaciones/2026-12-24/55e09f9e47.png",
-    "publicaciones/2026-12-25/4d4cf31776.png",
-    "publicaciones/2026-12-24/3ea664679e.png",
-    "publicaciones/2026-12-24/aemetc0a92fad.png"
+    "publicaciones/2026-12-25/7d37b63d0e.png",
+    "publicaciones/2026-12-26/72e9aacc10.png",
+    "publicaciones/2026-12-26/96f4da063e.png",
+    "publicaciones/2026-12-25/c1e3ee684e.png",
+    "publicaciones/2026-12-25/4aec8f6be0.png"
   ],
   "titulares": [
-    "La calima obliga a desviar más de una decena de vuelos en Lanzarote",
-    "Hallan un cadáver en un edificio en llamas en La Palma del Condado",
-    "Avisos por calima y viento en todas las islas de Canarias en Navidad",
-    "Herido grave un motorista de 54 años tras caer en la GC-1 en Arinaga",
-    "Aviso amarillo por calima en Fuerteventura y Lanzarote"
-  ],
-  "instagram_id": "18113152976361652",
-  "facebook_id": "1390198787520133_122112005361575456"
+    "El 112 Canarias gestionó 1.040 incidentes en Nochebuena",
+    "El Hierro rebaja a prealerta el aviso por viento",
+    "Canarias, en prealerta por viento desde las 16:00 de este viernes",
+    "La calima y el viento obligan a desviar vuelos en el aeropuerto de Lanzarote",
+    "La capital grancanaria retira 1.500 kilos de residuos tras Nochebuena"
+  ]
 }
