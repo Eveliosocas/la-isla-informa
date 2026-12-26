@@ -119,7 +119,10 @@ def subir_resumable(destino: str, token: str, datos: bytes, trozo: int = 4 * 102
         respuesta = requests.post(destino, data=datos[offset:offset + trozo], timeout=120, headers={
             "Authorization": f"OAuth {token}", "offset": str(offset), "file_size": str(len(datos))})
         cuerpo = respuesta.json() if respuesta.content else {}
-        if respuesta.status_code != 200 or "error" in cuerpo or "debug_info" in cuerpo:
+        final = offset + trozo >= len(datos)
+        # Un trozo intermedio bien recibido responde 206 «PartialRequestError» (reintentable): se sigue.
+        intermedio_ok = not final and respuesta.status_code == 206 and cuerpo.get("debug_info", {}).get("retriable")
+        if not intermedio_ok and (respuesta.status_code != 200 or "error" in cuerpo or "debug_info" in cuerpo):
             raise RuntimeError(f"Instagram rechazó la subida del vídeo (byte {offset}): HTTP {respuesta.status_code} {str(cuerpo)[:300]}")
         offset = min(len(datos), offset + trozo)
 
