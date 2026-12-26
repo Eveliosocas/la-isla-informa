@@ -28,14 +28,6 @@
       ],
       "fin": "2026-12-25T15:59:00+00:00"
     },
-    "vientos|202612250600|202612251459": {
-      "rango": 0,
-      "zonas": [
-        "La Gomera",
-        "Área metropolitana de Tenerife"
-      ],
-      "fin": "2026-12-25T14:59:00+00:00"
-    },
     "polvo en suspensión|202612250600|202612252359": {
       "rango": 0,
       "zonas": [
@@ -147,14 +139,6 @@
       ],
       "fin": "2026-12-25T15:59:00+00:00"
     },
-    "vientos|202612251000|202612251459": {
-      "rango": 0,
-      "zonas": [
-        "La Gomera",
-        "Área metropolitana de Tenerife"
-      ],
-      "fin": "2026-12-25T14:59:00+00:00"
-    },
     "costeros|202612251000|202612251559": {
       "rango": 0,
       "zonas": [
@@ -254,5 +238,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-26T14:58:15.896337+00:00"
+  "ultima_comprobacion": "2026-12-26T15:28:22.206815+00:00"
 }
