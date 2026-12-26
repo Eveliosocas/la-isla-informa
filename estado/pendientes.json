@@ -8360,17 +8360,20 @@
     "imagen": "publicaciones/2026-12-26/83bece77d3.png",
     "historia": "publicaciones/2026-12-26/83bece77d3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sucesos/motorista-55-anos-grave-colision-san-mateo_1_13759495.html",
       "https://www3.gobiernodecanarias.org/noticias/un-motorista-en-estado-grave-tras-un-accidente-en-gran-canaria/"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1445,
     "propuesta": "2026-12-26T09:03:58.742435+00:00",
     "puntuacion": 14.0,
-    "aprobada": "2026-12-26T09:03:58.742459+00:00"
+    "aprobada": "2026-12-26T09:03:58.742459+00:00",
+    "instagram_id": "18050936999838170",
+    "publicada": "2026-12-26T16:45:31.039078+00:00",
+    "facebook_id": "30018999614403656"
   },
   "aemet2a3bed6f": {
     "publicable": true,
