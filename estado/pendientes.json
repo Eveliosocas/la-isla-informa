@@ -9171,5 +9171,36 @@
     "propuesta": "2026-12-26T07:02:28.470119+00:00",
     "puntuacion": 20.5,
     "aprobada": "2026-12-26T07:02:28.470141+00:00"
+  },
+  "83bece77d3": {
+    "publicable": true,
+    "motivo": "Suceso de tráfico confirmado por el 112 del Gobierno de Canarias y recogido por Canarias Ahora, con datos coincidentes y sin identificar al herido.",
+    "tipo": "noticia",
+    "titular": "Herido grave un motorista de 55 años tras una colisión en San Mateo",
+    "resumen": "Un motorista de 55 años resultó herido grave este viernes 25 de diciembre tras chocar su moto con un turismo en la calle Arquitecto Gaudí, en Vega de San Mateo (Gran Canaria).",
+    "isla": "Gran Canaria",
+    "fuente_principal": "Gobierno de Canarias (FUENTE OFICIAL)",
+    "texto_publicacion": "Un motorista de 55 años ha resultado herido de carácter grave este viernes, 25 de diciembre, tras una colisión entre una motocicleta y un turismo en el municipio grancanario de Vega de San Mateo. El accidente se produjo sobre las 15:16 horas en la calle Arquitecto Gaudí, cuando el Centro Coordinador de Emergencias y Seguridad (CECOES) 112 del Gobierno de Canarias recibió la alerta. Tras clasificar la llamada, el 112 activó a los servicios de emergencia.\n\nFuente: Gobierno de Canarias (112 Canarias), Canarias Ahora",
+    "hashtags": [
+      "NoticiasCanarias",
+      "GranCanaria",
+      "VegaDeSanMateo",
+      "Tráfico",
+      "LaIslaInforma"
+    ],
+    "imagen": "publicaciones/2026-12-26/83bece77d3.png",
+    "historia": "publicaciones/2026-12-26/83bece77d3-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.eldiario.es/canariasahora/sucesos/motorista-55-anos-grave-colision-san-mateo_1_13759495.html",
+      "https://www3.gobiernodecanarias.org/noticias/un-motorista-en-estado-grave-tras-un-accidente-en-gran-canaria/"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1445,
+    "propuesta": "2026-12-26T09:03:58.742435+00:00",
+    "puntuacion": 14.0,
+    "aprobada": "2026-12-26T09:03:58.742459+00:00"
   }
 }
