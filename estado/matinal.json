@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-26",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-26T08:00:06.414362+00:00",
   "portada": "publicaciones/2026-12-26/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Canarias, en prealerta por viento desde las 16:00 de este viernes",
     "La calima y el viento obligan a desviar vuelos en el aeropuerto de Lanzarote",
     "La capital grancanaria retira 1.500 kilos de residuos tras Nochebuena"
-  ]
+  ],
+  "instagram_id": "18152556613586675",
+  "facebook_id": "1390198787520133_122112533301575456"
 }

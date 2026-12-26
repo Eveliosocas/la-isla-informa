@@ -8454,7 +8454,7 @@
     "imagen": "publicaciones/2026-12-25/7d37b63d0e.png",
     "historia": "publicaciones/2026-12-25/7d37b63d0e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/canarias-112-incidentes-nochebuena-navidad-2026/",
       "https://www.eldiario.es/canariasahora/sociedad/112-gestiono-durante-nochebuena-primeras-horas-navidad-1-040-incidentes-canarias-mayoria-relacionados-seguridad_1_13759150.html",
@@ -8488,12 +8488,14 @@
       "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiVVI5eG9pODJRTHFRa1hhaWZvenY5QTkzZExfNWo1LVl5ZnVXVlY1MjdQVlhQT1ZHd25BZ3poWlVrNmhWSkpyYWdXM0NWeDRNMDg5cXhCWkdORlVpdzhmQTNnSEdMN0VOOXR3Z051WEdHR2N6MW4w?oc=5",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDJKZnJnQnV0VVl2Y2dzMkk4aTJCSy0xS3VhMTlzNEVORi1uMjBTU3RCME1FM3NLaG8ybUR5c2xKdUJHMmRIdjM3NVJRb0dtbHRZR01fdFpSTG85QmpBZjk1Z01qUDR1QnNpY3RsNXZjdkdYYVpod002ZDZHb1VnLXJrVEFvZWN1RlJHbGdjRkdEV0R1UG1n?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1412,
     "propuesta": "2026-12-25T15:03:17.976484+00:00",
     "puntuacion": 64.0,
-    "aprobada": "2026-12-25T15:03:17.976507+00:00"
+    "aprobada": "2026-12-25T15:03:17.976507+00:00",
+    "publicada": "2026-12-26T08:03:45.776916+00:00",
+    "instagram_id": "18106039964555111"
   },
   "c1e3ee684e": {
     "publicable": true,
