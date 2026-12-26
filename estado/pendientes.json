@@ -8458,7 +8458,7 @@
     "imagen": "publicaciones/2026-12-26/ce25913335.png",
     "historia": "publicaciones/2026-12-26/ce25913335-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/tiempo-canarias-sabado-26-diciembre-calima-viento/",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTS1JQjVKV2xqS19kY3JKNjFDZmdzaVA1aVhmeGM3UEJtcTg4Z2txX1BLbE1jSUdFWUtsYVVNWnFjNWJEOFZXNUx0eTg0VXM3X21SWVZNUjEyNDFXOGZkRmlMRlhRTkprVDdRTDBXQVRMeHVjaWlxODVfM3c0UllBOVcwd2xXTHh0Zjd4bUJkb0Fmczd3NU1F0gGcAUFVX3lxTE5SeUVSNGYzdVRydklnMTNWbzR3OFJ5T0FxWGFGX2d0TUFwZ1VCMmFWODdlc2Y3d3pmUDNLRVF2b01HU1IzdnFGQlpNNUtQWEEtRWdQdWNFeDFWWkZUdmlEMWNKRERyTFRsM1oyZFVvWGl6NENQZkhWY0E0NUt2ZlBxbVp0UEJnWEZKUzRibUdqeDBxZUp3X1ZZWnFYbA?oc=5",
@@ -8469,12 +8469,14 @@
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmo3MmZ4M0NNUGYwTnZnenN3QTZPLUJaNjhFVlZ2cE90cTNicjNGeFJNM0U2eWtydHNCY0JiRjJmd0NEdW5MamxjUlYySzlnTDlveWJEMzRvR1VmeHZIVkU5Zkd2M0FNbmtXT0R1ak5RMW5kZi1ZSjNlNGpNa1ZiVUxxbko2ZDktOHNhdjhNbGxSRGR2NU0xaVRrVUdGY3dFNFhKbnJPaW5YMm1Temh4a0xTX0Q2Mmx2Qjk1VGJVbFpJN3B6dUs3bE9oRQ?oc=5",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTS1JQjVKV2xqS19kY3JKNjFDZmdzaVA1aVhmeGM3UEJtcTg4Z2txX1BLbE1jSUdFWUtsYVVNWnFjNWJEOFZXNUx0eTg0VXM3X21SWVZNUjEyNDFXOGZkRmlMRlhRTkprVDdRTDBXQVRMeHVjaWlxODVfM3c0UllBOVcwd2xXTHh0Zjd4bUJkb0Fmczd3NU1F0gGcAUFVX3lxTE5SeUVSNGYzdVRydklnMTNWbzR3OFJ5T0FxWGFGX2d0TUFwZ1VCMmFWODdlc2Y3d3pmUDNLRVF2b01HU1IzdnFGQlpNNUtQWEEtRWdQdWNFeDFWWkZUdmlEMWNKRERyTFRsM1oyZFVvWGl6NENQZkhWY0E0NUt2ZlBxbVp0UEJnWEZKUzRibUdqeDBxZUp3X1ZZWnFYbA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1459,
     "propuesta": "2026-12-26T11:03:21.290277+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-26T11:03:21.290300+00:00"
+    "aprobada": "2026-12-26T11:03:21.290300+00:00",
+    "instagram_id": "18113747416942649",
+    "publicada": "2026-12-26T18:20:47.431582+00:00"
   },
   "50adde8335": {
     "publicable": true,
