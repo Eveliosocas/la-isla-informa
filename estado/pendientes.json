@@ -8516,7 +8516,7 @@
     "imagen": "publicaciones/2026-12-25/c1e3ee684e.png",
     "historia": "publicaciones/2026-12-25/c1e3ee684e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/baja-visibilidad-calima-desviar-vuelos-jueves-lanzarote_1_13758537.html",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcTdQVnVXellSNlZMNXlxTW4ySW1IdlZUNDNJWHpWUnQ2Q2tva0tURnZ1Y3pzY0p5SG8yMk1rZ3oza2V4R1h0dUllNzdIeV9lc240bzB0MTVLZlFxSnpBZGVFZGw4ZFVUVUNjbkNqc01YM3lRM0xFZDM3RFdhWGh5cmE1SDhVRWVDQUpRV2oyd3U3cTBaenhYeUduOE5mYXVZWlJmNGJqUUY1b0J3QjBYXzA4Ylp4TTFMc0lnbG11TnZjcEgx0gHKAUFVX3lxTFBvSjNuWWdEWm8xWHNfZ3pURmt5VTF0bGdCZmxsUVEzbEQ1OXVnLVNmXzczaENZRG9FM0dBd0V4XzcwblB1VXg0dUpEQVNVYjhVWTRxSmw2UUNUUUhXano4QjlaT3N6WjhESm94M3RTRDZSeXZNWkItUDNFYjNVTV9OV2pGbkNINFVOZHpfRDM1clJuUzlXVk1TQnZ4bjVJMjVSQlFOV1JnUDAxLXBLaTByc2NrRzhsamQ0SDQzY3pRMzVadGl0VnVkM2c?oc=5",
@@ -8534,12 +8534,15 @@
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHZXUmxLTFhVYjJXa2sydm9yTzdNaHZtVkE2TW8xcVpqbDlrWFMyLU5XVG5tcUJweDNfck1fQUwzbDBvM3VpWk5SUlVvSmNuOFF0YVFCR1V5YkVieExETGlqSnROOVRNenJOYlAwRlBSdG8xM1lKRlB1SHNNMFFMMXoxcw?oc=5",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MYko3TTNFZm5wemJkbTc0NVJsRnJpWExmTzU0NnNWOFdfU0FKX016ak41WU8wWGRrQ3p0aTIwcWJabmhrNUl6anhfYVVnSFh6dHNuSk9IWUZfdTk0dDF5eHdIWk5DMHA4ZTJNa1BXUE5sT0JHWWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1413,
     "propuesta": "2026-12-25T15:03:18.765399+00:00",
     "puntuacion": 39.5,
-    "aprobada": "2026-12-25T15:03:18.765423+00:00"
+    "aprobada": "2026-12-25T15:03:18.765423+00:00",
+    "instagram_id": "18193031062418790",
+    "publicada": "2026-12-26T08:39:24.291302+00:00",
+    "facebook_id": "2717550518705867"
   },
   "4aec8f6be0": {
     "publicable": true,
