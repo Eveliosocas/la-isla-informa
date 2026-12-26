@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-26",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-26T20:00:41.621360+00:00",
   "portada": "publicaciones/2026-12-26/resumen.png",
   "imagenes": [
@@ -16,5 +16,6 @@
     "Hallan sin vida a un hombre de 64 años en la Montaña de Arinaga",
     "El Hierro rebaja a prealerta el aviso por viento",
     "Canarias, en prealerta por viento desde las 16:00 de este viernes"
-  ]
+  ],
+  "instagram_id": "18004054212047321"
 }
