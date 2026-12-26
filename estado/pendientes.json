@@ -8956,7 +8956,7 @@
     "imagen": "publicaciones/2026-12-26/5925495b91.png",
     "historia": "publicaciones/2026-12-26/5925495b91-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/localizado-cuerpo-vida-hombre-montana-arinaga-20261226112116-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/hallan-cadaver-montana-de-arinaga/",
@@ -8974,12 +8974,15 @@
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeFNnUWdKSnAtWDVYTFFTN0xLTGhxTGs0cnVrbTQtdG1RWGE0aDh6TmxMbVhIOVNPX3FFRFp6eE9NTGV2Z2xkQ2ZLeFQwUl9FSmZveW15R1FUcFNIeFNTdmlDc2VmY21ORTNRLXdlNk5sWVJGUUpMeTJKNndEbWx2akFpQkxSaUh6TFdrZHFTRG1UZy1zekd2NGNqSTRTOEg2RlBLTWIwSndHYUt6R0lmX2FVVXZieXdaVklGYllzUHl2QUQxOURj?oc=5",
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXUxbExuYmE1N0tEVXhuMS1PVG9qQWpjXzFoV2VJajVCc19kd0FWTlg1enVFeVJOOWdIdWhua2tKXzJ0YmVHTUJIcHMzSkxmenc5NVZENnF6YzFCam5DeTQ4YWNsOVpKVlFjSVY5YmppQngyd0RmeThiQXJVMUpZTVJoTkdWUdIBiwFBVV95cUxPYU9iSThjamVHMVpTQnk1bjNaYkw3ZjgwZFZ6XzZScDJPY2QyZzJzNERJazduQndVVUMyRlcxZFZJU1NwMW1vRVhCcVFwOFRNdjVmVjdMLWVDUVpGMXNiU1VPOUVkTnlOSE9MN3JDWGhRaGhqaWZBd3BsdmdWcDJ3T1NkaXJURFlpVmxV?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1471,
     "propuesta": "2026-12-26T13:02:27.897542+00:00",
     "puntuacion": 45.5,
-    "aprobada": "2026-12-26T13:02:27.897562+00:00"
+    "aprobada": "2026-12-26T13:02:27.897562+00:00",
+    "instagram_id": "18127207717822984",
+    "publicada": "2026-12-26T13:28:21.017896+00:00",
+    "facebook_id": "4968334616825023"
   },
   "1e219346b0": {
     "publicable": true,
