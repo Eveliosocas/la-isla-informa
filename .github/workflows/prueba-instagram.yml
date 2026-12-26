@@ -1,0 +1,36 @@
+name: Prueba de subida de Reel a Instagram (sin publicar)
+
+# Diagnóstico: crea el Reel de una leyenda y lo sube a Instagram SIN publicarlo, para ver qué
+# responde Instagram. Lo que pasa queda en las anotaciones del resumen del flujo.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/leyendas-prueba-instagram]
+    paths: [.github/workflows/prueba-instagram.yml, herramientas/probar_reel.py]
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y ffmpeg
+      - name: Crear el vídeo
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          VOZ_ELEVENLABS: ${{ vars.VOZ_ELEVENLABS }}
+          MODELO_ELEVENLABS: ${{ vars.MODELO_ELEVENLABS || 'eleven_multilingual_v2' }}
+        run: |
+          python -m src.leyendas muestra gara-y-jonay muestra.mp4
+          ffprobe -v error -show_entries format=duration,size,bit_rate:stream=codec_name,profile,width,height,r_frame_rate,sample_rate,channels -of compact muestra.mp4 | sed 's/^/::warning::/'
+      - name: Subir a Instagram sin publicar
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+        run: python herramientas/probar_reel.py muestra.mp4
