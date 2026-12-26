@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/leyendas-prueba-instagram]
-    paths: [.github/workflows/prueba-instagram.yml, herramientas/probar_reel.py]
+    paths: [.github/workflows/prueba-instagram.yml, herramientas/probar_reel.py, herramientas/probar_reel_fb.py]
 
 jobs:
   prueba:
@@ -22,7 +22,7 @@ jobs:
       - run: sudo apt-get install -y ffmpeg
       - name: Vídeos de prueba (carta de ajuste, mismo formato que las leyendas)
         run: |
-          for d in 20 45 60 89; do
+          for d in 130; do
             ffmpeg -y -loglevel error -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=44100 \
               -t $d -c:v libx264 -profile:v high -pix_fmt yuv420p -r 30 -crf 21 -maxrate 3500k -bufsize 7000k \
               -c:a aac -b:a 160k -ar 44100 -ac 2 -movflags +faststart prueba-$d.mp4
@@ -32,5 +32,4 @@ jobs:
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
-          INTENTOS: "1"
-        run: python herramientas/probar_reel.py prueba-20.mp4 prueba-45.mp4 prueba-60.mp4 prueba-89.mp4
+        run: python herramientas/probar_reel_fb.py prueba-130.mp4

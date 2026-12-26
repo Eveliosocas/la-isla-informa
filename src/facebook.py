@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 from functools import lru_cache
 from pathlib import Path
 
@@ -84,13 +85,27 @@ def publicar_historia(url_imagen: str) -> str:
                                     data={"photo_id": foto, "access_token": token}, timeout=120)).get("post_id", foto)
 
 
-def publicar_video(video: Path, texto: str) -> str:
+def publicar_video(video: Path, texto: str, publicado: bool = True) -> str:
     id_, token = pagina()
     with video.open("rb") as v:
         return _comprobar(requests.post(f"{BASE}/{id_}/videos",
-                                        data={"description": texto, "access_token": token},
+                                        data={"description": texto, "published": str(publicado).lower(), "access_token": token},
                                         files={"source": (video.name, v, "video/mp4")},
                                         timeout=300))["id"]
+
+
+def url_video(video_id: str, intentos: int = 40, pausa: float = 15) -> str:
+    """Enlace directo (CDN de Facebook) de un vídeo ya subido, cuando Facebook termina de procesarlo.
+    Sirve para que Instagram lo descargue él mismo (video_url) en vez de subírselo desde aquí."""
+    _, token = pagina()
+    for _ in range(intentos):
+        datos = requests.get(f"{BASE}/{video_id}", params={"fields": "source,status", "access_token": token}, timeout=30).json()
+        if datos.get("source") and (datos.get("status") or {}).get("video_status", "ready") == "ready":
+            return datos["source"]
+        if (datos.get("status") or {}).get("video_status") == "error":
+            raise RuntimeError(f"Facebook no pudo procesar el vídeo: {datos.get('status')}")
+        time.sleep(pausa)
+    raise RuntimeError("Facebook tardó demasiado en procesar el vídeo.")
 
 
 if __name__ == "__main__":
