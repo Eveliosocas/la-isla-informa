@@ -8138,18 +8138,21 @@
     "imagen": "publicaciones/2026-12-25/18f08452de.png",
     "historia": "publicaciones/2026-12-25/18f08452de-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/embarcaciones-fondeadas-costas-canarias-terminan-varadas-danos-personales_1_13759363.html",
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPek1pckF5WkRuUy1laGljNFpKTWswVmFHd0dGU2YzV3luX2xaRWxHenZOenZMaXdtUEwtUVl0d2ZpSGI5LXJkN0QxeFhjMS1rQUpicTNjZ0Q5c3hGc3JidEYwYlkyS1ZEdXRmQ0ZxdXFnYkIxejJIakRPVFZYbk4ySlRoTG1pYXNGZFVDQXlNMmlXZ09veW9kYzRRQnNZQ2oxMjl1bndIc3BIYUJMQjhWSVhLQ0tzRm5qNmpGcjVGbHV2SHhvbHlBNFQwczV2eC1kd1HSAdcBQVVfeXFMTUd3NnFKWERrWFBCWDFfVlRqeEtwMkJsX2F3SEI3LVNsdlZGRXhnd0ZYT3NoTVlUQ0JpMnQwaTlNaTM5ZFZnYnY3WHE1NTNZTkczSXRnY3pTT2E4Uy1makpWT0t4VkJhLXJ2clp4WXJDNUVlYkVLOVFwVlktd2ZZZExoN215ell0XzdwejJodm85ZzU1a0NGN1NmRWxRbE9EanZ6NzZOQllCeWxUMExkVXVjVmhleU1XZjRQa01xYkQ5d2J6SWxqeHNyQWtQYnQzVWE5OURvM0E?oc=5",
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zd3FpVzBxZGNJZmFwWUFLVlVtMy1kZGpWTmQ3QWZQUzNpeWtGQlhMRElHUXJsdENFRTJJcEZLcGN1Ry1MeUhMNTVQYUlMZ0x0ZHlIYWlQdW5rXzdPV2RTNkVPNlg1bGhWZnRha3FjTlNqdjRwemJ4cV9R?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1426,
     "propuesta": "2026-12-25T17:03:35.811012+00:00",
     "puntuacion": 22.5,
-    "aprobada": "2026-12-25T17:03:35.811036+00:00"
+    "aprobada": "2026-12-25T17:03:35.811036+00:00",
+    "instagram_id": "17998435578075669",
+    "publicada": "2026-12-26T14:10:15.603055+00:00",
+    "facebook_id": "2348515385929916"
   },
   "a7674f1f4d": {
     "publicable": true,
