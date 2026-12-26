@@ -32,5 +32,5 @@ jobs:
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
-          INTENTOS: "30"
+          INTENTOS: "60"
         run: python herramientas/probar_reel.py prueba-85.mp4 prueba-130.mp4

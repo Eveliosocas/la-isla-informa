@@ -111,6 +111,19 @@ def publicar_historia(url_imagen: str) -> str:
     return _publicar(contenedor, token, usuario)
 
 
+def subir_resumable(destino: str, token: str, datos: bytes, trozo: int = 4 * 1024 * 1024) -> None:
+    """Sube el vídeo por trozos (cabecera «offset»): Instagram corta cada petición a los ~30 s, y de
+    una vez solo entraban los vídeos pequeños (los Reels de noticias), no las leyendas de 2 minutos."""
+    offset = 0
+    while offset < len(datos):
+        respuesta = requests.post(destino, data=datos[offset:offset + trozo], timeout=120, headers={
+            "Authorization": f"OAuth {token}", "offset": str(offset), "file_size": str(len(datos))})
+        cuerpo = respuesta.json() if respuesta.content else {}
+        if respuesta.status_code != 200 or "error" in cuerpo or "debug_info" in cuerpo:
+            raise RuntimeError(f"Instagram rechazó la subida del vídeo (byte {offset}): HTTP {respuesta.status_code} {str(cuerpo)[:300]}")
+        offset = min(len(datos), offset + trozo)
+
+
 def publicar_reel(video: Path, texto: str) -> str:
     """Sube el vídeo directamente a Instagram (subida «resumable») y lo publica como Reel."""
     token, usuario = requerido("INSTAGRAM_TOKEN"), requerido("INSTAGRAM_USER_ID")
@@ -122,13 +135,7 @@ def publicar_reel(video: Path, texto: str) -> str:
     ))
     contenedor = creado["id"]
     destino = creado.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{base().rsplit('/', 1)[1]}/{contenedor}"
-    datos = video.read_bytes()
-    _comprobar(requests.post(
-        destino,
-        headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos))},
-        data=datos,
-        timeout=300,
-    ))
+    subir_resumable(destino, token, video.read_bytes())
     # Un Reel largo (las leyendas duran ~2 min) puede tardar más de 4 minutos en procesarse: hasta 15 min.
     return _publicar(contenedor, token, usuario, espera=(90, 10))
 

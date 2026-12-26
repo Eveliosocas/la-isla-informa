@@ -30,11 +30,10 @@ def main(video: Path, intentos: int = 90) -> None:
     destino = creado.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{base.rsplit('/', 1)[1]}/{contenedor}"
     inicio = time.monotonic()
     try:
-        subida = requests.post(destino, headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos))},
-                               data=datos, timeout=300)
-        avisar(f"{video.name} subida ({time.monotonic() - inicio:.0f} s): HTTP {subida.status_code} {subida.text[:300]}")
+        instagram.subir_resumable(destino, token, datos)
+        avisar(f"{video.name} subida por trozos ({time.monotonic() - inicio:.0f} s): OK")
     except Exception as error:
-        avisar(f"Subida falló ({time.monotonic() - inicio:.0f} s): {error!r}")
+        avisar(f"{video.name} subida falló ({time.monotonic() - inicio:.0f} s): {error!r}")
     ultimo = None
     for i in range(intentos):
         estado = requests.get(f"{base}/{contenedor}", timeout=30,
