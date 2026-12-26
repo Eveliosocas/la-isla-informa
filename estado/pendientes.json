@@ -8572,7 +8572,7 @@
     "imagen": "publicaciones/2026-12-25/4aec8f6be0.png",
     "historia": "publicaciones/2026-12-25/4aec8f6be0-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/nochebuena-incidencias-palmas-gran-canaria-retiran-1500-20261225130341-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/palmas-gran-canaria-recoge-1-500-kilos-residuos-nochebuena-incidencias-relevantes_1_13759194.html",
@@ -8588,12 +8588,15 @@
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEZacEN6NmtlTVRWR3BESDRPVEhpeDdGejBLeURHTmE0UnIxVjkyOHE5d2YyaE00bVhuT2lVY1M3djBIOU1fSGxrSFdabGlUQmtXdjZva19LQkJnNjdpMEttMXlHQXBuczJCWUZMSUhXaGlPMF9yQTU5azdVTmFVUEVnMzBuMGZQWHJLdl9Vb2tBcVNHY1NycEQyd0ZoSUNZa1RFZXNHamtVek1tcjBXQXp5NEVGemFJaEhyVg?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbnFhOE9xdE0yLWZtU08wRC1iQUpjcG4zX2I1WFVOOEdVT1dsTm1qSW1JREZRNUVLWVRLWDdRNDhZQzlYUDgtVVlfUXY5UWt2WU0wRkk3VlhWcUlNZUcwMllqN251Z2NtVFFWbkR1Q0hZY2w0M1ZySjJFMHBXR29rMmZkQzRMa3dWMGFfVjBGZVM2ZEVTSkl2eHJ0RDFPNG9acjZXQzY1X0RQQjRFNDl1M2s4N3lOLWxLa0VCN1IwMElZNkV1X3RpVzdrTjc4N1VLS2ZzR1lEV0p1blgy0gHiAUFVX3lxTE43RUhHdmdGUTdNOVh5SHphT25ZNFdJT1VUWUROcmtDcXFwUGxCSVBTamltUlRMcmpWZ283SzlRelVRYnp4NFhVc2FGQTNsb1ZrcW1jbjR0WXBGMko2OHpyeXdNTl9NMVNZQmdBUS1vVkhKdDM0NUdMS0JuV2RLWUpuVkd1RHdUQzM4YjNxMm93RklmVEdOV2tXNWhWa045Q0hWbkItejFNYzVEeWhObWZoejNsbURPQlg5dWRJSHhrbnY4V1RlX2YyT01PMDRvRDR2d3AxSG42ZS1CSUQxcHhVTlE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1414,
     "propuesta": "2026-12-25T15:03:19.687210+00:00",
     "puntuacion": 33.5,
-    "aprobada": "2026-12-25T15:03:19.687236+00:00"
+    "aprobada": "2026-12-25T15:03:19.687236+00:00",
+    "instagram_id": "18660961081006383",
+    "publicada": "2026-12-26T11:39:10.861727+00:00",
+    "facebook_id": "1210088624915856"
   },
   "0544321def": {
     "publicable": true,
