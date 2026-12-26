@@ -8,7 +8,7 @@ on:
         description: "id de la leyenda (config/leyendas.yaml)"
         default: gara-y-jonay
   push:
-    branches: [claude/project-thread-4b6pxr]
+    branches: ['claude/**']
     paths: [.github/workflows/muestra-leyenda.yml, plantillas/leyenda.html, config/leyendas.yaml, src/leyendas.py]
 
 jobs:
@@ -35,9 +35,10 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           LEYENDA: ${{ inputs.leyenda || 'gara-y-jonay' }}
+          VERSION: "--corta"  # «--corta» = la versión de Instagram (~35 s); vacío = la entera
         run: |
           if [ -n "$VOZ_PRUEBA" ]; then export VOZ_ELEVENLABS="$VOZ_PRUEBA"; fi
-          python -m src.leyendas muestra "$LEYENDA" muestra.mp4
+          python -m src.leyendas muestra "$LEYENDA" muestra.mp4 $VERSION
           ls -la muestra.mp4
           # Telegram no acepta vídeos de más de 50 MB enviados por bots
           if [ "$(stat -c%s muestra.mp4)" -gt 49000000 ]; then
@@ -47,7 +48,7 @@ jobs:
           fi
           ls -la telegram.mp4
           curl -s -F chat_id="$TELEGRAM_CHAT_ID" -F supports_streaming=true \
-            -F caption="🎬 Muestra del Reel de leyenda: $LEYENDA (sin publicar)${VOZ_PRUEBA:+ · voz de prueba}" \
+            -F caption="🎬 Muestra del Reel de leyenda: $LEYENDA (sin publicar)${VERSION:+ · versión corta de Instagram}${VOZ_PRUEBA:+ · voz de prueba}" \
             -F video=@telegram.mp4 \
             "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendVideo" | tee respuesta.json | grep -q '"ok":true' || { cat respuesta.json; exit 1; }
       - uses: actions/upload-artifact@v4

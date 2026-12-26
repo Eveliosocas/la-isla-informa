@@ -127,7 +127,10 @@ escribirla en ese archivo (cada escena dura lo que tarda la voz).
   `herramientas/componer_musica_leyendas.py`, sin derechos de terceros), en cuatro ambientes:
   misterio, épica, romántica y tradicional (timple). Cada leyenda indica su ambiente con `musica:` y
   cada Reel coge una pieza distinta de las últimas usadas.
-- Muestra sin publicar: `python -m src.leyendas muestra gara-y-jonay salida.mp4`.
+- Instagram no admite por la API Reels de más de ~40 s: recibe una versión corta (~35 s, campo
+  `corta` de cada leyenda) y Facebook la entera. Variable `MAX_SEGUNDOS_INSTAGRAM` (por defecto 39).
+- Muestra sin publicar: `python -m src.leyendas muestra gara-y-jonay salida.mp4` (añade `--corta`
+  para la versión de Instagram).
 
 ## Cambiar ajustes
 

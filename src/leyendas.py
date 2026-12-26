@@ -40,6 +40,9 @@ MUSICAS = PLANTILLAS.parent / "musica" / "leyendas"  # <ambiente>-<n>.mp3 (herra
 FPS = 30
 MARGEN = (0.4, 0.7)  # silencio antes y después de cada frase (s)
 MAX_INTENTOS = 2
+# La API de Instagram rechaza los Reels de más de ~40 s (probado en dic. 2026: 40 s entra, 45 s no).
+# Instagram recibe una versión corta (campo «corta» de cada leyenda) y Facebook la entera.
+MAX_INSTAGRAM = float(os.environ.get("MAX_SEGUNDOS_INSTAGRAM", "39"))
 
 
 def cargar() -> list[dict]:
@@ -57,6 +60,33 @@ def escenas(leyenda: dict) -> list[dict]:
                         {"texto": "Síguenos en @laislainforma", "tam": 46, "peso": 800, "color": "#F2B705"}]}
     cuerpo = [{**e, "texto": e["voz"]} for e in leyenda["escenas"]]
     return [portada, *cuerpo, final]
+
+
+def escenas_cortas(leyenda: dict) -> list[dict]:
+    """Versión de ~35 s para Instagram: portada breve, las frases de «corta» sobre los dibujos de
+    esas escenas y un cierre corto. Los rótulos de datos se quedan solo si la frase nombra su palabra."""
+    portada = {**leyenda.get("portada", {}), "voz": f"{leyenda['titulo']}. {leyenda['gancho']}.",
+               "rotulo": [{"texto": leyenda["titulo"], "tam": 110, "peso": 800, "color": "#F2B705"},
+                          {"texto": leyenda["gancho"], "tam": 50, "peso": 500}]}
+    final = {**leyenda.get("final", {}), "voz": "Síguenos para más historias de Canarias.",
+             "rotulo": [{"texto": leyenda["titulo"], "tam": 80, "peso": 800, "color": "#F2B705"},
+                        {"texto": "Síguenos en @laislainforma", "tam": 46, "peso": 800}]}
+    cuerpo = []
+    for c in leyenda.get("corta", []):
+        base = leyenda["escenas"][c["escena"]]
+        voz = c["voz"]
+        datos = [d for d in base.get("datos", []) if not isinstance(d.get("en"), str)
+                 or str(d["en"]).split()[0].lower() in voz.lower()]
+        cuerpo.append({**base, "voz": voz, "texto": voz, "datos": datos})
+    return [portada, *cuerpo, final]
+
+
+def acelerar(voz: Path, factor: float) -> float:
+    """Habla un poco más rápido (atempo, sin cambiar el tono) y devuelve la nueva duración."""
+    rapida = voz.with_name(voz.stem + "-rapida.mp3")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(voz), "-filter:a", f"atempo={factor:.3f}", str(rapida)], check=True)
+    rapida.replace(voz)
+    return duracion(voz)
 
 
 def narrar(texto: str, destino: Path) -> float:
@@ -174,16 +204,26 @@ def montar(carpeta: Path, voces: list[Path], inicios: list[float], total: float,
     ], check=True)
 
 
-def crear_video(leyenda: dict, destino: Path, evitar: list[str] = ()) -> str | None:
-    """Crea el Reel y devuelve el nombre de la música usada."""
-    musica = elegir_musica(leyenda, evitar)
+def crear_video(leyenda: dict, destino: Path, evitar: list[str] = (), corta: bool = False,
+                musica: Path | None = None) -> str | None:
+    """Crea el Reel y devuelve el nombre de la música usada. Con corta=True, la versión para
+    Instagram, que nunca pasa de MAX_INSTAGRAM segundos (si hace falta, la voz va algo más rápida)."""
+    musica = musica or elegir_musica(leyenda, evitar)
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        lista = escenas(leyenda)
-        voces, inicios, t = [], [], 0.0
+        lista = escenas_cortas(leyenda) if corta else escenas(leyenda)
+        hablas = []
         for i, e in enumerate(lista):
+            hablas.append(narrar(e["voz"], tmp / f"voz{i}.mp3"))
+        margenes = len(lista) * sum(MARGEN)
+        if corta and sum(hablas) + margenes > MAX_INSTAGRAM:
+            factor = min(1.25, sum(hablas) / max(1.0, MAX_INSTAGRAM - margenes - 0.3))
+            hablas = [acelerar(tmp / f"voz{i}.mp3", factor) for i in range(len(lista))]
+            if sum(hablas) + margenes > MAX_INSTAGRAM:
+                raise RuntimeError(f"La versión corta dura {sum(hablas) + margenes:.0f} s: acorta las frases de «corta».")
+        voces, inicios, t = [], [], 0.0
+        for i, (e, habla) in enumerate(zip(lista, hablas)):
             voz = tmp / f"voz{i}.mp3"
-            habla = narrar(e["voz"], voz)
             e["duracion"] = round(habla + sum(MARGEN), 2)
             if "texto" in e:  # escenas con subtítulo: palabra a palabra al ritmo de la voz
                 e["palabras"] = tiempos(e["voz"], MARGEN[0], habla)
@@ -237,8 +277,10 @@ def main() -> None:
             musica = crear_video(leyenda, video, [p.get("musica") for p in estado["publicadas"][-4:]])
             ig_id = fb_id = None
             fallos = []
-            try:
-                ig_id = instagram.publicar_reel(video, pie(leyenda, "instagram"))
+            try:  # Instagram: versión corta, con la misma música
+                corto = Path(tmp) / f"{leyenda['id']}-instagram.mp4"
+                crear_video(leyenda, corto, corta=True, musica=MUSICAS / musica if musica else None)
+                ig_id = instagram.publicar_reel(corto, pie(leyenda, "instagram"))
             except Exception as error:
                 fallos.append(f"Instagram: {error}")
             try:  # Facebook va aparte: si Instagram falla, la leyenda sale al menos ahí
@@ -266,7 +308,8 @@ def main() -> None:
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "muestra":
         banco = {l["id"]: l for l in cargar()}
-        usada = crear_video(banco[sys.argv[2]], Path(sys.argv[3] if len(sys.argv) > 3 else f"{sys.argv[2]}.mp4"))
+        usada = crear_video(banco[sys.argv[2]], Path(sys.argv[3] if len(sys.argv) > 3 else f"{sys.argv[2]}.mp4"),
+                            corta="--corta" in sys.argv)
         print(f"Muestra creada. Música: {usada}")
     else:
         print(json.dumps([l["id"] for l in cargar()], ensure_ascii=False))

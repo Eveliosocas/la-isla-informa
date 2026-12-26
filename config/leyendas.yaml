@@ -4,7 +4,8 @@
 # Cada leyenda: id, titulo, gancho (frase de la portada), isla, tipo («leyenda» o «historia»),
 # pie (texto de la publicación), portada y final (fondo de esas escenas), cierre (frase final),
 # musica (ambiente del fondo: misterio, epica, romantica o tradicional; cada Reel coge una pieza
-# distinta de ese ambiente) y escenas. Cada escena: voz (lo que se narra; también sale como subtítulo, máx. ~170 caracteres),
+# distinta de ese ambiente), corta (versión de ~35 s para Instagram, que no admite Reels de más de
+# ~40 s: frases {escena: nº de escena cuyo dibujo se usa, voz}) y escenas. Cada escena: voz (lo que se narra; también sale como subtítulo, máx. ~170 caracteres),
 # cielo (dia, tarde, noche, gris, oscuro, amanecer), fondo (gomera, teide, volcan, isla_niebla, sol,
 # luna), suelo (mar, mar_noche, campo, bosque, bosque_noche, monte, malpais, pueblo, puerto, caldera)
 # datos (rótulos que saltan cuando la voz dice la palabra «en»: {cifra, unidad, color, debajo},
@@ -19,6 +20,12 @@
   isla: La Gomera
   tipo: leyenda
   musica: romantica
+  corta:
+    - {escena: 0, voz: "Gara, princesa de Agulo, en La Gomera, vio en el agua de Epina un mal presagio."}
+    - {escena: 6, voz: "En las fiestas conoció a Jonay, que venía de Tenerife, y se enamoraron."}
+    - {escena: 7, voz: "Pero el Teide rugió, y sus familias los separaron."}
+    - {escena: 10, voz: "Jonay cruzó el mar a nado para volver con ella."}
+    - {escena: 13, voz: "Acorralados en la cumbre, prefirieron morir juntos. Por eso se llama Garajonay."}
   pie: "Gara, princesa de Agulo, y Jonay, hijo del mencey de Adeje: la leyenda de amor que explica el nombre del Garajonay."
   portada: {cielo: tarde, fondo: [{tipo: sol, x: 540, y: 760, r: 140}, {tipo: gomera, x: 300, y: 1060, s: 1.1}, {tipo: teide, x: 800, y: 1060}], suelo: mar}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 620, r: 120}], suelo: bosque}
@@ -121,6 +128,10 @@
   isla: Tenerife
   tipo: leyenda
   musica: misterio
+  corta:
+    - {escena: 0, voz: "Los guanches decían que dentro del Teide vivía Guayota, un demonio rodeado de fuego."}
+    - {escena: 1, voz: "Un día atrapó a Magec, el dios del sol, y la isla quedó a oscuras."}
+    - {escena: 3, voz: "Achamán bajó del cielo, venció a Guayota, liberó a Magec y tapó el cráter."}
   pie: "Los guanches contaban que Guayota, el demonio que vivía dentro del Teide, secuestró al sol. Así lo recuperó Achamán."
   portada: {cielo: tarde, fondo: [{tipo: teide, x: 540, y: 1060, s: 1.2, humo: true}], suelo: monte}
   final: {cielo: dia, fondo: [{tipo: sol, x: 820, y: 280, r: 110}, {tipo: teide, x: 540, y: 1060, s: 1.1}], suelo: monte}
@@ -159,6 +170,10 @@
   isla: Canarias
   tipo: leyenda
   musica: misterio
+  corta:
+    - {escena: 0, voz: "Al oeste de Canarias, a veces aparece una isla en el horizonte. Y al poco, desaparece."}
+    - {escena: 2, voz: "Cuentan que San Borondón desembarcó en ella, encendió fuego, ¡y era una ballena!"}
+    - {escena: 3, voz: "Se dibujó en los mapas durante siglos, pero nadie logró pisarla."}
   pie: "Desde La Palma, El Hierro y La Gomera, algunos juran haberla visto. San Borondón, la octava isla que nadie ha pisado."
   portada: {cielo: tarde, fondo: [{tipo: isla_niebla, x: 600, y: 1030, s: 1}], suelo: mar}
   final: {cielo: amanecer, fondo: [{tipo: isla_niebla, x: 540, y: 1030, s: 1}], suelo: mar}
@@ -193,6 +208,10 @@
   isla: El Hierro
   tipo: leyenda
   musica: tradicional
+  corta:
+    - {escena: 0, voz: "En El Hierro casi no hay agua, pero los bimbaches tenían el Garoé, un árbol santo."}
+    - {escena: 1, voz: "Su copa atrapaba la niebla y la convertía en agua para toda la isla."}
+    - {escena: 3, voz: "Cuentan que Agarfa, por amor a un soldado, reveló el secreto a los conquistadores."}
   pie: "El Garoé, el árbol santo de los bimbaches, sacaba agua de la niebla. Y una historia de amor casi lo cambia todo."
   portada: {cielo: dia, fondo: [], suelo: monte, objetos: [{tipo: garoe, x: 540, y: 1120}]}
   final: {cielo: gris, fondo: [], suelo: monte, objetos: [{tipo: garoe, x: 540, y: 1120}]}
@@ -225,6 +244,10 @@
   isla: Canarias
   tipo: leyenda
   musica: epica
+  corta:
+    - {escena: 1, voz: "Los griegos contaban que aquí crecían manzanas de oro, vigiladas por Ladón, un dragón."}
+    - {escena: 2, voz: "Hércules vino a por ellas, luchó contra el dragón y lo venció."}
+    - {escena: 3, voz: "Donde cayó su sangre nacieron los dragos, de savia roja."}
   pie: "¿Por qué la savia del drago es roja? Un mito griego sitúa en estas islas el Jardín de las Hespérides y su dragón guardián."
   portada: {cielo: tarde, fondo: [], suelo: monte, objetos: [{tipo: drago, x: 540, y: 1150, s: 1.1}]}
   final: {cielo: dia, fondo: [], suelo: campo, objetos: [{tipo: drago, x: 540, y: 1120, s: 1.1}]}
@@ -258,6 +281,10 @@
   isla: Gran Canaria
   tipo: leyenda
   musica: misterio
+  corta:
+    - {escena: 0, voz: "Los antiguos canarios temían a los tibicenas: perros enormes y negros, con ojos rojos como brasas."}
+    - {escena: 1, voz: "Vivían en cuevas y servían a Gabio, un espíritu maligno."}
+    - {escena: 2, voz: "De noche atacaban al ganado, y los pastores encendían hogueras para espantarlos."}
   pie: "Los antiguos canarios temían a los tibicenas, perros enormes y negros que salían de las cuevas al caer la noche."
   portada: {cielo: noche, fondo: [{tipo: luna}], suelo: malpais, objetos: [{tipo: perro, x: 540, y: 1150, s: 1.2}]}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 700, r: 110}], suelo: monte}
@@ -287,6 +314,10 @@
   isla: Tenerife
   tipo: leyenda
   musica: romantica
+  corta:
+    - {escena: 0, voz: "En plena conquista de Tenerife, Dácil, hija del mencey Bencomo, bajaba a por agua."}
+    - {escena: 1, voz: "Allí conoció a Gonzalo del Castillo, un capitán castellano."}
+    - {escena: 2, voz: "Se enamoraron aunque sus pueblos estaban en guerra. Y según el poema, acabaron casándose."}
   pie: "Dácil, hija del mencey Bencomo, y el capitán castellano Gonzalo del Castillo: el amor que contó el poeta Antonio de Viana en 1604."
   portada: {cielo: tarde, fondo: [{tipo: teide, x: 800, y: 1050}], suelo: monte}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 650, r: 110}, {tipo: teide, x: 540, y: 1060}], suelo: monte}
@@ -320,6 +351,10 @@
   isla: Tenerife
   tipo: historia
   musica: epica
+  corta:
+    - {escena: 0, voz: "Julio de 1797. El almirante Nelson llega a Santa Cruz de Tenerife para tomar la ciudad."}
+    - {escena: 2, voz: "La madrugada del 25 de julio desembarcan, y los cañones de la isla responden."}
+    - {escena: 3, voz: "Nelson pierde el brazo derecho, y los británicos tienen que rendirse."}
   pie: "En julio de 1797, Horacio Nelson atacó Santa Cruz de Tenerife. Allí perdió una batalla y el brazo derecho."
   portada: {cielo: noche, fondo: [{tipo: luna}], suelo: puerto, objetos: [{tipo: velero, x: 760, y: 1110, s: 1, vela: roja}]}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 820, y: 300}], suelo: puerto}
@@ -352,6 +387,10 @@
   isla: Lanzarote
   tipo: historia
   musica: epica
+  corta:
+    - {escena: 0, voz: "El 1 de septiembre de 1730, la tierra se abrió en Timanfaya, en Lanzarote."}
+    - {escena: 2, voz: "La lava sepultó pueblos enteros, y las familias tuvieron que huir."}
+    - {escena: 3, voz: "Las erupciones duraron casi seis años y cubrieron una cuarta parte de la isla."}
   pie: "Entre 1730 y 1736, Lanzarote vivió una de las erupciones más largas de la historia. Así nacieron las Montañas del Fuego."
   portada: {cielo: oscuro, fondo: [{tipo: volcan, x: 540, y: 1060, s: 1.2, humo: true}], suelo: malpais}
   final: {cielo: dia, fondo: [{tipo: volcan, x: 700, y: 1060}], suelo: malpais, objetos: [{tipo: vinedo, x: 300, y: 1110}]}
@@ -386,6 +425,11 @@
   isla: La Palma
   tipo: historia
   musica: epica
+  corta:
+    - {escena: 0, voz: "En 1492, Alonso Fernández de Lugo llegó para conquistar La Palma."}
+    - {escena: 1, voz: "En la Caldera de Taburiente, el rey Tanausú resistía."}
+    - {escena: 2, voz: "Lugo lo invitó a negociar la paz, pero era una trampa."}
+    - {escena: 3, voz: "Lo embarcaron hacia Castilla, y murió en el mar diciendo: vacaguaré, quiero morir."}
   pie: "Tanausú, rey de Aceró, en la Caldera de Taburiente, fue el último en resistir la conquista de La Palma."
   portada: {cielo: tarde, fondo: [], suelo: caldera}
   final: {cielo: amanecer, fondo: [{tipo: sol, x: 540, y: 650, r: 110}], suelo: caldera}
