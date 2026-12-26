@@ -28,6 +28,15 @@ CANARIAS = [
     "cabildo", "arrecife", "puerto del rosario", "valverde", "san sebastian de la gomera", "la laguna",
 ]
 
+# Municipios de fuera que se llaman como una isla o un municipio canario: se quitan del texto antes de
+# buscar lugares, para que «La Palma de Cervelló» (Cataluña) no cuente como la isla de La Palma.
+HOMONIMOS = re.compile(
+    r"\b(?:la palma (?:del condado|de cervello)"
+    r"|valverde (?:del camino|del fresno|del majano|de jucar|de leganes|de la vera|de la virgen|de merida|de llerena)"
+    r"|la laguna de (?:duero|negrillos)|laguna de duero"
+    r"|santa cruz de (?:mudela|la sierra|la zarza|bezana|moya|retamar|los canamos))\b"
+)
+
 ISLAS = {
     "Gran Canaria": ["gran canaria", "las palmas de gran canaria", "telde", "maspalomas"],
     "Tenerife": ["tenerife", "santa cruz de tenerife", "la laguna", "adeje", "arona"],
@@ -43,6 +52,11 @@ def normalizar(texto: str) -> str:
     texto = unicodedata.normalize("NFKD", texto.lower())
     texto = "".join(c for c in texto if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9 ]+", " ", texto)
+
+
+def texto_lugares(texto: str) -> str:
+    """El texto normalizado, sin los municipios de fuera que se confunden con lugares canarios."""
+    return f" {HOMONIMOS.sub(' ', normalizar(texto))} "
 
 
 def palabras(texto: str) -> set[str]:
@@ -87,12 +101,12 @@ class Noticia:
 
     @property
     def de_canarias(self) -> bool:
-        t = f" {normalizar(self.texto)} "
+        t = texto_lugares(self.texto)
         return any(f" {c} " in t for c in CANARIAS)
 
     @property
     def isla(self) -> str:
-        t = f" {normalizar(self.texto)} "
+        t = texto_lugares(self.texto)
         cuenta = {isla: sum(t.count(f" {n} ") for n in nombres) for isla, nombres in ISLAS.items()}
         mejor = max(cuenta, key=cuenta.get)
         if cuenta[mejor] > 0:

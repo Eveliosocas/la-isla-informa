@@ -9,7 +9,9 @@ crea su imagen y te las manda por Telegram. Solo se publica en Instagram lo que 
    `config/fuentes.yaml`, agrupa los artículos que cuentan lo mismo y se queda con las noticias
    **confirmadas** (una fuente oficial, o al menos dos medios de grupos distintos).
 2. **Redactar**: la IA (Claude) escribe titular, resumen y texto usando solo lo que dicen las
-   fuentes, y descarta rumores, opinión y bulos desmentidos.
+   fuentes, y descarta rumores, opinión y bulos desmentidos. También descarta los sucesos y noticias
+   locales de fuera de Canarias, salvo los muy importantes o muy mediáticos. Se comprueba con el flujo
+   «Probar el filtro de noticias» (`src/probar_filtro.py`), que no publica nada.
 3. **Imagen**: se crea con las plantillas de la marca (`plantillas/`).
 4. **Telegram**: te llega cada noticia con dos botones, ✅ Aprobar y ❌ Descartar.
 5. **Publicar** (cada 20 minutos, flujo `revisar.yml`): lo aprobado se publica en Instagram entre
