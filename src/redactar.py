@@ -21,6 +21,17 @@ Reglas, sin excepciones:
 - Si es un rumor, una opinión, publicidad, deporte sin interés general, horóscopo o algo que no es noticia, \
 marca publicable=false.
 - Si algún artículo es de un verificador de bulos que lo desmiente, marca publicable=false.
+- Alcance: la cuenta es de Canarias. Clasifica cada noticia en «alcance»:
+  · «canarias»: ocurre en Canarias, o afecta o implica directamente a Canarias o a canarios.
+  · «nacional»: ocurre fuera, pero interesa a toda España o a quien vive en Canarias (leyes y medidas del \
+Gobierno, economía, Lotería de Navidad, alertas sanitarias o de consumo…).
+  · «fuera_destacada»: suceso o noticia local de fuera de Canarias, pero excepcional: muy grave (muchas \
+víctimas, gran catástrofe, atentado) o tan mediático que se sigue en toda España.
+  · «fuera_local»: cualquier otro suceso o noticia local de fuera de Canarias (un atraco, un incendio, un \
+accidente, un crimen, política municipal…). Que la cuenten varios medios no basta para que sea destacada. \
+En la duda entre las dos últimas, elige «fuera_local». Con «fuera_local», marca publicable=false.
+- Ojo con los municipios de fuera que se llaman como los canarios (La Palma del Condado en Huelva, La Palma \
+de Cervelló en Barcelona, Valverde del Camino…): no son Canarias aunque la zona detectada lo diga.
 - Español de España, claro y cercano, apto para todos los públicos.
 
 Formato:
@@ -35,6 +46,8 @@ NoticiasCanarias (o NoticiasEspaña si el hecho es fuera de Canarias), la isla (
 Lanzarote…) o la comunidad, el municipio si consta en los artículos (si no, Canarias o España), el tema en \
 una palabra (Sanidad, Tráfico, Empleo, Educación, Vivienda…) y LaIslaInforma. Usa los nombres tal y como los \
 busca la gente.
+- isla: solo el nombre del lugar, sin explicaciones: la isla, «Canarias» si afecta a varias, la comunidad \
+autónoma si ocurre fuera, o «España» si es de alcance nacional.
 - motivo: una frase explicando por qué se puede o no se puede publicar."""
 
 ESQUEMA = {
@@ -42,6 +55,7 @@ ESQUEMA = {
     "properties": {
         "publicable": {"type": "boolean"},
         "motivo": {"type": "string"},
+        "alcance": {"type": "string", "enum": ["canarias", "nacional", "fuera_destacada", "fuera_local"]},
         "tipo": {"type": "string", "enum": ["noticia", "ultima_hora"]},
         "titular": {"type": "string"},
         "resumen": {"type": "string"},
@@ -51,7 +65,7 @@ ESQUEMA = {
         "hashtags": {"type": "array", "items": {"type": "string"}},
     },
     "required": [
-        "publicable", "motivo", "tipo", "titular", "resumen", "isla",
+        "publicable", "motivo", "alcance", "tipo", "titular", "resumen", "isla",
         "fuente_principal", "texto_publicacion", "hashtags",
     ],
     "additionalProperties": False,
@@ -59,7 +73,7 @@ ESQUEMA = {
 
 
 def _describir(noticia: Noticia) -> str:
-    lineas = [f"Isla o zona detectada: {noticia.isla}", "", "Artículos:"]
+    lineas = [f"Isla o zona detectada: {noticia.isla}", f"Medios distintos que la cuentan: {len(noticia.grupos)}", "", "Artículos:"]
     for i, a in enumerate(noticia.articulos[:8], 1):
         etiqueta = " (FUENTE OFICIAL)" if a.oficial else " (VERIFICADOR DE BULOS)" if a.verificador else ""
         fecha = a.fecha.strftime("%Y-%m-%d %H:%M UTC") if a.fecha else "sin fecha"
@@ -106,5 +120,8 @@ def redactar(noticia: Noticia, cliente: anthropic.Anthropic | None = None) -> di
     datos = json.loads(texto)
     if not datos["publicable"]:
         print(f"  Descartada por la IA: {datos['motivo']}")
+        return None
+    if datos["alcance"] == "fuera_local":  # por si la IA la marca publicable de todos modos
+        print(f"  Descartada por ser local de fuera de Canarias: {datos['motivo']}")
         return None
     return datos
