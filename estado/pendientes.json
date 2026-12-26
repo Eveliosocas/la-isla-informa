@@ -1,43 +1,4 @@
 {
-  "aemetcda88012": {
-    "publicable": true,
-    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
-    "tipo": "noticia",
-    "plantilla": "ultima_hora",
-    "etiqueta": "AVISO AMARILLO",
-    "color_etiqueta": "#F2B705",
-    "color_texto_etiqueta": "#0B3A5B",
-    "titular": "Aviso amarillo por fenómenos costeros en El Hierro, La Gomera, Tenerife y Gran Canaria",
-    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 17:00 a medianoche.",
-    "isla": "El Hierro, La Gomera, Tenerife y Gran Canaria",
-    "fuente_principal": "AEMET",
-    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 17:00 a medianoche. Zonas afectadas: Norte de Gran Canaria, La Gomera, El Hierro, Norte de Tenerife y Área metropolitana de Tenerife. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
-    "hashtags": [
-      "NoticiasCanarias",
-      "ElHierro",
-      "AEMET",
-      "Costeros",
-      "LaIslaInforma"
-    ],
-    "alerta": true,
-    "imagen": "publicaciones/2026-12-19/aemetcda88012.png",
-    "historia": "publicaciones/2026-12-19/aemetcda88012-historia.png",
-    "reel": "publicaciones/2026-12-19/aemetcda88012-reel.mp4",
-    "formato": "imagen",
-    "enlaces": [
-      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
-    ],
-    "estado": "publicada",
-    "automatica": false,
-    "telegram_mensaje": 872,
-    "propuesta": "2026-12-19T05:17:15.154786+00:00",
-    "aprobada": "2026-12-19T05:17:15.154801+00:00",
-    "puntuacion": 30.0,
-    "fin_alerta": "2026-12-20T23:59:00+00:00",
-    "publicada": "2026-12-19T18:53:46.807868+00:00",
-    "instagram_id": "17996116967862666",
-    "facebook_id": "122109705675575456"
-  },
   "17d273a8b1": {
     "publicable": true,
     "motivo": "Es un hecho de interés general sobre transporte aéreo en Canarias, respaldado por dos medios con datos coherentes entre sí.",
