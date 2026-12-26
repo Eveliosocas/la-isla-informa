@@ -1,6 +1,15 @@
 {
-  "publicadas": [],
+  "publicadas": [
+    {
+      "id": "gara-y-jonay",
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T18:19:24.676673+00:00",
+      "instagram_id": null,
+      "facebook_id": "1707466594434360",
+      "musica": "romantica-2.mp3"
+    }
+  ],
   "intentos": {
-    "2026-12-23": 2
+    "2026-12-26": 1
   }
 }
