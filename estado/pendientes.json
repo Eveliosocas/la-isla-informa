@@ -8652,18 +8652,20 @@
     "imagen": "publicaciones/2026-12-25/80dd1838f3.png",
     "historia": "publicaciones/2026-12-25/80dd1838f3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-finaliza-la-prealerta-por-fenomenos-costeros-en-la-gomera-y-tenerife/",
       "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOTNncEdQdnBGaWY1Z2Ixc3h2SXhvZlFST3lhRHpIY2dCeEdlbnFYMi1lZS11WkxxZXhkSzd3MXA0QzVscndRNFhJN25UWG9MY01xRkhvMmNvZVY4bWpqVDlaVXkzV0Y2N1JvRTVtMk9fbWhZbkJpSF8tbldLdldGUGg5Ujk3aWV4b0hwWGQ4RjR4N2tGSXFzYkJ0dC1EV3hfLXNlTlR0aDBRbGpoTUg4NVlCbnprUmdQV3lPREJEb3FwZkJMV2kwQWxyZG8xc3l5RU9mdW9wSGY0U2ZKWHZyTzFGRExhcWNsT3pRWHJya1hHb0U?oc=5",
       "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOTNncEdQdnBGaWY1Z2Ixc3h2SXhvZlFST3lhRHpIY2dCeEdlbnFYMi1lZS11WkxxZXhkSzd3MXA0QzVscndRNFhJN25UWG9MY01xRkhvMmNvZVY4bWpqVDlaVXkzV0Y2N1JvRTVtMk9fbWhZbkJpSF8tbldLdldGUGg5Ujk3aWV4b0hwWGQ4RjR4N2tGSXFzYkJ0dC1EV3hfLXNlTlR0aDBRbGpoTUg4NVlCbnprUmdQV3lPREJEb3FwZkJMV2kwQWxyZG8xc3l5RU9mdW9wSGY0U2ZKWHZyTzFGRExhcWNsT3pRWHJya1hHb0U?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1416,
     "propuesta": "2026-12-25T15:03:21.189537+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-25T15:03:21.189561+00:00"
+    "aprobada": "2026-12-25T15:03:21.189561+00:00",
+    "instagram_id": "17983321833157601",
+    "publicada": "2026-12-26T10:20:39.610105+00:00"
   },
   "e7505588eb": {
     "publicable": true,
