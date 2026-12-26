@@ -8758,7 +8758,7 @@
     "imagen": "publicaciones/2026-12-26/1fd8ae3c54.png",
     "historia": "publicaciones/2026-12-26/1fd8ae3c54-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/cultura/veterano-gestion-cultural-sector-publico-20261226091142-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/fallece-horacio-umpierrez-viceconsejero-de-cultura-del-gobierno-de-canarias/",
@@ -8793,12 +8793,15 @@
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE13TENlQ3c5YVZ4OWp3ZFptYkpQTjJhS1ZCd3IxMGZjV1NJOVNiSUM3T3FpOHRjNnFaNGJkQWVILXBVZGdSZ2lPTndydEh1UGV1QUF5ZXVESTZkYVNFZV9OZ1kwZzJzOWg4eGpiakxmdWNxdXF6?oc=5",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTEdoS0FZcERDSmpTMTBrenBpSGJoTXNDN3RHdnRiWVZZRWYxaXBrN1RRaTJ1cWpfS3lFMVRvbXdqNXhTZzk4Qk9JQzBHUFpnY0dsV3VnREdjcUZrSEk3b01oanpZWTloU3NDcmd5TGpBYTdzMVl5a2s2V2tqREZDLTNjM1FMSVM3bUstdXZISWdiaTZFRkRUZllsSHctb2FCZDlIYlhyVlBQbFVJTHl1YlFUcnlBS3JidWw1NU9LUlJHc3c2SkhQdkxuLUtUMmYxR2tnanhWbFY?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1458,
     "propuesta": "2026-12-26T11:03:20.513966+00:00",
     "puntuacion": 50.0,
-    "aprobada": "2026-12-26T11:03:20.513989+00:00"
+    "aprobada": "2026-12-26T11:03:20.513989+00:00",
+    "publicada": "2026-12-26T13:05:45.733631+00:00",
+    "instagram_id": "18021800036988065",
+    "facebook_id": "122112730173575456"
   },
   "ce25913335": {
     "publicable": true,
