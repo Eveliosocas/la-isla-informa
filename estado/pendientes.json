@@ -8354,19 +8354,22 @@
     "imagen": "publicaciones/2026-12-25/84c0b30b2e.png",
     "historia": "publicaciones/2026-12-25/84c0b30b2e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/turismo/melia-anuncia-primer-hotel-gomera_1_13758469.html",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzFXOExlM1hnRERGVDZwVlU0MTk0d2xPTkh6V3o1WGVSelhIdnpUazlkRjFMRFBGV2wyVXkyWVBaMmtMeExReHl3SGtUSG12b3l1NnVJQzVsbldRU1hkV3dxOGlNMVBTd1JuQzl4ay1QbnB1VTlYOVdSTFBpTkotTzlNYWQ0Vl9GSDFFVjhkQjhxUTk3bG01Vmk2VdIBoAFBVV95cUxOWW9GX3lBRmpSTkRWZ2lUY1A0cGxaTlo1MGFoODIxWHFURjExdW1tN3c3UTE2ODNSNl80akdSNXhCUXVyRHZLZ2dlc3kzaERWeDNsWmpEV2RlcEwzajZHUFdMQ2FraXJINjVGN3JvbkdINHJ2MWFyTFRrUUtlM0pvc3gtbnpDQnhxUTdXNkxWX0FydTVzV3htMWNObG1iNk85?oc=5",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qTW5iSVZmd251Q0tfOWxiWnJUamFwLVV1OTdLN29ycVJ4V2dEOEJKeHMtY1dCOFhxRWpXU3hhcWNGQ1M3XzRDa3FBWGJMYlA2T1RKcENnZlVzV2Ewcm8xcUx4YUZxM2w5dFRtbTRDVko2TE1zN05yckRFSQ?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM1J6SFNmcEM3ZUtFUnY3THpWMUNjdkIyRkhGcTF3UDJFcWdvODlranlCU01JeGtRZG5JUDFHVzRhTXNtZWlxemRsaVg5dmxuMG1jTFhhVk9pVXZ6RExhYTJjNDlVQ1JWc1N4a1RmS1pBVVI4UGt6dlB4TFJ4ZWhxXzZqbUxOTk1JWkNvbDFEWlZiYVJXUGpZWWZIVUt1RjFDbTdsRUlXOE5xVGJIYklYenBna1c5UTFabjdINnBIaVZwcnl6cXlWdm9Tb1RFeF8tajVOaUNoT01YTnRG?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1392,
     "propuesta": "2026-12-25T11:02:39.235161+00:00",
     "puntuacion": 17.0,
-    "aprobada": "2026-12-25T11:02:39.235180+00:00"
+    "aprobada": "2026-12-25T11:02:39.235180+00:00",
+    "instagram_id": "17979872745172727",
+    "publicada": "2026-12-26T09:47:56.393734+00:00",
+    "facebook_id": "1651727639450155"
   },
   "d96091df24": {
     "publicable": true,
