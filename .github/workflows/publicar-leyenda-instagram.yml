@@ -1,0 +1,48 @@
+name: Publicar una leyenda solo en Instagram (versión corta)
+
+# Uso puntual: publica en Instagram la versión corta de una leyenda que ya salió en Facebook.
+on:
+  workflow_dispatch:
+    inputs:
+      leyenda:
+        description: "id de la leyenda (config/leyendas.yaml)"
+        default: gara-y-jonay
+  push:
+    branches: [claude/gara-instagram]
+    paths: [.github/workflows/publicar-leyenda-instagram.yml]
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y ffmpeg
+      - name: Crear y publicar en Instagram
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          VOZ_ELEVENLABS: ${{ vars.VOZ_ELEVENLABS }}
+          MODELO_ELEVENLABS: ${{ vars.MODELO_ELEVENLABS || 'eleven_multilingual_v2' }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LEYENDA: ${{ inputs.leyenda || 'gara-y-jonay' }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from src import instagram, leyendas, telegram
+          leyenda = {l["id"]: l for l in leyendas.cargar()}[os.environ["LEYENDA"]]
+          video = Path("corta.mp4")
+          leyendas.crear_video(leyenda, video, corta=True)
+          ig = instagram.publicar_reel(video, leyendas.pie(leyenda, "instagram"))
+          print(f"::warning::Publicada en Instagram: {ig}")
+          telegram.avisar(f"📜 Publicada en Instagram la versión corta de «{leyenda['titulo']}».")
+          PY
