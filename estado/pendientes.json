@@ -1,43 +1,4 @@
 {
-  "aemet8c885fe1": {
-    "publicable": true,
-    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
-    "tipo": "noticia",
-    "plantilla": "ultima_hora",
-    "etiqueta": "AVISO AMARILLO",
-    "color_etiqueta": "#F2B705",
-    "color_texto_etiqueta": "#0B3A5B",
-    "titular": "Aviso amarillo por fenómenos costeros en La Palma y Fuerteventura",
-    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 15:00 a medianoche.",
-    "isla": "La Palma y Fuerteventura",
-    "fuente_principal": "AEMET",
-    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el domingo 20 de 15:00 a medianoche. Zonas afectadas: Fuerteventura, Este de La Palma y Oeste de La Palma. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
-    "hashtags": [
-      "NoticiasCanarias",
-      "LaPalma",
-      "AEMET",
-      "Costeros",
-      "LaIslaInforma"
-    ],
-    "alerta": true,
-    "imagen": "publicaciones/2026-12-19/aemet8c885fe1.png",
-    "historia": "publicaciones/2026-12-19/aemet8c885fe1-historia.png",
-    "reel": "publicaciones/2026-12-19/aemet8c885fe1-reel.mp4",
-    "formato": "reel",
-    "enlaces": [
-      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
-    ],
-    "estado": "publicada",
-    "automatica": false,
-    "telegram_mensaje": 871,
-    "propuesta": "2026-12-19T03:16:12.656744+00:00",
-    "aprobada": "2026-12-19T03:16:12.656758+00:00",
-    "puntuacion": 30.0,
-    "fin_alerta": "2026-12-20T23:59:00+00:00",
-    "publicada": "2026-12-19T18:17:47.005565+00:00",
-    "instagram_id": "18133354258911913",
-    "facebook_id": "2706126569902723"
-  },
   "aemetcda88012": {
     "publicable": true,
     "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
