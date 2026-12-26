@@ -1,13 +1,5 @@
 {
   "vistos": {
-    "polvo en suspensión|202612241300|202612242359": {
-      "rango": 0,
-      "zonas": [
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-24T23:59:00+00:00"
-    },
     "polvo en suspensión|202612250000|202612252359": {
       "rango": 0,
       "zonas": [
@@ -241,5 +233,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-25T23:45:24.922794+00:00"
+  "ultima_comprobacion": "2026-12-26T00:15:39.980867+00:00"
 }
