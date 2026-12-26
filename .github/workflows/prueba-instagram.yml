@@ -20,19 +20,16 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: sudo apt-get install -y ffmpeg
-      - name: Vídeos de prueba (¿cuenta el tamaño o la duración?)
+      - name: Vídeos de prueba (límite de duración)
         run: |
-          # 130 s y poco peso (~8 MB) contra 20 s y mucho peso (~20 MB)
-          ffmpeg -y -loglevel error -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=44100 \
-            -t 130 -c:v libx264 -profile:v high -pix_fmt yuv420p -r 30 -b:v 400k -maxrate 600k -bufsize 1200k \
-            -c:a aac -b:a 96k -ar 44100 -ac 2 -movflags +faststart largo-ligero.mp4
-          ffmpeg -y -loglevel error -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=44100 \
-            -t 20 -c:v libx264 -profile:v high -pix_fmt yuv420p -r 30 -b:v 8M -maxrate 8M -bufsize 16M \
-            -c:a aac -b:a 160k -ar 44100 -ac 2 -movflags +faststart corto-pesado.mp4
+          for d in 30 40 59; do
+            ffmpeg -y -loglevel error -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=44100 \
+              -t $d -c:v libx264 -profile:v high -pix_fmt yuv420p -r 30 -b:v 2M -c:a aac -b:a 128k -ar 44100 -ac 2 -movflags +faststart prueba-$d.mp4
+          done
           ls -la *.mp4
       - name: Subir a Instagram sin publicar
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           INTENTOS: "1"
-        run: python herramientas/probar_reel.py largo-ligero.mp4 corto-pesado.mp4
+        run: python herramientas/probar_reel.py prueba-30.mp4 prueba-40.mp4 prueba-59.mp4
