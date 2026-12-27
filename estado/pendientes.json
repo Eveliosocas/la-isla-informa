@@ -7683,7 +7683,7 @@
     "imagen": "publicaciones/2026-12-26/1e219346b0.png",
     "historia": "publicaciones/2026-12-26/1e219346b0-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/papa-leon-xiv-audiencia-seminarios-canarios-febrero/",
       "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdThGamtEaWNKYlAxR3g3Vzl6TXhDU3F2ZWNha2YwLXJQdGJIdVNQUHE5dHBjSTdGaGZ1cG4tUTFFSHBTT0tKekN2RWdlR3JkVWtKZElNS19NdFVDWFBldkw3TVkyQktzS0ZDa25qcm9BMmxlSW1Qb29IbEk0bmpmRFZyaXlwbmZCSXBfbk5OZW91WnRVeTNneU5VTThqMTlzNk5UaG9manRJT2RVU3hfLXNkS1l0bXZXM3hVNDEzaXpzd3JYRkVlU3p2Z3NaUWxJMVRzQl9HOER2SldwVHltdU1ObEF1ZkJmcW03STA5TmxQMGU4b0pZdQ?oc=5",
@@ -7693,12 +7693,15 @@
       "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2VkQVNUTHIwOE56aXk3eEFldUQ4ME5HUUV2bXVQcVRwLVRDT1lMTlJlVTdjVUdsSjhVU0xSNUszbmJpYXVOOTRKZk5CZ3U2dVpyZG9DVGVIZkRTSHgwa3FLenRVQWpMNVR3dUFiSkRuV21zeW9oXzNnYmpta1RsX3BiaHFYR1p2bk1ncUpMcVhDRWNTdktfRlg0RmhiZ9IBowFBVV95cUxQbVhkZDNJRmtpaGhVSmpURnA3WXhFN0s1R0ZLbWx2NjIwRjZIWGZ4WHhCcHBJcDNqQmwtejVERGJIdDF3RE51RVdGdUlraHVuZDhWSEZORDEzcFJldVlVeTVJaGpKTmhqN3BhcHZsVU1zTTRMN1gyYXRGQWg2MFdXUnQtSmN0UDVlVlAzZE1QdXVLVXdpMHBzLTc0bnMxY0lnZVlB?oc=5",
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdC02VFZoNlVSaWVJa1lzR2lMY3JtVDVMZXBQbkxOVzhPOUJoNVhhWTJOX29qZ3M2OHllOVhDM1d3a3ZyRll3bk55X2ZRWmVXa3dRak1TXzRlNDNZYnVfc01mblBsenpDOW56NUZFRlcwZ3czUnVBdWwwY1VHa21QbnQtMldlQXp0ZFJtNkZEYVo?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1472,
     "propuesta": "2026-12-26T13:02:28.730559+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-26T13:02:28.730580+00:00"
+    "aprobada": "2026-12-26T13:02:28.730580+00:00",
+    "instagram_id": "17917821924570827",
+    "publicada": "2026-12-27T11:22:53.062159+00:00",
+    "facebook_id": "1150423527595828"
   },
   "27ba5ebd42": {
     "publicable": true,
