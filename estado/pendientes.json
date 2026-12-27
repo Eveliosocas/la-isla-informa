@@ -1,43 +1,4 @@
 {
-  "aemet2bff5709": {
-    "publicable": true,
-    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
-    "tipo": "ultima_hora",
-    "plantilla": "ultima_hora",
-    "etiqueta": "AVISO NARANJA",
-    "color_etiqueta": "#F28C05",
-    "color_texto_etiqueta": "#0B3A5B",
-    "titular": "Aviso naranja por fenómenos costeros en Lanzarote",
-    "resumen": "AEMET activa el aviso naranja por fenómenos costeros el lunes 21 de 00:00 a las 07:59.",
-    "isla": "Lanzarote",
-    "fuente_principal": "AEMET",
-    "texto_publicacion": "⚠️ AEMET activa el aviso naranja por fenómenos costeros el lunes 21 de 00:00 a las 07:59. Zonas afectadas: Lanzarote. Extrema la precaución y sigue las indicaciones de 112 Canarias.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
-    "hashtags": [
-      "NoticiasCanarias",
-      "Lanzarote",
-      "AEMET",
-      "Costeros",
-      "LaIslaInforma"
-    ],
-    "alerta": true,
-    "imagen": "publicaciones/2026-12-20/aemet2bff5709.png",
-    "historia": "publicaciones/2026-12-20/aemet2bff5709-historia.png",
-    "reel": "publicaciones/2026-12-20/aemet2bff5709-reel.mp4",
-    "formato": "reel",
-    "enlaces": [
-      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
-    ],
-    "estado": "publicada",
-    "automatica": true,
-    "telegram_mensaje": 1011,
-    "propuesta": "2026-12-20T10:08:07.785811+00:00",
-    "aprobada": "2026-12-20T10:08:07.785828+00:00",
-    "puntuacion": 40.0,
-    "fin_alerta": "2026-12-21T07:59:00+00:00",
-    "publicada": "2026-12-20T10:09:37.968716+00:00",
-    "instagram_id": "18053974034632579",
-    "facebook_id": "2467604567347311"
-  },
   "aemet28c26186": {
     "publicable": true,
     "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
