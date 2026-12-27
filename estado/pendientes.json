@@ -7748,7 +7748,7 @@
     "imagen": "publicaciones/2026-12-27/937f5a84a4.png",
     "historia": "publicaciones/2026-12-27/937f5a84a4-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/tribunales/lleva-tribunales-horas-extras-tranvia-pide-medidas-cautelares_1_13760141.html",
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hLWVNSVE1bWhZX1VsVk1CcDlua3pybmJ1REtrQzVNMWhFTzZxLWV5Q1pmdlRLZEVYcTFWREY5MXFsSUFvbHZQRl9XckJUTDY0RV9kTGFwQ1hhSXdveEpUN3hlemZIbTVPdUp1bUtFRDlVTFo1RXZWUkF3?oc=5",
@@ -7756,12 +7756,14 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hLWVNSVE1bWhZX1VsVk1CcDlua3pybmJ1REtrQzVNMWhFTzZxLWV5Q1pmdlRLZEVYcTFWREY5MXFsSUFvbHZQRl9XckJUTDY0RV9kTGFwQ1hhSXdveEpUN3hlemZIbTVPdUp1bUtFRDlVTFo1RXZWUkF3?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR19leUhsS1NFdjRqOVdoSmZVeDR2RmdURnhSMUNlY0ZNMjB1ZUlPMDhUbWczbzFHTDZneUpKemFPQlY4ekN6STU1Y1hTclhzQzZQWHBIMHl5c0Ixb1Vpa3ZUbE5pUnA2YWRrZjFBRlV0U0JWc2wxWHk3bEMzcVlLOHYtblA1eThXN0hoQU5hcnhWLUFybHNlMEtJTVo1djBza1dZZVVyS3Q5NGFSS1dOYUdJTzVpNnFwWHRfV0tLUW1EaXFtczNqRUtvaGpVREZWR1ROWUNiWdIB3AFBVV95cUxPTHZwemlNYm9kcXJJX0ZBbFJmeWE3Y2RuWGo2OWFUWm5pWC1ZR1BSQ3YtS3FTQVhkVWxDc00yTW9JQ1h4YUFERHM5ZzRqSW1UWVZaaUZ0ckE2dFc4NGxuWF9QZ1ozR2xBbjdQRFBsaXJ3Q0pPd0Y0SFFfaEJUbFhQN1dLMmFzT2FObUh0ZC1DRnZYZjRQZE9GQzh2ck9EMzlEcXpIM3ZZTjlUZWdTZkRpdzA5dVBmT3dTWlRYLWhwMlFlekl1eUhMTWRMYi1LTUMzcXR0VEZocXBkRUMy?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1513,
     "propuesta": "2026-12-27T09:47:41.588573+00:00",
     "puntuacion": 22.5,
-    "aprobada": "2026-12-27T09:47:41.588596+00:00"
+    "aprobada": "2026-12-27T09:47:41.588596+00:00",
+    "instagram_id": "18125164516976140",
+    "publicada": "2026-12-27T17:55:35.260616+00:00"
   },
   "1c1e1ea2b7": {
     "publicable": true,
