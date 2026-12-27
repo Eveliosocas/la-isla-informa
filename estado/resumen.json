@@ -1,21 +1,20 @@
 {
-  "fecha": "2026-12-26",
-  "estado": "publicado",
-  "preparado": "2026-12-26T20:00:41.621360+00:00",
-  "portada": "publicaciones/2026-12-26/resumen.png",
+  "fecha": "2026-12-27",
+  "estado": "preparado",
+  "preparado": "2026-12-27T20:01:00.211095+00:00",
+  "portada": "publicaciones/2026-12-27/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-25/7d37b63d0e.png",
-    "publicaciones/2026-12-26/1fd8ae3c54.png",
-    "publicaciones/2026-12-26/5925495b91.png",
-    "publicaciones/2026-12-26/72e9aacc10.png",
-    "publicaciones/2026-12-26/96f4da063e.png"
+    "publicaciones/2026-12-27/e5f6ff3154.png",
+    "publicaciones/2026-12-27/eff0ed66ba.png",
+    "publicaciones/2026-12-27/2d660780d6.png",
+    "publicaciones/2026-12-26/84cf322d49.png",
+    "publicaciones/2026-12-27/1aab2bb091.png"
   ],
   "titulares": [
-    "El 112 Canarias gestionó 1.040 incidentes en Nochebuena",
-    "Fallece Horacio Umpiérrez, viceconsejero de Cultura de Canarias",
-    "Hallan sin vida a un hombre de 64 años en la Montaña de Arinaga",
-    "El Hierro rebaja a prealerta el aviso por viento",
-    "Canarias, en prealerta por viento desde las 16:00 de este viernes"
-  ],
-  "instagram_id": "18004054212047321"
+    "Prealerta por contaminación marítima en Lanzarote por un barco encallado",
+    "Muere un joven de 21 años y tres personas resultan heridas en la TF-5",
+    "Herido grave un hombre tras caer a una zona de rocas en Mogán",
+    "Quevedo actuará en los carnavales de Tenerife y Gran Canaria en 2027",
+    "El Estadio de Gran Canaria estrena un palco sensorial permanente"
+  ]
 }
