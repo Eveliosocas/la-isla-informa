@@ -8495,7 +8495,7 @@
     "imagen": "publicaciones/2026-12-27/2d660780d6.png",
     "historia": "publicaciones/2026-12-27/2d660780d6-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/rescate-helicoptero-mogan-hombre-herido-grave-tras-20261227162146-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/rescatado-helicoptero-caer-zona-rocas-costa-mogan_1_13760746.html",
@@ -8522,12 +8522,15 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk1wWDdRVnNKUEpmQk0ySVd5SU05XzhseTlFSk9oblJDSEVWQ3ZqZXJqUC1aMkRaUG1CRVo0eFRZaGYxNFVJWmk0c3FlU2NnMXdQOFprMFhvdGZHRThGU256c0lSVHdwMWp1a1ZBcWVocVIzaWd3T254QUhSdnBQUmFPaGlPTGtMaVIxU3gtcU9tOFpPbXkxZVhlVWtTekhQM3JQdV8tc3JPZjE2d3hiZFVn?oc=5",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3EtRlhYZHdoank5TFcyajB6R0lKVDRxb0VPTGRVbVU0Ql83c1NQTE9WZGFpMUc3RDlDakgzVnJVLXJrVWp3Q21fODFHWnJGNGZlYk8zd0lMb0NLYndYMG5JY2phOUljdDFCV2hIaGhSaUtXZ3BQa3RXZlNRREVseHlFUlc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1548,
     "propuesta": "2026-12-27T17:02:23.731050+00:00",
     "puntuacion": 51.0,
-    "aprobada": "2026-12-27T17:02:23.731073+00:00"
+    "aprobada": "2026-12-27T17:02:23.731073+00:00",
+    "instagram_id": "18093692804302097",
+    "publicada": "2026-12-27T19:19:16.138677+00:00",
+    "facebook_id": "1897670971513861"
   },
   "1aab2bb091": {
     "publicable": true,
