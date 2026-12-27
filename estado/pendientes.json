@@ -8552,7 +8552,7 @@
     "imagen": "publicaciones/2026-12-27/1aab2bb091.png",
     "historia": "publicaciones/2026-12-27/1aab2bb091-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/estadio-gran-canaria-palco-sensorial-personas-autismo_1_13760158.html",
       "https://www.eldiario.es/canariasahora/Deportes/futbol/federacion-palmas-inaugura-palco-sensorial-estadio-gran-canaria_1_13760172.html",
@@ -8571,12 +8571,14 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRHdLUndPSnVkVVJKb2pVcGxDenh0ZUJJVERuQWxvZjZfd3Q5UjRvSUJISkdyOEN3NU9wQlltc2J5eldWVW0wMGJKcHRZVWxJc0pXLW5HLThFVzczRWdNWU5QQXdiUnFTM0dVdG1XM0x3bExDM0pmOTFDaHFUWkQ5T3JjSGY0Rk1Cemkwb0stcGhMYmdqenp0WUxKVnJtOV9pTGlwYkU5NDJnQ1JVdVdjVVN2MHQ3X0XSAbwBQVVfeXFMTldBSVNuUlpFVmt1aXYwejhhOEhwZVg0ZVlhalptNEV1TVVuNm0tMF83RVU2NmRJVTA0SDAxVVBzbmplYkhRbEpwSzAzUkFRa2ozaFNtLVlpSlFkUkpRcUxlR3hiV05OZ3lDLTFMTDg0dlFDT3dHY0N1dFJCSTV6djBSOFBkcFdtaDhYRGpNZTAwZ2c3ak5GUTVKenVZc2hvX0YxQjY5SFVCYl9SbHFRSzNqOXEtWkQtNTY1NDA?oc=5",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3JvQ1BDeUlCdGdfVW15VEFLMFR4eFk1cjdEYUp3RDh2V09LeE1oVnZickhObkxJb25KOHVBNzVISERFZVozQlZhMm9xbjVjT00zT2c3MHNuR1hrWV9tTzlsRkRIQnBDU1Z1WDlaaXVLOUFMQmMwM2ZtVUJJVnlrUkFHUm84UE5NY0FRZTkyZXJ1eUtrMzIxdnZPX1pFOWtKZnJsS2NBc1RTM1Q3SnNJaGRSNNIBuAFBVV95cUxNcnB3NGNOR3k4QzhGY3RCSEZ3SVJNZmQ2RVlNQmJRSjhIem9MOW8wWlR1QzdHejdSZ19VZl9YdjJyYTlTNVNBa1BYMlFkTDNiNl85QXZWclZ6SlpadDF6MG9NVXJxd05DMEUtWGFwZE1Qcl94Z0Q3cnBRbTFIbjA5MGwzandPQW1GbWIwbkhuTE5ZR0dYeGYtVFlCWmFDUkM2STlJWUNKSnZvbmpwRFdRVTA5U01hNWJa?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1549,
     "propuesta": "2026-12-27T17:02:24.566519+00:00",
     "puntuacion": 41.0,
-    "aprobada": "2026-12-27T17:02:24.566541+00:00"
+    "aprobada": "2026-12-27T17:02:24.566541+00:00",
+    "instagram_id": "18663189148050252",
+    "publicada": "2026-12-27T19:37:46.946035+00:00"
   },
   "83107aa6e4": {
     "publicable": true,
