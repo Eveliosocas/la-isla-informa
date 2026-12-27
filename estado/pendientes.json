@@ -8180,7 +8180,7 @@
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1452,
     "propuesta": "2026-12-26T10:22:51.846045+00:00",
