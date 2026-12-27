@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-27T08:01:00.165798+00:00",
   "portada": "publicaciones/2026-12-27/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Un helicóptero del GES rescata a un senderista herido en Tinajo",
     "Retrasos moderados en tres aeropuertos de Canarias este sábado",
     "Prealerta por riesgo de vertido de una embarcación varada en Lanzarote"
-  ]
+  ],
+  "instagram_id": "18108773429532217",
+  "facebook_id": "1390198787520133_122113058769575456"
 }
