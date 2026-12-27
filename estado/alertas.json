@@ -28,18 +28,6 @@
       ],
       "fin": "2026-12-27T05:59:00+00:00"
     },
-    "polvo en suspensión|202612251700|202612261459": {
-      "rango": 0,
-      "zonas": [
-        "Norte de Gran Canaria",
-        "Cumbres de Gran Canaria",
-        "Este, sur y oeste de Gran Canaria",
-        "Norte de Tenerife",
-        "Área metropolitana de Tenerife",
-        "Este, sur y oeste de Tenerife"
-      ],
-      "fin": "2026-12-26T14:59:00+00:00"
-    },
     "polvo en suspensión|202612251700|202612261759": {
       "rango": 0,
       "zonas": [
@@ -64,18 +52,6 @@
         "Cumbres de La Palma"
       ],
       "fin": "2026-12-27T05:59:00+00:00"
-    },
-    "polvo en suspensión|202612261000|202612261459": {
-      "rango": 0,
-      "zonas": [
-        "Norte de Gran Canaria",
-        "Cumbres de Gran Canaria",
-        "Este, sur y oeste de Gran Canaria",
-        "Norte de Tenerife",
-        "Área metropolitana de Tenerife",
-        "Este, sur y oeste de Tenerife"
-      ],
-      "fin": "2026-12-26T14:59:00+00:00"
     },
     "polvo en suspensión|202612261000|202612261759": {
       "rango": 0,
@@ -110,5 +86,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-27T14:52:51.124507+00:00"
+  "ultima_comprobacion": "2026-12-27T15:23:46.322152+00:00"
 }
