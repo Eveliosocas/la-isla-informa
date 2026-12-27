@@ -84,10 +84,11 @@ En **Actions**, abre «Buscar noticias» o «Revisar aprobaciones y publicar» y
 
 ## Encuesta semanal
 
-El domingo a las 12:00, la IA (una sola llamada a la semana) elige un tema ligero de las noticias de la
+El domingo a las 12:00, la IA (una llamada a la semana, dos como mucho) elige un tema ligero de las noticias de la
 semana y prepara una pregunta neutral con 2 a 4 opciones. Nunca política, sucesos, migración ni religión;
-si no hay tema adecuado, esa semana no hay encuesta. Instagram solo admite encuestas por API en el muro,
-así que va como publicación con encuesta (dura 3 días) y también en historias para invitar a votar. En
+si no hay tema adecuado, esa semana no hay encuesta. Tampoco vale un tema que ya pasó o que pase antes de
+que cierre la encuesta (3 días): se descarta y se prueba con otro. Instagram solo admite encuestas por API en el muro,
+así que va como publicación con encuesta (dura 3 días) y también en historias, con su propia imagen vertical, para invitar a votar. En
 Facebook se pide la respuesta en comentarios. Se quita con `ENCUESTA_SEMANAL=no`; el día y la hora se
 cambian con `ENCUESTA_DIA` (0 lunes … 6 domingo) y `ENCUESTA_HORA`.
 
