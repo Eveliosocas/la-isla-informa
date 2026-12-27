@@ -8820,7 +8820,7 @@
     "imagen": "publicaciones/2026-12-27/7f2d2873f1.png",
     "historia": "publicaciones/2026-12-27/7f2d2873f1-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/helicoptero-del-ges-rescata-a-un-senderista-herido-moderado-en-lanzarote/",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTFBfcmloMkhHdF9QdThhZ0hUOVkzVkdRZkdkTjBGSFcyTjVjb0VDZ05ENGU4RThqcG15NmNuSlRRdkQ1REhFblRhUkNxUmlWYTBpbzlNVjNjSldGNnZoNFlhemFKSWZCZHJrbUs5cmpZSmhpa0oxQjBmaGRwVU5CZlhUcTJSOGtuSkZoejY1bXlKUEVUVUpIbEJoSzQ2cHZ6aHFpbnNBQTA2dXBRRzlYM1hNQTdUT3dnVzRObENCZV9telpEbHh3RDJjMEzSAdIBQVVfeXFMTXlPNGRmdzhrcGdjcXNHOUppUWJwVWlLNXlsbVFyUTlBX1JYUVBmU3A3N0g4MF9pUlg3MDYtZlYwN1E1bnJBLUllREduM3BDemh1STAxd3pDUFpTMzRRZy1UaldhQTY5bzJhRWRXVE5VcHhaLXFDTVJrWFVSTVoyb0FsZ3owRWgwanNxeUVJRkI5RjRmckdJNHF5a3Q2WWNya0xBdzVWdXlhODc5eWY5d3IwZXlKblUyQWxpejR6d3lJalRzZ1JIM2RDYi1qUkFIa1JR?oc=5",
@@ -8833,12 +8833,15 @@
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREpsNTNXVWtGWXptS1VhaGVkUVlqSzBJSHM5X19faS1MdldNdzVzU1VRYk9RYnBfNmliN2lpaGFrVTRMLVJaR0xwUGwwclFJTWZfRHk4VnNyUVFkdjZLcGRndkFWMGtVMlJvN2h6U1hRTm9raUxFYk5Oak5Qd0pFNm05aDZKN3dYOVdZaHZpdmFjQkdaYVI2aXFBbVVvOEY3WUhhZkU1dEtBbE1rMGVyTjUzTQ?oc=5",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnhFQ1E1VjFZb2NnbEZ1SDhuRWt2YVpFWEVyMGNsOXA0SlA3R1NPUDNGcEFXU1VVdDNvSG5QczNWbDlqQzk0enltdnVCM2hkMl9QYXJnNkdmUWNVNXE1MGNJQTVuRjdJbFZpQzh0aHIteWRPRnZQYjN0YXhfbkppcUJfTWRSSjg2cDdFTDY2NVdJX3RhS3ZsQ0R0R25Tazk2Y0s5VzlpakI?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1504,
     "propuesta": "2026-12-27T07:03:11.945873+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-27T07:03:11.945897+00:00"
+    "aprobada": "2026-12-27T07:03:11.945897+00:00",
+    "instagram_id": "17998890066118633",
+    "publicada": "2026-12-27T08:38:06.040722+00:00",
+    "facebook_id": "2207782309850640"
   },
   "bfdcc3b1ff": {
     "publicable": true,
