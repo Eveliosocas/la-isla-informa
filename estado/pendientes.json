@@ -7546,19 +7546,22 @@
     "imagen": "publicaciones/2026-12-26/7578ac765a.png",
     "historia": "publicaciones/2026-12-26/7578ac765a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/aemet-tiempo-canarias-nochevieja-ano-nuevo/",
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkE1WDlEbUlpQWVPX29Ga2VqNkswOEdnVFhXOUE5aGJqNmloZFJJR1dieU0tREJVUm5qWmVwTEQzaV9UNGhVWURZVVJlb3UwZ2FBUkctVVhLOWZWUGJLZ21aZEgxXzNTbFY5WWZUem44c2RzMHFVZmpkUEJDMDN4d25KSGVWVFFFWG5SU0U3MHFhd9IBlwFBVV95cUxPM0hiaFVoWk0wdjJHLVF2RVdJMXZ1N1R1MzZacmdBWGdHSlVWeVVRQ1dXSlcyekt4QldvNzYwVnIzZWt6b1R1RHFTT2o3Tjc0UnpWRzA5c05MTlpieklmMXlyTHdqYksyQ0hFN04zTTFOVS03RnZZSzFVdDhFNmR1MGhWVXh5WV9CSDJSU20tLU1xYXJ3MWRJ?oc=5",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVlORlpJRzBDRDctTFhKY2dPVXlvUFYwS3p0X283ZkRJWFlUOE5HWDFFZEZ6NjhfTmkwZkcwNEwzbk5LeGpqamRSMDZHMTdmdE4wVlo4SVVidHZFQV9WY0pNMzk4cGRUYmdESWk4LVBabDlyTkp4UXctb1I2QmIzVFU2TllQZnpmdmgwbjNCSFQxa3hDaDZ6RUdZNmlxLUJ0M2VsRElIZw?oc=5",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVlORlpJRzBDRDctTFhKY2dPVXlvUFYwS3p0X283ZkRJWFlUOE5HWDFFZEZ6NjhfTmkwZkcwNEwzbk5LeGpqamRSMDZHMTdmdE4wVlo4SVVidHZFQV9WY0pNMzk4cGRUYmdESWk4LVBabDlyTkp4UXctb1I2QmIzVFU2TllQZnpmdmgwbjNCSFQxa3hDaDZ6RUdZNmlxLUJ0M2VsRElIZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1490,
     "propuesta": "2026-12-26T17:03:35.739878+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-26T17:03:35.739897+00:00"
+    "aprobada": "2026-12-26T17:03:35.739897+00:00",
+    "instagram_id": "18063434330569039",
+    "publicada": "2026-12-27T15:15:34.942118+00:00",
+    "facebook_id": "2734463727028239"
   },
   "b062d09ecd": {
     "publicable": true,
