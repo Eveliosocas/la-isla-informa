@@ -7781,7 +7781,7 @@
     "imagen": "publicaciones/2026-12-27/bfdcc3b1ff.png",
     "historia": "publicaciones/2026-12-27/bfdcc3b1ff-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/prealerta-costa-lanzarote-riesgo-vertido-embarcacion-varada_1_13760150.html",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXYxdkhYczZHZVZ0WVdCWFhWVUZGYk1yUGMzSk9odklORFZyU2Q0Y3BQRzRsa045TmF2Yi1PT3F0UWNGaDZKYXlVc0JCUjBqRWh0cEtHY1RQZVYwOVBsbUo1dGt4WHROb1dxSWxMSDZIQTBmbWphRVozZWRZX3JUb1c3QVUwbkFmNENSdnI4WktqNVlpb0xRYTl1d1daQVVwQ2pGWDh4VWxsWXRua0c0ZlU1ZUY2U3UwYkxTOGhCa9IBxAFBVV95cUxPYkxEY3VRTHUzVDY5dFhiTWwwT245bGxRbkE3RHZaMTk4c1g4YnZZRmQ2XzRpMHJieEhZYUYzUy1MZWFmWUNlZ3dYamVpbzNGX2lhV0tFUjhPQUlMOUZYRVdLLWFwOFB1QXlrcGZISk5LQWhtYVdzY3dFdHdhcWROMGNsS1JZR1lqWU9iV3EtZXZRMFhvZndEVTZPbUgwcDdlbnIzUXRwa29IS3lQd0dOQ3BnZXZZdlR2bkxqSXpRZ1pVTnRB?oc=5",
@@ -7790,12 +7790,15 @@
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZmRpc01zUnhQeTc3cWZDaG1BSVY3LUtfOExMd2tNS243VS1aRk8ySGxxZ2RWb0ZEUWhHYVhSb0cyQmh2cEdPZ0JwYUdIakdZQnhHY0E5VnNBOVhTajdwZ180eFVzV0d3Mmp4aEYzakZ0M0JqQ1NtNFk1OEg2NkNfMHZtYWNfbm80aEtYaVZqLXNQMGNHd2RyUVlRa1Z6TXN1QmM4LXN3YU9ibFAwOWwtQ0dWS1p3QXFzTG10MG5uRUhvUDJJUXlzaGlSc1diTUlCX2NMNDdR0gHwAUFVX3lxTFBnUXhPbzRETGFhOUVaczg2dDUxdjh4LXF2c2tHVHlVOGRBejktYWhpUVgxWDJUT3RBODNGS0V3TGkzRm56czJaNGd2Z1FLanJEVXpVZzF5M0t4bHl5RENjMF9aUkdRVTdLaXVfZ1NQRnpXbzlER1dVNHR5bjJCR24xRmhfZTFrS09NOEpWRjF1WlgwNDVadUFpRUllN3dnUXA0Z0lhS3BKMms1cThlNHBBeGIwNWgxTS0waDZrM1EyWElxWEdyb0VTaDFZZy1tSXl3OHg2cm8wRzlBbzRtVUFSSXFNYXZkaTRKZzhYU2xESQ?oc=5",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZmRpc01zUnhQeTc3cWZDaG1BSVY3LUtfOExMd2tNS243VS1aRk8ySGxxZ2RWb0ZEUWhHYVhSb0cyQmh2cEdPZ0JwYUdIakdZQnhHY0E5VnNBOVhTajdwZ180eFVzV0d3Mmp4aEYzakZ0M0JqQ1NtNFk1OEg2NkNfMHZtYWNfbm80aEtYaVZqLXNQMGNHd2RyUVlRa1Z6TXN1QmM4LXN3YU9ibFAwOWwtQ0dWS1p3QXFzTG10MG5uRUhvUDJJUXlzaGlSc1diTUlCX2NMNDdR0gHwAUFVX3lxTFBnUXhPbzRETGFhOUVaczg2dDUxdjh4LXF2c2tHVHlVOGRBejktYWhpUVgxWDJUT3RBODNGS0V3TGkzRm56czJaNGd2Z1FLanJEVXpVZzF5M0t4bHl5RENjMF9aUkdRVTdLaXVfZ1NQRnpXbzlER1dVNHR5bjJCR24xRmhfZTFrS09NOEpWRjF1WlgwNDVadUFpRUllN3dnUXA0Z0lhS3BKMms1cThlNHBBeGIwNWgxTS0waDZrM1EyWElxWEdyb0VTaDFZZy1tSXl3OHg2cm8wRzlBbzRtVUFSSXFNYXZkaTRKZzhYU2xESQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1505,
     "propuesta": "2026-12-27T07:03:12.910486+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-27T07:03:12.910510+00:00"
+    "aprobada": "2026-12-27T07:03:12.910510+00:00",
+    "publicada": "2026-12-27T16:16:34.745769+00:00",
+    "instagram_id": "18079435991537634",
+    "facebook_id": "122113245327575456"
   },
   "5b7b45e0cc": {
     "publicable": true,
