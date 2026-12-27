@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-27T20:01:00.211095+00:00",
   "portada": "publicaciones/2026-12-27/resumen.png",
   "imagenes": [
@@ -16,5 +16,6 @@
     "Herido grave un hombre tras caer a una zona de rocas en Mogán",
     "Quevedo actuará en los carnavales de Tenerife y Gran Canaria en 2027",
     "El Estadio de Gran Canaria estrena un palco sensorial permanente"
-  ]
+  ],
+  "instagram_id": "18661245100037108"
 }
