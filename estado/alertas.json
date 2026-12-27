@@ -1,51 +1,5 @@
 {
   "vistos": {
-    "polvo en suspensión|202612250000|202612252359": {
-      "rango": 0,
-      "zonas": [
-        "Norte de Gran Canaria",
-        "Cumbres de Gran Canaria",
-        "Este, sur y oeste de Gran Canaria",
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-25T23:59:00+00:00"
-    },
-    "polvo en suspensión|202612250300|202612252359": {
-      "rango": 0,
-      "zonas": [
-        "La Gomera",
-        "Norte de Tenerife",
-        "Área metropolitana de Tenerife",
-        "Este, sur y oeste de Tenerife"
-      ],
-      "fin": "2026-12-25T23:59:00+00:00"
-    },
-    "polvo en suspensión|202612250600|202612252359": {
-      "rango": 0,
-      "zonas": [
-        "Cumbres de La Palma",
-        "Este de La Palma",
-        "Oeste de La Palma",
-        "El Hierro"
-      ],
-      "fin": "2026-12-25T23:59:00+00:00"
-    },
-    "polvo en suspensión|202612241300|202612252359": {
-      "rango": 0,
-      "zonas": [
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-25T23:59:00+00:00"
-    },
-    "vientos|202612251600|202612252359": {
-      "rango": 0,
-      "zonas": [
-        "El Hierro"
-      ],
-      "fin": "2026-12-25T23:59:00+00:00"
-    },
     "vientos|202612260000|202612261859": {
       "rango": 0,
       "zonas": [
@@ -222,5 +176,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-26T21:22:32.063449+00:00"
+  "ultima_comprobacion": "2026-12-27T03:08:31.977452+00:00"
 }
