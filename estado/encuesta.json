@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-27",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-27T12:00:17.128545+00:00",
   "imagen": "publicaciones/2026-12-27/encuesta.png",
   "apta": true,
@@ -12,5 +12,8 @@
     "No creo",
     "No, este año no"
   ],
-  "contexto": "Santa Cruz de Tenerife celebrará este año su primera Gran Cabalgata de Papá Noel, y La Laguna tendrá cortes de tráfico por la suya."
+  "contexto": "Santa Cruz de Tenerife celebrará este año su primera Gran Cabalgata de Papá Noel, y La Laguna tendrá cortes de tráfico por la suya.",
+  "instagram_id": "18121173083272155",
+  "con_encuesta": true,
+  "facebook_id": "122113131435575456"
 }
