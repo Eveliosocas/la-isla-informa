@@ -1,40 +1,4 @@
 {
-  "aemet28c26186": {
-    "publicable": true,
-    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
-    "tipo": "ultima_hora",
-    "plantilla": "ultima_hora",
-    "etiqueta": "AVISO NARANJA",
-    "color_etiqueta": "#F28C05",
-    "color_texto_etiqueta": "#0B3A5B",
-    "titular": "Aviso naranja por fenómenos costeros en Fuerteventura",
-    "resumen": "AEMET activa el aviso naranja por fenómenos costeros el domingo 20 de 15:00 a medianoche.",
-    "isla": "Fuerteventura",
-    "fuente_principal": "AEMET",
-    "texto_publicacion": "⚠️ AEMET activa el aviso naranja por fenómenos costeros el domingo 20 de 15:00 a medianoche. Zonas afectadas: Fuerteventura. Extrema la precaución y sigue las indicaciones de 112 Canarias.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
-    "hashtags": [
-      "NoticiasCanarias",
-      "Fuerteventura",
-      "AEMET",
-      "Costeros",
-      "LaIslaInforma"
-    ],
-    "alerta": true,
-    "imagen": "publicaciones/2026-12-20/aemet28c26186.png",
-    "historia": "publicaciones/2026-12-20/aemet28c26186-historia.png",
-    "reel": "publicaciones/2026-12-20/aemet28c26186-reel.mp4",
-    "formato": "auto",
-    "enlaces": [
-      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
-    ],
-    "estado": "caducada",
-    "automatica": true,
-    "telegram_mensaje": 1101,
-    "propuesta": "2026-12-20T23:21:14.979414+00:00",
-    "aprobada": "2026-12-20T23:21:14.979429+00:00",
-    "puntuacion": 40.0,
-    "fin_alerta": "2026-12-20T23:59:00+00:00"
-  },
   "aemet5f6755c0": {
     "publicable": true,
     "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
