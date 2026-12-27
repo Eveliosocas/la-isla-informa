@@ -8434,7 +8434,7 @@
     "imagen": "publicaciones/2026-12-27/e5f6ff3154.png",
     "historia": "publicaciones/2026-12-27/e5f6ff3154-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/lanzarote-declarara-prealerta-contaminacion-maritima-tras-encallar-20261226144634-nt.html",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmd3MHRYQzY4X3Myd3dvdkRsekFrLTBsRHBaQ0tqZW5HQlpLMUxaUHFMNXhxcmZycWtaZkdaU3VqSHZTQXFTcGdKWllTMXhIQk9fMkF0ZUhyMW80YUZHQ05RZnFFVDkwaERCX2lXczNPTTFtbEZnV3VYZlk2X192dg?oc=5",
@@ -8466,12 +8466,15 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0prTWdlT3YtSWxUNzF4SjFISW9GRmdhSU1DZ05lMEZ6NDJsUXZnbVFyRHB3bWhzY2IwdC1PMzA2N1BMWEUwc0p1SEo2NU9jcGljX3BKajVEOHpsYVhuSE1sUDlBVTIxN2J5VjdaR1FXUXhBNlk1N2xZN2pOUk1aY3dDLXJ2TlUxekpxQ1JNNXdFdXh3NXMwU3NJU21mRmppRkFFbDlWN3FhWm80M0d2UDRXeU9tQVNqTVU5dUk4Mkw?oc=5",
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wU0lGTDE0R0g0alhKOV9aY3l1am5ubFlRXzZrbTAtZ0hZYVlwZGNnU3NEdWpQSVZkV2hTN3lZTkZyb3FGd2hFNGlUQ2k3ZHBhWExfWE93R0ZvcTBLZldlRkhXM0tVV3lzNmY2bFVSZS1PZFNDTEtUWjFOY0RWWmc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1530,
     "propuesta": "2026-12-27T13:03:12.196785+00:00",
     "puntuacion": 65.0,
-    "aprobada": "2026-12-27T13:03:12.196806+00:00"
+    "aprobada": "2026-12-27T13:03:12.196806+00:00",
+    "instagram_id": "18138758402306829",
+    "publicada": "2026-12-27T13:21:33.658011+00:00",
+    "facebook_id": "1744095683957084"
   },
   "eff0ed66ba": {
     "publicable": true,
