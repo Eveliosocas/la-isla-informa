@@ -8496,7 +8496,7 @@
     "imagen": "publicaciones/2026-12-27/eff0ed66ba.png",
     "historia": "publicaciones/2026-12-27/eff0ed66ba-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/fallecido-tres-heridos-vuelco-coche-tenerife-20261227121743-nt.html",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUnQtYlBfQ3MxM0pZZklrckdsczlXZ2JzYklwMDJDdWRKVHNCQ0hGM2ZqRVhKUUVuOS1EUUpZYkNGS19lTDBXR3laY0JpV1ladi1WY2dZVG41eHdjekFTNFNvMlBDUGc4S3lxWnpCTlk0ckE1eU1vZzN1RkJaYmZYeVh0MU9SUGZNNWxPVG1mbVFxRDd2T1hESnNJSUQ4bVo1c3JJaGRPUXNoVTdtLTVsQjR1VC1QQ2dQVzBOUQ?oc=5",
@@ -8522,12 +8522,15 @@
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOGtVWFRWRlhyT0FWWFJHMHo4U05GbmRiamYxSkhaNnRnS3VCa2lva1B4TzM5MTQyQVc0SG1pZWlJSGYzQlJwTGNBdXZONWZIbEhnelhnaUJmbzFSUjVPN0xjUDl5OXp6NWRzM3lwNm9oZDZUeGdrMTAtbHl6RzlUbWZyeVNSSTNjME1oYjJrZnhfanVwQXpRb25WUjJqMklBM2dlMHM3dXItNENTMWJrNThnenNpZEdsQ2xCR3UyWXR5SUpRZ0tXMjRlc1BFWFFzc3BUYlFNdFJudw?oc=5",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHdvZ3dWREx3SFI2c3l1eHYtNThmQnBNYUFlZHhKZlZheEtwTGRoS3QwSzRMdnpiUWRsWmNEcUVOd0JKTDVNTndYM1JUSlhJdVFFS0ZZaXlhb01HUDU0Wlo0bUIxbGVCSHNaMzVzelVuVFNkTk5vVW51YWphVlppcnZrWGZlTS1heHhQbi0wcXQ5TDlH0gGaAUFVX3lxTE1KaWQ5X2pRTFVYTHBhRGNQQUloMmxmQUM0dnhiaUhQLVVPN1REUkdoMjdRa1RvNGFwT2JialVyRzNvNUo2clVuM0FUOWdTNUNZTzdKR3h4QTlQZDRienZRa0ZZX3RwaEY4bklKdzhvSzFwTlZiQXAzdW1qSzEzbFZBTVJKb053YXNxZUFOb3RlSUZPY3NyVzZKQnc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1531,
     "propuesta": "2026-12-27T13:03:12.840177+00:00",
     "puntuacion": 52.0,
-    "aprobada": "2026-12-27T13:03:12.840198+00:00"
+    "aprobada": "2026-12-27T13:03:12.840198+00:00",
+    "instagram_id": "18124955372075523",
+    "publicada": "2026-12-27T13:57:02.497940+00:00",
+    "facebook_id": "1690326119223446"
   },
   "4569d13404": {
     "publicable": true,
