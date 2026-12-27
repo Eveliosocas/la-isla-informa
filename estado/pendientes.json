@@ -7664,7 +7664,7 @@
     "imagen": "publicaciones/2026-12-26/720de2d2fe.png",
     "historia": "publicaciones/2026-12-26/720de2d2fe-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/retrasos-moderados-aeropuertos-canarias-sabado_1_13760026.html",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0Rrck1BYWt5SFFKWmY2dVduNzJSUDVEejkycWNBOF8tb1dfSTd1SEdkU3hvMnZuQ21ZN0xWU0Y2MV80X0VuZU9KZmRMSGtaMHF0UTYtVERBdUFqOVYxR3Ftdm5aam9ULURyMTBtb1lxMEk2X3U1aWFna2lrS0FQYV9QcDA1aGh6TzlRSjItXzA2cHE5Y3RJODNEY0o3TkJUa2ZMUUVrNUw2My1xQ0HSAbMBQVVfeXFMTXg2Wkw1VXVBT2pJYzlfcHFuV1JPdHlkUE5qNnNRMHA1bUhUUjlZY3BWMUF5WTg4aFM1T1hXYkRQY01sSkZJdHp1d3lOX3djeUNFZU8wV3NXb0F4TkJTUVRMNFdHV1FlMk5yUi1rbURRRzFBUWtxdV9Za3RQSlBrcDEteUtCLThXOG96QUpUYjVpZlhDT2pvV3ljWU5MbUdhbkxoSHlFb3dMZ245SDJIY2dzWUk?oc=5",
@@ -7674,12 +7674,15 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0Rrck1BYWt5SFFKWmY2dVduNzJSUDVEejkycWNBOF8tb1dfSTd1SEdkU3hvMnZuQ21ZN0xWU0Y2MV80X0VuZU9KZmRMSGtaMHF0UTYtVERBdUFqOVYxR3Ftdm5aam9ULURyMTBtb1lxMEk2X3U1aWFna2lrS0FQYV9QcDA1aGh6TzlRSjItXzA2cHE5Y3RJODNEY0o3TkJUa2ZMUUVrNUw2My1xQ0HSAbMBQVVfeXFMTXg2Wkw1VXVBT2pJYzlfcHFuV1JPdHlkUE5qNnNRMHA1bUhUUjlZY3BWMUF5WTg4aFM1T1hXYkRQY01sSkZJdHp1d3lOX3djeUNFZU8wV3NXb0F4TkJTUVRMNFdHV1FlMk5yUi1rbURRRzFBUWtxdV9Za3RQSlBrcDEteUtCLThXOG96QUpUYjVpZlhDT2pvV3ljWU5MbUdhbkxoSHlFb3dMZ245SDJIY2dzWUk?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0Rrck1BYWt5SFFKWmY2dVduNzJSUDVEejkycWNBOF8tb1dfSTd1SEdkU3hvMnZuQ21ZN0xWU0Y2MV80X0VuZU9KZmRMSGtaMHF0UTYtVERBdUFqOVYxR3Ftdm5aam9ULURyMTBtb1lxMEk2X3U1aWFna2lrS0FQYV9QcDA1aGh6TzlRSjItXzA2cHE5Y3RJODNEY0o3TkJUa2ZMUUVrNUw2My1xQ0HSAbMBQVVfeXFMTXg2Wkw1VXVBT2pJYzlfcHFuV1JPdHlkUE5qNnNRMHA1bUhUUjlZY3BWMUF5WTg4aFM1T1hXYkRQY01sSkZJdHp1d3lOX3djeUNFZU8wV3NXb0F4TkJTUVRMNFdHV1FlMk5yUi1rbURRRzFBUWtxdV9Za3RQSlBrcDEteUtCLThXOG96QUpUYjVpZlhDT2pvV3ljWU5MbUdhbkxoSHlFb3dMZ245SDJIY2dzWUk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1488,
     "propuesta": "2026-12-26T17:03:34.340828+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-26T17:03:34.340850+00:00"
+    "aprobada": "2026-12-26T17:03:34.340850+00:00",
+    "instagram_id": "18139515457688505",
+    "publicada": "2026-12-27T14:24:28.214647+00:00",
+    "facebook_id": "1212804791683324"
   },
   "342b843b3c": {
     "publicable": true,
