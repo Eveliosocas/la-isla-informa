@@ -28,17 +28,6 @@
       ],
       "fin": "2026-12-27T05:59:00+00:00"
     },
-    "polvo en suspensión|202612251700|202612261759": {
-      "rango": 0,
-      "zonas": [
-        "Cumbres de La Palma",
-        "Este de La Palma",
-        "Oeste de La Palma",
-        "La Gomera",
-        "El Hierro"
-      ],
-      "fin": "2026-12-26T17:59:00+00:00"
-    },
     "vientos|202612251700|202612261859": {
       "rango": 0,
       "zonas": [
@@ -52,17 +41,6 @@
         "Cumbres de La Palma"
       ],
       "fin": "2026-12-27T05:59:00+00:00"
-    },
-    "polvo en suspensión|202612261000|202612261759": {
-      "rango": 0,
-      "zonas": [
-        "Cumbres de La Palma",
-        "Este de La Palma",
-        "Oeste de La Palma",
-        "La Gomera",
-        "El Hierro"
-      ],
-      "fin": "2026-12-26T17:59:00+00:00"
     },
     "vientos|202612261000|202612261859": {
       "rango": 0,
@@ -86,5 +64,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-27T17:56:38.257810+00:00"
+  "ultima_comprobacion": "2026-12-27T18:27:15.486860+00:00"
 }
