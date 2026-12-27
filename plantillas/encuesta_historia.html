@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  body { margin: 0; }
+  /* Historia 9:16 de la encuesta. Como en vertical.html, arriba (≈220 px) y abajo (≈340 px)
+     no va nada importante porque Instagram pone ahí sus botones. */
+  .lienzo { width: 1080px; height: 1920px; box-sizing: border-box; padding: 240px 80px 340px;
+            display: flex; flex-direction: column; gap: 56px; background: #0B3A5B;
+            font-family: Inter, sans-serif; color: #FFFFFF; }
+  .marca { display: flex; align-items: center; gap: 20px; font-family: 'Space Grotesk', sans-serif;
+           font-size: 42px; font-weight: 700; }
+  .firma { display: flex; flex-direction: column; line-height: 1.1; }
+  .firma small { font-family: Inter, sans-serif; font-size: 0.62em; font-weight: 500; opacity: 0.85; }
+  .titulo { display: flex; flex-direction: column; gap: 32px; }
+  .etiqueta { align-self: flex-start; font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700;
+              letter-spacing: 2px; color: #0B3A5B; background: #F2B705; padding: 12px 26px; border-radius: 12px; }
+  h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: {{TAM}}px; font-weight: 700;
+       line-height: 1.1; letter-spacing: -1.5px; overflow-wrap: break-word; }
+  ol { margin: 0; padding: 0; list-style: none; flex-grow: 1; display: flex; flex-direction: column;
+       justify-content: center; gap: 28px; counter-reset: n; }
+  li { counter-increment: n; display: flex; gap: 28px; align-items: center; font-size: 46px; font-weight: 600;
+       line-height: 1.2; padding: 26px 32px; border-radius: 24px; background: #0F4A72; }
+  li::before { content: counter(n); flex: 0 0 64px; height: 64px; border-radius: 50%; background: #F2B705;
+               color: #0B3A5B; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700;
+               display: flex; align-items: center; justify-content: center; }
+  .pie { padding-top: 32px; border-top: 2px solid rgba(255,255,255,0.25); text-align: center;
+         font-size: 40px; font-weight: 600; color: #F2B705; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="marca">{{LOGO_PEQUENO}}<span class="firma">La Isla Informa<small>@laislainforma</small></span></div>
+  <div class="titulo">
+    <span class="etiqueta">ENCUESTA SEMANAL</span>
+    <h1>{{PREGUNTA}}</h1>
+  </div>
+  <ol>{{OPCIONES}}</ol>
+  <div class="pie">Vota en la publicación de nuestro perfil</div>
+</div>
+</body>
+</html>
