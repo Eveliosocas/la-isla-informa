@@ -8404,7 +8404,7 @@
     "imagen": "publicaciones/2026-12-27/5b7b45e0cc.png",
     "historia": "publicaciones/2026-12-27/5b7b45e0cc-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/energia/gomera-multiplica-generacion-eolica-reduce-termica-conectarse-tenerife_1_13760050.html",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdU84Vno3Qm1NOVZNa2w0OWRjeFRsYS1QMjRxT3BLMjdlN29CcGpLU004RmNMS1ZCZnJNcUJId0NpSHAtcTVIMEhsSWZFTzZKeE1LeTdDRHN6MnFuYzQzTkxZckNGSkMtZ0lNenMxdGFHTFFUUWhfeEx6N2FKQ3VyQlhYZl9USWdQM1pUQjNBTVJCa2dTMXNyNXJCcUIyY01vUXlzVnlZdEswd2h5NEQ4LWlzdUI2eERnVm50dEJ4RQ?oc=5",
@@ -8414,12 +8414,15 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQjd3UnZSQ3AzV2xOZUhpVkNSZkxwdEVFWTJJdWc2U0s5TjVrc1c4Z0pUR1gtOHI3bWwzM0NZbGxXRENyQ2diMG5TYXFuVmZwR0Q2WUlVN2tpMlBSVUs2aktCZG1xNC0wSFdjNGx5OFQzMmUzZ1BRWnNRbFZwRE91RjdoYldUNzkySHBydUNFd0hqcUtrWHhZY1BsWUlXMkppaXRwdWVNd1d1eE5Oemc?oc=5",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxQakRhSjNWcVhTVl9tWkp3NktQeEUxUTlXNlVGNmNoRTAxVUR6Y2Jza2w2cDBDeXotNjMwLXpUVVRZNzloSWM4OHlmbkNrSDdnd25ISFhSbEtrQks4MjRTTU1oVElTamhnTnNQMFVtN2dXTTJZQVFzdTF2RmFDczBRMUFMRHlBQ1hZNV9jdzVZT1M5MlI2NzV4cjlJVzRKXzNqY0pMb1B6SjNQU29ycEFHQkpxdWtDYzBBWTN4VFlZZGdyaVJaSXpGNFR3VXbSAdIBQVVfeXFMT1I0cnpZLWV0MVZkRm14eFhzXzF2aEg0djRCS1hBQ2lnS2JUT3Q2N1dtTTlIcGQ3RDRYelE2QS1oY0lkR2JtZmtvcExJQnFab0FHSTlacW9xVWNHUWRrSmI3N0oxbE01VHQzeUVNMkluSjNWaDIzcnNVZ3dtUHdQZEZLdElDZDk3Z182OEVmWUF1T1FrczRNTzBIN21wOXh2TTAwdVlCUmVYdEI3X0hhU2tBSWdqTkNNWHQxblpnbHhuV3QxaFFsWEt1X2Rkc3FkSzZR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1506,
     "propuesta": "2026-12-27T07:03:15.310383+00:00",
     "puntuacion": 23.5,
-    "aprobada": "2026-12-27T07:03:15.310408+00:00"
+    "aprobada": "2026-12-27T07:03:15.310408+00:00",
+    "instagram_id": "17936637945166719",
+    "publicada": "2026-12-27T10:42:50.284993+00:00",
+    "facebook_id": "1124815603924717"
   },
   "278b91596f": {
     "publicable": true,
