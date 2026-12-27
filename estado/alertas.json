@@ -7,40 +7,6 @@
       ],
       "fin": "2026-12-26T18:59:00+00:00"
     },
-    "polvo en suspensión|202612260000|202612261159": {
-      "rango": 0,
-      "zonas": [
-        "Norte de Gran Canaria",
-        "Cumbres de Gran Canaria",
-        "Este, sur y oeste de Gran Canaria",
-        "Cumbres de La Palma",
-        "Este de La Palma",
-        "Oeste de La Palma",
-        "La Gomera",
-        "El Hierro",
-        "Norte de Tenerife",
-        "Área metropolitana de Tenerife",
-        "Este, sur y oeste de Tenerife"
-      ],
-      "fin": "2026-12-26T11:59:00+00:00"
-    },
-    "polvo en suspensión|202612251000|202612261159": {
-      "rango": 0,
-      "zonas": [
-        "Norte de Gran Canaria",
-        "Cumbres de Gran Canaria",
-        "Este, sur y oeste de Gran Canaria",
-        "Cumbres de La Palma",
-        "Este de La Palma",
-        "Oeste de La Palma",
-        "La Gomera",
-        "El Hierro",
-        "Norte de Tenerife",
-        "Área metropolitana de Tenerife",
-        "Este, sur y oeste de Tenerife"
-      ],
-      "fin": "2026-12-26T11:59:00+00:00"
-    },
     "vientos|202612251600|202612261859": {
       "rango": 0,
       "zonas": [
@@ -73,14 +39,6 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-26T14:59:00+00:00"
-    },
-    "polvo en suspensión|202612251700|202612261159": {
-      "rango": 0,
-      "zonas": [
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-26T11:59:00+00:00"
     },
     "polvo en suspensión|202612251700|202612261759": {
       "rango": 0,
@@ -119,14 +77,6 @@
       ],
       "fin": "2026-12-26T14:59:00+00:00"
     },
-    "polvo en suspensión|202612261000|202612261159": {
-      "rango": 0,
-      "zonas": [
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-26T11:59:00+00:00"
-    },
     "polvo en suspensión|202612261000|202612261759": {
       "rango": 0,
       "zonas": [
@@ -160,5 +110,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-27T11:50:08.248199+00:00"
+  "ultima_comprobacion": "2026-12-27T12:20:12.498131+00:00"
 }
