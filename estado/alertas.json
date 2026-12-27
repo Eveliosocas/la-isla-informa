@@ -24,14 +24,6 @@
       ],
       "fin": "2026-12-26T11:59:00+00:00"
     },
-    "polvo en suspensión|202612260000|202612260559": {
-      "rango": 0,
-      "zonas": [
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-26T05:59:00+00:00"
-    },
     "polvo en suspensión|202612251000|202612261159": {
       "rango": 0,
       "zonas": [
@@ -48,14 +40,6 @@
         "Este, sur y oeste de Tenerife"
       ],
       "fin": "2026-12-26T11:59:00+00:00"
-    },
-    "polvo en suspensión|202612251000|202612260559": {
-      "rango": 0,
-      "zonas": [
-        "Lanzarote",
-        "Fuerteventura"
-      ],
-      "fin": "2026-12-26T05:59:00+00:00"
     },
     "vientos|202612251600|202612261859": {
       "rango": 0,
@@ -176,5 +160,5 @@
       "fin": "2026-12-26T18:59:00+00:00"
     }
   },
-  "ultima_comprobacion": "2026-12-27T05:40:03.231168+00:00"
+  "ultima_comprobacion": "2026-12-27T06:10:23.936554+00:00"
 }
