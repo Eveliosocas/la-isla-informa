@@ -7825,7 +7825,7 @@
     "imagen": "publicaciones/2026-12-27/24856fb686.png",
     "historia": "publicaciones/2026-12-27/24856fb686-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/gran-canaria/planeta-gran-canaria-abre-puertas-anexo-estadio-20261226155428-nt.html",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEZadzRzQ3EwSTBkVDZBc2RSUHBVTFJBd1N0aTBhbGVUekJwUDhKSUJXckgyTmlTQ3hORnJldWV4aVUtX3UxV2trbTltMVlIbUIteGFqVkV5QlRGZHNId1prQzhNd3JESVNodjNoRWtNcFhXMHUxLU1pTWNSeTc4ZHIzTG91WjB2dTBQbE1QaUlWaDhWWDNudnd3X07SAaIBQVVfeXFMTXVkMHdpZDB6TEFmeFNfcG1uUVIwb0JOM3lJQmtpamRPeTlubld2MjNiS0ZUTy1NaVU4b0FhRWJpVnE0X3lNeVdzRHpjdmxSSWhnSTNSbDBianlLZFVIYXBZQl9FR04tclFWQjNkbnMzcmt2cU83UXJlbDloWjgxWW04WXctd21TeXBnbHUzMmRsUTF6Rm5SRkpocnYzVzh4SUhR?oc=5",
@@ -7835,12 +7835,14 @@
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTnFDenBVZDduR2VYTGE0TFdYVDk1V09Cb1plS0NVb0NKbFV3VkZYYjV3RFhmRHREU1VjVnoxOFdRRnRMYlpRZlBkNWZPZUUyZjA5Qm55Q3VrUHRidUhyWi00cUFXT3REWGxYakFMRmpZeFAzMm1PWTVGTExqTksxVDhmaUV3M3hwUkNtdGxtZkdHc2hMXzVYWHlFc19MWFc0WHg0bENn0gGrAUFVX3lxTE1SeWNzckwxZ3Vsc1I3YkZESE9IYVVoZGxHbm9ZWmtMcTRKUHdTR0hDbDlBaF9DejkydjJlb0dkcTlxTmZPWFNPa3FuMF9pQnhQSTFoTHZHME90R1BhQjYteFJvUGdJY3JvcVFyRlJHYk1iXzktQ05xN1dyeHdINGQtLTZtaHRyMUQ5M3Q2Q2Jza25FVmlyRTczU1BCbUUtOGlnVkhObFFQTU8wcw?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdC1PdTZoTjNtazV5SWt6ZkZpQ1haWnVGZlNkUmtPWkhOMldocDNBNER5TGNyTDRidWpyVURVTzNnYVB4LU1NOXd5cDZianJNZzFkNHlaZ3BuaDNiNUV1eFZ3QXd1ckxsVEU5bWNvRmZBSjg5MlduSFc2SW9QLWY1b05PUXNPYlh3MTdJd1NXM0hza1lzZHJUc1dYNDJNc0Qxa2kzYXRmdXJDNWJsSFhJVUNZX1QwQlc5Y0VkNm1IRkEwQ3c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1515,
     "propuesta": "2026-12-27T09:47:42.864381+00:00",
     "puntuacion": 18.5,
-    "aprobada": "2026-12-27T09:47:42.864404+00:00"
+    "aprobada": "2026-12-27T09:47:42.864404+00:00",
+    "instagram_id": "17925655176467945",
+    "publicada": "2026-12-27T18:42:44.535006+00:00"
   },
   "48754f0e6f": {
     "publicable": true,
