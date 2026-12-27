@@ -7860,7 +7860,7 @@
     "imagen": "publicaciones/2026-12-27/278b91596f.png",
     "historia": "publicaciones/2026-12-27/278b91596f-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/una-mujer-herida-de-caracter-moderado-en-una-salida-de-via-en-tenerife/",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlo5eHFvcW51akw3RzlkOW1sUHpKRG53ZnlsQ1N6ZFpJVGlCMXJReC14N2YycHcxbHMxMEZILUFWUDhfRGRibGNBWUlRbkJPNElFQmJINGxHUDR5bjFHZ3hFMkFtVDFBR2NFdUR2N1RlOG0xTkxTX0w4Y3hSRzZSZ3JVMTYxRzhTV2xkNGNZSmtTMHJRODh6NlBxaW0td0hFWWtLa2Z5eWJRcG1LaXNPZWt3?oc=5",
@@ -7869,12 +7869,15 @@
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVdWUllYcUhLZGlpU24yT1VPV25hdnhUYzlqUzBkQV9ZMmxBT2hCeF93OWZveTNtLVJvWEJ3Z2pNX3NrczhRUTJQNVlXYnhlc001YXZrOENDR09YdGdwMXVqZjJYU1FGUTVjR2tGVFJUWWRUc1U0Zk1xbl9fMGkyQkIxNlZ4V2FLNUQ5RlZJNW1QLXF4SWFiVmtkU3NSc0E?oc=5",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlo5eHFvcW51akw3RzlkOW1sUHpKRG53ZnlsQ1N6ZFpJVGlCMXJReC14N2YycHcxbHMxMEZILUFWUDhfRGRibGNBWUlRbkJPNElFQmJINGxHUDR5bjFHZ3hFMkFtVDFBR2NFdUR2N1RlOG0xTkxTX0w4Y3hSRzZSZ3JVMTYxRzhTV2xkNGNZSmtTMHJRODh6NlBxaW0td0hFWWtLa2Z5eWJRcG1LaXNPZWt3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1507,
     "propuesta": "2026-12-27T07:03:16.264140+00:00",
     "puntuacion": 23.0,
-    "aprobada": "2026-12-27T07:03:16.264163+00:00"
+    "aprobada": "2026-12-27T07:03:16.264163+00:00",
+    "instagram_id": "18063867218802886",
+    "publicada": "2026-12-27T16:40:07.548854+00:00",
+    "facebook_id": "1400899878672268"
   },
   "7c7942f18d": {
     "publicable": true,
