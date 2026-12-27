@@ -7722,7 +7722,7 @@
     "imagen": "publicaciones/2026-12-26/27ba5ebd42.png",
     "historia": "publicaciones/2026-12-26/27ba5ebd42-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/energia/renovables-pierden-peso-produccion-electrica-canarias-2026_1_13760012.html",
       "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQjV5eGJYdjFyd29IdHJVQVlwWjhKRVFHelMyQ3BLYUM1WnFLQmlEckw3anZwTVR6ZXM5elpEb094b0JUdjRFVzBKcHRKTGJ6azZwY3QwNzlINGJESXF6anNwN1pZWGg1UndRZ3NkZzFmNGdXSEstNmJHTWRaanhWU25ydFZueWhkZWdVOWM1WE1DMktUWHNNb2FZYVY4SFBsbXVabXJVMFZDdk9fZE91bG9BTVBqNEdBWmdieVRrWklFamNOWnJmVmc0eUx6dW0ycjZqaWw1enRjd2FfX0xGRTJoS2F5YzAwdE13bjZJSDNDX0thY0U2eFZOMGtMbFRDdTg4?oc=5",
@@ -7733,12 +7733,15 @@
       "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQjV5eGJYdjFyd29IdHJVQVlwWjhKRVFHelMyQ3BLYUM1WnFLQmlEckw3anZwTVR6ZXM5elpEb094b0JUdjRFVzBKcHRKTGJ6azZwY3QwNzlINGJESXF6anNwN1pZWGg1UndRZ3NkZzFmNGdXSEstNmJHTWRaanhWU25ydFZueWhkZWdVOWM1WE1DMktUWHNNb2FZYVY4SFBsbXVabXJVMFZDdk9fZE91bG9BTVBqNEdBWmdieVRrWklFamNOWnJmVmc0eUx6dW0ycjZqaWw1enRjd2FfX0xGRTJoS2F5YzAwdE13bjZJSDNDX0thY0U2eFZOMGtMbFRDdTg4?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWk5DMXI5bmV4NEhLNDdjU0RhXzU2YmN3Nk5pSm5HdE43cE5QUXFDQU15d1BidV9scHVmdzQ5UkFQYWhzUnY1MlNNOF83WjBFUVhGZElONHRfT2JnQ2ktei1EQVlTN2o0NHU1ZldLX3d2Q3V4YTlWSWtBVnA4R3JFY04wMy1BSWQtVDJrTlNFcmc4OVFYLXp4V2ljdjd4U0FabTFGUWxsang5ZDNmZmlTSDQwdHNzQ0lBaUplcg?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1473,
     "propuesta": "2026-12-26T13:02:29.477441+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-26T13:02:29.477463+00:00"
+    "aprobada": "2026-12-26T13:02:29.477463+00:00",
+    "publicada": "2026-12-27T12:07:52.149537+00:00",
+    "instagram_id": "18103670360671396",
+    "facebook_id": "122113132407575456"
   },
   "13fadfaf8c": {
     "publicable": true,
