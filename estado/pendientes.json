@@ -7785,7 +7785,7 @@
     "imagen": "publicaciones/2026-12-27/1c1e1ea2b7.png",
     "historia": "publicaciones/2026-12-27/1c1e1ea2b7-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/santa_cruz/entradas-ver-reyes-magos-estadio-santa-cruz-anuncia-ponen-venta_1_13760167.html",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDEyNnJhV0FQR3JwMWNCUjM3N0xuT1M2Z09Yc0dYZHJhdDYzQkl0cHkyMnhNNWFVblZENW51akhvcGRpVjRCc1R4LVdfc3dWelp2V2pPX1FGRlJ1NEowV1gzWG1ERDNQZ3hxajdxM01SUGVaeGstemlkU2FyNGFNY1VqT0tzWWJOWGFYZVlyMnkxR2RYYzBrN2ZHRFNJbVdHN1VtemxLdnBOQ2dreWljT0NmdVBqTlVkNGJBMWhudGNHY3kta3k2R25heWRGSEU?oc=5",
@@ -7794,13 +7794,16 @@
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWFsclVYeWVpSUFmczRZTElBeWd6dlhtb2M1VV84VGtGaHB6NmZuNmdhQ2Jsb2FIOVlONlVlSjRkcUdJTnZVZmQ2c21lZXY0NkZONFVUT09iVjhJUloyNk5IN2xieVk5WEc0d0o5VWlhcXZOX1F3d3ZFQlBrTm96RWVIWTJjRWxGRE15WndfT0pjdlY1Y3BrSWpIT2F2eW55TGJEMmNNV25jZm83RWp2WHdHZWJNOW5Eak80ZHZaS3d6TENuS1l3WHdBeVV1TlVuY0xiRHJ2VFByd9IB3wFBVV95cUxONzh0UE1kbEVrQThPZVRHQzRsSTd1QV9JaWh6TWhhYVVYZmtUT0N2bWFLSHU5U3I2V1pCQzhTMWpXaVRkamtYNU51NU1xR0dnT2NDdzYzWVVRcXhSdzJtMEZibldoRFpsSXdTQVlaanRNQ3dpQ1c0VDQ4ZDQ1bGtLT2pCZEhxQW9GVWxySzhFTHRySVBmY0xkbTQwcGpDVnhPV0E1QUNDYVBwR0xnYVVON3VhRFlEeUw2Q2R4ZkNGdGtVOGxBQnpmU0p3RVlNY1EyM3lMVkxBNWZsOG0zcnFj?oc=5",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWFsclVYeWVpSUFmczRZTElBeWd6dlhtb2M1VV84VGtGaHB6NmZuNmdhQ2Jsb2FIOVlONlVlSjRkcUdJTnZVZmQ2c21lZXY0NkZONFVUT09iVjhJUloyNk5IN2xieVk5WEc0d0o5VWlhcXZOX1F3d3ZFQlBrTm96RWVIWTJjRWxGRE15WndfT0pjdlY1Y3BrSWpIT2F2eW55TGJEMmNNV25jZm83RWp2WHdHZWJNOW5Eak80ZHZaS3d6TENuS1l3WHdBeVV1TlVuY0xiRHJ2VFByd9IB3wFBVV95cUxONzh0UE1kbEVrQThPZVRHQzRsSTd1QV9JaWh6TWhhYVVYZmtUT0N2bWFLSHU5U3I2V1pCQzhTMWpXaVRkamtYNU51NU1xR0dnT2NDdzYzWVVRcXhSdzJtMEZibldoRFpsSXdTQVlaanRNQ3dpQ1c0VDQ4ZDQ1bGtLT2pCZEhxQW9GVWxySzhFTHRySVBmY0xkbTQwcGpDVnhPV0E1QUNDYVBwR0xnYVVON3VhRFlEeUw2Q2R4ZkNGdGtVOGxBQnpmU0p3RVlNY1EyM3lMVkxBNWZsOG0zcnFj?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1514,
     "propuesta": "2026-12-27T09:47:42.247071+00:00",
     "puntuacion": 21.0,
     "aprobada": "2026-12-27T09:47:42.247094+00:00",
-    "intentos": 1
+    "intentos": 1,
+    "instagram_id": "18142435273642774",
+    "publicada": "2026-12-27T18:17:05.299520+00:00",
+    "facebook_id": "1059617017217612"
   },
   "24856fb686": {
     "publicable": true,
