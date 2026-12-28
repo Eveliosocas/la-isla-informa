@@ -7501,19 +7501,22 @@
     "imagen": "publicaciones/2026-12-27/f6b674888a.png",
     "historia": "publicaciones/2026-12-27/f6b674888a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/pacientes-pediatricos-materno-infantil-reciben-visita-copa-20261227103625-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/los-pacientes-pediatricos-del-materno-infantil-reciben-la-visita-de-la-copa-del-mundo-de-futbol-2026/",
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbFJ6aUdkMG9PVmhzZzdDcXFTQU9HRXItY1c5b3R6Qm5WTF9fOGI5YVRZby1XaFRsRzlMWHNKTnIyRnVwa0h2eXpncl96aHo0bElxZXVqN0gxYTctZkd5eTFBeU9YcEZTUFNlUnBicGJORl9sV01zQm91RzU3OG5hbkdWUVBUS1YtSURvUHpKcFNHQlBXalpiQk1sbW1zS2JwQUFTS2lPNFBqazFZN04wUGRlazZ3ZHVuM0h0bnBFaXdOY3ZPWGJNeXlCLTdfTnI3SmFrQnV4T3hITWhFYzlNdFo3SWVwUVZ4bXdHTzd3MA?oc=5",
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbFJ6aUdkMG9PVmhzZzdDcXFTQU9HRXItY1c5b3R6Qm5WTF9fOGI5YVRZby1XaFRsRzlMWHNKTnIyRnVwa0h2eXpncl96aHo0bElxZXVqN0gxYTctZkd5eTFBeU9YcEZTUFNlUnBicGJORl9sV01zQm91RzU3OG5hbkdWUVBUS1YtSURvUHpKcFNHQlBXalpiQk1sbW1zS2JwQUFTS2lPNFBqazFZN04wUGRlazZ3ZHVuM0h0bnBFaXdOY3ZPWGJNeXlCLTdfTnI3SmFrQnV4T3hITWhFYzlNdFo3SWVwUVZ4bXdHTzd3MA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1521,
     "propuesta": "2026-12-27T11:02:29.072863+00:00",
     "puntuacion": 22.0,
-    "aprobada": "2026-12-27T11:02:29.072874+00:00"
+    "aprobada": "2026-12-27T11:02:29.072874+00:00",
+    "instagram_id": "18103908677671793",
+    "publicada": "2026-12-28T10:25:54.731031+00:00",
+    "facebook_id": "1806384754820993"
   },
   "d441a7f814": {
     "publicable": true,
