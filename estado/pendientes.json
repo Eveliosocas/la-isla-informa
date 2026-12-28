@@ -7804,7 +7804,7 @@
     "imagen": "publicaciones/2026-12-28/27ee855a15.png",
     "historia": "publicaciones/2026-12-28/27ee855a15-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/aemet-tiempo-canarias-lunes-28-diciembre/",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUIwWk56Q0xlYnBrZDB4aWNWUlBDMmdSbUY4NjhUeFA2dFMycVNlSnhxTlVNckl0V1RZMXJEamhSSVA1VkJnZ3B4Q2l3X0VQbDB5a3piN0dZcDY4U2oxX0N1ZEdqMFVaZUFzWWNaSmZ3STRwYTBwOWt4MUJoV0U5YndRN0JrWF96ZlhvOFdZSdIBlAFBVV95cUxNdHFfNXRUWEt4WjNPOUdLNlNLNktNcy1fak9aeWUxNmJTWmQ5bGdPQ01IX2Vfc2FWZzA4WXZMM19zMzN6cVFfRFI1UkstRzlJb0llTGdZZXRjQTVITGxaWHBoTFViVWdVbkNSVEtkdm1uWjIwWWFFa3prc1l3SWRsOTFiTTl3QTRGR1VfanV1QTg2c2c1?oc=5",
@@ -7815,12 +7815,15 @@
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEoyRGVBOHhMR2hQeW5PMjJJQWJYeENMQWRPUDVaSnA4VF9nS2xDVGRUT2JxYlJ5d0JiNlkzaU9Qem1VQ3kxbDRUNXltaW9RMF9GZHhWOUNrUWgxTUt6ZXJNc2xrVmRjNmI1X1NsRXhwbXphNEY0a3c1eGJfWFdoSlFZVUpBUGpodkdBNGlZWElNQU1MZjRiVkJORUxMVkNTMFp4NXg5Umt2ZTFJSUE?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUIwWk56Q0xlYnBrZDB4aWNWUlBDMmdSbUY4NjhUeFA2dFMycVNlSnhxTlVNckl0V1RZMXJEamhSSVA1VkJnZ3B4Q2l3X0VQbDB5a3piN0dZcDY4U2oxX0N1ZEdqMFVaZUFzWWNaSmZ3STRwYTBwOWt4MUJoV0U5YndRN0JrWF96ZlhvOFdZSdIBlAFBVV95cUxNdHFfNXRUWEt4WjNPOUdLNlNLNktNcy1fak9aeWUxNmJTWmQ5bGdPQ01IX2Vfc2FWZzA4WXZMM19zMzN6cVFfRFI1UkstRzlJb0llTGdZZXRjQTVITGxaWHBoTFViVWdVbkNSVEtkdm1uWjIwWWFFa3prc1l3SWRsOTFiTTl3QTRGR1VfanV1QTg2c2c1?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1560,
     "propuesta": "2026-12-28T07:03:31.150256+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-28T07:03:31.150281+00:00"
+    "aprobada": "2026-12-28T07:03:31.150281+00:00",
+    "instagram_id": "18151916842604759",
+    "publicada": "2026-12-28T16:50:29.819610+00:00",
+    "facebook_id": "1652545466117965"
   },
   "b0b6b765a1": {
     "publicable": true,
