@@ -7470,7 +7470,7 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbk1OeHJzQmNCMDRnQklMemtuX19xWEI2SXhHNVF1Y0xVeDRrN0hYem5WejhjOHJXYnNtMjZRX0ZKX3ZyTkhPZDJKVnh6SzYzMERvMTEydVFnX2VoY1lSS0ZpdVBpdGx5RmdDY0VDXzVmbW1Kd2hTaGIyOHhscVdBUGt0b1pyVVZEVVJBa0p3MktTS0xzcHYtQ0tJRTZuUXpVRm9kZktnYnJ3NnRwdENlS2E5YlVYdUxJOEFEbk5nNGc?oc=5",
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVE82VU9GaTRacEM0V2N6X09FS1RUMGlvaG1zdTlYSEdUaE9zZHltYVlxLXJnV1RJUlNZbVJxZlNlTnpjTFVEYUFITFhrcjZlR2psNmZyejYxZlNWTzlvaHVYa3hiLUdSMDVQV3Rsem5MOHZHaUdYZG04ZjFDbVpZcFY4U1p4NTAwZDFUdmxVMl9vSWxyRnZkcGRZQXJtNWpzbzZVU0xMaXhISTRDaXpLanQ0VFQ0bE8xa21rTFR2dlhwWTlFNVZKbFhlQjh5MktHOVFxV3FXa3FuWGZYMU16Sk1sZWpVMlVKcHZxbw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1542,
     "propuesta": "2026-12-27T15:03:14.053679+00:00",
@@ -7504,7 +7504,7 @@
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0hORFJqZmdYQzhQREFqTjE3Skd1ZEFfQ3BWdkVmcDAySmpZekFZMmtjZHZ1VlFuV2pHR1B6blFCZ0xIUklBRGNndXoydkVSbHRNNEcxcENpRHR1RS1zN1lxTGp0Wng3UVFGS3ZWMDluSDhNSUFrbjJRZjEwWnhTNkhyM2tBVEx4NlZBTVdRVXpoUdIBlwFBVV95cUxQckV4MHFOQm1feXRlcE81TVNiaG9WdXgyYTRYX3lhS3NTQXlHdW9jVzUyOE1scFgzeVE1eVh1WXhKZFMxLWl1ZTE2WlptX2EyMnNDVFpVakFvR3o5SDM4ZUNrSjJsYlFsNkRzb0lqWTUzS0lrZlo5MTdsN0ZGU2ZEaTB1M19ocGtLNjJyQnExbHlMNXItNlM0?oc=5",
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0hORFJqZmdYQzhQREFqTjE3Skd1ZEFfQ3BWdkVmcDAySmpZekFZMmtjZHZ1VlFuV2pHR1B6blFCZ0xIUklBRGNndXoydkVSbHRNNEcxcENpRHR1RS1zN1lxTGp0Wng3UVFGS3ZWMDluSDhNSUFrbjJRZjEwWnhTNkhyM2tBVEx4NlZBTVdRVXpoUdIBlwFBVV95cUxQckV4MHFOQm1feXRlcE81TVNiaG9WdXgyYTRYX3lhS3NTQXlHdW9jVzUyOE1scFgzeVE1eVh1WXhKZFMxLWl1ZTE2WlptX2EyMnNDVFpVakFvR3o5SDM4ZUNrSjJsYlFsNkRzb0lqWTUzS0lrZlo5MTdsN0ZGU2ZEaTB1M19ocGtLNjJyQnExbHlMNXItNlM0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1543,
     "propuesta": "2026-12-27T15:03:14.662895+00:00",
@@ -8499,7 +8499,7 @@
     "imagen": "publicaciones/2026-12-28/425c5b1847.png",
     "historia": "publicaciones/2026-12-28/425c5b1847-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-unidad-de-hospitalizacion-pediatrica-del-hospital-general-de-fuerteventura-renueva-sus-juguetes/",
       "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeFh6QTk1RkN5MERqUzMwbTdjZTNqVl9jN3RwVVp1WEpIUlBOY2d3N1FEUDluSS0tcU1IQzlld0pPVnlobUlfY0I3ZGlNUFRoZzFhQWs0d3B0M0lQbFdlYWZ4a3cxUTU2aUVPSlNDaHIwN2p0NkMtQzQ0TGpEUzFpdkRIRXZHb3J4Vzktby1TSVZrS2xDT0ZES3dxMm11aTNUMVE4eERRSmJpT0VsWEF5UVZZRFBESE4wSGw1dkFhblNjTm1QVGJSUFdmSGRfMjAwZFVST3ByZU1ZVjdjUE81b2pPOXRqTWJTQy1hUDl0dXgya2JwS3k1WjE3OW00MlVH?oc=5",
@@ -8509,11 +8509,14 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbE1DTGx4M2d4LUxpcjZlMDc0V0ZBRXpWMWJWSGEtLWF0djZxTnhKell1b1NhSEN1ZWNURXZ2S1RLaGZvMzVqUUtsS0tNLUlhRFJ0U1lXZnNjWUw1TXFBNkl1N05PN0FIbzFQR1RreU5sZ1Nrdk5qTGwxODItX1VhSlUzMC1vQml5ME50eXViWWF4UlM3WEVSQ3FReWpBUlVkUkkxc2I3SGdfMjFSdUdBektoLTU0Z0t1RGVQZE1pMA?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYmhrMjBUakJpUWhLS29fZE9mc3QyUGw3OHg5NzlKblFwSjdzSVJfUEhZRWVEVHR0Y25VQ3dqajBjRDZZRHVHMHRiWmpjRHFFZHR0M1AxMDJMbmtnTkhSb1ZhVk1Gc1NfQ1VMTHdTTVVnTlJEc3VvMU9jZFJBenFQUE5VbkxvVW5sYjlzX21meWY0T2ZWVW9oXzU3UU9TQzcxWmpCUkFod25vVm1rZkJjNkV0RlU1azlhSVd2ZG9fZHhJQlVZSXpnZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1594,
     "propuesta": "2026-12-28T15:03:19.578162+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-28T15:03:19.578182+00:00"
+    "aprobada": "2026-12-28T15:03:19.578182+00:00",
+    "instagram_id": "18221865175361391",
+    "publicada": "2026-12-28T15:03:37.440939+00:00",
+    "facebook_id": "1002930635974272"
   }
 }
