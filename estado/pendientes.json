@@ -7451,7 +7451,7 @@
     "imagen": "publicaciones/2026-12-27/fea54191c7.png",
     "historia": "publicaciones/2026-12-27/fea54191c7-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYlFsRW56TGZLdEd0Z0JIOXlpd3RyZUFuX1BiemtMb1hFSVV0NnNwWllKWml0YzNJRjlfYzFId3kwdXNjZTlzUGZCVkdmR3R4RmljZ2JkUU00amdDUjRZN2pmQ0lMY0tuNjZUM1RpUzdKSjl4UnB2NF81cVgyWFFnejM1NE9TdnU4ZHYzdkhpUVN0Nk53cGUtRFJGRk5YZGNPVUc5cWFOU1ZRSmttUVFv?oc=5",
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZThLdnFmM1ljNzFvS0JnSDdiUVdycFBzMXVRNWRmeHpJbXF6TzVLaEM1Z2xOV1QzZVYwU0hOYVJpZmpZTjFEcVdmeUZMNHp6T3E2QTBlVlVibGFzVjhMcExGSHJ5akZmUmRuX19lV3VZRE0zYTRlMjhQalZ0eHRGQmdqbkVZX2ZlUzhlcGFwWFNNRlQzeGx4MWpsbkswXzAwZ0lRSEdGYXk4cEdsWjNkMUotT0Z2Zkktam43S2JPTHZnZkVWcHVhem15ZmNXbFo0SFE?oc=5",
@@ -7460,12 +7460,15 @@
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVBJd21EcTNJcHZaVzFZeFRHMl9lRV9QeTdqT0VzdjllRXBBa2lfZTljMVM0TTB4NDl6M1BvVHNoQWFZbUJtTzBTV3dlQ09iV18xYV93dVhRUU5NRmFRdDRyZWZCcFdPSmZVNFJ5UTRQSDJRaXN1WVNJQTdTbDBEVWF6RWtfMFpteWhxcDBFbUwxOW9SeG9TMA?oc=5",
       "https://news.google.com/rss/articles/CBMiswJBVV95cUxQTnp6aGxfcnVkTjB5MldGX0tkdnlGV3lQQXRuTC1ORFlfbUxJNERkWkE0bWZpcUVINzhWYmxzRzFfYzRvLUFFWTJ4YUt3Tl9CVTROSTNRMFZjdXJMZlpZVVRzQUh0R1M4WElvY2ZkRFZ3ZDN0ZTRlNnFERHNCMXA4SGNUNDZja2cwTkxzNjhNZTNjSHh3d3A5MVVIaWtlR3dIVWtDTVJsTGl5REJpSWVJSm5paWEzT2oxZklNN0NxWHdoSDZBQlVoQzdCcmdkR29tRTlLY1owTTJCeVZSa29HT1owejdqTGxBVHkzWFBjNGFxUFhJZUM4S3BzSERLX3pCeTlUWS1WM0JLZ3lOeDdwOEI4dXV6M25tZlNUWEh3RjJqNUNIcXpqQVY1SUlBa0w3ODg0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1533,
     "propuesta": "2026-12-27T13:03:14.099875+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-27T13:03:14.099900+00:00"
+    "aprobada": "2026-12-27T13:03:14.099900+00:00",
+    "instagram_id": "18127089274943361",
+    "publicada": "2026-12-28T11:54:52.035749+00:00",
+    "facebook_id": "2005827414125006"
   },
   "6aaf9688e8": {
     "publicable": true,
