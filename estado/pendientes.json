@@ -7655,7 +7655,7 @@
     "imagen": "publicaciones/2026-12-28/0e5a3bd097.png",
     "historia": "publicaciones/2026-12-28/0e5a3bd097-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-localizar-fisura-proa_1_13760817.html",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOGtCUjNOclF2RUtxQTNDX2hYZ2FUU0xjdjkyUC0wTTJKZHlLazhPTi1pMHRwQndqNmRpOG1jYW1ZdVNQeVdldEM4YnYxWGc5Y2RQQ2tHZ0JEbGJjZDl2RFA3V2ZFendoNHVMZEctdlhfcVdpelJrM2FoTGJUY0JTNllkZDlodFNQWlVwQ1ZveWVSaF8yTmxEQTRBVUdrbjhZa2NLSmpKTWlabGwzdzc3c29GRHZsWUhIeFVmTHRMRFHSAcYBQVVfeXFMTWFyenJDUmJTNURNQkJnT0RyVjI4ZmhQZThpWEN0cV9RRkVGSVE1UUFDbU5lZzlQOGd5VlhmSEhMbnVZLWNxeU1UeTY3OHRsUGZBbzlJV3pvVWV1d3ZsYWxhMWpXOEs5cXpKd1FqM3pmOEVyWVR2ZzNHMkI3OVBqcVpNd3hESFkxOFhTMUdlODRFeE5OM29iWHJHeUZ6eGZ0UVItY1VoZmxUTkZPTjdlakJPMk9UZkdLRGNWRWFJc2xQRWloVG53?oc=5",
@@ -7665,12 +7665,15 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXRWcjgxdGJacERtQVpvM250MXZEemc5UzVaQ1Y0YnRQQUJTNnEwSnliWHV2Y2lWYkdZMXVSdjBubG5sZTZZTG1DcGlVd3dfZEtUX0VpdHBUemNnb3l0YkJSWHZkR3JLSHpSUUFDaG5qSGgzZ2VJNmo3Z0x3dmdLSnhFYkNhV2F5QUR0dGU5dFpydUptN2JwbkZwbmR5U205ZEdtR29Ya19ybEpjQmNiOG9xemZ6RXVqT2c4VzR0Q1NzaW1UekZMTVVRMFJJTm1WV1pSczFqaXlSWnBKTEHSAeMBQVVfeXFMTUlOYTJ5ckY0SHBRRU1SNm9md1Z5d3Y4ck5oeTRzcXNrSUowTWJPM0ZIUkhJM1VqUm1wWWhaSHVacnlwdm01bmQ1WTdUcXdjNVE4dzlsdjBRTGpMa3l2ZVBfM19oTk9wQWtmWTJwVDNNTGd3NjlpTm0zaGYtTDZTb05YRjVVcWNFRjNmRzFZRF8xOVU2aG9SNndWUnN5VHJnYkFHZVVFWU9HNUM3MWozLWRZQ3FDUlZfN09STjl1MVB0Z1lEbk5rQlNYcUlDM0tfWE0wYU0zZWtmV0dkMHhFRURhZ1E?oc=5",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXRWcjgxdGJacERtQVpvM250MXZEemc5UzVaQ1Y0YnRQQUJTNnEwSnliWHV2Y2lWYkdZMXVSdjBubG5sZTZZTG1DcGlVd3dfZEtUX0VpdHBUemNnb3l0YkJSWHZkR3JLSHpSUUFDaG5qSGgzZ2VJNmo3Z0x3dmdLSnhFYkNhV2F5QUR0dGU5dFpydUptN2JwbkZwbmR5U205ZEdtR29Ya19ybEpjQmNiOG9xemZ6RXVqT2c4VzR0Q1NzaW1UekZMTVVRMFJJTm1WV1pSczFqaXlSWnBKTEHSAeMBQVVfeXFMTUlOYTJ5ckY0SHBRRU1SNm9md1Z5d3Y4ck5oeTRzcXNrSUowTWJPM0ZIUkhJM1VqUm1wWWhaSHVacnlwdm01bmQ1WTdUcXdjNVE4dzlsdjBRTGpMa3l2ZVBfM19oTk9wQWtmWTJwVDNNTGd3NjlpTm0zaGYtTDZTb05YRjVVcWNFRjNmRzFZRF8xOVU2aG9SNndWUnN5VHJnYkFHZVVFWU9HNUM3MWozLWRZQ3FDUlZfN09STjl1MVB0Z1lEbk5rQlNYcUlDM0tfWE0wYU0zZWtmV0dkMHhFRURhZ1E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1562,
     "propuesta": "2026-12-28T07:03:32.716149+00:00",
     "puntuacion": 24.5,
-    "aprobada": "2026-12-28T07:03:32.716173+00:00"
+    "aprobada": "2026-12-28T07:03:32.716173+00:00",
+    "instagram_id": "18121931345275179",
+    "publicada": "2026-12-28T17:45:01.003077+00:00",
+    "facebook_id": "4673057892939294"
   },
   "c4aceada92": {
     "publicable": true,
