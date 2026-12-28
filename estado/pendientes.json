@@ -8111,7 +8111,7 @@
     "imagen": "publicaciones/2026-12-28/51ace8cc0b.png",
     "historia": "publicaciones/2026-12-28/51ace8cc0b-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/detenido-palma-fugitivo-buscado-tentativa-asesinato-luxemburgo-20261228121949-nt.html",
       "https://www.eldiario.es/canariasahora/lapalmaahora/sucesos/detenido-palma-fugitivo-reclamado-luxemburgo_1_13761534.html",
@@ -8135,12 +8135,15 @@
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXcyc3Jqa09nd3JUN040TUxPcnhpVVJSSnpBbUgxZndtWDBTUkw1MnJwSmJlUzdtekFJTEJIZV9OTzV6WGNBTEpKTVM4djd1UXA5V1NVaTlUeVRNWkdLa2JzbkNSaERvSmNMSERQQ2wzNGxOYVZsZEJJYkpFZUpEQ05aZ2ZvSEcxZlZOUmZnbnBUWEtmQTZzc1FrdWx2dkdvMkZkMVdTWlNBeE5aMDh5RjJvX044Q3hjWkY4?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXcyc3Jqa09nd3JUN040TUxPcnhpVVJSSnpBbUgxZndtWDBTUkw1MnJwSmJlUzdtekFJTEJIZV9OTzV6WGNBTEpKTVM4djd1UXA5V1NVaTlUeVRNWkdLa2JzbkNSaERvSmNMSERQQ2wzNGxOYVZsZEJJYkpFZUpEQ05aZ2ZvSEcxZlZOUmZnbnBUWEtmQTZzc1FrdWx2dkdvMkZkMVdTWlNBeE5aMDh5RjJvX044Q3hjWkY4?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1582,
     "propuesta": "2026-12-28T13:02:00.588104+00:00",
     "puntuacion": 58.0,
-    "aprobada": "2026-12-28T13:02:00.588126+00:00"
+    "aprobada": "2026-12-28T13:02:00.588126+00:00",
+    "instagram_id": "17958822822345190",
+    "publicada": "2026-12-28T13:17:26.828463+00:00",
+    "facebook_id": "1668173445113591"
   },
   "026e061af5": {
     "publicable": true,
