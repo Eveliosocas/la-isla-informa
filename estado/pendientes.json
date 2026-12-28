@@ -7568,17 +7568,20 @@
     "imagen": "publicaciones/2026-12-27/d61b5237f3.png",
     "historia": "publicaciones/2026-12-27/d61b5237f3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/tranvia-tenerife-peor-crisis-historia-claves-conflicto-cabildo-plantilla_1_13759766.html",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeERqdmI2WGxxSlBGbWlOekhlbGNWckxQWW8tQlFZc0tpbWtYTWs1ZWhLQ3F5NWIwYkRuMlEzTzJYTDhFRnRHZ1E0R0pxcS1NaGpTZkVBcDBKTzZjazh1MW4tTlotcHB0UnRtc2FJM3NrSU5ZR2VVaFVJd2diTGxQQ2V1UWg0a0ZtaXRIOG5rUlhQUU5nbEZUdDFOdmR2NGdqSWxOb0ktSmtnRW9WN0ZnYVoyRXNJbF9IMXdJSTkzcUVHWndXNmVtU3d0WGdyU1lE0gHWAUFVX3lxTE9kV2FBV01Td0tHazREdGxRNDFGekJSV3BiMHh3RjNsMzE1TTRUS3dGNV8yZXY4SlFXNmcwS2R4Z2NUb0RBY2hxbVJsU0ExcHJ3VUI5d3psaC1RWDV5bllDYlNCQ19NTDk5cmI4MVJ2MGtMamZ2a2FIN3VWNmU3elV3Q2doa0FVLUs3RlB4eFU4elVqTjVRS3dPNUNLazYyZW9HNjBvZjBTM3c2UjFsYVZfS1A1RlREUHllcmg3YmpLM3RBV2dIcm9Fa0hRRzZoZG5RME9tZWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1523,
     "propuesta": "2026-12-27T11:02:30.667254+00:00",
     "puntuacion": 17.0,
-    "aprobada": "2026-12-27T11:02:30.667264+00:00"
+    "aprobada": "2026-12-27T11:02:30.667264+00:00",
+    "instagram_id": "18146862715621487",
+    "publicada": "2026-12-28T09:47:05.427371+00:00",
+    "facebook_id": "3780828868751968"
   },
   "d627b38162": {
     "publicable": true,
