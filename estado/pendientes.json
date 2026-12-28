@@ -7733,7 +7733,7 @@
     "imagen": "publicaciones/2026-12-28/9322022e5b.png",
     "historia": "publicaciones/2026-12-28/9322022e5b-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/tiroteo-jinamar-ataque-fusil-asalto-militar-concesionario-20261227130959-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/tiroteo-gran-canaria-concesionario-jinamar/",
@@ -7744,12 +7744,15 @@
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRk8xemlpdnFSRWhRUTN3dmE4MDZ5bXFsTXdRR2NXWDl0R2ltYUc2N2NmWUg3WGJ4VHFxY2NQS3BISVJpVXFNcUs5cmlzQzdINUJuZ2c4UHFBbVFQN0VYWjFIN2VfR3pLSDBhU1hDY3lweEg0dHkxaXpVUzlpYkFjWDZ3WnU4dWFlQ1JwWVozVQ?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEFIRW9oekVfZjM1aDltbC1FaVhJNWpWblNPR2JBUy1iMGdHdmdVclpxYUtxU3JjbGRlOXlOd0QyaWNVcC1YMFUwT2d0X1dzQWl3dnA4c19abS1qdWZQSHJGQ3M1Zlloc2IyWXE0TzVENW0wdl9yLTRPQXYxMzlNMERfcldjWlB5V0NuSUZCQVNwZFZ1Z2p2WGVfSVBSWU9yYVhnLTBPZjdPRVBQS0E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1567,
     "propuesta": "2026-12-28T09:03:15.822235+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-28T09:03:15.822261+00:00"
+    "aprobada": "2026-12-28T09:03:15.822261+00:00",
+    "instagram_id": "18183754465384373",
+    "publicada": "2026-12-28T18:38:44.014949+00:00",
+    "facebook_id": "1533221072062256"
   },
   "f50978bda2": {
     "publicable": true,
