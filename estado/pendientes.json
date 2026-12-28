@@ -7378,7 +7378,7 @@
     "imagen": "publicaciones/2026-12-27/2df7cae6d6.png",
     "historia": "publicaciones/2026-12-27/2df7cae6d6-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/nuevo-sistema-aparcamiento-santa-cruz-tenerife-enero-2027/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/santa-cruz-tenerife-prueba-sistema-informara-tiempo-real-plazas-aparcamiento_1_13760649.html",
@@ -7391,12 +7391,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVRTTEF1SWRmTEVIeV82LVBJWEJIcUZ2R2ljb1QzUjRYSmx0bDNSRTFGZXpaN3JwUVJFM3o5STVaVVRtQmVsSGRBWTh3WHRyNmczZzNxWmtmZC1QTlhhd2lSbnlSNWE3d0FTdDg4a3VoU3E1Z3JES1liZE9FdDBLSFFqZElTT2dXTXUzUWZTX0Z1d2hXRG8wQkh6YlZyR1p4bURELTVSSV9DaGY5Z2N5bnRvOV96dzdRMkRQVnMxTEw0SXRDd29paDdJTUNzVTVsZTNoVDhQa0dlOXUz0gHiAUFVX3lxTE13bnlOcFRvOHlReHZ1VTRKVExMUWRVUlBaWWtGUHJIanloWXV1cTRJTUpOd05TVkxEMXJSekZjVXRyNnNwdENndEx4Y3lHQ3ByRHBfaUtmbGd4blpDTjlDNF9JbnNmTGRwZVN5LUx1RDdOUG5RUUs4RUpIc2IwbWVORlFqeTdZbC1WaXY2dVJIdXI0VFM4SzlaZ0NJREY4b2NHZ0hXRHlRRjJXSzNqbjRqQWEyay1LZ2RKT2dLcjJNWUNQQldJaFBqcjdfN2VoRFpkWmZGUkdIZWxESmljWE5SeEE?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVRTTEF1SWRmTEVIeV82LVBJWEJIcUZ2R2ljb1QzUjRYSmx0bDNSRTFGZXpaN3JwUVJFM3o5STVaVVRtQmVsSGRBWTh3WHRyNmczZzNxWmtmZC1QTlhhd2lSbnlSNWE3d0FTdDg4a3VoU3E1Z3JES1liZE9FdDBLSFFqZElTT2dXTXUzUWZTX0Z1d2hXRG8wQkh6YlZyR1p4bURELTVSSV9DaGY5Z2N5bnRvOV96dzdRMkRQVnMxTEw0SXRDd29paDdJTUNzVTVsZTNoVDhQa0dlOXUz0gHiAUFVX3lxTE13bnlOcFRvOHlReHZ1VTRKVExMUWRVUlBaWWtGUHJIanloWXV1cTRJTUpOd05TVkxEMXJSekZjVXRyNnNwdENndEx4Y3lHQ3ByRHBfaUtmbGd4blpDTjlDNF9JbnNmTGRwZVN5LUx1RDdOUG5RUUs4RUpIc2IwbWVORlFqeTdZbC1WaXY2dVJIdXI0VFM4SzlaZ0NJREY4b2NHZ0hXRHlRRjJXSzNqbjRqQWEyay1LZ2RKT2dLcjJNWUNQQldJaFBqcjdfN2VoRFpkWmZGUkdIZWxESmljWE5SeEE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1540,
     "propuesta": "2026-12-27T15:03:10.214519+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-27T15:03:10.214545+00:00"
+    "aprobada": "2026-12-27T15:03:10.214545+00:00",
+    "instagram_id": "18121505375023826",
+    "publicada": "2026-12-28T14:20:29.076955+00:00",
+    "facebook_id": "2309470806283207"
   },
   "1c71b8884b": {
     "publicable": true,
