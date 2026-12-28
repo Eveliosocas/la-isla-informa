@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-28T08:00:06.288883+00:00",
   "portada": "publicaciones/2026-12-28/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "El tiempo se calma este domingo en Canarias tras el episodio de calima",
     "Santa Cruz de Tenerife prueba un sistema de plazas libres en tiempo real",
     "Detenido un hombre por presuntamente herir a su tía en Santa Cruz"
-  ]
+  ],
+  "instagram_id": "18125573305754602",
+  "facebook_id": "1390198787520133_122113470963575456"
 }
