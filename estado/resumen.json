@@ -1,21 +1,20 @@
 {
-  "fecha": "2026-12-27",
-  "estado": "publicado",
-  "preparado": "2026-12-27T20:01:00.211095+00:00",
-  "portada": "publicaciones/2026-12-27/resumen.png",
+  "fecha": "2026-12-28",
+  "estado": "preparado",
+  "preparado": "2026-12-28T20:00:48.586240+00:00",
+  "portada": "publicaciones/2026-12-28/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-27/e5f6ff3154.png",
-    "publicaciones/2026-12-27/eff0ed66ba.png",
-    "publicaciones/2026-12-27/2d660780d6.png",
-    "publicaciones/2026-12-26/84cf322d49.png",
-    "publicaciones/2026-12-27/1aab2bb091.png"
+    "publicaciones/2026-12-28/51ace8cc0b.png",
+    "publicaciones/2026-12-28/e32a582fb5.png",
+    "publicaciones/2026-12-28/b6f9387692.png",
+    "publicaciones/2026-12-27/76e414e7fd.png",
+    "publicaciones/2026-12-27/10bd80efa4.png"
   ],
   "titulares": [
-    "Prealerta por contaminación marítima en Lanzarote por un barco encallado",
-    "Muere un joven de 21 años y tres personas resultan heridas en la TF-5",
-    "Herido grave un hombre tras caer a una zona de rocas en Mogán",
-    "Quevedo actuará en los carnavales de Tenerife y Gran Canaria en 2027",
-    "El Estadio de Gran Canaria estrena un palco sensorial permanente"
-  ],
-  "instagram_id": "18661245100037108"
+    "Detenido en La Palma un fugitivo reclamado por Luxemburgo",
+    "Canarias convoca 225.000 euros en ayudas POSEI para cultivos forrajeros",
+    "Aplazan al martes el reflotamiento del barco encallado en Lanzarote",
+    "Fallece Horacio Umpiérrez, viceconsejero de Cultura de Canarias",
+    "El tiempo se calma este domingo en Canarias tras el episodio de calima"
+  ]
 }
