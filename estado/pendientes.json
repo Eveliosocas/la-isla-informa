@@ -7618,7 +7618,7 @@
     "imagen": "publicaciones/2026-12-28/b0b6b765a1.png",
     "historia": "publicaciones/2026-12-28/b0b6b765a1-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/javier-fernandez-nuevo-delegado-aemet-canarias-2026-20261227120049-nt.html",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNelRLbGJsam1SVUJkOGtGMExiQkw0NGI4N3VmcWMyUEJBWDJkUUJJd0k4cTUzRkN5Uk1wTTNVY2V0RWdNdTZnNWVyMVFqTFZQVTY1bmRIbU5xQjRueG9veUZkcGREcjBzQTBjMFNjZW1JY2luMVl6eHA1dVhUc2dvc0tOb01IaEU5NVgyZEtWR05QYjdWbk5EX3d4R3RMbXBXYWU2czVkNDN0ZzBOSEJUUjRqRnl2aUJ6cXU3clFjcTlVNWVjRExnc0tIaVNvV0RSVTBmYkVSRllGSU9mV3Z0YUR3?oc=5",
@@ -7626,12 +7626,14 @@
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU1kc2lKemtyY2hHUkdvYnlVdDJxbk0wVHc2M3pmZFVvbnR2dk5aRk9zdURWN0pESU1OQ0tSUmZvMHV2MTZla2VyVjUxNmxQclNPWGFGeWFUWmUtX0lsbTM3eVRWNDJRSHdlMVBSZHI4ZFAtMFVnLXJ3enpVcENWRk1VRkUzdENvSGpEeFg0dFBYU1IyV0lBNnlEWW8yaHoy?oc=5",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEdGaDFjVXk2N3U2NnMySjAtamhNOUdpdkVUU2RUUFVZUE5ncDVVZUo1aEVGZmJWUnJ1eGhEOEtiVHMtU1RpcGdSZkIwMXpoOEFtVGItNUhFSGpsYTU2T1U1VldxajNkN2dLRVE4QWtTWWVqak1SLWc3WmNvOXJCVGhYYnVnODdpYnR2enQ4V3ZvU2h1Rm4yczdsMXFCMWdRYngwNmRITG1tXy1K0gGyAUFVX3lxTE9NN01ET3NQT294dkotU1dRZkdfNEZyQjhsWGdvYnpOOG1hbjVzMk5GV2xWRjRfd3NGLXBlUkJtb0Eyb1M2WE1jeWZxZk1GeDdUbWoyUGpNUGR1WHc1emtzbVdvSVpOVERSQXlQdzEzT1hfVDhpSlRrVFQ1WWFhQnJrOUwxeW5UOEJiazRtcjNKWXBkNUV1SUdWSHk0SlkwWnVQT1JZZEhLY2xfZEVDZWJpc2c?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1561,
     "propuesta": "2026-12-28T07:03:31.960107+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-28T07:03:31.960132+00:00"
+    "aprobada": "2026-12-28T07:03:31.960132+00:00",
+    "instagram_id": "18358977766255061",
+    "publicada": "2026-12-28T17:13:35.927607+00:00"
   },
   "0e5a3bd097": {
     "publicable": true,
