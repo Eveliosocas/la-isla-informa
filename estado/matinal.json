@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-27",
-  "estado": "publicado",
-  "preparado": "2026-12-27T08:01:00.165798+00:00",
-  "portada": "publicaciones/2026-12-27/matinal.png",
+  "fecha": "2026-12-28",
+  "estado": "preparado",
+  "preparado": "2026-12-28T08:00:06.288883+00:00",
+  "portada": "publicaciones/2026-12-28/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-26/84cf322d49.png",
-    "publicaciones/2026-12-27/10f85e2273.png",
-    "publicaciones/2026-12-27/7f2d2873f1.png",
-    "publicaciones/2026-12-26/720de2d2fe.png",
-    "publicaciones/2026-12-27/bfdcc3b1ff.png"
+    "publicaciones/2026-12-28/b6f9387692.png",
+    "publicaciones/2026-12-27/76e414e7fd.png",
+    "publicaciones/2026-12-27/10bd80efa4.png",
+    "publicaciones/2026-12-27/2df7cae6d6.png",
+    "publicaciones/2026-12-27/83107aa6e4.png"
   ],
   "titulares": [
-    "Quevedo actuará en los carnavales de Tenerife y Gran Canaria en 2027",
-    "Avisos amarillos por viento y calima en Canarias este fin de semana",
-    "Un helicóptero del GES rescata a un senderista herido en Tinajo",
-    "Retrasos moderados en tres aeropuertos de Canarias este sábado",
-    "Prealerta por riesgo de vertido de una embarcación varada en Lanzarote"
-  ],
-  "instagram_id": "18108773429532217",
-  "facebook_id": "1390198787520133_122113058769575456"
+    "Aplazan al martes el reflotamiento del barco encallado en Lanzarote",
+    "Fallece Horacio Umpiérrez, viceconsejero de Cultura de Canarias",
+    "El tiempo se calma este domingo en Canarias tras el episodio de calima",
+    "Santa Cruz de Tenerife prueba un sistema de plazas libres en tiempo real",
+    "Detenido un hombre por presuntamente herir a su tía en Santa Cruz"
+  ]
 }
