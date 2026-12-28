@@ -7678,7 +7678,7 @@
     "imagen": "publicaciones/2026-12-27/1d5f7e729f.png",
     "historia": "publicaciones/2026-12-27/1d5f7e729f-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/copa-del-mundo-tenerife-horarios-visita/",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFYzTnp1YThIalFDT0dFaXY3OERKcjFRNXJwN2RYTHdIZkgyZXZXV0otZlNZbGRMYl9KaVRscm1EYjd1LUlhbFRnNTloWDY0NkNlYUpmUHNXcGU5d0xLNTVESFYzQXhteXg3OWNWMnljQWdlSHRrUldjUDFJMEJMTjhUZ08wVnVTWXdyenB30gGTAUFVX3lxTFBva0xUSXhnQ09BMHZDSkZHbWhHYk8yWHd3Umd2cXUwYjc1SmVzVnRqS3Y5N0dvY0cyZXdGbWNBQThlMURMWFhQek5vTEV3LW9IaWg4ZDNNTk9wQjZoNDFFTUlfTkpnc3BYdVZ3TjFheURCX2hqaVVLZjFpZWhyWDFRRkpKRk1UY2xnT2VCNktXNUZDZw?oc=5",
@@ -7688,12 +7688,15 @@
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODgtYkJOcFNHOG1xZ2FCN0dUSTFBSmU3bFpYUnZLZW02ckFrbk1YcTBDOTVHQmFhSWRwTW5pUkJiUWFhd1V3bV93alhsUmo0TUpDSXBHQUp3ZnlObkxLWHRzcWxHTUJiWmVJMUlVV3hGbmhzWW5NcC1vNkphUS1EZmo1QTFCMWtVQy1R?oc=5",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazVpc1dCV3ZTYUxYOGN4Y29VRTBWU3d6Z25IUEUyVGxYRUV6UzNLYk5pTE9iYnpTSVZySFlHUUdMMll1dk85Q2RvYjBkVi1HUTY1WTRaNmJZTlpseURTZXd0Njc2MVI4RnZoSjEwNFRvMEZSRkVZUC1KVzhERjlJNXh3QUFvVXYzam5xQmx5NThvM3g1MWhXYlo3S0gtelpxNVluXzJEVQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1551,
     "propuesta": "2026-12-27T17:02:26.035138+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-27T17:02:26.035159+00:00"
+    "aprobada": "2026-12-27T17:02:26.035159+00:00",
+    "publicada": "2026-12-28T16:06:33.206834+00:00",
+    "instagram_id": "17921582097503441",
+    "facebook_id": "122113595769575456"
   },
   "fd9978e55d": {
     "publicable": true,
