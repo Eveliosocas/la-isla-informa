@@ -7636,7 +7636,7 @@
     "imagen": "publicaciones/2026-12-27/83107aa6e4.png",
     "historia": "publicaciones/2026-12-27/83107aa6e4-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/mujer-anos-herida-sobrino-arma-blanca-santa-20261227163943-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/detenido-agresion-mujer-santa-cruz-tenerife/",
@@ -7648,12 +7648,15 @@
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZUNscUJGWW4wWUtaM2FMdlBWR3hYdDk0YWFIZEU2OU9XYVpweU4xNmhnUndiN1ZQWGNfX2NuVGR6TmkwRmRlZnh1T1YxdXRzQ3FlRFFKWWdvcW1OZmdtem56akp4UUdBSXFfcG9lN1YtczRBYnJkR1l6X1pXb2dGZVJudnBsTjNfRHAxTktyeWtQWmE3WEM0dFhaam1pdTZyUnpucVZpMENoSXFzdUpYVVFwX0h6RDE2QVkzaDdqUFdaV1JWdUtvelVWaXpjeVRoaEJ1OXJ5RWFER3FWUGc?oc=5",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHZzLWpiclpVUldaZ3RFZno2TjNubmhSZExTeEdPNnhrdFllQUlVZmc2TnkzTHhZSEEybXlTRTVoNGpnRTI1V1VWQ0tpQ2cwcWlxSmtnc3BHb0JOWTRqWWlwUDdQdml6SlhwX3RDQ3g1d2xSaXltcEFCZktaOEMyWVlmYVZFVDVzbEg1b3FKckF5NTjSAZgBQVVfeXFMT3FaMnBiMmZWUldYdEI0dmxHdlhnZk5IcDU3aEYzUjdkRE9wejdLOV9ZNXVvXzV3ZC1naXZCRUgyNWZmOXVKbTBLaHF2a2xnb1NETmhZaFNfdWMzLURUYXNHNVBMeFdtWkdRdXMzRHVfYXNJTkpJeEdsNWtPd1B0aHpWR3RfeXNCb2lrX0hzcWE1YkJNdG9PRko?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1550,
     "propuesta": "2026-12-27T17:02:25.374993+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-27T17:02:25.375014+00:00"
+    "aprobada": "2026-12-27T17:02:25.375014+00:00",
+    "instagram_id": "17918965311571372",
+    "publicada": "2026-12-28T15:36:06.577099+00:00",
+    "facebook_id": "1184258087836904"
   },
   "1d5f7e729f": {
     "publicable": true,
