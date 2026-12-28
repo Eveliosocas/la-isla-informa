@@ -8165,7 +8165,7 @@
     "imagen": "publicaciones/2026-12-28/026e061af5.png",
     "historia": "publicaciones/2026-12-28/026e061af5-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/cristina-valido-cc-teodoro-sosa-canarias-reunen-rey-ronda-consultas-investidura-feijoo_1_13761811.html",
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRDFjQTkxNzBtVTNIZ0JnQ1hzUkVPSl8wa2JHZzZDa0hWZkdPSXJoZkt4X0NrZkVqUlo4N1JJNm5Bb3R0R19YZ245UEtaZkxQNmZKQzM0NEE3Zk5tUVBuZ1V0cGhyRjdNWm52dk8wbnp6b0xFSDFYdVpjeUczc2ROXzUtbzVnWUNnUF91dF8wTlFpS01QM1lTZ04zbmtCOUtjZHc1OHMwUmZoYW51MVBOTlFhb01MeW1NbFFmSVJyenhfXzBOdW9LckhINnVPR19CRk53NXJ3SXZUVXlTTWRiR0Y4Z9IB6AFBVV95cUxNbjMzb1FWSzA4N1RNWThMUVRUUVM4Wko4TnNNN2prcXZvZ1Y3WHRhTEVVSTZCanZPQjlSeTBaVlFrUVlnankwY25sVlhQVFpkQm5uZllqSEJ2MmY1YXRQSnJoaHdtdlg3UGh6enQtelRMSGp2MFdwM0JWdWxqTm9oZ3VUNnlmdkdwQVhPY09DZDFWbndjOG02VGxLLWRhTmc3RktkRW1IOWxTZHNtQWJKMGd4dXNQbmMxVjFuR2NvMkdLZnE0OVRnX3VvNE1hM2ZBRFFpcmpNb1dYZlFMUWdEWTk1aEFzSFFj?oc=5",
@@ -8182,12 +8182,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTU1XMWdPTXJLbWdhTTVzaEJVMkp3YnRGamRGaW9mRllYS1lXSDhMYUdzNmliU3YxRHMxT09NaGpRYlByNXBLck9iZm1uaG1Mb3luZm1XZmpocjlZS1ZITEFWOWRtVHRXTm9PN3dTSGhFM1JqNVpoeUtIcXBENEFNMk5Qd3R6TnROX2xDYjJaaTFxQWIyMk1md3laeG5USGJFTjMyVml0UWJQYXJiWGlNWUFKeFZVaHVtd0pwSnR0dXJ2YWRyR2pfOFRPNjYyNFNoMUlrRWxUUk0xeGRuZ3VkdjJsbGg?oc=5",
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRDFjQTkxNzBtVTNIZ0JnQ1hzUkVPSl8wa2JHZzZDa0hWZkdPSXJoZkt4X0NrZkVqUlo4N1JJNm5Bb3R0R19YZ245UEtaZkxQNmZKQzM0NEE3Zk5tUVBuZ1V0cGhyRjdNWm52dk8wbnp6b0xFSDFYdVpjeUczc2ROXzUtbzVnWUNnUF91dF8wTlFpS01QM1lTZ04zbmtCOUtjZHc1OHMwUmZoYW51MVBOTlFhb01MeW1NbFFmSVJyenhfXzBOdW9LckhINnVPR19CRk53NXJ3SXZUVXlTTWRiR0Y4Z9IB6AFBVV95cUxNbjMzb1FWSzA4N1RNWThMUVRUUVM4Wko4TnNNN2prcXZvZ1Y3WHRhTEVVSTZCanZPQjlSeTBaVlFrUVlnankwY25sVlhQVFpkQm5uZllqSEJ2MmY1YXRQSnJoaHdtdlg3UGh6enQtelRMSGp2MFdwM0JWdWxqTm9oZ3VUNnlmdkdwQVhPY09DZDFWbndjOG02VGxLLWRhTmc3RktkRW1IOWxTZHNtQWJKMGd4dXNQbmMxVjFuR2NvMkdLZnE0OVRnX3VvNE1hM2ZBRFFpcmpNb1dYZlFMUWdEWTk1aEFzSFFj?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1583,
     "propuesta": "2026-12-28T13:02:01.326819+00:00",
     "puntuacion": 36.0,
-    "aprobada": "2026-12-28T13:02:01.326840+00:00"
+    "aprobada": "2026-12-28T13:02:01.326840+00:00",
+    "instagram_id": "18143155180726763",
+    "publicada": "2026-12-28T13:51:55.865738+00:00",
+    "facebook_id": "1645012267667460"
   },
   "7d4ca56405": {
     "publicable": true,
