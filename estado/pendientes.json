@@ -8025,7 +8025,7 @@
     "imagen": "publicaciones/2026-12-27/76e414e7fd.png",
     "historia": "publicaciones/2026-12-27/76e414e7fd-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/cultura/veterano-gestion-cultural-sector-publico-20261226091142-nt.html",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa1lVQnYxb00xdE1rTXk0cDFVUjZBcGZ4blpDelBBdUQ5cHdvVkpOUmlWbGYyUFdDNjZLQVpNblhnZVhEVmFmNjNFc29QTmFBU2RjSEVRdmhIQU9mTGpvbzhNbUVoX2dwdEJha1lvUExxZTBjYzNjNG05cFB1Y25saWt3NkpiSHM0Nm00ckMyRjM4QnRjbjM2cHdPYWU1emRTTmJQQXMyQ3AxSXNxWWpaZE5ZSUQ4YWRRTjJhSm1lQkRjT2wtUzlpU2oteTladXZGRmlfbmJ3SjFScW9E0gHiAUFVX3lxTE5oQ2VPOUkxZVhRdzRJN2JPUzlzSDd0eFYxazBNU3ZPUS1zWWJUUENKanZwcmN6LXVWeUw5RjA2U1VjUWZHSlljUnBybzFuNGJwdTBzVGRneGUyNEtNSTNEbEJtMXZta3FNZUN1eF9UQjZFbU1BTEZQb3RmMWx5cGR4dkxqUU9DejgtQS1OdFJPSUJ6TG45WkpLeUpvalRIUGFnN2plRGl5dEljZm9sZmZhS1d5Q0hkOHdUOGhXbElkN2hCNXd3MjJRaDdUdVg1bzU5SzZmb2JNaFEzVmJGVDRVMXc?oc=5",
@@ -8046,12 +8046,15 @@
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT0xJdFJnX0pzSkVucnYta191UEJmQXBaMVpiLVppbW1tempacF8xWGxFSmtaSXAtVmJ5WlRhUXNIeUNQbmdNcm9uLWJzbVVLZ1hDTmE3UEtBRDZkRUowYmRObkx2ZEsyNFRHSlNxMTV3X2M3S2I0WlhhUW9QVkhxTGw4UUFNR0wyVWphN0dvNGFrZ090amp6anotLXZSQjdfY1hqWENBOUN0YjlReklB?oc=5",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1pJM1RUVkEteVlYQ05UMjB2MnJsR1ZwbHdCLXNjbmhxTjBFMGFSOHhRMzBlME1RUXE5aGtXQXB4Tnl5N1BHTEFKeUR1bTVSblkzN0ZReFByZVRxajItZl94c0lqX0VlVEw5YkM5c2poZk42NVlEMzB0bUtGbFR0bi1sNlY2QzYxR0ZBemZ6QmRXVlNyUFo5N3BrYXJfa29nWU9odWdpWmtoS2o0bjc4MUdmUk3SAboBQVVfeXFMTzdNaHJYa2JBYlpwVk9QYk1qcHI3MGFuV3BLbmJsa2tjM2k3X3ZpVEtIVkZHektfenI0d0JWak5sOElQVFptZkJVT2wzYzFFWmxXY2Nid3A3WnEzMUJhbDdRS2ZLbjV0NGMwZHVkT1pmQlp0SnZ6Z1NXX1pDcHJQV19INFJaVm4xZm9wcG1xN1pmZlBRTFVCQmdUZkthOEhkdmxMeXlvb2lOWk5Nbzl4NGlEaXBXTk9RZ1FB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1539,
     "propuesta": "2026-12-27T15:03:09.574595+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-27T15:03:09.574619+00:00"
+    "aprobada": "2026-12-27T15:03:09.574619+00:00",
+    "instagram_id": "17896178505687332",
+    "publicada": "2026-12-28T08:35:49.984393+00:00",
+    "facebook_id": "2118662888852820"
   },
   "2df7cae6d6": {
     "publicable": true,
