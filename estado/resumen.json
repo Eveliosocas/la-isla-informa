@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-28T20:00:48.586240+00:00",
   "portada": "publicaciones/2026-12-28/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Aplazan al martes el reflotamiento del barco encallado en Lanzarote",
     "Fallece Horacio Umpiérrez, viceconsejero de Cultura de Canarias",
     "El tiempo se calma este domingo en Canarias tras el episodio de calima"
-  ]
+  ],
+  "instagram_id": "18177957706462679",
+  "facebook_id": "1390198787520133_122113658211575456"
 }
