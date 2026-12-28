@@ -7490,7 +7490,7 @@
     "imagen": "publicaciones/2026-12-27/6aaf9688e8.png",
     "historia": "publicaciones/2026-12-27/6aaf9688e8-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYXA2QlNKT2RRSUVsMGVmS0JGNUdIRWRfMXFrMGl1Nml3ekR6MDRKLVh5UlQxX3V2VGVwMlZqSVpLWFAzSl92b1JRbWJRTkhBdzdGWUJmWjNxX1lSa0paOE5yVWFsX3R0SUFXbXhSUHoyR0VyRldPb2FVWTljWERrcXJZaThjRFVZY3RLTy03YVdxVGtHT2QyZFppOGdjWjRMLU1EOGY3Q3QzYWZaYmh3VkQ5ckUzbll5ZUQ0TDBUaVBBRVNuTEJHdlB3Y3dIWEVfZnAtVUlKRQ?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZTJnZzZRSDAxNzBNcnNKU3piYWlsaUlxODNUOElRckIxNU9jbEQtaXgtQjV1Y3AwcVhCS3phM2pzdjY5VGdFajhPTXhXUGQ1d0RNUjh4VUsyMGktTVBRZjdOV3hiU0VFVUVIcnNILVJyaENOcEQ2WkxhLVlESkRDUjkzTDNQY1lhd3VCSUo4VEotZzdWRzdDNlI5WGJJZTjSAaQBQVVfeXFMTWI0TlpxWTVHalBHdi1uT2V6TjRtZU9hanMyTXpISTNfbElSSEw0U1ZFM3Z1UnFvOGtJOUFzcjlHaGZsMFlMZlhHUzdTTG91dDg0ejBQRkpVMlRlM2l5TGFQNXJCLTRPakl4QWtCQ1hXeTdzckx2OVJJdmhwTkZNSUFoUW9DYkpYWk9wdzhOYkhRV0FraXpMYTZlbUx1ZlR1VkszTW4?oc=5",
@@ -7500,12 +7500,15 @@
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkdRckpYdk5lLXRNZ1pPMGhTdUJDRE9JTWd4M0tyU0pDdW1lWktidS1RMTEya1V1N010VXQzYk9sMG5weEFnT1VXRU45LS14amFwNzYwcG8tVmtYcjNnTC1ZdWt0a2ZTOG9HUVFyTE81cThlMmhsVmZ6cmRQUms0RkZiMHJzYWdOUWZfUHcxN1JNTndTeXBibUlOWHnSAaIBQVVfeXFMTllOSVpHcUhUYXF0M1lYZDFNdUY4Sk1GTFF2MnRhSVZpX0lFeWhSalJkUFRoSGNzSkVGV1VPOWJoMVJPR2UtY2pTTGg5Q2pOSldTLXExakEzN19BT0FDck1pakc1Rm1DeFVXZWFtOGNTLVBhV1YzeDhNSmEyTndGYU1Ub2pfYW9LUDFPbzl4dFdQZFdxS0t4ZVV4a0w1ZkFYdDBR?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYXA2QlNKT2RRSUVsMGVmS0JGNUdIRWRfMXFrMGl1Nml3ekR6MDRKLVh5UlQxX3V2VGVwMlZqSVpLWFAzSl92b1JRbWJRTkhBdzdGWUJmWjNxX1lSa0paOE5yVWFsX3R0SUFXbXhSUHoyR0VyRldPb2FVWTljWERrcXJZaThjRFVZY3RLTy03YVdxVGtHT2QyZFppOGdjWjRMLU1EOGY3Q3QzYWZaYmh3VkQ5ckUzbll5ZUQ0TDBUaVBBRVNuTEJHdlB3Y3dIWEVfZnAtVUlKRQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1534,
     "propuesta": "2026-12-27T13:03:14.722674+00:00",
     "puntuacion": 22.5,
-    "aprobada": "2026-12-27T13:03:14.722696+00:00"
+    "aprobada": "2026-12-27T13:03:14.722696+00:00",
+    "instagram_id": "18358104319269912",
+    "publicada": "2026-12-28T12:35:39.858878+00:00",
+    "facebook_id": "1899478271078613"
   },
   "76e414e7fd": {
     "publicable": true,
