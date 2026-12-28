@@ -8126,7 +8126,7 @@
     "imagen": "publicaciones/2026-12-28/e32a582fb5.png",
     "historia": "publicaciones/2026-12-28/e32a582fb5-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-convoca-las-ayudas-del-posei-a-la-produccion-de-cultivos-forrajeros/",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjlJTzVqZDV3U04xVy0wVHh5U08wOFpzSm5MQ21lbFp6V1ZPa2xaZVdlYTN0dVpuRVl5VmdKelN6bl9BUnJSRVJBRzdQQ0FYRmVFN1huVVg5eDByN3pFb1ZVVlZjcW9NWHRsSExpTGRRWkNBb0I2LWlMMjhwUDVqcF8wczdNZk92V2NmNXN3?oc=5",
@@ -8145,12 +8145,15 @@
       "https://news.google.com/rss/articles/CBMingFBVV95cUxNbTNqQ1c4SkJVVlFkMVJUdUwxRXlmX3lvX05wUVBPSy0xVURFQW82SjBYbVJpRS1BeEFUbFA4eDJWaFpkTUVCSzFHUWVqVUswUE9ZTmhEZjk1ek1wS1Jual9KOVRZZ1Ffanc0c2VZd1lRLTBDRTFSRTNkR0djYk1sa3Q1bzRid0JfdnhBMFBoQ0J3VHB3Z3ctUlJyQ3ZyQQ?oc=5",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE5tTmZqZXBQY1JFZzJnRVlCSldSa1dIdTV2LTJnZXJCazgzd2hMdzVIRU1JXzJhMVNkNVMzVm1sM2ZyNmpVV3MtUG5IUUZlQ2ljOFdYdmRHemJrcldDem1xYlZYUUhXVVBTOHJSOVpoaXkxTkowOUxwWWYtWjdNYkZqM19DeG9JWEl6bnpvYjh3ZHZ2YTVvcElkdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1590,
     "propuesta": "2026-12-28T15:03:16.465510+00:00",
     "puntuacion": 42.0,
-    "aprobada": "2026-12-28T15:03:16.465530+00:00"
+    "aprobada": "2026-12-28T15:03:16.465530+00:00",
+    "instagram_id": "18005293884019271",
+    "publicada": "2026-12-28T19:22:22.741299+00:00",
+    "facebook_id": "1708417487330706"
   },
   "24b2073688": {
     "publicable": true,
