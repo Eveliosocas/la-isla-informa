@@ -1,12 +1,4 @@
 {
-  "vistos": {
-    "vientos|202612261900|202612270759": {
-      "rango": 0,
-      "zonas": [
-        "Cumbres de La Palma"
-      ],
-      "fin": "2026-12-27T07:59:00+00:00"
-    }
-  },
-  "ultima_comprobacion": "2026-12-28T07:35:40.477581+00:00"
+  "vistos": {},
+  "ultima_comprobacion": "2026-12-28T08:06:18.608279+00:00"
 }
