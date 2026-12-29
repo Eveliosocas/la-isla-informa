@@ -7730,7 +7730,7 @@
     "imagen": "publicaciones/2026-12-29/2e906fe6d0.png",
     "historia": "publicaciones/2026-12-29/2e906fe6d0-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/deportes/ud-las-palmas/conoce-horario-derbi-palmascd-tenerife-20261209121249-nt.html",
       "https://news.google.com/rss/articles/CBMickFVX3lxTE1paGx4alp3Z1BjSDAtUEZEYl9ON3FHUW9sZ2FhbUZnOE9iZzJJUmV1OXlUalpNZkE0ZzVTNzNmZ0lNX0xJV0pGd2R5OGYyeTJlSjI5RTRLY0FNWTJaUXRQTUVyX1ZJd296YjNOd2g5dTNYZw?oc=5",
@@ -7741,12 +7741,15 @@
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ3lwOGdWVDBBQWtoVllnZVlleTBxWUVCTUpNaTMwTVhYZ1JJN2ZJcEU1VmQzTFplckoza1Z5SEVJR0NuN1NxQWh2S1VrTmtuUVNSMzlVMHRuQ1RsY2VCaDlvMmtBUDM1d1czSUhoTUc2bkNINXh2bVFLbUY2MGFtdg?oc=5",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFI4Ni0zLWNYOEx4T1F0TXVNbGlWTTFQakIyd2FqM1NQVzk3a1ZGNzI0X0hKeU1BRzhWd1MtY0RuLXBZQmFXbElsZllwSG12WmZlZUhGQ3h2ZU1ULXoxVDNNM0RvblR1bWRWY0ZLSnltZXhyYnIwUjJXaHltUi0yY0N2elVrRjNlbVEwTzdsX0Y5YnNrcHc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1619,
     "propuesta": "2026-12-29T09:03:19.112506+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-29T09:03:19.112527+00:00"
+    "aprobada": "2026-12-29T09:03:19.112527+00:00",
+    "instagram_id": "17921360307473503",
+    "publicada": "2026-12-29T17:57:04.025415+00:00",
+    "facebook_id": "1192182236618540"
   },
   "1e4b02e617": {
     "publicable": true,
