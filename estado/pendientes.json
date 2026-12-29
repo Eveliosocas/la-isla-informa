@@ -8336,7 +8336,7 @@
     "imagen": "publicaciones/2026-12-29/47f6abddd3.png",
     "historia": "publicaciones/2026-12-29/47f6abddd3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-ejecutivo-concede-mas-de-25-millones-de-euros-a-26-ayuntamientos-para-impulsar-la-movilidad-sostenible/",
       "https://news.google.com/rss/articles/CBMigAJBVV95cUxQc2d4QVU1YjBYVXZRdThuQUYyQmhsLXgzcWVHX0ItM0NjeUtWTnNMM2NlOEJXSGpIVmhwVXdoWEVRQjJCdzVHQkRxVnRlUThjMTBiLUNuanlXNFhJdXZBZnlNVVZiZUt1Ui0tRlFkQWwweTRLU2NSdXBLeVRvUjhTd2JMU3RyZEo4dXZ5NDUwcWVHOVpxZjR5RjZjS1hPdmJvd01ySkFnUU9JeUtkc0Z5bmp2YlNndFNzeERQZ0JpcDdYVVh6b3BHOHhXR0Vpb3RaZkh6YkpJcU1fcHVsVWZZNFY0M3B5dmR6UXBiZGxSb2I2NVN0UVFBUGNyMF94WHZT0gGGAkFVX3lxTE84MFlMMGxpNFVpR0hEZ253Z1hLaHQ0YWtCWFdEQk9KM01SUDM4bGRYODQtTEI1dHp0cUZCQmhtWmxieENkLVpxazFwcWoyUmhtUnlIS0E4dVFmRkxDaU81bFozQUpyUkh6NzhmN1ljOEo3OENpUkhPamVuZzBuYXNTYklIMlg5Ti1JWG13a09FcWRudFZUZEJJUW1zcFFpUUUtQ3d4SkdmUUhubm9rUGRFdm1rYW83RVNmd1VjUFJjRGlPdjBqM2piWmZXTDdiVms2VDhIQm5tQ1E1UTdrT1RpV3lleU1LaWRFVm1TUzlhbEJEanlQOHZFd2gwQVJUSkJSTkdmWWc?oc=5",
@@ -8353,12 +8353,15 @@
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDJnaUdqWjZnbFpnYlJvdWt5cTVQVlJvUFBBeUNHS2pOZXJsVk5kUmdGd1VNYzI0OU1uUE9kRUhXOC14NUNXX2hqdXFDOW9OeF93TTg5V3VlQTE3a1IxdlBQekd6dFh0NFhBZ19FOVVDR2lSOFVDU2NPbUtmZjQ3aFZZNC1JMmFIeU9wSE8tcVFwNDhDSlA0X0RoNHlibDVsZGVvUXNuVVhPLUZnNnBR?oc=5",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pazNZeGxtUVlYLURMUW5OanBXVURLWkRoall1OF93Y1kzZ0hiTTVsbEpxTEFvV3ltWktuZ2tDMUxKWURYR0pCbjVqazFHaE5uSUVfTkdRc2Y3X0JnOWlpQW1uZlVQZUJiZEhDWHpWTUJRbVZ3djlERnVtbEd2QQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1653,
     "propuesta": "2026-12-29T15:03:42.412994+00:00",
     "puntuacion": 41.0,
-    "aprobada": "2026-12-29T15:03:42.413016+00:00"
+    "aprobada": "2026-12-29T15:03:42.413016+00:00",
+    "instagram_id": "18007702317031101",
+    "publicada": "2026-12-29T19:46:08.076200+00:00",
+    "facebook_id": "1929131478440582"
   },
   "886421c967": {
     "publicable": true,
