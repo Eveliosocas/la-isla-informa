@@ -7747,7 +7747,7 @@
     "imagen": "publicaciones/2026-12-28/86b731b13e.png",
     "historia": "publicaciones/2026-12-28/86b731b13e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/manuel-rodriguez-reaccion-canarias-ataque-cuba/",
       "https://diariodeavisos.elespanol.com/2026/12/en-directo-estados-unidos-ataca-cuba/",
@@ -7761,12 +7761,15 @@
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWlzWTBWT2w0dG4tV1h1eE1TYjUteWY1NjFhUW1LZU02QU11cUZZV0tnSGVmcnpXMWlNeGNEd3FOSE1DaVpXbnM3UWh1ekNuY1ZMczNURDM3bVdKYXFiekYzaGY3bXJnMlZnRGNnclF4cmdMYjFhUmZxUkNDY0N3UjhrNkJSdlN4MWl2R1RuQTcxLXdFSi1BMUNYMGtlQlAwV2JNX3BR0gGrAUFVX3lxTE0xcklsSDhSbHB0LTE5ZUE2bHJvdFRNV2RaZVhFVTdvekpiQ2RTV05CZ3pubHVkODF6YzR2OG9EYWdlVjFrRVg0SVZiTTdZYndrb0U4R2dVM3hLWjBuZUdUTENPSDhkbWVSM1hGWjVQc2N0RklIbW9Oc3BQXzNPS0p2WmxOQ0t0UXZLMGZZcEJXS2tQc2RGVndZM1FNWEZ1Q1VyWTZ3R0tLWGhhMA?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX29IbHBhRVh4bWRWZ1B5VE8xMWZBNGs3VVpfbGE4YnVYMkZpbEotczN6T1p2WXEtOUdVaUxyUzl0OU1xZTFGMzFuRFdqNGRCMzlLOW1qa2U2QlBlRG5ySHpZUEZCbnpSR2Vrdy1DUVdob0RZelI1QnljeGZfMGpUaDJjc2FZZFpWZjJ6cURrZ0VVeFJxU0xFYW9OV2I4WFpYZWNTMWoyNGxHOVV3bWRVRmtUUUszc1doUE1vV0ljbFBLNVYwTERVZFFR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1602,
     "propuesta": "2026-12-28T17:03:05.712484+00:00",
     "puntuacion": 35.5,
-    "aprobada": "2026-12-28T17:03:05.712503+00:00"
+    "aprobada": "2026-12-28T17:03:05.712503+00:00",
+    "instagram_id": "18477275314139792",
+    "publicada": "2026-12-29T14:42:31.351476+00:00",
+    "facebook_id": "1845027263400457"
   },
   "4cf3001f5a": {
     "publicable": true,
