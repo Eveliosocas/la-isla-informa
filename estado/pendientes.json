@@ -8374,7 +8374,7 @@
     "imagen": "publicaciones/2026-12-29/1e4b02e617.png",
     "historia": "publicaciones/2026-12-29/1e4b02e617-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/124-millones-euros-proyectos-intervencion-social-20261229070300-nt.html",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRmZuQ0Z6WUV4YXVsR25ROVdDRzdKSFEzX1hGandwS1d1a1Z5andhNnpLNmNqTlNxblcxT01wY05zQlpobzFXTnRfWDBfVmlaX3lWRWF3ZXF2bzk4dUFVUC1EZW9jNDFPS3RGNFlwQW1NN3BrOGI3bEpvVFhQM0hCVGlENmVpZng4N2dhTWE1WWh6RjRaX2VWUG9veGdpcEMwdTI2R3dtZC1lTXRVY3hiRTRqYXlsZ9IBuwFBVV95cUxNNDlGc1BGMXhXMGpkaUxQcDRSa2NwZHhOMUVEX3pZM1QxOW9VMEdWVFBIbkdvUEZJTEgtMk1qQWNwUjdWRnQyQXBRZWk3RldZdUtKUTdIN01JZ0R3UjRhb05DcGoxR3h1SkdYc3UtYS16eGdUS1BFQmNXVTFZUVdLNE44QWx4b3hERUdJeW5ldXRSNHJ0YzV6OUE4UFN2UHowQlpxd0p4MWV4OXoyUy01WEY2d3llaTFoN0Q0?oc=5",
@@ -8384,12 +8384,15 @@
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaEs1c2xQOFZsX1RVLWpfMkRrVkFzc3NHemNIckE0V2dzZ2FnZGVFdVR0bHotUDJEOHU2Yk1RM09UbEtzRDNZa1BRNGVxNTlfOWtCU3l0bjhHQ1h1V2l3VUFqdnpfa3g1TzhZWURWaEFUTXo0bHQzRW5hQktoR3BNZ0dNajhaYVFqWlhtbk1Ed3RaSUIyZWtmdjJXYUZXS2d0elBIS2k0V3hraWRLVGpfWFMydw?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEVwdFNvVm5kUzU1YXZTUGQxMlVBV2NVVVhGZy1OZi1Jc245b2lWOFA3Skc1aXJHMWYydGU5cHk4YWFPOHAxRnE4dm1hX1hlMTJOU2xadlJrVkx1YUo5dVU4d2VqQ0JoNml6d0Q2QmtGZHhJUVhVTnR2WTgxM09fYlFMSnctV1JWM2xUaU45VGVoQXRaX3ViNjJMY19GQk5YOEZwbGpRUVBHMS1wdE5HRE5XWmR6cGl4cVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1620,
     "propuesta": "2026-12-29T09:03:20.139821+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-29T09:03:20.139841+00:00"
+    "aprobada": "2026-12-29T09:03:20.139841+00:00",
+    "instagram_id": "18102099971693664",
+    "publicada": "2026-12-29T09:39:43.888742+00:00",
+    "facebook_id": "1206399171863253"
   },
   "b3f44f9371": {
     "publicable": true,
