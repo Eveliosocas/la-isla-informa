@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-28",
-  "estado": "publicado",
-  "preparado": "2026-12-28T08:00:06.288883+00:00",
-  "portada": "publicaciones/2026-12-28/matinal.png",
+  "fecha": "2026-12-29",
+  "estado": "preparado",
+  "preparado": "2026-12-29T08:00:55.639958+00:00",
+  "portada": "publicaciones/2026-12-29/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-28/b6f9387692.png",
-    "publicaciones/2026-12-27/76e414e7fd.png",
-    "publicaciones/2026-12-27/10bd80efa4.png",
-    "publicaciones/2026-12-27/2df7cae6d6.png",
-    "publicaciones/2026-12-27/83107aa6e4.png"
+    "publicaciones/2026-12-29/2f58caa137.png",
+    "publicaciones/2026-12-29/dceb1c8cc1.png",
+    "publicaciones/2026-12-28/86b731b13e.png",
+    "publicaciones/2026-12-28/24b2073688.png",
+    "publicaciones/2026-12-28/4cf3001f5a.png"
   ],
   "titulares": [
-    "Aplazan al martes el reflotamiento del barco encallado en Lanzarote",
-    "Fallece Horacio Umpiérrez, viceconsejero de Cultura de Canarias",
-    "El tiempo se calma este domingo en Canarias tras el episodio de calima",
-    "Santa Cruz de Tenerife prueba un sistema de plazas libres en tiempo real",
-    "Detenido un hombre por presuntamente herir a su tía en Santa Cruz"
-  ],
-  "instagram_id": "18125573305754602",
-  "facebook_id": "1390198787520133_122113470963575456"
+    "Construir vivienda pública cuesta hasta un 45% más que en Gran Canaria",
+    "El Cabildo de Tenerife aprueba medidas para garantizar el tranvía",
+    "Cuba rompe relaciones con EE.UU. tras un ataque militar en La Habana",
+    "El IGN detecta unos 40 terremotos entre Tenerife y Gran Canaria",
+    "El Hospital Doctor Negrín, mejor hospital de Canarias en el IEH 2026"
+  ]
 }
