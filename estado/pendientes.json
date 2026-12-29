@@ -7619,7 +7619,7 @@
     "imagen": "publicaciones/2026-12-28/4c4eacc785.png",
     "historia": "publicaciones/2026-12-28/4c4eacc785-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/cabildo-tenerife-rechaza-subvencion-adepac-2027/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/cabildo-tenerife-vuelve-rechazar-ayuda-250-000-euros-refugio-animales-adepac_1_13762164.html",
@@ -7632,12 +7632,15 @@
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlRuSUdtdFc1MGt3YVd6NGkySGJ0RlgwdVFOYWRlVVVxdi1WM0JRUGpmY0dBZlJKdnRzS2VSc01CU1I3UzJqXzZ5amdxQ3d4ZzgtVTVocUVqaGUyOEhIRW9uaWJzeEhyeGhZbVJKNlU1eDgzaE1HYXAyM1lKSGk5R2R0X0hpWkJ1WXVTejI2YzRCT3puaUd0dHVNeUFaZWhIMG1hbC1hSDRvWGdKR0h3M2syaFdCMF9tNzZhZ01zQ09DRGJqSDkydFF6XzlERWNNdXZQUnFwQmRWU3h30gHiAUFVX3lxTE1tdVV1dEhXcXJKT3haZGVxdGNIR3ZUeUdpUkdJNUhyLTBrcC10UGJXMDY3Nk5mWkMwcm1wTTVrQXQ2OTNaeE5sSU5CLU5Jak1YbzNwOEQ0YlBvM3d3QS00LVVTUTJnZzR1b1lQNXJ5N3hZWkk3NFE3b1Bub0NDemR2WWczVHA5VzhvRzg1QWZsVVZuUDN6UVlZUWsxbW9wbXZfU0Z0TVM2UlAxQjdFUzlpWHZhMVBlVThtY0xrQ21kWTlzVkZkR2VldHhsVlM3ZkFRa2pLM01Zd3F2bXVhMVgyN1E?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlRuSUdtdFc1MGt3YVd6NGkySGJ0RlgwdVFOYWRlVVVxdi1WM0JRUGpmY0dBZlJKdnRzS2VSc01CU1I3UzJqXzZ5amdxQ3d4ZzgtVTVocUVqaGUyOEhIRW9uaWJzeEhyeGhZbVJKNlU1eDgzaE1HYXAyM1lKSGk5R2R0X0hpWkJ1WXVTejI2YzRCT3puaUd0dHVNeUFaZWhIMG1hbC1hSDRvWGdKR0h3M2syaFdCMF9tNzZhZ01zQ09DRGJqSDkydFF6XzlERWNNdXZQUnFwQmRWU3h30gHiAUFVX3lxTE1tdVV1dEhXcXJKT3haZGVxdGNIR3ZUeUdpUkdJNUhyLTBrcC10UGJXMDY3Nk5mWkMwcm1wTTVrQXQ2OTNaeE5sSU5CLU5Jak1YbzNwOEQ0YlBvM3d3QS00LVVTUTJnZzR1b1lQNXJ5N3hZWkk3NFE3b1Bub0NDemR2WWczVHA5VzhvRzg1QWZsVVZuUDN6UVlZUWsxbW9wbXZfU0Z0TVM2UlAxQjdFUzlpWHZhMVBlVThtY0xrQ21kWTlzVkZkR2VldHhsVlM3ZkFRa2pLM01Zd3F2bXVhMVgyN1E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1592,
     "propuesta": "2026-12-28T15:03:17.824321+00:00",
     "puntuacion": 31.0,
-    "aprobada": "2026-12-28T15:03:17.824340+00:00"
+    "aprobada": "2026-12-28T15:03:17.824340+00:00",
+    "instagram_id": "18150914332502052",
+    "publicada": "2026-12-29T11:33:38.379799+00:00",
+    "facebook_id": "1985955039038839"
   },
   "38f7fadffa": {
     "publicable": true,
