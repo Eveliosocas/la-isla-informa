@@ -7827,7 +7827,7 @@
     "imagen": "publicaciones/2026-12-29/902268510e.png",
     "historia": "publicaciones/2026-12-29/902268510e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/hospital-publico-gran-canaria-elegido-mejor-canarias-20261228171055-nt.html",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzlkOUNoWHdoQUFzTUV5a2VVRFhleTREVEZuLUV5dENvaUV2ZUI5LUNxQ2JzaVB0blcwMWtLNlVCTTN6ZjhKSjEwTWtuMElLVHU2T3NXSTFBZFBKUlQtdWZyLVN4TWl3S3hzNDJ4N0ZzeDExbDVSVElZUnBuT3dnbEhRN3podnpKQUFaREU0dEtBZ0Q4R0NlRFpUWnlDeC10QklmM0RLMWdzc2gxb0p1dkllbElYQdIBuwFBVV95cUxQWW9nRXM3ZER5a1FnOXhMWGhqRDhuUzNQU1N4am9UYlpxV2J2c3BQbmltcW55OXBmNVQ0Y0JTbkcweTJjNkZzRDQ3cVRsWjNkTDBQU2NxRTY5ZWJiTFZLZ0NYWE9pUTBhdXBJZzBMTkpNWHF0bDhfaHg2NXlDVC04c1VLZnplZzg4Y2ozWl96V2JrX25KekVyX2tleUpucGNUNF9VZkUwbHk4dmZpRkZxMExlNlVtM3pPRnNZ?oc=5",
@@ -7839,12 +7839,15 @@
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzBiQlZmelBqTDFhalhxTEVxYTliMTk3dW15OXVUZ1l5VklzMmpIU3NVV1ZOS1JQRzI1ZmdjRnExTXlkcnZMaTZJLTlIWVFDSGZGQXBadzFuNGdQMVVwbTdhT05vZ0VSV0Zyb2pMeHE2SnBDdHJjWUlhS1laRGQza3BSeHBKcldlV2hmU25abjRLazNmUFUxVUxfazlfQi1SZzIzMWg4Z0xLMXRLN1h3YjFYMDNDbzdHRVlFVXM3M1hLMC1aU2xxeW1n?oc=5",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUhRZmFuNFRZczF4NWgxejM1aWRfQlNSdGV5SXVMTVg4cHRGUm1OUmZMNDhJTXRCdjZXSG5qUmx0Mk5GVTZzaGVfVEQ0UjBhdTBucnRobFRkb195SzczZDlyVFRXLTA2V21uQ2U4YzUyZmJiZlBuR3NSV0hXS3F1RWdfcmdnc1AtLUVBLURBbm1tOFBUTUhVTVFia1l3RGxibmphSTdUM0x2OThha3dnN2xYTTNrbmMyMGxnNlVxMjBWWFZfWUh5ck1OQ2hSNWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1614,
     "propuesta": "2026-12-29T07:03:14.720250+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-29T07:03:14.720272+00:00"
+    "aprobada": "2026-12-29T07:03:14.720272+00:00",
+    "publicada": "2026-12-29T16:16:43.843412+00:00",
+    "instagram_id": "17995127550069950",
+    "facebook_id": "122113977765575456"
   },
   "34b1d45c12": {
     "publicable": true,
