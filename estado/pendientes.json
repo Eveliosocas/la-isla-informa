@@ -7648,7 +7648,7 @@
     "imagen": "publicaciones/2026-12-28/55f5b012f6.png",
     "historia": "publicaciones/2026-12-28/55f5b012f6-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/politica/1ocan-dejan-abierto-voto-feijoo-descartan-cheque-20261228153232-nt.html",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU29UaWRZcWRkM01jXzlBaWZMSWlESjA2clFMcmlZaTEzWGdIV1Z6UzZPcWRibktRQmNBa1Z2ci1MaHZ0OFAyYWpPVEExcUY5S1BZb2ZILXZpZ3NsR0tod3V4VE1WZDA0SlBpLTRIak45aHdWcDFaTG1oMHVMMmZ2Nko3N1BkYzI4eHRaUdIBkgFBVV95cUxPbzJnX2tFQjdtUUtsOUFNZjlSbzVDaldpM3A5MmhZS3VadlJyQXNWR244V1pSQlQxaHdSVUp4RHBUc3BoYXhmZXRYbTBIS2R0Nk9qcEt4ZkFGZWltMkY3Z3owVXFmUmR4NWhhTnZ1UjBzV2sycnpyYmNDb1lSTVk3Y1JGYmdIX1ZDdnEzT1o1Qk82UQ?oc=5",
@@ -7659,12 +7659,15 @@
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNKN2dsYWRNZzcxQUhWSXVpMzhOZVpsaVRvNFhZeW55S09mdmVuWGl2d1lCQkNNX0lHY0Q2aE50UjJiYkd6bXRTTjFBenRHM3l6eDRSY1MzSjQySmdWQXQ2eGdnRlA0RDlZY1A4Q2p0eTVqeHZjTXBmVV9iSFVvVS1rLVpEeFhROTNuTWIzbEcwaWhk0gGaAUFVX3lxTE1KM3lGdzNJNjlvZk9qamE1REdCcGhjZnE3Y2FZOEM4cnNxUFgwb2ZnWEVlaHk2WGZfRGhIVDJRZTk2LXJadUhUUF9yWEZmWGIwVml1WVJ4MmhWSFAwVzVnSDhkaTZQdFRXNmcwUHFCaUlYMFFoMlZlWkh5RHBKSGE4WERUcktsVTRZMUJmSEpBWUxWYlFraFJtRWc?oc=5",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU29UaWRZcWRkM01jXzlBaWZMSWlESjA2clFMcmlZaTEzWGdIV1Z6UzZPcWRibktRQmNBa1Z2ci1MaHZ0OFAyYWpPVEExcUY5S1BZb2ZILXZpZ3NsR0tod3V4VE1WZDA0SlBpLTRIak45aHdWcDFaTG1oMHVMMmZ2Nko3N1BkYzI4eHRaUdIBkgFBVV95cUxPbzJnX2tFQjdtUUtsOUFNZjlSbzVDaldpM3A5MmhZS3VadlJyQXNWR244V1pSQlQxaHdSVUp4RHBUc3BoYXhmZXRYbTBIS2R0Nk9qcEt4ZkFGZWltMkY3Z3owVXFmUmR4NWhhTnZ1UjBzV2sycnpyYmNDb1lSTVk3Y1JGYmdIX1ZDdnEzT1o1Qk82UQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1605,
     "propuesta": "2026-12-28T17:03:10.329161+00:00",
     "puntuacion": 30.0,
-    "aprobada": "2026-12-28T17:03:10.329181+00:00"
+    "aprobada": "2026-12-28T17:03:10.329181+00:00",
+    "instagram_id": "18106678076532769",
+    "publicada": "2026-12-29T15:13:05.791505+00:00",
+    "facebook_id": "1509833571278911"
   },
   "651328324e": {
     "publicable": true,
