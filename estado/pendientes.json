@@ -8378,7 +8378,7 @@
     "imagen": "publicaciones/2026-12-29/dceb1c8cc1.png",
     "historia": "publicaciones/2026-12-29/dceb1c8cc1-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/cabildo-tenerife-avala-decreto-tranvia/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/politica/cabildo-tenerife-respalda-acuerdo-impone-personal-tranvia-obligaciones-servicio_1_13762851.html",
@@ -8391,12 +8391,15 @@
       "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOVE4ZlpPQmYtMDhzc2JFNFdlMjBLNEZFdG9DQUxZc2wtZ0RlN3lfd0VCWUp4V2xZU2pQd3RFVm56SC1uRW1QZUN2SUYwUW5QTFczX0Y2U3hNTUlmZFY5MmNoT0dOUTB3MUxoNDR3Z3Z5TDlsZlhEdEJ0SUdoejVVYWJFYjNEV2NaRU1JaGtSSWNHMU5tWGJqdFA1R013VWkxaVZVTEpvQ0dObU9RMWM4RTMxZnc0amVoaHUtMmVZeWNWOFlyZTRRRXZveDFaQlpNUVFMRXFZVDRKdG4wS0J5dF9JNGRwbkpOd1RCSdIB8gFBVV95cUxNSVptT1pCR1JqR1c2RlVRUENyaGttUllWcFlmdDUwVGxKdU9Cem1SbXpjOUtFa2ZnT1FiT0lMd1ZKc1RlZFRZUUpjVU0zeGFKVUtYX2pFTGR3a3dlblp4WncydW10SXo5QWYtMzdfNlNIY2pNQVZZMkZxdXMta0F1c2FEaUJ1OWNqN1Q4MHQ4dVR1TzF5RTl3ekhSc0Y2LWJ1MmZQb09xX1BlS20ySVBmTkx0RHVFcUgxQXl2NkhnbWtKS1lPV0djY0V0Q21yT0RWdlN4eEtaVG12WGVRX2IzYkQxNndWTEtqSURDcDhuV1pPQQ?oc=5",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnZva1ZYQmNEQ0pWZnlCTjlSeGh6SENDeFNGRVNGRl9aekFlQnp5amtzM3l1WU91WnI4RU0yZWhUUjVIRF9zZGRVZTcyNGdSdndjN2hoWnFvZnVTZUZMSk9ROVM5NDllVTR5LUl2VEFTcUpPVjhVTTdBeUlXdnVyN01Mc2xMV0VlcmdMQW5jZ09PVWxiOU5HMHM4UkVmRzI3MmhrU0pVdmk?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1613,
     "propuesta": "2026-12-29T07:03:13.613635+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-29T07:03:13.613658+00:00"
+    "aprobada": "2026-12-29T07:03:13.613658+00:00",
+    "instagram_id": "18119931128597283",
+    "publicada": "2026-12-29T08:21:19.914391+00:00",
+    "facebook_id": "1553145260116100"
   },
   "902268510e": {
     "publicable": true,
