@@ -7811,19 +7811,22 @@
     "imagen": "publicaciones/2026-12-29/b3f44f9371.png",
     "historia": "publicaciones/2026-12-29/b3f44f9371-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/barco-encallado-playa-honda-llevaba-semanas-situacion-20261228143609-nt.html",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEx2bTE5RmIxZFNCMnhtWDlDdW1SS3ZJbjhIbW9wZXFYZW1vUlZ5Rl81WE95bUM5dFFRVzNpc3hLVkNVMHZ5amhDR1JkMUZKbWYyWmdMMm5QZmJ1TGd5YTlhRENiQlJIZlVSUmlXRGpwbjhJa0IzN0poTGFOOVBFNy1KVnoxSWhUVi1sX3VmUjl4eGNoenJxdEY1ZHB2dnkwaTROUllqSHZERGVp0gGsAUFVX3lxTE50THZtMTlGYjFkU0IyeG1YOUN1bVJLdkluOEhtb3BlcVhlbW9SVnlGXzVYT3ltQzl0UVFXM2lzeEtWQ1UwdnlqaENHUmQxRkptZjJaZ0wyblBmYnVMZ3lhOWFEQ2JCUkhmVVJSaVdEanBuOElrQjM3SmhMYU45UEU3LUpWejFJaFRWLWxfdWZSOXh4Y2h6cnF0RjVkcHZ2eTBpNE5SWWpIdkREZWk?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdjFsY2FUQlR4aWV1ZUtCQ2oxRHNJUHJ4ZTVQYkdhMHR3Wi1uMEcwbTVFVTNkVU5nU3ZnWDE0VV9MODR1aDRwYTlYbGh5V1NFbWVETXF3eFhZcVl4a3ZRa0ZHb05saTlVcGtOM0RGUUM1MnF3bDZpUXBicjljVjhJQnBBc3VpMXhFbEhIMzk1R1ZBMTJLZUtkQXoweUQxaVBjamRrVE1PMEc5b3AzUDh2TnVjTWdtVWNaNjdYVdIBwgFBVV95cUxOOV9CUThyYmp4ZFkxNGpQX3JaczZmQWIwSk1WZHlxQnhwS21iZTBoNnBpeDI5dTN4MjRSR1hhQzFjc3lIUnFRX3U4RWE5RU05VnZ6Q1YtV0p5OU5aMmRtOGpIcXV5TmQzVVVJYkFHdjVZQzl0amltU2U1NTV5X3NxVmUwWmRnMnFkNkp0dHp4UUgtdDFkaWIzckl3cW8wSkhTemlBMnFMT2oyZERSeDlWUk9BT0RjeGVhMnIyZEhYNy03Zw?oc=5",
       "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHJSdHBmSlJOVlp0N1o0ZHctbHVUYXNfSlE1eVhhd0VJaEpQYTROUlJZaWtvVUdoMzA4c0NkQklhbXhmU3kxTVN1RjlqYU5Ra3otZ2xpb3RkRHFDOXdxWDR4bWpNTkxzREd5N05sLUFaQm4zYWN3VzlQZ2hveFJ1SWJTZmswbkJ2VUpqcGx6cjVheE1lU2QyTklEcnZnbFdNenZacjN1VFFsZFJEdGfSAa4BQVVfeXFMTXByUnRwZkpSTlZadDdaNGR3LWx1VGFzX0pRNXlYYXdFSWhKUGE0TlJSWWlrb1VHaDMwOHNDZEJJYW14ZlN5MU1TdUY5amFOUWt6LWdsaW90ZERxQzl3cVg0eG1qTU5Mc0RHeTdObC1BWkJuM2Fjd1c5UGdob3hSdUliU2ZrMG5CdlVKanBsenI1YXhNZVNkMk5JRHJ2Z2xXTXp2WnIzdVRRbGRSRHRn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1621,
     "propuesta": "2026-12-29T09:03:21.177769+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-29T09:03:21.177790+00:00"
+    "aprobada": "2026-12-29T09:03:21.177790+00:00",
+    "instagram_id": "18083504912781440",
+    "publicada": "2026-12-29T18:17:31.703796+00:00",
+    "facebook_id": "1202419295561026"
   },
   "eb4ac3c1db": {
     "publicable": true,
