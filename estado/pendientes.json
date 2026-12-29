@@ -7691,7 +7691,7 @@
     "imagen": "publicaciones/2026-12-28/651328324e.png",
     "historia": "publicaciones/2026-12-28/651328324e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/transicion-abre-la-inscripcion-de-una-jornada-tecnica-para-analizar-el-futuro-de-la-palma-ante-el-cambio-climatico/",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE95YXExQW94Nm9GWDgwdTNWNzBxR3I0QTlqNGtIbEhKSXFCUjJnNzBOV2tNcFJVN05wYnE3bmFKUjlwWktNOVNaZm9YeVU5OThKSFo0M2JnWDNtU2lxbVA0Q1VuZXJ5WlVJWXZuVEZYVk13OVJo?oc=5",
@@ -7701,12 +7701,15 @@
       "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeV91bGotYV8wQVZvdVR3cXFkQVVmckk5WjRpVmlIaWtzcDZCbWY2d1NZdk5nQ3ZVZ19EeF9nekVONVJjRkFjMDliZ1hPNDRTYXBnMDFWeHhNcUREZmJFMERhNTJ6SGVTLXFlb05jbHVpaW5KR3N6b3hHRjh5SjVxeXFzTnp1QnRxdUlVM0FnNnFlYW1HWV9WRWZZSHMwc0NCNXNXd3BxVTdJV0FPRS1hTzh4MDhHV05QcG9KN2h3RlNvTm9keUN4ZU43S1VmdWdtWHZsRDhOelB3QnJaWlZwYUF6WGhqYk8xem9NNkZIeDF4MkNHcTB4c3hFUm_SAYICQVVfeXFMT1Y4VE1nVTFGUmhoLVRCUlBJV1lqa0hmUWgyOF9JUS1uYTBjSG1MVDA5bzRPV0M5TV82UnF4N2diakJFZzQxcjluMFhRdE1KV0tsT3VCRVdQMFRlRS0xUTJrMUFOWHNMcG80Y045LTF4WVJIQ053T3RfNW1UMktQbzdJOURqc3g2RnVHblFSRlo2V0pDNzlOOHFEOTl2ZnVNLVYtQXRrT2VZSENwb0lGbkZxTmZKemd4Z3FyQnJKZmEtN21zUDVRejNiWW5HRXdKeUVlcTN6VVQxVVhlYmVGRTNndE1pUEFhRUg0S2FVRlBKd240M1dPOGppMFd1bXNheHlB?oc=5",
       "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeV91bGotYV8wQVZvdVR3cXFkQVVmckk5WjRpVmlIaWtzcDZCbWY2d1NZdk5nQ3ZVZ19EeF9nekVONVJjRkFjMDliZ1hPNDRTYXBnMDFWeHhNcUREZmJFMERhNTJ6SGVTLXFlb05jbHVpaW5KR3N6b3hHRjh5SjVxeXFzTnp1QnRxdUlVM0FnNnFlYW1HWV9WRWZZSHMwc0NCNXNXd3BxVTdJV0FPRS1hTzh4MDhHV05QcG9KN2h3RlNvTm9keUN4ZU43S1VmdWdtWHZsRDhOelB3QnJaWlZwYUF6WGhqYk8xem9NNkZIeDF4MkNHcTB4c3hFUm_SAYICQVVfeXFMT1Y4VE1nVTFGUmhoLVRCUlBJV1lqa0hmUWgyOF9JUS1uYTBjSG1MVDA5bzRPV0M5TV82UnF4N2diakJFZzQxcjluMFhRdE1KV0tsT3VCRVdQMFRlRS0xUTJrMUFOWHNMcG80Y045LTF4WVJIQ053T3RfNW1UMktQbzdJOURqc3g2RnVHblFSRlo2V0pDNzlOOHFEOTl2ZnVNLVYtQXRrT2VZSENwb0lGbkZxTmZKemd4Z3FyQnJKZmEtN21zUDVRejNiWW5HRXdKeUVlcTN6VVQxVVhlYmVGRTNndE1pUEFhRUg0S2FVRlBKd240M1dPOGppMFd1bXNheHlB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1606,
     "propuesta": "2026-12-28T17:03:11.291685+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-28T17:03:11.291704+00:00"
+    "aprobada": "2026-12-28T17:03:11.291704+00:00",
+    "instagram_id": "18078459821494874",
+    "publicada": "2026-12-29T15:47:44.638459+00:00",
+    "facebook_id": "1166804929306300"
   },
   "2f58caa137": {
     "publicable": true,
