@@ -7638,7 +7638,7 @@
     "imagen": "publicaciones/2026-12-28/f74f468ab6.png",
     "historia": "publicaciones/2026-12-28/f74f468ab6-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sucesos/desmantelan-red-criminal-dedicada-hurto-trafico-ilegal-20261228102422-nt.html",
       "https://news.google.com/rss/articles/CBMixwJBVV95cUxOVW1GeExLTUxhZWRlSlFja3lWZllhdXM3c1Vwd1o1T2FpNXFvNlNpY0lGcFI4WUFDOXRTN3hidFU4ZWFPRng1ZDZjYVRiZDVkRGdzeG5JMXRORWVmZjc2YWY2OFlsUS1XX3pJbk13NEpZWVRGbjEyWG5oN1RGQ1I0YWNSTVBLVHNNeXlSZ0g1T3FJMHNTejdWUHF6aDdWU1VrM1FsTjMtOTRXdml5SHNpYjdwbkhiZHpWcm1ZYThsZnFkQ3c0Uk1jY0pHdjBQYkYwVnR5d0FycmJrQm1WM05Tb1haSXZULXpUYXY2eTlBd0taY2x2X2YxMUpSY2FWMGt1SUxDaWp3OGxkSEZkeXBoanVVOEoyWmNDZVdXSnFndHNOUWhNa3BCXzdZWmZFRTJEeTA1clJ2c3ZSZ0U5NWV3Nm5ST21jazQ?oc=5",
@@ -7647,12 +7647,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjgzRlNoSndSYXRXVEVBamZDa3oxV1gxeS0tbERLVnZKZjliY1B2TE5pbl9HNVhobUtPempFTWJYemVQazZuQjZROHMwQ2xfYm53UnhETnhVME9oTkNTRlg2aVQzMTEtLWw1UFBPTWpOTmN3SlkydFhsdks2alJKM2hFekJTMEt5anZubDZ6SmM5bWViaXhBZHRKdllnQUxHcEpSajU5UG9kZUIzN2ZqajJySmtKZFJQU0HSAb8BQVVfeXFMT1FuYkx2MG45aDZEZC1xVWFuci1tT1NJbFo0RXpuU3Nuc0tLUFUydDM3NmdZcG1ONWhVcTduRENtMWpvaGVWTXFuMGNYY3BLNTVUcjB0UXd6Uk5YS3F6RTVTWmE5T2VQWlpaNEZyLTZJdUdqblE5TkpONnRlbTdJVjhMZTRlbG80UGZ4Z2t0Zy11dTZNb2Qwb3lkQzFfTmE4RWlUa1lfbjl4eTRfamxZR3FoejBkdm5YTXVDQ25ORVU?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3RIbk56Z3lpZDVaWjlBMWVpWEhyVnNBYzNsMWJKVTczQ05wMXpfZ0Vjb0llbkExU0xiaGFQRUJLNjJSSjI4MVUyNUQwWTlTR0VUVWZjU2JVZUtzV19sSXM2cG9JSUZMZEV3X0NzNUc1cUFGbml0cUxfZGZzV2ZuUnh0UEs0QUtqZjhfY2xrTUwzdFo1MVdHYkJfX1Y?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1585,
     "propuesta": "2026-12-28T13:02:02.718972+00:00",
     "puntuacion": 29.0,
-    "aprobada": "2026-12-28T13:02:02.718991+00:00"
+    "aprobada": "2026-12-28T13:02:02.718991+00:00",
+    "instagram_id": "18183937144445888",
+    "publicada": "2026-12-29T10:44:47.849049+00:00",
+    "facebook_id": "1733553451656733"
   },
   "90c458279a": {
     "publicable": true,
