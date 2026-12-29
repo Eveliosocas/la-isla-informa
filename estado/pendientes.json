@@ -8286,7 +8286,7 @@
     "imagen": "publicaciones/2026-12-29/3ecb8dd103.png",
     "historia": "publicaciones/2026-12-29/3ecb8dd103-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/fuerteventuraahora/pleno-cabildo-fuerteventura-aprueba-presupuesto-2027-191-4-millones-euros_1_13763919.html",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk56aThsUXphZjlYMGhKYzZYMGZrUy05ZVRKdUJjWWxGdHBpLWFEdlJKY1NWT2FzaHluNC1oSUp1dGlYU2tpMFZxVmFGZDdPQWlOd0JyTFBrZ1p2VWFuTHYzTFNGc2ZPWURrd1ZkTjZOZmxneWpyTUo1eGtMTm5ZY3UyLTVoZHVORFVmOHRHbXR0cS03bUh1aFNQNA?oc=5",
@@ -8304,12 +8304,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbk12Sl9faUo1NU9Wb1Boa2hKU1JXMUNjOXRYRzJadnNCcVl6UVNYUlR1WDZBWHdyVjhNR1FPU195aHRPS1VhZHhpTENER2xmS2EwaThrM3VscFUzN0QyLU5UX3hiaEgxcWtKSkYzRWdwYThlRmFSNDVLLUlJcjNrWkkzWDdRTjNOQ2dmVGNUQjBaRFZCVlZldXNpMTJRSWpMWDExZnc2MTV6amdDYjlxWGZtdUVkN1Q2LU5lc3lKYw?oc=5",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUxSWFpmSTQyTHhSQkdIalZoc2ZLam9kVG9CQ3otY25tU1ozekJRQUhlS2pYWjBfTW5vYlR3SDRqRjZTSGhEVlpTeUxCaXgyclE4ekpNOUxsS3JBb01ENzNyRkJxRDZzS0NFM0ZuTnNnQU00Y0tsNk1vUG10cmNEZkFSTVNNSkRGR0hZVzVHX1dJZWM1WFHSAZsBQVVfeXFMTWd4bXRBejc1Mk81Z2dnV1VOUW83MFhqX05CUUVfYXoxWXlpcXNsVDdkR2hZYVFEWkRvamxNMVp2VkJoOGxtdDJ3ZE50U2EwUTdQOXcwN05iT21rV1pHSHBCeldqM1EzalZla2liY0NJOEtObTI1emNtWkt3NnZzU05kSTNCa0JRS0JaMXpfUzRSX0pjamh1MmxHVkU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1652,
     "propuesta": "2026-12-29T15:03:40.915734+00:00",
     "puntuacion": 42.5,
-    "aprobada": "2026-12-29T15:03:40.915754+00:00"
+    "aprobada": "2026-12-29T15:03:40.915754+00:00",
+    "instagram_id": "18123576662593887",
+    "publicada": "2026-12-29T19:26:42.090973+00:00",
+    "facebook_id": "1849367412935891"
   },
   "47f6abddd3": {
     "publicable": true,
