@@ -7830,7 +7830,7 @@
     "imagen": "publicaciones/2026-12-28/7e0852ceb8.png",
     "historia": "publicaciones/2026-12-28/7e0852ceb8-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/nc-bc-rosa-davila-crisis-tranvia-tenerife/",
       "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DQUE1bUY5ZnBuQ1dBUDJvVXJuZjBzdk1GUDU1T1ktQVYtdG9pTU1EMzRnSnRYQ3g4YXZqNktQVTVoUVhfOS1zWWZWYkIzc1BYR194djd5QURsTUFoYnV1UUc1TUR1UUp6SHNEcGFwNA?oc=5",
@@ -7840,12 +7840,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeThla1FFVnJha3NxX3pqVmM5ZUtlbjNqcG1YZWpPT19FOTZfdGZEM3hETUZQOTdrN1pwRm9kVDVCWVhrZkZFNGFMUnhiaWFubk81MVd2ZzhNSFY5d1FxU2F3N3BVZ25mVmlfZGlXNTRaTkg2R19YSC1ORWhwQ19GUkZ2ZzE0QWdOMUItdkNFRmxONGY3Y2c2OEZNdmp1VXczdHdTeXpjVF96MW9JMXVjQUo4UDl3ZTVQREE?oc=5",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEc2Y1dqQzRzMTJ6RjBUVkgtc3poUEdQNWdzMDE2NGJwX3U5U0E5Skc5TjVTdHZyR3Jaa0MyWG5zUWhxMS1PMVAxcjI1djl5S29HdFh6OU15SXhZZGtqYk5nLUlHY0FKaFVIWFhCWDdpSWZ2cWFIdGZwNHFEZ1RfNTBtc202Qm1rMUVqZTBwbGcwOWtIZlhubkJPcVZrSC10MGZ0OEdEck91aWZmc2dFQ1k1QmlNdnpEZ0F3WklpLTN1OFBhWjZnajJEWl95WFU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1604,
     "propuesta": "2026-12-28T17:03:09.451393+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-28T17:03:09.451413+00:00"
+    "aprobada": "2026-12-28T17:03:09.451413+00:00",
+    "instagram_id": "17983205435932628",
+    "publicada": "2026-12-29T12:58:41.764397+00:00",
+    "facebook_id": "1542504134403233"
   },
   "55f5b012f6": {
     "publicable": true,
