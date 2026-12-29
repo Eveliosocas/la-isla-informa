@@ -7969,7 +7969,7 @@
     "imagen": "publicaciones/2026-12-28/4cf3001f5a.png",
     "historia": "publicaciones/2026-12-28/4cf3001f5a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-hospital-doctor-negrin-mejor-hospital-de-canarias-en-el-indice-de-excelencia-hospitalaria-ieh-2026/",
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMk81QU1LampTT3JPZmd0RDRZNW56YzlYNTVmdVZVTDc0RXRQTW9KdVJ5YjRJSUdvNzlSQWVxWWRUZmw0ejdxcFJyWXQ1WWNVam1oMlFmRndqdWtWdFd3eUJSWTB3NnZ4a1dha1psSUZQQW43YlkySUx3ckxoQXNUajFNSkllaXdkdTA1M1Y1YVo4LW9FSjBRQjFabDh1MFlVT0RlbtIBqgFBVV95cUxObThkLUpZbjJqTzJOQmY0RWtwR3pZQU0yOFJ6dHE4NGRGb1BpMloyQ1czVHZMVTBkMU1KZkdhOUd5V2hlcUNrRUNnbGpjMFh3eHN5Z2MyV04xZVFNeDBRMDhUZ2RYNEFIS3FINW8wVDZ6RFloQTI4N1ZVR09kbm1pZk52XzdDNUhTOUt6NjNCcDd3M0RyQUdvUGk0R0tldTdicmJNYjdMWmQ2UQ?oc=5",
@@ -7982,12 +7982,15 @@
       "https://news.google.com/rss/articles/CBMihgJBVV95cUxPb1htaldLWU91YzBjS0VqRVJDZGJpZUpBNGpod0JPWG8xeFpJTHduS1VtWTFVNk5qYlk3YWdqSDNiNlB6bGdIUlA0Mm9HM29Nd3NLVDJCUlItMlNBbndBeFlYNGowMUl5TDA5UUNNYmZBXzJJUjZpaHo4YzJpRFl1Mm5mX1FnRVh2aEYxSXBYUXZOYjVCUzJOMFBsREkyS05DOXpVMDlGNTVIVWFTNDYwX2VhWEJMR2o4cTdQUTRlQVVCS011ZWx2RDFEZWlWRUw0VmdxV053dHBtTUFlUXdsRklXZ1J6aU9FRzhINlpKZ1V4ZU14dVF5M3VsTDlWRnROQkpFWHdB?oc=5",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTm93UHZrM2RVYzhTbkFMZ29WczZqbjM2cjBHampsT0FmOTAzV01ZSGhPS3RqVUhJQWFBcWtweVIwaVBGcVNJZzg0d1R4SUpmZUVuQzFEX05HRkJWbDVIeUtrVElDY0QxQXBJeGRRUXgzMWVOcWtZbHNTTnZBR0twRmZzUmpzMlA0azJfRnViY2sxWVdOek1wQXBKbnJUc2ZORHdmUDNwM3hMQUFxUkp3U0JkVUxJb0tPckNFb2dudEhnSjBjOVBxa0dMQ01wNzBIR0ZpNnM4dzktdlpTTmhQMlZneU5xQklKS3FR?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1603,
     "propuesta": "2026-12-28T17:03:08.508627+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-28T17:03:08.508646+00:00"
+    "aprobada": "2026-12-28T17:03:08.508646+00:00",
+    "instagram_id": "18086570504551981",
+    "publicada": "2026-12-29T09:23:14.588607+00:00",
+    "facebook_id": "42320136537585713"
   },
   "7e0852ceb8": {
     "publicable": true,
