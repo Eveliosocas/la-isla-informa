@@ -7483,7 +7483,7 @@
     "imagen": "publicaciones/2026-12-28/90c458279a.png",
     "historia": "publicaciones/2026-12-28/90c458279a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/clavijo-habla-situacion-canaria-en-cuba/",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjNhdjZqcHQwSDFJN0prUS1YLWRTWFFqbEhYdUFsdmtvWDdVM0JOdGZqRi13WVpoMTdvZ2dPemQxX2w0dDg5bkVnTm8tZjZqWGZxR1J5VWtnYlNhMXIzMENBNllqbkJvNGZtTkltTzZ0V2FoZW0wb1NfRWt0d0hWaG1mTFZnbXNla1owM1Fn0gGTAUFVX3lxTE1qSnpXdWtXS0szUmdVLUlDbExIY0p1M29yTlJIZWFTblNnM0pVSnZXUC1qSVJBRVZFNjdUM3dseElXVXdRVGtJT3BFZGcxNXgtekRNbFBLYmNXZF9La25vZFN6VFBJZjZyVzE0cl8xeE45OHZHcWViYzJpOXluZHAybExiTUJlWVczQUY1cldaaWNlVQ?oc=5",
@@ -7494,12 +7494,15 @@
       "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ1Exck9TNTl4TzZvYm1pT1pxMml0eExaTU5TTGlySWJpY2EzaEIydUxZSFNzVjJqT001RXVPcUhUYmlsU05oc19DNk9HZGFQX3J1cWVjMHVSczZ3OWgtLVdrVmFfT0Fqa3BSNzVpWVVmMXdCNE01bktkMk5QdmpjV1ZtNVFWQzEyQjVBQTdsc1Y4WmQtV0dFa0d1VTl5eUNZcE9XckpQUVc1M0NyMjN4YkNFNnE1emZfOVpha0cxVV8tU1h6dE1IME5GdngtQV83Z0ZFQUpRam56OFd0NDFmN2pLcmIyRDl0dHZFOHlLa18waFowMnlF0gH3AUFVX3lxTFBnUTFyT1M1OXhPNm9ibWlPWnEyaXR4TFpNTlNMaXJJYmljYTNoQjJ1TFlIU3NWMmpPTTVFdU9xSFRiaWxTTmhzX0M2T0dkYVBfcnVxZWMwdVJzNnc5aC0tV2tWYV9PQWprcFI3NWlZVWYxd0I0TTVuS2QyTlB2amNXVm01UVZDMTJCNUFBN2xzVjhaZC1XR0VrR3VVOXl5Q1lwT1dySlBRVzUzQ3IyM3hiQ0U2cTV6Zl85WmFrRzFVXy1TWHp0TUgwTkZ2eC1BXzdnRkVBSlFqbno4V3Q0MWY3aktyYjJEOXR0dkU4eUtrXzBoWjAyeUU?oc=5",
       "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaFNIMlFSeWRJbTVGYllyc0tIejRSVVlfS092ajBpNGc3ckJBb1lYQXU3ZGNZaWVhOXVOWGQyQU5ONmxiREdEOEFYOU1HWm14QmR5S1oxTVkySFJzVkhlQUZycUgzeEswajVzUHhRQjdHU1hSLUVvaW5UZjNhSThLMm9YRHVmSldGQ0QyYjZYcXVqMS16QXdTeHc5dmgtQ1d0NlR1OFhFbkUzRTFyYUs3akVMeEZOQklWVkNpSEktMEF2SUh2MWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1586,
     "propuesta": "2026-12-28T13:02:03.426213+00:00",
     "puntuacion": 29.0,
-    "aprobada": "2026-12-28T13:02:03.426234+00:00"
+    "aprobada": "2026-12-28T13:02:03.426234+00:00",
+    "instagram_id": "18087857108343903",
+    "publicada": "2026-12-29T11:12:08.307585+00:00",
+    "facebook_id": "2117304425614715"
   },
   "e32a582fb5": {
     "publicable": true,
