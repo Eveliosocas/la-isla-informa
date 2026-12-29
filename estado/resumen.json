@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-28",
-  "estado": "publicado",
-  "preparado": "2026-12-28T20:00:48.586240+00:00",
-  "portada": "publicaciones/2026-12-28/resumen.png",
+  "fecha": "2026-12-29",
+  "estado": "preparado",
+  "preparado": "2026-12-29T20:00:25.365231+00:00",
+  "portada": "publicaciones/2026-12-29/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-28/51ace8cc0b.png",
-    "publicaciones/2026-12-28/e32a582fb5.png",
-    "publicaciones/2026-12-28/b6f9387692.png",
-    "publicaciones/2026-12-27/76e414e7fd.png",
-    "publicaciones/2026-12-27/10bd80efa4.png"
+    "publicaciones/2026-12-29/2bbf48b379.png",
+    "publicaciones/2026-12-29/3ecb8dd103.png",
+    "publicaciones/2026-12-29/2f58caa137.png",
+    "publicaciones/2026-12-29/47f6abddd3.png",
+    "publicaciones/2026-12-29/dceb1c8cc1.png"
   ],
   "titulares": [
-    "Detenido en La Palma un fugitivo reclamado por Luxemburgo",
-    "Canarias convoca 225.000 euros en ayudas POSEI para cultivos forrajeros",
-    "Aplazan al martes el reflotamiento del barco encallado en Lanzarote",
-    "Fallece Horacio Umpiérrez, viceconsejero de Cultura de Canarias",
-    "El tiempo se calma este domingo en Canarias tras el episodio de calima"
-  ],
-  "instagram_id": "18177957706462679",
-  "facebook_id": "1390198787520133_122113658211575456"
+    "Dimite Manuel Miranda, consejero de Política Territorial de Canarias",
+    "Fuerteventura aprueba un presupuesto de 191,4 millones para 2027",
+    "Construir vivienda pública cuesta hasta un 45% más que en Gran Canaria",
+    "Más de 2,5 millones para movilidad sostenible en 26 ayuntamientos",
+    "El Cabildo de Tenerife aprueba medidas para garantizar el tranvía"
+  ]
 }
