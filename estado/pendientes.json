@@ -7575,7 +7575,7 @@
     "imagen": "publicaciones/2026-12-28/24b2073688.png",
     "historia": "publicaciones/2026-12-28/24b2073688-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/ciencia/serie-sismica-islas-tenerife-gran-canaria-20261228094518-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/ign-registra-40-terremotos-volcan-enmedio/",
@@ -7592,12 +7592,15 @@
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHZ6ckZEMEZKVHBQVDRDSnp1d2s3R1BneDVIc2VQUHBidFNac3AtU0xwZzY1NXYxSW1sQWgxaDNhYjBRemRYZVhsS003NFc2djJ4SWEtc3p2TVN4Z0hBcWRrWWoxRzY3Qnl6dFhUTjdUZ001YzdXZ0RHOHp2OFNMUUNmVTlDNHBZLVZMd3JfRFXSAZYBQVVfeXFMUGRLUElMci1qMnQtWC05WGJfcDhvaGFuZFBidkF2MGtuS0VlckthdzhjcElGMGlNencwS2Z6VzBzWm5PdnhCenV4OWItdEk5R29lcWx6UGVsbEdaV29pVDUxa2UwcFYxYk94Rjk0N01BYWVkTVdhanlWcUxYRUxDamllekZfcm0wazBmNHlkdlFVNkE2cDJR?oc=5",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzN1S0I5c3ZYRXZRWXhqSFZpWkZYNzJzTy14MzNURUhqOEdscHFreUo1b1lLNC1RZmFlNDd3b2ZxNFhMQkNObGZuU1I2Y3c3VElrNjZWSG44VndQN043NFRMZmt3a1ZXWm9peFFhZ1h3LVdzRUdLRmNRekgtV1FfeEI4aWZBRGtFMVZkMVZMSkdkczRUenpRbE1XTQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1591,
     "propuesta": "2026-12-28T15:03:17.147527+00:00",
     "puntuacion": 33.0,
-    "aprobada": "2026-12-28T15:03:17.147547+00:00"
+    "aprobada": "2026-12-28T15:03:17.147547+00:00",
+    "instagram_id": "18078362627792580",
+    "publicada": "2026-12-29T14:07:54.634955+00:00",
+    "facebook_id": "1397337619034193"
   },
   "4c4eacc785": {
     "publicable": true,
