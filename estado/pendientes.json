@@ -7689,7 +7689,7 @@
     "imagen": "publicaciones/2026-12-29/0a6e305e1d.png",
     "historia": "publicaciones/2026-12-29/0a6e305e1d-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/politica/cabildo-tenerife-presupuesto-2027_1_13763085.html",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1pWUzdrWU5tcmRsRGRnQWg2SmZSdkFvWEtHcV9wM2JCSWFSMFlVYlplUU1OUVVfeG5mTWNtVXhFNDFnQ093dEtaYmQwU2E0SWhVNHE2dXhtYlB6R2FER1pTSU9mRDV4REtsNXVGck5OZGpyYkhWckIxTVFQQ250d0FaNHB2REljNEU2X3Z0cFNYc3ZDdU1tTkJ2TnR4elExbGlyZGNMMmlaWGJwUU9F0gG0AUFVX3lxTE45WWs0NkhjSFhodm0tQXRzbUhFRWJoMXg5OExMaWZvU3l3Nm12a1BIbnVwbkhQXzAwajhpcm9nZkZQTWtFbExNWi0tYmM4dTFMcC1FSUtMNF9zU1hqRHdOV1RadTN3QXlYMmotNmdZaWVPenhjNHBDX2FlR1RFQlNRcjVSeE11WlN2ZjlscUdnckxQVmVsSnRLTEpxMTZIYWxZNVQ2dmxKa3E4bkhPYm5UWmJMYQ?oc=5",
@@ -7700,12 +7700,15 @@
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUxSWFpmSTQyTHhSQkdIalZoc2ZLam9kVG9CQ3otY25tU1ozekJRQUhlS2pYWjBfTW5vYlR3SDRqRjZTSGhEVlpTeUxCaXgyclE4ekpNOUxsS3JBb01ENzNyRkJxRDZzS0NFM0ZuTnNnQU00Y0tsNk1vUG10cmNEZkFSTVNNSkRGR0hZVzVHX1dJZWM1WFHSAZsBQVVfeXFMTWd4bXRBejc1Mk81Z2dnV1VOUW83MFhqX05CUUVfYXoxWXlpcXNsVDdkR2hZYVFEWkRvamxNMVp2VkJoOGxtdDJ3ZE50U2EwUTdQOXcwN05iT21rV1pHSHBCeldqM1EzalZla2liY0NJOEtObTI1emNtWkt3NnZzU05kSTNCa0JRS0JaMXpfUzRSX0pjamh1MmxHVkU?oc=5",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1pWUzdrWU5tcmRsRGRnQWg2SmZSdkFvWEtHcV9wM2JCSWFSMFlVYlplUU1OUVVfeG5mTWNtVXhFNDFnQ093dEtaYmQwU2E0SWhVNHE2dXhtYlB6R2FER1pTSU9mRDV4REtsNXVGck5OZGpyYkhWckIxTVFQQ250d0FaNHB2REljNEU2X3Z0cFNYc3ZDdU1tTkJ2TnR4elExbGlyZGNMMmlaWGJwUU9F0gG0AUFVX3lxTE45WWs0NkhjSFhodm0tQXRzbUhFRWJoMXg5OExMaWZvU3l3Nm12a1BIbnVwbkhQXzAwajhpcm9nZkZQTWtFbExNWi0tYmM4dTFMcC1FSUtMNF9zU1hqRHdOV1RadTN3QXlYMmotNmdZaWVPenhjNHBDX2FlR1RFQlNRcjVSeE11WlN2ZjlscUdnckxQVmVsSnRLTEpxMTZIYWxZNVQ2dmxKa3E4bkhPYm5UWmJMYQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1616,
     "propuesta": "2026-12-29T07:03:16.689892+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-29T07:03:16.689914+00:00"
+    "aprobada": "2026-12-29T07:03:16.689914+00:00",
+    "instagram_id": "18232948378337871",
+    "publicada": "2026-12-29T17:27:34.039147+00:00",
+    "facebook_id": "1839610717341129"
   },
   "2e906fe6d0": {
     "publicable": true,
