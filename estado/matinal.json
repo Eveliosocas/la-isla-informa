@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-29T08:00:55.639958+00:00",
   "portada": "publicaciones/2026-12-29/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Cuba rompe relaciones con EE.UU. tras un ataque militar en La Habana",
     "El IGN detecta unos 40 terremotos entre Tenerife y Gran Canaria",
     "El Hospital Doctor Negrín, mejor hospital de Canarias en el IEH 2026"
-  ]
+  ],
+  "instagram_id": "18000988110076406",
+  "facebook_id": "1390198787520133_122113843329575456"
 }
