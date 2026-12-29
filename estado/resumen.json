@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-29",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-29T20:00:25.365231+00:00",
   "portada": "publicaciones/2026-12-29/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Construir vivienda pública cuesta hasta un 45% más que en Gran Canaria",
     "Más de 2,5 millones para movilidad sostenible en 26 ayuntamientos",
     "El Cabildo de Tenerife aprueba medidas para garantizar el tranvía"
-  ]
+  ],
+  "instagram_id": "18517126507098829",
+  "facebook_id": "1390198787520133_122114036217575456"
 }
