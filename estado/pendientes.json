@@ -8501,7 +8501,7 @@
     "imagen": "publicaciones/2026-12-29/2bbf48b379.png",
     "historia": "publicaciones/2026-12-29/2bbf48b379-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/politica/dimite-consejero-gobierno-canario-manuel-miranda-20261229143736-nt.html",
       "https://diariodeavisos.elespanol.com/2026/12/dimite-manuel-miranda-gobierno-canarias/",
@@ -8539,12 +8539,15 @@
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmdYQXRUc3M0bno0aXJtYm1sd3NjUHdHTE14UElhc0VJcmFsTmM5ZVlxZlFha2FVeWplQkVGQXdJQUxVSjFtUm5JM0ZSOFNhLVdWenBrTjBFM0xsQU13Q0VWZ1JBYUlBd3pDZlR4RmJ1MXZuTi1ZaUZUWXBQeHdwWGpZOWJfWURSdkdOWk9OSXJBTDlBN1ozX0Z5aDlrbXpLaXdUdS1LNGJXUXZoS2RaUk9KYUxleFk?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlctOVhlU2h0bkpHTzlDMkRRbzRmZDQ0MS1zWUxxalZUS1B1ZDJHeWJoVXB5SXRWdlc2UXdieEJ2Q08zUFBEeDlqUVdBXzdCOHNpS0pGMG5RRVFGWThOYkZ0N3N5STVYV0pHVmp3TnZEVkxHVXVNVFk1Zm9PSmotM1lTQWotTTZPYVQtUkxkUXExT1A3WXY1ZEEySEE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1661,
     "propuesta": "2026-12-29T17:02:08.232093+00:00",
     "puntuacion": 58.0,
-    "aprobada": "2026-12-29T17:02:08.232119+00:00"
+    "aprobada": "2026-12-29T17:02:08.232119+00:00",
+    "instagram_id": "18032774591704605",
+    "publicada": "2026-12-29T19:00:08.634284+00:00",
+    "facebook_id": "1913896470039171"
   },
   "be2282ea2a": {
     "publicable": true,
