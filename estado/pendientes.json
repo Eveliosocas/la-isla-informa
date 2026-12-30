@@ -8221,7 +8221,7 @@
     "imagen": "publicaciones/2026-12-30/059184db53.png",
     "historia": "publicaciones/2026-12-30/059184db53-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lanzarote-ahora/remolcado-puerto-arrecife-barco-encallado-costa-playa-honda-salir-flote_1_13764686.html",
       "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRG5oYk1sRHh6aFk5dUlENkl1UHAwU1EwVXdMVXdLbldOTUZWaXVHSm15Y0xPRk5BMl92bFhMNEpybFNEMkxCY2xaWjQtaG4tREg2UkxSMnJCQWJ4LS1vemFEUmItQ0MyTl9RR2FoVnEzTDRDX2dobElDM1hqeHlpM0xGczFqU2ZSV19oSTI0ZXlhR2N3NDl6TFpaSlY1eEJMMk1hRFgtcTgwSDFlS0VtallRUFBnOU5iM0Vpdno0VEZRVm5MbGtkZFFQWVZLSTRPejJrbGtqYjRVWWtkVEJtdEVJbnk2ZDR1Nlg0YkF3LXptMk9BX3pjcU5HONIBgAJBVV95cUxPcDhpZW1wODNuVUFBTG5vSkpzWFNyQzFFeHRSY2pZMjVtY1g5SU1lbm8wVHZoSTdzaldUdTF2OEpDNk8weEVlRy1SYzNFVzlWM1NpbjMwNmVseFJIOG5vUFB5RVNJVVZtNkxXQlVIZnQ5RVdGMVdRRUpUVmZZaXdtcmU1OGhRVUJiV19ZUUVNRWJkSHRzRGZrUHl5aWRCbkFiUUJiUTQzc1pVdHNhcHFxaGkzRDhyazhFdUZFNEVISjFlbWlIeGJONnZ1WEhqS194ZGZldE5pbndqNldrejA0TS1aN0g5ekZUS0NMMEU5eTd6NVk3dVdCYkp3RDlRcFhG?oc=5",
@@ -8236,12 +8236,15 @@
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMXZETExTU2xYcVdRcHdFeG90aVF2VUV0aU1YZnZKcmdWdEpua2dGRWIzVDhaNGRUc1EyUmw1RHZnVEpETG16eFkwU0JTNFkxN2h2RmlqdG9NOWdZR0tsbGxvQ3lCbE5WSURCZmdVdFMzZEloMHhfRTlUaEFaWmJNUE9Dclk2amdNRzFGUG1IOW1OTVFJamJCRlViS0VkSjJxaU5LdlZFbmtRVmVpTFFQRHJDNmprQS1WNHVocnIxd1dpTHNXM2h2b3BWSUNWdw?oc=5",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1V0cGZaQUlWNXJ4RlBfNWw1aTVROWFRdzZtMU5IVGNtVlFwRjJRWG1RNE44N2EtM1Rpb19zTHBPbmxBRzBZODdINGFjS1ZaYzFSaDdrdzdjdm5ldzVXS1NfYnNrRE16SkVmWWtKRHFrTG1jbm91OHNXT2NSQUg5a0VHMTJjM2I5VERnWUtwT3djZ2JwMTQ4Mm1oOGpZTXNTa0E3Smcwb1pNRnBpS3hoR2xkRjNNZHpKbWU4Wk1oaTFmakw4T2ZWVTIxN3pCaGRfaHR6ZXYtTjJ6UFFFanc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1679,
     "propuesta": "2026-12-30T09:02:28.612191+00:00",
     "puntuacion": 44.0,
-    "aprobada": "2026-12-30T09:02:28.612216+00:00"
+    "aprobada": "2026-12-30T09:02:28.612216+00:00",
+    "instagram_id": "18358374637281102",
+    "publicada": "2026-12-30T13:37:55.316954+00:00",
+    "facebook_id": "2620063271821612"
   },
   "72263c2f36": {
     "publicable": true,
