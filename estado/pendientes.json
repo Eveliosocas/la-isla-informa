@@ -7637,7 +7637,7 @@
     "imagen": "publicaciones/2026-12-29/7884bdf440.png",
     "historia": "publicaciones/2026-12-29/7884bdf440-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-y-cajamar-firman-el-convenio-de-adhesion-al-programa-hipoteca-joven-mi-primera-vivienda/",
       "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMS1LcFc4U0k1SDI0NXRsTDRCTS02NWduUThpbDlYdnJlZTd0WTdtTktmTkM1cENnOGhNeFNqT2NOeks2dGVsaVdXdWtLaUxEdklkTXVpNXRrYVJhWnloSDRWeU5ER01XaUdLQV9kSFpGS3FSNkl5TDFzbk9zcEtvV0JxVGxBTXY5WWFhay0wNlR4YlVjdVdUcjhvM1VhQ3dPM21QWFAxaTEtVU83OTF0bkJUZl91RGF1VXlkVjcxRENYSzVhaF9pel92bnk0US0xaHdLN1ZybGpvXzZVRnhjWVhSYjc1RWNvaVE0NV9HTDNhclFJMG80ZVcwVVItUdIBiAJBVV95cUxPMmZRZWFMTFNaN2F0aFplbUItMEZVTU5ybkRSdnF5NjljWk5URlhDbWl0QUpxZ1gwVC1ENHZLbHhBZmRmc1AtclhJbmZHd3Z3S3NkcEE2UEJGSDhuaEJwVW9DdWk3LXZ6SHd6eUIwQ2ZPeERGZDkxSHUxX3BoemQ5M1piblVIQWRTbnBheHFWbXdMbWVsNE1TLWhpc0haczlvNGpVN0tWWkllb0NScWdlUkwzU2xOY0dEZENyN3Znd1NJOUVwOUFXNnJjaFFJSC1sR184VW5ucmZ5SWRLck54WnRycWJObDRpaUFLWkdVVTQ4YW5EakFHVUNhaXppeUc2MlRxUl9fUHU?oc=5",
@@ -7649,12 +7649,15 @@
       "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVxT0RBXzFLSE9POFNHanM4R19uOFp3MFA3WUw1YS1maTZPc01KVXFCQ1VmdXR6cFdVek1VWlBTYWFQZjJUa0gzajlwSDlKUzZ2OGVEOENfdHJpeFc2UDZOTXI1b2lISUNSRWdZRURxaURNa0lFSy1ENjVjWXpDWmRZYXNWVFhqY2dVWFRnTjR2czAzeWppN2RiWFpyc0FQdTRHbw?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVlrYTBvNVM3dFc0MmhMaTZIM1BXaWhwYlhxVjZmQUpwZUpCZzE5QkV5ZHY0bkhkZmR2MGthYW90QVdvSC1rT0lVNHA2ekVQNzFVNXY1QUtCanJ0dTZoY0tGM2hMMF9OMXd4cGVGZXVHdFNpeWN2RXo2akRBZ0M4RE1xQk8wOWVaV1kzTDZ0djBuQmRGcjhMb3hn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1645,
     "propuesta": "2026-12-29T13:03:19.120486+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-29T13:03:19.120507+00:00"
+    "aprobada": "2026-12-29T13:03:19.120507+00:00",
+    "instagram_id": "18153935581572337",
+    "publicada": "2026-12-30T11:48:33.677361+00:00",
+    "facebook_id": "1715420833559997"
   },
   "427ee64d58": {
     "publicable": true,
