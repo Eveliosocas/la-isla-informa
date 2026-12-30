@@ -8616,7 +8616,7 @@
     "imagen": "publicaciones/2026-12-30/0be38f4a46.png",
     "historia": "publicaciones/2026-12-30/0be38f4a46-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/manuel-dominguez-vicepresidente-gobierno-canario-deseo-esperanza-20261230091939-nt.html",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUJUVm56WXlQN3ZhTDNUUGdZMXlOenc5WlJ2ZDhEa3hRRF9Qa0N0NGxPYXJqVDVESWgySDJfUm5EMlhjaWZKcXNBZm05bkRqWk9JT1IxT19ISV9iRy1kUE5GVkh1dm15dDJMbi1sdFMzV0U0RkFRLTFpakU1a1pJUXd4TUFnOUdlRTQxRENGb3M1ZzdqdDk2dnBOSTlqUkVlXzdscnJPUlNMMFM2ZUtJY0E1clprZGdYYXRHN3JR0gHDAUFVX3lxTE0xU0tfb0pOeVJjNERYUmlrVzJrMXZldXdnR1pCblpCV0ExbXZZb1R2X2JhUlZMMmVIUmxHNW1WMXhXeEp2ZmpPUUNqYTctWVprZHdXQ1RIaU5yZXlnVHA0TGlSbzN3Q1dScDhFb2JJaTB2QlZRSEw0Q08xWnJXUWVDRkFxLW5wZl95dm9UdGtrenRoWkhEcDJkcnI3WE5IX3pHcmkwSG1pdzNSRW5oVVV2NVpldFZTVHZmci1wUUt2bThhNA?oc=5",
@@ -8645,12 +8645,15 @@
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWnVQakZUNklqa1F6WlV6NEtTM0FSRjZ3V1l2Y0RkU1NFSFNzbFZaaHMxS3YtZVNWZGRTd2JyQ25jZXc2S0ZPZml2eWRKZ3E4UkZIU1BNVW8xYVJnX1hXN1IzcE1EbHRuZ2xxelJMOUczUmc4aHR5Y2E4dUVHei1rMFdjaEpIeWtwdUVQa1R6V2FsSlJOb1htNDNBZzlOOWhlWXBoY05XR210UXd1S0t5b1ZvemhhUWRHOHFuVGpWTXI4QUVXb0FiVUtHY0RqcjVMMnfSAdcBQVVfeXFMT2VmNmJrQmZGR1JUYV9YTXExZnBENGl1aGxjd3I2N1BSb2ppWGRheTZWeHUzci1mZXptNTczTkRndXBSel9hclhndk1YeDI5anhSMDBpY0dtLXh0aTZVVkMxd3JtUjB6VXg1T0p2aVgtQUwzNHBBQVFYRmQ3RlRwalllLWY4cnpZaVJSU0pkVnItaGRDVk5wQUxQQ0JXX0FOQUJldTdOWHZBVzA1eDgtZVlDM0hUSEJRMC10Z1ExZGZabk44ZGhsMHdMN0Y3T0NlUi1OLTFQdGM?oc=5",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTF9sWHFMdjBNd1J3clgwYjQ0b1lpZmU0aXVYUkxObDMyTnhUdHRvYzQxTWF3YnlESVZTR2lXUjZ1SE9mVkZsMEdkZEpvWVJtM1NJR2IwT2MzNUZBdno2MXlIenAxeVhfc2xYZzFIR0JIY3QxOWhxN3h5cGl3TTlLZGw0WQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1700,
     "propuesta": "2026-12-30T13:02:59.554108+00:00",
     "puntuacion": 59.0,
-    "aprobada": "2026-12-30T13:02:59.554127+00:00"
+    "aprobada": "2026-12-30T13:02:59.554127+00:00",
+    "publicada": "2026-12-30T13:11:22.633897+00:00",
+    "instagram_id": "18037753430919789",
+    "facebook_id": "122114242257575456"
   },
   "d6daa05f7a": {
     "publicable": true,
