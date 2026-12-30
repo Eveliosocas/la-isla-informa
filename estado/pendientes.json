@@ -8414,7 +8414,7 @@
     "imagen": "publicaciones/2026-12-30/305fb09041.png",
     "historia": "publicaciones/2026-12-30/305fb09041-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/oliva-valida-presupuesto-millones-euros-2027-20261230071100-nt.html",
       "https://www.eldiario.es/canariasahora/fuerteventuraahora/pleno-cabildo-fuerteventura-aprueba-presupuesto-2027-191-4-millones-euros_1_13763919.html",
@@ -8429,12 +8429,15 @@
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTJaRnUwMFZRTFBFc3VrN3JiMXVXS05VTEIyaVRKRVlqRjM5MTFacWYwbjQzamxoTmVXd0tkZUQ0RmZhRXowb0FvV0hvQjJPbTBYc1MtSnRZOGkzODh6a0k3UUVhcFg3ZkRxTlcxZmRGQ2pzamhzaG1Wd2xIX1lkdHVn?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVDdna1p3c3J6d2xzdnk1dlhTZ0ZqVllNalpyU2RhOEVSWEhTOVh6REVWODZ5MnhiT0J3c3pHVWIxRUcyNUtGYk9UTWtGYnRkSGp0RTFodF9kUGoxdDZyRG55cjVZR2FYelZ3NW9HWFB4LVJRem1BbWRaeUpPd3Z1QmRiZExZY0I0M01TcFE0U0lGRUdPem5SNm9sQ0ZSUmtKQU9FSThwOWlzWncyNGt1aDlVWm1nNXJjRmc3WExfWWRJcWFfcm15cw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1689,
     "propuesta": "2026-12-30T11:03:36.852985+00:00",
     "puntuacion": 41.0,
-    "aprobada": "2026-12-30T11:03:36.853007+00:00"
+    "aprobada": "2026-12-30T11:03:36.853007+00:00",
+    "instagram_id": "18111293081371542",
+    "publicada": "2026-12-30T14:28:50.124327+00:00",
+    "facebook_id": "1739060634319262"
   },
   "e19db25dcc": {
     "publicable": true,
