@@ -7572,7 +7572,7 @@
     "imagen": "publicaciones/2026-12-30/6532192c0b.png",
     "historia": "publicaciones/2026-12-30/6532192c0b-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/politica/vivienda-migraciones-generaciones-futuras-centran-agenda-2027-20261229170457-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/irlab-situa-la-innovacion-en-vivienda-las-migraciones-y-las-generaciones-futuras-entre-sus-prioridades-para-2027/",
@@ -7583,12 +7583,15 @@
       "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmNVb0xPT2xrVmZEdTRmRy1mNG4wX2hXWFFSa1B5ZWs5blRONG1NbmJIVzQteGRmRjM0SW9LU1VUcjF2RElYQWV2ektTeWtPX21ma2p5RXk5elNuamZtdFUyNDdMR3lORld5NFgwdkJzUlNBWEFkM1NWc0NMWGRoY2ZFZVVBZnhvNmZTNW5lWXgyTFlmWTEyTE5pV19ZOFF0UmpIV3U3TVdnRnRGYU4za0pEOVhGazI5YXhCeEJpYk5RdFhkcG5XN3hLeUZxZGN1S1dxRlhmWGpYRE9ILUpqbg?oc=5",
       "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYzhOY2c4ZmdSNTR1LVFhTjFGSDd0NXM5N1g2c3ZQZkR0UjJtOTVoNS1qY3pxRnBIZWpob1RtVmtoZEdnVUhGRkFrc0JBUDZOdmNqNi13eHF4MnJncTFsYl93ZEZrUW1lcTVDbk1SMzhHSXdmclpBUXpJQ0FGenB6YzdOblRsSXBpbUc0ZjBmcTFabFhYckNwTnRrZGNEcmFGbmc5bEY0cEpGTmVWUXZCbjUzRk5hZExlcEVTc2lkWXV3Ukc3R3JRcnd6Q0ttWkFYdGJjZU5PRUM3dWZDRTVB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1673,
     "propuesta": "2026-12-30T07:03:18.545289+00:00",
     "puntuacion": 32.0,
-    "aprobada": "2026-12-30T07:03:18.545313+00:00"
+    "aprobada": "2026-12-30T07:03:18.545313+00:00",
+    "publicada": "2026-12-30T17:22:51.125530+00:00",
+    "instagram_id": "18000863727114073",
+    "facebook_id": "122114349525575456"
   },
   "9d60261477": {
     "publicable": true,
