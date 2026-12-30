@@ -7584,7 +7584,7 @@
     "imagen": "publicaciones/2026-12-30/f4c46ff331.png",
     "historia": "publicaciones/2026-12-30/f4c46ff331-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/los-pacientes-pediatricos-del-hospital-universitario-de-la-palma-reciben-la-visita-de-juguetes-con-corazon/",
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMEUzczNtelZhV0Z3STdPTGp0bVY2OG5WcDJWU3ZXMmpzTTJ6andCMzAzYmQ0OThKcHhqY0RFRWtmTEpKMnNfZ25jUHdDZzVnV0pONWh6R0pYSThFSHlsNXRDaVVMNnFtQ0tteU8zbEp0dHUtcFhJdWJtTVVFU3p4V2w2bXdmbzA4ZGxnU0hvVTJCd1NsUVJhWm5TUzhWRGZudkstYmpxQWVlbUhiQVI1MnVhc2dHZEJPTWg1TGREalBLMldsSWgxMkpiR2M5Q0lhdUliM1JGOXY0UQ?oc=5",
@@ -7592,12 +7592,15 @@
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3d0TFg0TUJETS1pUFlvQ3hFMVluVlJRMlM2V0FYT216UlMxSXlHSTF5Ujl2eDE2ZUFvWXVwWDZJOHpLUXhSb3czb2x4YTZvSEU5LTAyclY1OXBDaWZDQmF4VTRhNTZndVRyTHRBZ0lKd1ROZjZVTmVxNm9mWjAzM3plU1V0VWJsTHNTME0xQ3ppWm1Ud0RSSXZYdGFXWHdTN09IWlZmTFVDcE5aXy1waF8tbzktMHFfMk5XVHZkcw?oc=5",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3V2VE5OOHV4SzUxZjhfWGVUdFltUWVXQWoxZVZoYjFpdVdwcUQ0R25VTVNNVjlfTERpaGpIVld3OFBjY01zc2JkNXZZel9GOEdUTVN4NGwzVVhkNDM1WWowbnlQWm9vSS1peWVXU3p3YTlFbHFwb3dWOU1aeWJUa09MajNSdTBySm5zdlpqN1lzS3NUYWl4S3UzR0JaNV9ySGVfaVI0dFFaZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1676,
     "propuesta": "2026-12-30T07:03:21.151743+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-30T07:03:21.151766+00:00"
+    "aprobada": "2026-12-30T07:03:21.151766+00:00",
+    "instagram_id": "18237940132329928",
+    "publicada": "2026-12-30T18:29:28.506367+00:00",
+    "facebook_id": "4656222897948532"
   },
   "059184db53": {
     "publicable": true,
