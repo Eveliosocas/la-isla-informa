@@ -7712,7 +7712,7 @@
     "imagen": "publicaciones/2026-12-29/af0825396e.png",
     "historia": "publicaciones/2026-12-29/af0825396e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/ciencia_y_medio_ambiente/ign-registra-enjambre-sismico-terremotos-gran-canaria-tenerife_1_13763043.html",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE9reGJ4Uy1nbmZmeXZEd0hfVHNTOXI3c3pRUi1wU1FNMjJaem9Xdk5IdnVrclpDWTh2YWNkWVhiRk5aV1NnekZDWmcydTRmakR5ZXVPdnlCQlpYdFpoTE1PV0xEbEZaY2E2enlHWDYxLWJEZGZCdGowaw?oc=5",
@@ -7724,12 +7724,15 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVBCMzVhSUNDQ180MWoxOHFTV1pfVXBGVXhXTzh2OHBQQmhjZkdNUDRkSjhjREFNYzA4YzltMXpCM3BDUUxQemNSd1lwY0U5NnQxRV9ZRXhOY3dQeWV6RDFwVXZHbV92V09xbUxJRTJoTVZwdDlGYjNtUWtpLU42YkV1ME1zeHhnamtrQ3hzM0pVOFZZSGZtYXN2QVR1RzA2ek5LZTVKMGRBTHZacmR2d05iRU5feXN0Q0pmUVJ3LW10d08ycXBLeXBJZVpsd3lVdEQw0gHYAUFVX3lxTFBDbWhibGZfbVB1TE9pOHRvN00zczZ6b3kwTDVZNXpWZ2hZbm5uckFiNkkxN2tlU0RvYjBpNGlEWEJDZ2JaU0ZfYm56NmhCTnM5dzJQbDZYRjBKVWR1X1FFTnlKOTY2c2dQNFdjSnRtSEEta2FSc21JaVpnOHV2eHpYaXJybmFIY2UtNk9TaUpZU3hhenY5OElUblE1ZjBERGNSaTFZdWltRFc3MndEdVd5bERHcDBhd05NTnp1cFlFUUMyVnFPazdDczhOd0dTck5OUVRwY1d4VA?oc=5",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE9reGJ4Uy1nbmZmeXZEd0hfVHNTOXI3c3pRUi1wU1FNMjJaem9Xdk5IdnVrclpDWTh2YWNkWVhiRk5aV1NnekZDWmcydTRmakR5ZXVPdnlCQlpYdFpoTE1PV0xEbEZaY2E2enlHWDYxLWJEZGZCdGowaw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1665,
     "propuesta": "2026-12-29T17:02:11.860082+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-29T17:02:11.860107+00:00"
+    "aprobada": "2026-12-29T17:02:11.860107+00:00",
+    "instagram_id": "18133900861858117",
+    "publicada": "2026-12-30T16:51:42.949600+00:00",
+    "facebook_id": "1476822560774810"
   },
   "b7c265f49a": {
     "publicable": true,
