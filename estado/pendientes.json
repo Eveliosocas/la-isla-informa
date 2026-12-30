@@ -7786,19 +7786,22 @@
     "imagen": "publicaciones/2026-12-29/edc1ae898c.png",
     "historia": "publicaciones/2026-12-29/edc1ae898c-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-hospital-molina-orosa-contara-con-una-segunda-resonancia-magnetica-antes-del-proximo-verano/",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGliaVRKZW5tTFZLSmlGQzlTU0d6ZlhVUjIyWlpsNXRUdnhLMHdEZXNidm9rOHcwbXNZNkZFMThIREJCZ3VtYklrbHg0OHhrRGF1WmczMm1nT2RDSTRYdHdaNlBMcUpFajMwWWMyTjJjNmhldWpSWWVnY25QSm1xajF4M2RXdGtKVGkxelFlaVhGWFVZcTYxZ1ZvQmtSdHBGSVHSAacBQVVfeXFMTUhMYWRQWWJUd25PdTd0Sy1JWjFQRFVZRFlqaFB5aEtKVmlaUWJFR0VGY2FsbTNXclVncW13dkxQOVJWT1hSSnZxa0xJZXFyNkZOUVJtQnBHNmlQLUNQQThmdkJ2a1VubElmVGlPTzVRb1NVN3g2SWJhZ0xnSXdIdy0zS1FTV0JOZi11X1M3VFM3SmtKMWFFemMxdGtrdll0Tm1QWGxTNHc?oc=5",
       "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVcHg2eVhQUjllQmpvRFZTcmduVHdzeGdDaGNfRW9yOFRGem1XSlRJVG92TU4tb19UMGtJa2tDajVobExoanRqb1QyTjBvMlNBTzlNUkVDdGM1TVdCdkFiSVpxUWJrZzhOSjNiYndDRDE?oc=5",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnBiYTU0LTdTRUh2LUh5UnhEaTdSbUFHV1plUTJOYllPcXg1Vk1USXhpVi04ZlFtN3BybFN0aXNDdDZ2VjJpbnZQUldHV2FLa3BmRlB5OFFmN214UWZoSTVNNkdZdmFHeTVqRHlpdlE5RkVoaF9IdUtMa1g1QjZucEI3QktjUzItaURCOFA4em5HVk9yN3Rwam1tcDMzdVYxRWZ5V2JFNGJCaG1Gd1lzdV9BZTFyZzNtS3Z6dkh4d1oyRmc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1639,
     "propuesta": "2026-12-29T11:02:42.212008+00:00",
     "puntuacion": 23.0,
-    "aprobada": "2026-12-29T11:02:42.212029+00:00"
+    "aprobada": "2026-12-29T11:02:42.212029+00:00",
+    "instagram_id": "18021144774001738",
+    "publicada": "2026-12-30T10:01:14.927290+00:00",
+    "facebook_id": "1570130888268432"
   },
   "d84b543b42": {
     "publicable": true,
