@@ -7671,7 +7671,7 @@
     "imagen": "publicaciones/2026-12-29/ad2c864c9f.png",
     "historia": "publicaciones/2026-12-29/ad2c864c9f-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/una-mujer-herida-grave-en-un-accidente-de-trafico-en-lanzarote/",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczVQVjhUeGpFOTJIOVZTVnhJUFBGbWtLeV91cDh4QVV1S2gwa3diZnFCaG5WWndpOW5tLVNvQmdMTFNHRC1qV1JIYVJLbGR1VThYdkFzOEo4TDNjdUdqUXpYWkljaWdiSE9aWmhHUzA4TzRLdXEzbktiaVFyb2FHM3BMeW1zbEdUMFZSUmJyaUZPLVM3TG5XRHNkZ09RMFU?oc=5",
@@ -7682,12 +7682,15 @@
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEItTmlCUHBnZWtkdTB2dF9lWXAxTFBjSHVKeDF4SWJreHV4WTh3b3hEa2JmdEk2Y2tRZjB1YnJXeHdlS21XZjd0dWwwWEU4V1d5dG5XRzloLXRoUlZLVm5wdWNiRGh0OGI2X0hKUWNHUnZmcGNGNFR2dDRVU0hPNEptOVJHSl9WWmhJOEg2cThfVlN0TC1Yei05WmxDSTZSQ09OTjVOQUhjSG8?oc=5",
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcW9XdjI4dlFDVGlXajQxbVhSUFMzbjQ1Sjg1amhkRnhXVUhrWUc5eC1yT0toT3psbTNZck1LT3BLQ04tZUwwLWtFdTc0RU9SRG9NVU1uTFhyZXphVWd1ZkFmaHRsNE0xT3Fqa1hoUUJYTUZwUFh2ZDN2Ni1Cd0tPbHR5cFZCXy1DMF9ILXl3YXBaSUhBVlByRnZsaEQ0eng5c2tOMFdZX3dzSFE4RnJyWF9NUnhZV0JXN1pXalU5N1NUakw2WlN4eA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1664,
     "propuesta": "2026-12-29T17:02:11.021210+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-29T17:02:11.021234+00:00"
+    "aprobada": "2026-12-29T17:02:11.021234+00:00",
+    "instagram_id": "17962002819347957",
+    "publicada": "2026-12-30T16:22:17.146360+00:00",
+    "facebook_id": "2051861022156370"
   },
   "af0825396e": {
     "publicable": true,
