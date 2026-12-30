@@ -7746,7 +7746,7 @@
     "imagen": "publicaciones/2026-12-29/e61227072d.png",
     "historia": "publicaciones/2026-12-29/e61227072d-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/tenerifeahora/cabildo-tenerife-vuelve-rechazar-ayuda-250-000-euros-refugio-animales-adepac_1_13762164.html",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NdFJBOTVrckEwbGhRZXdHNmNHajRnWkMzTXhSbmh4dlMxVmd1bXA3MF8wYlN2eW5UVlNEMjdnbTJjOEl2ZFBLTlB2S29GU18zczNrZjNNSmlFSmYzdkU1b3BZSnhmam9GXzhfMjhSb3BqOTVFVEE?oc=5",
@@ -7754,12 +7754,15 @@
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb2pleEpHZ19fekM0a1RkakRyUlNKTTM1Y29mcDdoaWVBak5JaTZLS3Vad2FMU1BGaVh2RVFsd1dsbnpDalR6ZFRzdVdoNWNFOE5WNjE2S0FSWjRiazFLODZvZ1Z6emtfSWtCcFdMdXJBUTBLXzNueWdfeGszN1Jhc3dTOW5DblF5aUNJeXVCMS1CVTdDTmliejZUbTQ1aEVsRFZsdUllRlN2V0VGdVdGc3p6S1pIRmxMUHIyampnS1RWQXJTZ0IwLWwzRXYtWU9h?oc=5",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlRuSUdtdFc1MGt3YVd6NGkySGJ0RlgwdVFOYWRlVVVxdi1WM0JRUGpmY0dBZlJKdnRzS2VSc01CU1I3UzJqXzZ5amdxQ3d4ZzgtVTVocUVqaGUyOEhIRW9uaWJzeEhyeGhZbVJKNlU1eDgzaE1HYXAyM1lKSGk5R2R0X0hpWkJ1WXVTejI2YzRCT3puaUd0dHVNeUFaZWhIMG1hbC1hSDRvWGdKR0h3M2syaFdCMF9tNzZhZ01zQ09DRGJqSDkydFF6XzlERWNNdXZQUnFwQmRWU3h30gHiAUFVX3lxTE1tdVV1dEhXcXJKT3haZGVxdGNIR3ZUeUdpUkdJNUhyLTBrcC10UGJXMDY3Nk5mWkMwcm1wTTVrQXQ2OTNaeE5sSU5CLU5Jak1YbzNwOEQ0YlBvM3d3QS00LVVTUTJnZzR1b1lQNXJ5N3hZWkk3NFE3b1Bub0NDemR2WWczVHA5VzhvRzg1QWZsVVZuUDN6UVlZUWsxbW9wbXZfU0Z0TVM2UlAxQjdFUzlpWHZhMVBlVThtY0xrQ21kWTlzVkZkR2VldHhsVlM3ZkFRa2pLM01Zd3F2bXVhMVgyN1E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1638,
     "propuesta": "2026-12-29T11:02:40.875462+00:00",
     "puntuacion": 23.5,
-    "aprobada": "2026-12-29T11:02:40.875481+00:00"
+    "aprobada": "2026-12-29T11:02:40.875481+00:00",
+    "instagram_id": "18115242338215622",
+    "publicada": "2026-12-30T09:34:48.760529+00:00",
+    "facebook_id": "2384917822352945"
   },
   "edc1ae898c": {
     "publicable": true,
