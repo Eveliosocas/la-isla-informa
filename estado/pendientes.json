@@ -8183,7 +8183,7 @@
     "imagen": "publicaciones/2026-12-29/1382a2e1e4.png",
     "historia": "publicaciones/2026-12-29/1382a2e1e4-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/fundacion-caixa-alcanzara-2027-millones-destinados-accion-20261229132624-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/la-fundacion-la-caixa-ha-aumentado-a-19-millones-de-euros-su-presupuesto-para-accion-social-en-canarias/",
@@ -8196,12 +8196,15 @@
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSHExcG13NzRIZm1fSjBucm5fUllyNzgtUjVwX2lvekhzbW5zcWlCaldkNlEwdlEwQk1MUWVjR3lUTG9YdFBxZmJxMGRFTXZkMVU4RTNnWlFMQjExeEhzbE9pUHEwaEs0bkFrbGhEaU5ES3JnYXJXM21ZbmdQc1lrcENDeWNsSkRrd1F3ZTVQUVRZc1p6Z0drbEN2RThmd2ZhSFRjWVFudEE4MnVJMDFZYWlqanJHSWR2ZTRibFhXN0kzTzZMUHAxdENPdFd1b3VHcHctbmtmTQ?oc=5",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFpSWV9oN2tIOERIaG5waXhUM1pLZnRDcVJNTGhtOVV4YVFZSFo3bWo3MHpOcWpielZVelMydkwycFViVVZrckFNVW5udkFOMHk1SFRQWDVtNDZHb213a01tMEExcmdSMEJZckZfMmVQUGk2YThMYjkwN216T29LTHprUVZYLXVsbjhoVzFIeHl2WXZGdkgyZUdLR2JoT3ZRT3NJRUhaVQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1655,
     "propuesta": "2026-12-29T15:03:45.427540+00:00",
     "puntuacion": 34.0,
-    "aprobada": "2026-12-29T15:03:45.427560+00:00"
+    "aprobada": "2026-12-29T15:03:45.427560+00:00",
+    "instagram_id": "18121726349019728",
+    "publicada": "2026-12-30T08:32:10.976944+00:00",
+    "facebook_id": "1531877632201865"
   },
   "e77d3d18f0": {
     "publicable": true,
