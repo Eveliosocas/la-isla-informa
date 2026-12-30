@@ -7681,7 +7681,7 @@
     "imagen": "publicaciones/2026-12-29/6326d741ef.png",
     "historia": "publicaciones/2026-12-29/6326d741ef-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/aemet-preve-lluvias-en-canarias/",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXNLcTJUMzhiSDNoUGNYV3NidzZmaGw2ZUtJU0d0Q3VXTnB5cnZVQmlJeFBQODlOMVNCeW5JdmpYX2s4T2tVOGJ1cG1RaGtVbHpUcFVtTmp1T3Ezc2kyVGlpeVF2Q0IzMGZieW01cU8yMVhxMFNtRElKRWxtdFpPYjFXRdIBiAFBVV95cUxNSURWMVcwclFycWgtRk1ldTE1XzNpaUVTS0t6M044U0hyVDBESURvcTJkekc0NTdoUG1PYl9ObTVidHJFTnFzbXBzVXp2U3BJYkFFZjk4dkNWN2ZzWDVwMkp5NHR4eEtyYzI4NzB5VzU2dGZGNXh3dFUxVU8zck9NTFhtOWJyXzM2?oc=5",
@@ -7689,12 +7689,15 @@
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTFg4UmFZUXR4NXlvblZTa01KdjVvbk9DQVZ0OHZNVFZraE9ZZGowZE1LNEtIak9iQVd3ZEp0Q3kwR25Rai03cm45Ym5MSUJIV3BkN19jZ3UwZ1RiczcwX2pCZXk2bG8zbDVWVkpFbzJOUW9tOWlabFpwOXlVaTJleXgzUjNsRjZkWnY0Rnl0ZEIxenIyQUhiVkEzTXUxQzFJV3oxeG5xN3NuYkx3WERTbWhEWjRQTVVYaHZBT1R4c0ttc3RCMGk0RDM4MXJQRDk1LThDUnZ0N2N1MjVJSjN3cVA3QQ?oc=5",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXNLcTJUMzhiSDNoUGNYV3NidzZmaGw2ZUtJU0d0Q3VXTnB5cnZVQmlJeFBQODlOMVNCeW5JdmpYX2s4T2tVOGJ1cG1RaGtVbHpUcFVtTmp1T3Ezc2kyVGlpeVF2Q0IzMGZieW01cU8yMVhxMFNtRElKRWxtdFpPYjFXRdIBiAFBVV95cUxNSURWMVcwclFycWgtRk1ldTE1XzNpaUVTS0t6M044U0hyVDBESURvcTJkekc0NTdoUG1PYl9ObTVidHJFTnFzbXBzVXp2U3BJYkFFZjk4dkNWN2ZzWDVwMkp5NHR4eEtyYzI4NzB5VzU2dGZGNXh3dFUxVU8zck9NTFhtOWJyXzM2?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1647,
     "propuesta": "2026-12-29T13:03:21.015752+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-29T13:03:21.015773+00:00"
+    "aprobada": "2026-12-29T13:03:21.015773+00:00",
+    "instagram_id": "18007732130796871",
+    "publicada": "2026-12-30T12:29:04.554415+00:00",
+    "facebook_id": "1490365456495876"
   },
   "c5dbe0930f": {
     "publicable": true,
