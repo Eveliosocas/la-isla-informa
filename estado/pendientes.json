@@ -1,45 +1,4 @@
 {
-  "8b52c0a7de": {
-    "publicable": true,
-    "motivo": "Es una noticia institucional de interés general sobre inversión pública en Tenerife, respaldada por varios medios que coinciden en los datos principales.",
-    "tipo": "noticia",
-    "titular": "Tenerife invertirá 11,4 millones en nueve infraestructuras turísticas",
-    "resumen": "El Cabildo de Tenerife aprobó este miércoles un convenio con el Gobierno de Canarias para invertir 11,4 millones de euros en nueve actuaciones de infraestructura turística en la isla.",
-    "isla": "Tenerife",
-    "fuente_principal": "Canarias Ahora",
-    "texto_publicacion": "El Consejo de Gobierno del Cabildo de Tenerife aprobó este miércoles el convenio de colaboración con el Gobierno de Canarias que permitirá a la corporación insular recibir una subvención directa de 5.722.665 euros. Con ese dinero se ejecutarán nueve actuaciones de infraestructura turística, con una inversión global de 11.445.330 euros. Las intervenciones se desarrollarán en Candelaria, El Sauzal, Fasnia, Adeje, San Miguel de Abona, Guía de Isora y Puerto de la Cruz, y según El Digital Sur se extenderán hasta 2029.\n\nFuente: Canarias Ahora, elDiario.es, Europa Press, Diario de Tenerife, El Digital Sur, Canarias en Pleno",
-    "hashtags": [
-      "NoticiasCanarias",
-      "Tenerife",
-      "Canarias",
-      "Turismo",
-      "LaIslaInforma"
-    ],
-    "imagen": "publicaciones/2026-12-23/8b52c0a7de.png",
-    "historia": "publicaciones/2026-12-23/8b52c0a7de-historia.png",
-    "reel": null,
-    "formato": "historia",
-    "enlaces": [
-      "https://www.eldiario.es/canariasahora/tenerifeahora/politica/cabildo-tenerife-gobierno-canario-convenio-invertir-infraestructuras-turisticas_1_13756843.html",
-      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQamxrY3pvQVJ3SFhMakJwWVA2SFVvMGxsTk0tS1o3SzZyWE9qdUJiY094SV94bnhoRUVhU2tyeFBkajM2a3dEdmo5MnQxaTJINko3WFVGcXF0YzRCLXFfZzNLOFpyRnQycDhwS0JNMmlGUWJHYk95VlpjdWpJZTlFNklDSmVEWnFLOVlzRjUyTC1aT2pVdXc5Y3AtQTlQdlJ4MWNKUnZMQTIzZzhKTTRLNFdZRFgzaHdsbUJ5R1NBTV9LRVBvRldfSzBKZ2lBYXlKU0IwY2s1WklYY3M?oc=5",
-      "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRzhuZjIyaGFXV1NFV1FzWkxQVlBfN1RlQUZrX0pTallXcVlFaE5tclc5b1FXLUZOVzhkYnN0Z2h2WG9GbW1sZUxuUDlWUm9OQ0ZtOF8xSmxpWml5ZUt6aVZja1ZBR3BxNFlOQ3h1UmhjTzcyVUR1azhKTHFSOEZoWmFIOTdfZU9XcEM2NTJQa0tzMmFiVDg3Z1I5SnFaYU40R3VvMWlPaExJekt0dDkyZGtXZW94WGFkMzNEemdqeFE2UzI1bVl3aERnbEpMWmhFa0hRQW1uaTlnb1M1cEtoeGhBd1Q0a0VMTkU1NNIB8gFBVV95cUxNRmNOekhlUjhISHl1U2FTQ0pSdDZ2Tm9lS2xPSGF2cXI2cEhhODZLOGZvMkpuY2t2cGtYamtraEFndmhQbXlwOWl6bWItSFZYZTNRYnVGTzF5aXFrcGVIM1F3ZTg3TGt0VUlQckVKUDV1aC1qQ1llcUdlUjBYSnFjbEdSVkk3OGlxWl8zamo4SXJGWU1rcWhYZE40MEJndXFSMFNYZ2h3Nmt4T0pXSmFOQ1NtRWlyazFSRGdOUGx2ckJBWGQ3RVJqU0NSOE5yWXlycjJzVFBIWVFaSTY2RFU4aGZjMEZxRlJJbjFlT3RZWHlBQQ?oc=5",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzhLNDNEa3lPS2t6cmhpeWpxVVdiNURxNGREcW5IRzlTM3hvSmF1Q3NTck1pV0x4Y2Y5T3EwbHBUYzUzUnJqbHNRLXRRY2c3RzRWOXRhMlhNR0E4eGJSTHE0a0V4Nk15dGlMSDJjWTUzcWxUSG1oN1g5cF85cGo0NkpLaGlfMmxLczJPY1M2ZGpQR0NFaU9aVWNYTmIxOVhDSW5KWGRyZXU?oc=5",
-      "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaVlUY2NNd1JvMUUtOGY2Z0J6SDlmTTRxSlFSWEhOYjYtRW41TzB5eDdRSnNLLXFRbFFLUkEtUUIydFRjYzFoY0dYRC1tNWxCTTNORUdBVWxQZlJkZFdkc1F4WTNVaDU5SlU3aVJlY1oyb0ptMWtKOWFRTzZ3dHhsclJ5U2dhbWRxWWJROXkzVjBvNF90cjVMc2l3eGh6QlBuaG8zM05jZlJVZ3BlbzViSDNYUzBTb0p5MjZSdEVzd1g3ekNpWFVqSjVpMk42Zm9mUEJST1Vvak1XeUlYclF1UDBVcXlzcHE3ZGlsamZlRkhVWkVITDRkMi1FdnI2Sk0?oc=5",
-      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQamxrY3pvQVJ3SFhMakJwWVA2SFVvMGxsTk0tS1o3SzZyWE9qdUJiY094SV94bnhoRUVhU2tyeFBkajM2a3dEdmo5MnQxaTJINko3WFVGcXF0YzRCLXFfZzNLOFpyRnQycDhwS0JNMmlGUWJHYk95VlpjdWpJZTlFNklDSmVEWnFLOVlzRjUyTC1aT2pVdXc5Y3AtQTlQdlJ4MWNKUnZMQTIzZzhKTTRLNFdZRFgzaHdsbUJ5R1NBTV9LRVBvRldfSzBKZ2lBYXlKU0IwY2s1WklYY3M?oc=5",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmplVEh1MTBtdl9ta09USmlqVnRqZVlMQ3BoUko0WlF4QVc4eUVHLWNIMGpMd3BtUzNXUUlxQ0cyVXhhUFRrQVRzWDM1RUxhSDRwbmRBY1VtZjdVS3NPTFdDTkYtR2ZfMDZMODFhZ1hhT1FObFFkUGdHdTdGcmhSWEktMmJLMUU5?oc=5",
-      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQamxrY3pvQVJ3SFhMakJwWVA2SFVvMGxsTk0tS1o3SzZyWE9qdUJiY094SV94bnhoRUVhU2tyeFBkajM2a3dEdmo5MnQxaTJINko3WFVGcXF0YzRCLXFfZzNLOFpyRnQycDhwS0JNMmlGUWJHYk95VlpjdWpJZTlFNklDSmVEWnFLOVlzRjUyTC1aT2pVdXc5Y3AtQTlQdlJ4MWNKUnZMQTIzZzhKTTRLNFdZRFgzaHdsbUJ5R1NBTV9LRVBvRldfSzBKZ2lBYXlKU0IwY2s1WklYY3M?oc=5",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzhLNDNEa3lPS2t6cmhpeWpxVVdiNURxNGREcW5IRzlTM3hvSmF1Q3NTck1pV0x4Y2Y5T3EwbHBUYzUzUnJqbHNRLXRRY2c3RzRWOXRhMlhNR0E4eGJSTHE0a0V4Nk15dGlMSDJjWTUzcWxUSG1oN1g5cF85cGo0NkpLaGlfMmxLczJPY1M2ZGpQR0NFaU9aVWNYTmIxOVhDSW5KWGRyZXU?oc=5"
-    ],
-    "estado": "publicada",
-    "automatica": false,
-    "telegram_mensaje": 1286,
-    "propuesta": "2026-12-23T17:03:31.569382+00:00",
-    "puntuacion": 28.5,
-    "aprobada": "2026-12-23T17:03:31.569406+00:00",
-    "instagram_id": "17900454141504619",
-    "publicada": "2026-12-24T16:49:40.408725+00:00",
-    "facebook_id": "1567549095226542"
-  },
   "aemete0a3262d": {
     "publicable": true,
     "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
