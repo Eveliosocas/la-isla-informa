@@ -8680,7 +8680,7 @@
     "imagen": "publicaciones/2026-12-30/d6daa05f7a.png",
     "historia": "publicaciones/2026-12-30/d6daa05f7a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/servicio-canario-salud-envia-4-7-millones-sms-recordar-citas-hospitalarias_1_13766248.html",
       "https://www3.gobiernodecanarias.org/noticias/el-scs-envia-mas-de-47-millones-de-avisos-por-sms-para-recordar-las-citas-de-atencion-hospitalaria/",
@@ -8695,12 +8695,15 @@
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMXZKcGVZaG9QM09iQ1F5U3JRb2Y2N2VwNUNrcHVnWmZoSGIyRmRraU5qVzNnSmZZak05NEFoekhRUnZLUFB3YUdnNDMwS2MybFo1c3BTWUZaQk5oMDNMOUxRTHVBLWNmdkt2T3ZOQXBHWm80TnQ4bFl4OUM2ZmpFSDdIUWRXTmkxZ3JMdmtfR210Zm5uNDF4YVBiR003XzRYUUx6U3hpZWJ2aWFlZENNQXc5ejNRY1dDUmc?oc=5",
       "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDTjNPekQ2aFFpWVBybjJyekpTcU13UDVxUkRkaURSUE9lbkhTUmNHYWhYV3Vqb3JzLVdwbElzbmctZEdoYUExR1ZoYllBTFhJbW5GazVIMzVNcWJwdkw1dHYyamRGUXp2bHVFTA?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1701,
     "propuesta": "2026-12-30T13:03:00.593307+00:00",
     "puntuacion": 43.0,
-    "aprobada": "2026-12-30T13:03:00.593327+00:00"
+    "aprobada": "2026-12-30T13:03:00.593327+00:00",
+    "instagram_id": "18114472331339974",
+    "publicada": "2026-12-30T13:56:20.775945+00:00",
+    "facebook_id": "1002277259402494"
   },
   "7759353490": {
     "publicable": true,
