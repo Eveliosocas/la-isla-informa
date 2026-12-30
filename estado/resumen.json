@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-29",
-  "estado": "publicado",
-  "preparado": "2026-12-29T20:00:25.365231+00:00",
-  "portada": "publicaciones/2026-12-29/resumen.png",
+  "fecha": "2026-12-30",
+  "estado": "preparado",
+  "preparado": "2026-12-30T20:00:50.829513+00:00",
+  "portada": "publicaciones/2026-12-30/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-29/2bbf48b379.png",
-    "publicaciones/2026-12-29/3ecb8dd103.png",
-    "publicaciones/2026-12-29/2f58caa137.png",
-    "publicaciones/2026-12-29/47f6abddd3.png",
-    "publicaciones/2026-12-29/dceb1c8cc1.png"
+    "publicaciones/2026-12-30/0be38f4a46.png",
+    "publicaciones/2026-12-30/059184db53.png",
+    "publicaciones/2026-12-30/d6daa05f7a.png",
+    "publicaciones/2026-12-30/305fb09041.png",
+    "publicaciones/2026-12-29/886421c967.png"
   ],
   "titulares": [
     "Dimite Manuel Miranda, consejero de Política Territorial de Canarias",
-    "Fuerteventura aprueba un presupuesto de 191,4 millones para 2027",
-    "Construir vivienda pública cuesta hasta un 45% más que en Gran Canaria",
-    "Más de 2,5 millones para movilidad sostenible en 26 ayuntamientos",
-    "El Cabildo de Tenerife aprueba medidas para garantizar el tranvía"
-  ],
-  "instagram_id": "18517126507098829",
-  "facebook_id": "1390198787520133_122114036217575456"
+    "Remolcan a Arrecife el barco encallado en Playa Honda tras reflotarlo",
+    "El SCS envía más de 4,7 millones de SMS para recordar citas",
+    "El Cabildo de Fuerteventura aprueba un presupuesto de 191,4 millones",
+    "Canarias duplica las resoluciones de discapacidad en un año"
+  ]
 }
