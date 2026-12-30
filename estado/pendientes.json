@@ -7652,7 +7652,7 @@
     "imagen": "publicaciones/2026-12-30/d5b9ee34f3.png",
     "historia": "publicaciones/2026-12-30/d5b9ee34f3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/caixaforum-viera-y-clavijo-referente-cultural/",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkphNm92Q3VIVVdKdHAyaF9ZbUJ3alZJQklPb3BBRHJIUU1NR1Bvd0c0aG16NFlRdmZ5ZHRMcXdwVzliNlJpZkFPTnBRd1ZSUWdsRXQ2T2VvaVQ3Z0JwMlZMZ056YTdQdThXeFJHTWZVdVF3UU9vZDVQSXpvWDVOOFVxOW5sZUtCQW5LWm50azZzTGM1blBxZWlhSnJlUUd3MDNla2dn0gGrAUFVX3lxTE1UT3JVNUJIemJtS1p5MTBYNWtkdDVuLUN4YTFfc1NYVkpvS000bjA5a0p1MmRBLURISkZ0MVg0R0FSVV9aLU9MNEl3OUZXclZrTEFtYmVuMG91TkxzeEtqaFRmQ09jSlZPa3RlcmVKQ0ZHWnNZNlV2a1huclU2T2FOaG9ockNabkx0YWxEeEJmRHVMR0NsUU5idEdrZF9oY2x5NXNicGhaczdTZw?oc=5",
@@ -7663,12 +7663,15 @@
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeDVfOHhRUGxYY1lVcUQxSE9Oc2JZeHpqUHZQS3RCT1V6Tlhwa1FLWUUxZHI1ZHpzRUZJa0hzZ1JWVjUtdm50MjNncmRNNlRpZFRXR0IyYlhHT3ZNajl0Q1NJQU5USy1CQTdaeU1MUE51UWw3UE9iOHF4cXdLZlgxOGhHbl9lSWp4VjRTOHJsdkdJaHNuTnIyckZlUnc0eU5DVFltT0pkRV9CVlBDTWFJQndIbHZlWkE0WXFINUJDOGplb2JwUjd4SXRKWFppaGVER0Vsb1Bhc0JWZnlLdzEwT19PUnV0bmE4c0xIRUV3?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDZNM1p2djA0LXpGWkJ1ZEc0S2M4WjVYWjExcHh3Uzh4eVhOQzdMNE9UMTFndkVTTkdURF80akoyWnhMQnA3ZmpxcUhFR1ZPLWRzemp0bWhKQzVSSGFnNUoxZW5EY25aX2lPWWpFLWpWRllSUUpXUGdwZTI3eHBWMktGTHYxSTc3ZUQtV1NNY2pubGJxZ1UxLUNFOTg2enplS1FyZFNNQVQzVlppSFozVXprUklTdk1lNVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1675,
     "propuesta": "2026-12-30T07:03:20.115830+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-30T07:03:20.115855+00:00"
+    "aprobada": "2026-12-30T07:03:20.115855+00:00",
+    "instagram_id": "17997478476091556",
+    "publicada": "2026-12-30T18:13:04.015607+00:00",
+    "facebook_id": "1887935095856632"
   },
   "f4c46ff331": {
     "publicable": true,
