@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-30",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-30T08:00:48.821441+00:00",
   "portada": "publicaciones/2026-12-30/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "El Cabildo ve viable ampliar la plantilla del tranvía de Tenerife",
     "La San Silvestre de Las Palmas de Gran Canaria suma 10.120 corredores",
     "IRLab prioriza vivienda, migraciones y generaciones futuras en 2027"
-  ]
+  ],
+  "instagram_id": "17997627996069188",
+  "facebook_id": "1390198787520133_122114165421575456"
 }

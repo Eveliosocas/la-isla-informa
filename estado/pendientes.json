@@ -8134,7 +8134,7 @@
     "imagen": "publicaciones/2026-12-29/886421c967.png",
     "historia": "publicaciones/2026-12-29/886421c967-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/canarias-duplica-las-resoluciones-de-discapacidad-en-un-ano-y-reduce-un-6457-la-lista-de-espera-en-la-legislatura/",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ONWRLbTJaejVib2NNbTUyWmlIeHIxVlFZYTJhcThQYzRDVEYyNFV4WTJfZ3B5Smh0QUxuWHpaeGpBV2Q3OW9VamF5d2Z4aXRJb2FieHhrdFFBWkVqSk90eXhTeFN4ZGdrT0NaZ0hjUWpGRVRGY3c?oc=5",
@@ -8151,12 +8151,15 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcUxoT00yOWx1Tm1xcm5Ba2lrc1VHV1d2VC1wTzM2RDZWZ2hxeFBjdTBqM2RFdG9HWEV2cEFTbGQtRmFHTktpVkdYSWc1c25IeTZHSXdaY0VBREp1NnN3MmNZa3B2dklhUDl2OFowNzI5VjEyT0ZhSjdmUUlGR192N3dHb1BsMVkxMVNZeHUtVWZfa1F1ZGstWUxWSmNON21LVkZHbXhINjNaV0lCLTY4OGFVNUhIQXFrY041UV81MVRKYlhqNXNfNXNtazlJS1FvZlptal9rODF4OEJzWmtpRzVFb0FhQQ?oc=5",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmpWLVdYUDVwR1gtbngwV2hNYW5jOXpDZWR3VS0zMUFtNkZsSFJpelVkM3NWYUZ1aTZhM2FrU2V6bWZTdWdDSmdhYmVIOF9mMWZJeFVqenprN0NLQ3ZOSXVCNl9ERl9TQjBKd1oxMWJxYjBSdG5hMldxRThiMDBCXzFXenF1XzRvZV8wSmtrV2FVc0ZSaE1zWmc2RzdfWXBiRGc3NEZtRTc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1654,
     "propuesta": "2026-12-29T15:03:43.790810+00:00",
     "puntuacion": 37.0,
-    "aprobada": "2026-12-29T15:03:43.790831+00:00"
+    "aprobada": "2026-12-29T15:03:43.790831+00:00",
+    "publicada": "2026-12-30T08:03:37.463983+00:00",
+    "instagram_id": "18093970169520850",
+    "facebook_id": "122114165913575456"
   },
   "1382a2e1e4": {
     "publicable": true,
