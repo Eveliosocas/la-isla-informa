@@ -7860,7 +7860,7 @@
     "imagen": "publicaciones/2026-12-30/e19db25dcc.png",
     "historia": "publicaciones/2026-12-30/e19db25dcc-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/lapalmaahora/politica/cabildo-formaliza-compra-edificio-27-viviendas-paso-5-3-millones-viviendas-protegidas_1_13765843.html",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IdTBZMXVEalR5N2JBcDhqNng2a0h4WVpLaEJJQXRhS0xNVUJwNWN3QXAxTnpBakRsNVladGlNZWFfblpRRjQ5SUl2a1hMUmlacmlyYzJMWkMxTFplbE9wWkhOa1EteDlkX0gwbThqTkU5UE5V?oc=5",
@@ -7874,12 +7874,15 @@
       "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOaFd1d1MwWklwSmk4eGlfb0NrUG5NdWk5azdrRi1CYmVyT2hQZDFsNlkzZ19QcDRDZ2NjTGZJQ05rM1h3X1l4c2JESzNDcEdrTC1oMG8ySEVIVEZTaTNDYnc0RXEzOHhjLV83R0lxWGxFaldScHpyUFhqSExXSXpBTFlVV2FQamFteENKZ0R0UXhLWDRjSUFfYmhiMnZ0MHBNLV9sb3dFdU5nblJXMHhuX3VSUUlYS1M1TG12SVpTUjV4NThYZUEwVVc3S3l2UExxWjVmZkFVMW1wWHBMOGhoaExXVXhIQW82dzh2WHIxUW9SNUZ4UFl4WS04eUtjc2RhUm5YanpSZ3U1ZFU4X3NkOGtEdWE5bEQtOF8xR0t6YUpERWZZcHdlLVg1NVlpRjN1Rjl2X2p3bXRUOE1VelQ2WUkwSQ?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IdTBZMXVEalR5N2JBcDhqNng2a0h4WVpLaEJJQXRhS0xNVUJwNWN3QXAxTnpBakRsNVladGlNZWFfblpRRjQ5SUl2a1hMUmlacmlyYzJMWkMxTFplbE9wWkhOa1EteDlkX0gwbThqTkU5UE5V?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1690,
     "propuesta": "2026-12-30T11:03:37.569446+00:00",
     "puntuacion": 35.5,
-    "aprobada": "2026-12-30T11:03:37.569467+00:00"
+    "aprobada": "2026-12-30T11:03:37.569467+00:00",
+    "instagram_id": "18115288100458359",
+    "publicada": "2026-12-30T19:04:59.346366+00:00",
+    "facebook_id": "1207994095118938"
   },
   "a646cd892b": {
     "publicable": true,
