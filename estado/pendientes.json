@@ -7721,7 +7721,7 @@
     "imagen": "publicaciones/2026-12-29/c5dbe0930f.png",
     "historia": "publicaciones/2026-12-29/c5dbe0930f-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-canario-respalda-la-actividad-de-3-689-viticultoras-y-viticultores-afectados-por-la-sequia-con-24me/",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3NoTHV4R25WZkR6TDMzRXNWODVXOFczUEY0X19MS0c0cXFWVnRNSUlyUlFjYnRYSEJScGRDRmtuLWNXOTY0U2dXV0dUaEpVZHhmd1E3TW9yNU5kNmVrTGhfdFVZLVF6SW9EMG1nNUx6ODZoVU82OHFzeENOdDZSeGpjZlB5UDdIRkpfZDZBXzhic0dWeEpzMFpvNDh5LXAtdVMtcTBDc3V2eTR4Q21kMjN1Rk81Z1RiNkF6RkUxOA?oc=5",
@@ -7729,12 +7729,15 @@
       "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaWhla1AtZXdqRmFDd3pWSUFMZnpScExGQUtSZUdHc3NmaHJtZ2JiRldkekRIc1VTLXFGM2wxLUptak9od1FEYmt2Ulh2MXFQOXBYNDJ6cF9VRTRTd1dmUDlDVTZqa0VaekVjck8teEpzWFhfWkRoTzY2NU9BQlg5SkpwVEg4em5uRVdIWnFVVmxKRGFtc2o0ZHFpNDVRMy1pYXZKMVpfUHNFV0szZTlKLXU1TGJ4RTA0RlluRGFZSEhhNGVMb1Q5N1Q0SElBQlhrbHRyUGtKODd5eXRRRjNqVUtoLWthaEpSYWJJTTFpQkhpejZDXzU3QlQ5ZEhMUQ?oc=5",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxObEZlUTJyRkFPV2JJd2c5UWVGNkZCMDk2SzZjb3p1SXcxWHIzU2Exa0JMTE85QWFMWU9aWHJGY3loNHVpNkVhcm1IUmJjVGpmdUo3ckVwVmNkUkNDZGhlTFM4ZTUtVEFaZFRXVXBCcmNsLXd0NTJrQkxzVHE5ZWpQWllPVF9OQm02c2xKam51QjFrUDFXT29ZNlRTZks3bGU2UVE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1648,
     "propuesta": "2026-12-29T13:03:22.572582+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-29T13:03:22.572603+00:00"
+    "aprobada": "2026-12-29T13:03:22.572603+00:00",
+    "instagram_id": "18500699053128915",
+    "publicada": "2026-12-30T12:48:28.331962+00:00",
+    "facebook_id": "2228570941203977"
   },
   "53e13ea77a": {
     "publicable": true,
