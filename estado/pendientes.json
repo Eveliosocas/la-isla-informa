@@ -8577,7 +8577,7 @@
     "imagen": "publicaciones/2026-12-30/c189eb2b5f.png",
     "historia": "publicaciones/2026-12-30/c189eb2b5f-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-destinara-mas-de-dos-millones-de-euros-a-modernizar-la-presa-de-la-encantadora/",
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWFF6TzVzWC1WMUcyYW5qZ01IYXBXdzlXSGtPWG1mQXpBdFk0ZER6OWF1SmZOWmJQSGVqbnNLTHdkaUJCamxjc2NuamhmTzZ1TDRCNXB4ZnJTQjhReDh3R0FQR292bEljQjhIbWxXUi1sdnZqeXY0X2o1cjdwWWFMQ1F6NE9hTmxCTVdBbk9LZlA5ejdLSGJsVDVSXzc2RVdtdGxuTThaT1Z0U0xjM2lMeUdCa3dMeW9NTlhlR2lNVVFISlFBeTdnYlRYVDdMN2k1Z1M3dDN5RVZBYlJQbmtzdVozaw?oc=5",
@@ -8588,12 +8588,15 @@
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWFF6TzVzWC1WMUcyYW5qZ01IYXBXdzlXSGtPWG1mQXpBdFk0ZER6OWF1SmZOWmJQSGVqbnNLTHdkaUJCamxjc2NuamhmTzZ1TDRCNXB4ZnJTQjhReDh3R0FQR292bEljQjhIbWxXUi1sdnZqeXY0X2o1cjdwWWFMQ1F6NE9hTmxCTVdBbk9LZlA5ejdLSGJsVDVSXzc2RVdtdGxuTThaT1Z0U0xjM2lMeUdCa3dMeW9NTlhlR2lNVVFISlFBeTdnYlRYVDdMN2k1Z1M3dDN5RVZBYlJQbmtzdVozaw?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcUo0bTZNMmdGejdyZzM2c19mYm9uWmJhUzhxbGFnYUJLcklMdklzX1lMcUVva3BmakVDSlI2YjA2aWF6UUhZTmtYcmlyV0VPcDRVd3VzSFBpUzFEbVBmWDFuSkRUeDNOVGtObEdkM2c1S054WWlMelQ1c2o4MXJPRHZ6RG95YWtrbC1icGVVc2hXLWo2SVVEa1hBZVhhMl96dEJrQ19tOERCOFFFb3VfYXBxSHVUV1U5c003ckp0MC1vWlpCQndLeXZUcWxjdw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1682,
     "propuesta": "2026-12-30T09:02:31.036476+00:00",
     "puntuacion": 24.0,
-    "aprobada": "2026-12-30T09:02:31.036503+00:00"
+    "aprobada": "2026-12-30T09:02:31.036503+00:00",
+    "instagram_id": "18102602273445308",
+    "publicada": "2026-12-30T11:13:00.700312+00:00",
+    "facebook_id": "1995767365140630"
   },
   "75145b951c": {
     "publicable": true,
