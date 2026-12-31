@@ -8234,7 +8234,7 @@
     "imagen": "publicaciones/2026-12-30/ae362d0997.png",
     "historia": "publicaciones/2026-12-30/ae362d0997-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/gabriel-alejandro-desaparecido-tenerife/",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzlPd3VaSm5VLVhoNUJTREpaWllNSFFPMGo5QkpmREdYR1hWSmVFQW5FWFZocE42VWRQZTlNQXNaQjUyNTNxUXV6RXJSakRNOERNQ3FNQkdpd0p2WC1kQlFpR0doM3k3aWJaanhYakpYVUJYZHM5TVl6OTFUekhqSmdMWDJaU2tsLUt1aGt0eGFKdDZHSmc?oc=5",
@@ -8246,12 +8246,15 @@
       "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VE5KSUdEZjh0N0RJRjNQd0szVEw4OVZZeGpOWTVDMldiR0pja2xZSjFhUnZvMUwzSUZ2VlJWNHlRaGkxTFRMN29CdE55dGJERmZxRnlYNWRWQWNVTHlHZDVDQXhWWHRaaTRV?oc=5",
       "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkg0OTZCTFlVV1ZnemRheThaT1hCb1Z0U28wSjBWaHAzVXdkZHpJX1Fnb21ESWJJTXZJLWJLUXRRTjVuYzJKOVliVUNPeHZqemFid3RCQWU3QUQyZVBTQkpBcndiSzdrbEtpMVlGSlRoZVMzUDdOZnRxZTBnWWRkTUpTOGRNTEpRZjlncmRiSkJ5MmstTTNzQ20zMVp1dFlRSjVmZlBhR21TdEphQ1RaNjJHY3NjbzNNRzNZSk1fOHRXVUdkbzBlQWYxaw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1720,
     "propuesta": "2026-12-30T17:03:24.245149+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-30T17:03:24.245171+00:00"
+    "aprobada": "2026-12-30T17:03:24.245171+00:00",
+    "instagram_id": "18629292973071395",
+    "publicada": "2026-12-31T09:47:14.330529+00:00",
+    "facebook_id": "1719716599532555"
   },
   "a3cc9e9b3e": {
     "publicable": true,
