@@ -7517,7 +7517,7 @@
     "imagen": "publicaciones/2026-12-31/d381b82a02.png",
     "historia": "publicaciones/2026-12-31/d381b82a02-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-gobierno-finaliza-la-situacion-de-prealerta-del-plateca-por-episodio-de-contaminacion-marina-en-lanzarote/",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXFwamp2VEktUXlwaWtuY2dSZzVkSDRKcVJZX0tfYnhPbWJMQmlQUml2dFl6enBfckdvV3dhaHhvaWt0Si1panVhWkx5cllFbE9ZMEo1RGNLTVh2OHdtQVItSDhDMm13MEQ0MFFpcldWOWZ0R3htQnNrLUtiaVNCR0lqSjdoZmthWU8zRVFJaE5vMktQSmV1eHF3?oc=5",
@@ -7530,12 +7530,15 @@
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHRRSFhVTzBDZGY5amI5VU5qczE4Yk9BcDU2ZE1ldk41TGFGVGZDTHBsVXR0QmNzVW9UeVgwS3lPeW1hRjBiV2ZTWjBGSFYxLXdOTmJ2LU43Y1YwQy1SeTcxMTV3aXpQMTU0Y0I1ekMxOHNiUy1haXJHOXVmaVNRNzA4X2tLLWpZemQtcFgteHpVeDFzby1TYVd5dGV3Ti15ZWl2M0ZsNjc4eHpwTHFHOF8zNjg3MmVkcTVjcUpiRVRnRHpVclRQbjBXcFEwdw?oc=5",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDYlBiUW5rYlpXZEl5ek5PZ1JHc1NzdXVkcW9Rc0YxcDdxZzd6MDZTeVVDcjNvSDl2SG5zczNsdGMwbklNVE4wb0ttNmpqcWs4TW10MVZYT2NUZDN5LU9KY0dfZkM5MVN3Q1FkcHQtR01pMUNGcHFJ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1735,
     "propuesta": "2026-12-31T07:02:28.790700+00:00",
     "puntuacion": 35.0,
-    "aprobada": "2026-12-31T07:02:28.790710+00:00"
+    "aprobada": "2026-12-31T07:02:28.790710+00:00",
+    "publicada": "2026-12-31T17:06:46.803356+00:00",
+    "instagram_id": "17997078618086582",
+    "facebook_id": "122114711601575456"
   },
   "3c5976e1c4": {
     "publicable": true,
