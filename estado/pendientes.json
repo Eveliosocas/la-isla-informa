@@ -7533,7 +7533,7 @@
     "imagen": "publicaciones/2026-12-30/0667db4500.png",
     "historia": "publicaciones/2026-12-30/0667db4500-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/gastronomia-c7/queda-tras-ano-gastronomia-gran-canaria-20261230070000-nt.html",
       "https://www.eldiario.es/canariasahora/sociedad/fiesta-fin-de-ano-2027-las-palmas-de-gran-canaria_1_13765424.html",
@@ -7544,12 +7544,15 @@
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ2dNeFdiX19KSDNZZmVhVnExUU1GTDZXS2o1S1VqU015UGhyeWZ2dndwdHFPY2lRN0taeXMtZUtqYXI0cXUyOXp6SW4zOExCR3VYcERIc2tnRWZfNWJIcjNacV8wY0RScE9fVHRqdGV2MmdQelI4Q0NHMTc3QXc1WUc3bVJobFU0RTY5N3BuUm52OEFKOENKYmFfYVVTal90MnZXMWRxMjU5b3pkYi1icFVzSWh2Tmk1YkVOQVVsa3lXWkVhWmd4RDhkbzZYMHZmeFFTUzVsMA?oc=5",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxON09vMUEtSlR2ODE2aHJNUWdnZVRHUlRYbXNTMVVubEJCellPR2FJWG5ZdzJuZDJYSDhURHpxaEpXM05nWnY1TlJBVlZhZzV2OWxwMTRRam1uY2JsSFdLVHZJSWdkaVppeDRNM0s4dy0yX05meU13MDlnREJZQ2lNdUNYR1N2ajJVVFBkdXRhUHk3WkE?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1713,
     "propuesta": "2026-12-30T15:01:58.464852+00:00",
     "puntuacion": 28.0,
-    "aprobada": "2026-12-30T15:01:58.464873+00:00"
+    "aprobada": "2026-12-30T15:01:58.464873+00:00",
+    "instagram_id": "18125784130947561",
+    "publicada": "2026-12-31T14:29:56.134729+00:00",
+    "facebook_id": "1171541455765462"
   },
   "2cf951dc42": {
     "publicable": true,
