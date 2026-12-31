@@ -8512,7 +8512,7 @@
     "imagen": "publicaciones/2026-12-31/8baad110a3.png",
     "historia": "publicaciones/2026-12-31/8baad110a3-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/sanidad-anuncia-fechas-ultimos-examenes-estabilizacion-enero-20261230161716-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/el-scs-anuncia-la-fecha-de-los-ultimos-examenes-del-proceso-de-estabilizacion/",
@@ -8529,12 +8529,15 @@
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0VSWUdpYTdXSm9yZThFSTNwRDZRY1pvYi13LTF4bWdBT2JOWTJLQUFaY0I5dU8tcjE5TFk0YUNJTVdLTl9ZZk1QYm1yeWhqMHUzNUdNenp4Q1RpRTYxaTVXY3RJS2tlWGpuUFEzSWJKV09XeWpXUWZLWEh0STFSb1MwTDBjWjl5bTRrZXlmYkdpSlpQUnZRdnBoNHdTZWVFZ0Q3SS1kTkVEcUpGQnNfOUpzajhtNUJ6VXFVbGRPbExtSGRIRzlVNGVjSnZ4WDhTZGQw?oc=5",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vdkkzZlgzV1MzNUkxY01KN2JramVkTWgzRF8ySXRYa2gxclY1aVNzLXl5QjdMSWVvWDhMaUJSWGhTNG9qdXdocFZJYzNSZ0NTSkpTWGpVNWFEamlZWm40MHdyTWtQM0VlVXBQTlBrN0tCTkJ0YUZfNQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1734,
     "propuesta": "2026-12-31T07:02:27.960430+00:00",
     "puntuacion": 46.0,
-    "aprobada": "2026-12-31T07:02:27.960443+00:00"
+    "aprobada": "2026-12-31T07:02:27.960443+00:00",
+    "instagram_id": "18149836351715574",
+    "publicada": "2026-12-31T08:44:27.703045+00:00",
+    "facebook_id": "1165924063009560"
   },
   "d381b82a02": {
     "publicable": true,
