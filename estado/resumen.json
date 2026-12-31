@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-31T20:00:27.635934+00:00",
   "portada": "publicaciones/2026-12-31/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "El SCS fija las fechas de los últimos exámenes de estabilización",
     "Fin de la prealerta por posible contaminación marina en Lanzarote",
     "Pájara aprueba un presupuesto de 59 millones de euros para 2027"
-  ]
+  ],
+  "instagram_id": "17917044888667649",
+  "facebook_id": "1390198787520133_122114750577575456"
 }
