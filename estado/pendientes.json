@@ -7601,7 +7601,7 @@
     "imagen": "publicaciones/2026-12-31/18813df7b4.png",
     "historia": "publicaciones/2026-12-31/18813df7b4-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/aemet-tiempo-canarias-nochevieja/",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLVdGaEhuYzJyclMwZDFtUVZGM2RPSU5tVDBTdS04MUxIQjNOVmd2bDB6c29MU0pVUWZjWldlLVg4ZDdGRUVoUVU0VGttN2hqd2lCOHlDdGhBZlEybWx2TmtENDB0Nk9kbktSR2ZCRzZ1YmRUOEdwNXNkVWtybTc1d1pCS3BkY2V2Q3ZHWnpSWG1vci02dmxrX0dmODlqUnh3dG1PampzZjdjODlvNnJYY1JGT3FPYWUwdGpIcnhRaVNPdEVycExEN0JR0gHPAUFVX3lxTE03OHcwTWdwYXI4bUJoMlRiaHBlOWI5WUNyNkx3N19rV0lOSTh5QnVMS0tqeWN1c1ZRWXM4aGktSVFYdDFJbFAxSEc1R1RIM2lBZWxnZWRCeHZteTAySDlMaUdhSUx1ZzhBRDZlTGpZY0xBMnRBSFlqSnJFdGE1ZlZxSzVzZ2N5aFhzRGZKOEFJWFJSTzZpZ0V2N3FDOEhwT3YyN1FRS0tUZWtLY0tXakppYW5fRF9kTThlaHdCeW9LT3lsRzVjSWhFSTFfemxxbw?oc=5",
@@ -7611,12 +7611,15 @@
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1FvVXg5bzJCdWhQQUt4cTVsaUFiYTJzb1gtNFRyUFN6OUlxdklOdzMzU0hSWXZYLVR5MlhRRk1PRlNfUzR6TWV4RHdKLTFHeF9UR3NsdEhYaVRsblZxaTIyeWhrU3c0QTVHTjk4SHdraFJraUxNb2tZY0JhZnRzRldHUXXSAYoBQVVfeXFMTW1FcWR2ZWxwVWpqLTg2MnpLMkd2RmNBQy1rWEhSV245bnlFYUxKSWJGTlhUcGJHaFduQXJRQUhWdC1UX0tZUTJxckZNMHRZUVI3OGJpVlI2cVFLb251dzZNeTVDNUpWX0tnYnlSY0dFV2VXZEVvRzhKYk8xMHdwandqdWoyV3lKdDB3?oc=5",
       "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLVdGaEhuYzJyclMwZDFtUVZGM2RPSU5tVDBTdS04MUxIQjNOVmd2bDB6c29MU0pVUWZjWldlLVg4ZDdGRUVoUVU0VGttN2hqd2lCOHlDdGhBZlEybWx2TmtENDB0Nk9kbktSR2ZCRzZ1YmRUOEdwNXNkVWtybTc1d1pCS3BkY2V2Q3ZHWnpSWG1vci02dmxrX0dmODlqUnh3dG1PampzZjdjODlvNnJYY1JGT3FPYWUwdGpIcnhRaVNPdEVycExEN0JR0gHPAUFVX3lxTE03OHcwTWdwYXI4bUJoMlRiaHBlOWI5WUNyNkx3N19rV0lOSTh5QnVMS0tqeWN1c1ZRWXM4aGktSVFYdDFJbFAxSEc1R1RIM2lBZWxnZWRCeHZteTAySDlMaUdhSUx1ZzhBRDZlTGpZY0xBMnRBSFlqSnJFdGE1ZlZxSzVzZ2N5aFhzRGZKOEFJWFJSTzZpZ0V2N3FDOEhwT3YyN1FRS0tUZWtLY0tXakppYW5fRF9kTThlaHdCeW9LT3lsRzVjSWhFSTFfemxxbw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1737,
     "propuesta": "2026-12-31T07:02:30.515558+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-31T07:02:30.515567+00:00"
+    "aprobada": "2026-12-31T07:02:30.515567+00:00",
+    "instagram_id": "17961630561311749",
+    "publicada": "2026-12-31T17:56:44.786260+00:00",
+    "facebook_id": "1762244035260719"
   },
   "59878ff992": {
     "publicable": true,
