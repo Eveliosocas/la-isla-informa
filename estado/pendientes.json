@@ -7620,7 +7620,7 @@
     "imagen": "publicaciones/2026-12-30/d74e408d9e.png",
     "historia": "publicaciones/2026-12-30/d74e408d9e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/manuel-miranda-dimite-de-la-politica/",
       "https://www.eldiario.es/canariasahora/politica/consejero-manuel-miranda-retira-definitivamente-politica-presentar-dimision-momento-bajarse-empezar-andadura_1_13766167.html",
@@ -7632,12 +7632,15 @@
       "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcW11V3dJM0cyZEVxNnZudGFvNHp1OVVucGR4a0xBOG91OVVjOV9NWHR5Sksta2hsOEZDQlo4MVJFU1lCWlp4RXpaaVB5LUlqTTVSX0cxdG0wdXBvUWZVdnFpQ0l1b2ZYdFdJYm9ZMTlkSkZEVWdRMGZaR1pKbmxwN3pjanROLXBucFNMTy1tbWxiNzFsNnBicjVVX1dDMGR6MjNjbW9RclhwY2ZGTzRjS1I1Ni1DSVFCd29nVkU4UGV1a0xUYzBKNmpMT01TdXRXdWI5MUIzUllBQ2gxZlhWaWNhcm9BUQ?oc=5",
       "https://news.google.com/rss/articles/CBMigAJBVV95cUxOT0ZpQUNHdDhnYzJWTVA1dkxDZmVpcGoxYVloMWR0aDNQVWc5dDJyQW5tV3o0SHViNnBtM2FxUEZ2bFRaOXdSb3dIMWF5UzhJSkpkNFNTNWFyRVhXbmJxRUtzTXRjSGVYX20xaGJIVGItU29pNEs2Z1RVeWRZQWpFRnZxRVZpVGhYWTk0Zm1JUGVRR255ME5iajNjUEpzejBGUlJBa3dybXpuNXVqRHp1NVFycXBWQzVGVXZET0JtOGcxOWdSNzA5d1hNWHdyX01QaVBqVjRpMnFyN21JcmFKSnlGT3diQWEteFVubXRWeERQVXNkcF9oQVZKUldJWE920gGGAkFVX3lxTE5EQmRHNnBWbnRtRFlfMTZsdHpGbXhfVVZVdFE5VFN2WF9RMmtDclJxVGg3OHhPMU4waDZUd0VBYlN4U1FRNUJLRFhjT0xfbVVUUVFDWWZDVXY3Wm9iZ0Rva3dZcXVhYmNhLTltak9nVHpJSFQ4NHNaaVhSZzRBellQaU9Sd0NDZkZscUJ4TWlQczhPSUtZN056NmFMR2cyZlFiVXE1RkY1NVFrbmdqS0ttQzFrZXJubHVUMnNMeDZjZmFaZWw2X3luaHd3RE1TYkFlWUJQY3NrU0ZpLVpEWGtrTnFJZHJFUnlOejRNaUdkZkNwSGM2VUp2czZuRnVSUnAyOGNpU1E?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1710,
     "propuesta": "2026-12-30T15:01:55.752089+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-30T15:01:55.752112+00:00"
+    "aprobada": "2026-12-30T15:01:55.752112+00:00",
+    "instagram_id": "18183610087454587",
+    "publicada": "2026-12-31T12:51:40.711488+00:00",
+    "facebook_id": "1806606433769800"
   },
   "b8cdb4849e": {
     "publicable": true,
