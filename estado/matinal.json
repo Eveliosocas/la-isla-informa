@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-31",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2026-12-31T08:01:00.814165+00:00",
   "portada": "publicaciones/2026-12-31/matinal.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Fin de la prealerta por posible contaminación marina en Lanzarote",
     "Canarias concede 881.713 euros en ayudas a 25 cofradías de pescadores",
     "Canarias supera por primera vez los 150.000 autónomos"
-  ]
+  ],
+  "instagram_id": "18108867545174742",
+  "facebook_id": "1390198787520133_122114570277575456"
 }
