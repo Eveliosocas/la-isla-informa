@@ -7760,7 +7760,7 @@
     "imagen": "publicaciones/2026-12-31/b16c4e550a.png",
     "historia": "publicaciones/2026-12-31/b16c4e550a-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORDltMWI0Sk5pSW5zUUhydElKdXRBcFlPa3ZtaFBodGJlbzFLeUFWUHBPdVV2dHVVUkNVYWp0X2ZnQ2dqQjY5d2pvZjlmelBHMWZaM0Q1cDFYU25zOW5VMkZKNUlJazJETmFNa1JtRHlNMm1ibTd1VHNpd0pqb0tMY0NBUW03LTZZYkluVUpqTk9HTnV0YWxEWnBkSG9oeERLRm1DZ1RnU0dFbGVWSGVCazlHVXNQa1gzX3lNYjhzVXJ4V0hzTDlQN2QyMGFfVUdiOUpUbHNBWExiZWNuQ1hLTVNqVkFLbk9fSnZtdnVJcw?oc=5",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0ltM2VOcTlMYXlkMzZQOExHbDNJd1J0MXE3UXRGeWp4UWdVU1FHeTJEdkVCV2xOSmJXeDVTRXc1YURzWFJpWl94ZG1VTWQ5dTM4Ti1PTVYwYXRlMzJSaVA4cTFjd05RNlA2NDUyWVp2a3RtMm1PSUY0TURqdVJvMFFJa3pSNGloSm9LS0JwMXIyOU5zLTZCWmZmNno2MkNKLWRUSWRpRE1QSUlIUzlBWDJfTHp2dlUyM3BfazQwTVh4UGM1UHVnS0ZiWDF4ZTdEbnBCVg?oc=5",
@@ -7768,12 +7768,15 @@
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSi1fenE2RWg5SVpaM0cxWVdaYndvcDVtSnJ2NUctYnJPZ2tVb1V4S2FSVElUSGZTMW50R1B4MjJaeWF3MjdaMU41QVp5LXBSbVNhSEFWVXk5dl9KZGJESFFUTXM1d2UtdTh3bm8zUE1mN1RYNkJuemxFTldFTlRhVklLTUwwZGo0ZUtVOWhwblIycjRSbF9ZUm9BbEhpdHh1Wmc1NmpzNEM?oc=5",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTVJRFd0dzY0dGJCS29CSVNwMXdQQ3BZaGhvNFhGdjB4U3FFVFkzR2ZvcklRelNfLXNZbnFmSkZ6RDQ4SE1xRnJnRldCNUYtZk5ZMVlvZWtKS3lCQk4wejRDZUx5bWhlNWNkSm9VR0ZjV3lPNlo1NThsUmJLQUpUUktaRE12XzdRN0N3SHZpT0ZhV2N2b0hhVkNXVHZhUGtJc2UwcEpWanNYMVhSdkhNUjgzOTIyNENpUGFKNjdXRGNBZ9IBxwFBVV95cUxNc24wN3ZDVUt4andtMlBYUURINjFVemdmMEY1WXNZNXJoeC1LbFBybDhKNV8tZVhwTlNxcHhGcmxDT2ZpNUdmQUdLbkZWSE16Y0lObWdweWhiYm5IUGJ5RU1PbG5GU0wwZFdyTEtRSFQwVnFZR1RKeVdmMGdUR3l6RWd4YnVBZjFJSWJGT19MRzU5NFRnb0hKRnZERFVZOF9LdktyUW1HTWNQelNTQXdkaGNxUVJ2Q19VSDVRRS1EbGVmakVnYnFr?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1743,
     "propuesta": "2026-12-31T09:03:25.178628+00:00",
     "puntuacion": 22.5,
-    "aprobada": "2026-12-31T09:03:25.178651+00:00"
+    "aprobada": "2026-12-31T09:03:25.178651+00:00",
+    "instagram_id": "18187332646436496",
+    "publicada": "2026-12-31T18:34:10.952491+00:00",
+    "facebook_id": "1186329501037430"
   },
   "fb3b9a2469": {
     "publicable": true,
