@@ -7444,7 +7444,7 @@
     "imagen": "publicaciones/2026-12-30/a3cc9e9b3e.png",
     "historia": "publicaciones/2026-12-30/a3cc9e9b3e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/samuel-biener-lluvias-canarias-nochevieja-ano-nuevo/",
       "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMEZtWENqYmtmRWpsMjZ1VFFTU3ZoTXMxV0RoZUl4LWdqcGc3MlBHWHpVTnJzal9ZUGlGMFc1NHl1RU13QU5EUXozZ3dzaHVHcUFVd2t0dTZqU2ExNmRWb3l2S2ljM0UwMWpKY3RUUnFBNUs1VmhocTZ5eHo3cU41U3JZNVZ1enlqRWVWdjN1ZWVTV1dsalNoeEtyTXBaLTFpR21pSTA3Wng2RmRLQ1FsUHNpaE10dlJaUms3SlZqbkg0X19nTkxfTF9zdmY4ZHk3emhlUGwzV1d6S3ozdXBCQWY4NWQzTVpGVDh6S0QtWEVoajVZREROTA?oc=5",
@@ -7452,12 +7452,15 @@
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWdXYUV3QVRWZDZNT0pMMmtMaGdGd0c2bkZNTno0bVJEVWc3NkloT1Q4OHViWEdPTU9qbE53QXlPdjZQYW1DNkpwV2J0dEF5bW9jNWRvQ1dmcXcyWEJ0RjYtR21uX2pNRWtvNTlEOTVPWk1hYjI1UVNDcVFSQkdFNU1qeWNJMGttZWI5d1NSYWNuM0VQLXdFYw?oc=5",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWdXYUV3QVRWZDZNT0pMMmtMaGdGd0c2bkZNTno0bVJEVWc3NkloT1Q4OHViWEdPTU9qbE53QXlPdjZQYW1DNkpwV2J0dEF5bW9jNWRvQ1dmcXcyWEJ0RjYtR21uX2pNRWtvNTlEOTVPWk1hYjI1UVNDcVFSQkdFNU1qeWNJMGttZWI5d1NSYWNuM0VQLXdFYw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1721,
     "propuesta": "2026-12-30T17:03:25.961100+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-30T17:03:25.961122+00:00"
+    "aprobada": "2026-12-30T17:03:25.961122+00:00",
+    "instagram_id": "18113391440351923",
+    "publicada": "2026-12-31T15:05:45.915157+00:00",
+    "facebook_id": "1790747675332714"
   },
   "3b96c419a5": {
     "publicable": true,
