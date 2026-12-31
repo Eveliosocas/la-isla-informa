@@ -9,7 +9,7 @@ import os
 import random
 from datetime import datetime, timedelta
 
-from . import encuesta, facebook, informe, instagram, leyendas, resumen, telegram
+from . import encuesta, facebook, informe, instagram, leyendas, reel_diario, resumen, telegram
 from .ajustes import (
     HORA_FIN, HORA_INICIO, REELS_NOTICIAS, TODO_AUTOMATICO, HORAS_ENTRE_PUBLICACIONES, MAX_PUBLICACIONES_DIA, RAIZ, ZONA,
     ahora, ahora_local, guardar_json, leer_json, url_publica,
@@ -245,6 +245,10 @@ def main() -> None:
     except Exception as error:  # nunca deben frenar las publicaciones normales
         print(f"No se pudieron hacer los carruseles: {error}")
     publicar(pendientes)
+    try:
+        reel_diario.main(pendientes)
+    except Exception as error:  # el Reel del día nunca debe frenar las publicaciones normales
+        print(f"No se pudo hacer el Reel del día: {error}")
     try:
         encuesta.main(pendientes)
     except Exception as error:  # la encuesta nunca debe frenar las publicaciones normales

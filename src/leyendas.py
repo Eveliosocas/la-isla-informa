@@ -231,21 +231,49 @@ def crear_video(leyenda: dict, destino: Path, evitar: list[str] = (), corta: boo
             inicios.append(t)
             t += e["duracion"]
         etiqueta = "LEYENDAS DE CANARIAS" if leyenda.get("tipo", "leyenda") == "leyenda" else "HISTORIAS DE CANARIAS"
+        n, de = numero(leyenda)
+        if de > 1:  # como una serie: «LEYENDAS DE CANARIAS 3/7»
+            etiqueta += f" {n}/{de}"
         (tmp / "cuadros").mkdir()
         dibujar({"etiqueta": etiqueta, "escenas": lista}, tmp / "cuadros")
         montar(tmp / "cuadros", voces, inicios, t, destino, musica)
     return musica.name if musica else None
 
 
-def pie(leyenda: dict, red: str) -> str:
+DIAS_NOMBRE = ["el lunes", "el martes", "el miércoles", "el jueves", "el viernes", "el sábado", "el domingo"]
+
+
+def numero(leyenda: dict) -> tuple[int, int]:
+    """Capítulo de la serie: posición entre las del mismo tipo (leyendas o historias) del banco."""
+    try:
+        serie = [l["id"] for l in cargar() if l.get("tipo", "leyenda") == leyenda.get("tipo", "leyenda")]
+    except Exception:
+        return 1, 1
+    return (serie.index(leyenda["id"]) + 1 if leyenda["id"] in serie else 1), len(serie)
+
+
+def proximo_dia() -> str:
+    """Nombre del próximo día de leyenda, contando desde mañana."""
+    hoy = ahora_local().weekday()
+    for salto in range(1, 8):
+        if (hoy + salto) % 7 in DIAS:
+            return DIAS_NOMBRE[(hoy + salto) % 7]
+    return "pronto"
+
+
+def pie(leyenda: dict, red: str, proxima: dict | None = None) -> str:
     leyenda_ = leyenda.get("tipo", "leyenda") == "leyenda"
+    n, de = numero(leyenda)
+    serie = f"{'Leyendas' if leyenda_ else 'Historias'} de Canarias ({n}/{de})" if de > 1 else ""
+    siguiente_ = (f"🔔 La próxima, {proximo_dia()}: {proxima['titulo']}. Síguenos para no perdértela.\n\n"
+                  if proxima and proxima["id"] != leyenda["id"] else "")
     isla = "".join(leyenda.get("isla", "Canarias").split())
     etiquetas = " ".join(dict.fromkeys(["#LeyendasCanarias" if leyenda_ else "#HistoriaDeCanarias", "#Canarias", f"#{isla}",
                                         "#Mitos" if leyenda_ else "#Historia", "#LaIslaInforma"]))
     aviso = "Leyenda popular canaria." if leyenda_ else "Historia de Canarias."
-    return (f"{'📜' if leyenda_ else '🏛️'} {leyenda['titulo']}\n\n{leyenda['pie']}\n\n"
+    return (f"{'📜' if leyenda_ else '🏛️'} {serie + ': ' if serie else ''}{leyenda['titulo']}\n\n{leyenda['pie']}\n\n"
             f"{aviso} Dibujos animados de La Isla Informa, narrados con voz sintética.\n\n"
-            f"{SEGUIR[red].replace('noticias verificadas', 'historias')}\n\n{etiquetas}")
+            f"{siguiente_ or SEGUIR[red].replace('noticias verificadas', 'historias') + chr(10) + chr(10)}{etiquetas}")
 
 
 def siguiente(banco: list[dict], estado: dict) -> dict:
@@ -268,6 +296,7 @@ def main() -> None:
     if not banco:
         return
     leyenda = siguiente(banco, estado)
+    proxima = siguiente(banco, {"publicadas": [*estado["publicadas"], {"id": leyenda["id"]}]})
     estado.setdefault("intentos", {})
     estado["intentos"] = {hoy: estado["intentos"].get(hoy, 0) + 1}
     guardar_json("leyendas.json", estado)
@@ -280,12 +309,12 @@ def main() -> None:
             try:  # Instagram: versión corta, con la misma música
                 corto = Path(tmp) / f"{leyenda['id']}-instagram.mp4"
                 crear_video(leyenda, corto, corta=True, musica=MUSICAS / musica if musica else None)
-                ig_id = instagram.publicar_reel(corto, pie(leyenda, "instagram"))
+                ig_id = instagram.publicar_reel(corto, pie(leyenda, "instagram", proxima))
             except Exception as error:
                 fallos.append(f"Instagram: {error}")
             try:  # Facebook va aparte: si Instagram falla, la leyenda sale al menos ahí
                 if facebook.activo():
-                    fb_id = facebook.publicar_video(video, pie(leyenda, "facebook"))
+                    fb_id = facebook.publicar_video(video, pie(leyenda, "facebook", proxima))
             except Exception as error:
                 fallos.append(f"Facebook: {error}")
             if fallos:
