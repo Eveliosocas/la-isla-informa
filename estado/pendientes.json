@@ -7608,7 +7608,7 @@
     "imagen": "publicaciones/2026-12-30/7759353490.png",
     "historia": "publicaciones/2026-12-30/7759353490-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-mujer-autonoma-lidera-el-crecimiento-en-canarias-que-supera-por-primera-vez-las-150-000-afiliaciones-en-global/",
       "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Q2R5d0kxTFcxTUhRRGFwNFZVUTVGUHZ0aHp2eHhMNk1hMnZQWjlEdkczY3pZcGUzNEIxdGc3U1JjZDdQQ2lrbzhqOG4xLV9IZEh2dmdBN2lsWUlKQ183UmRieTk5bWZ3YWMxZU9lN24?oc=5",
@@ -7618,12 +7618,15 @@
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM0pfZXV1TURFMllHT1dnS3R2M21xN3hrdXJheTBRMHpvTWFUSXZqeVpzdU95TV9DX2xtRU1uejRzTUFxVEFOaF9QdXkxRmNTY3FjTmlncXV4ZVh4RkZ0ZUtvSV8tN01DVkhVNl9PMS01N0g2a1BxMWlaUGJLVWNjVTl3QUtvVkowQXBUVERKeTA0akhFUWc0dnlNRHVSbkhBWDdqME5rR0ZVNGVZMEhCcVhMMER6ejVW?oc=5",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkE5SmhvLTJpNC1IRl8ySV9paUw0bHZSdFRSeVh1MU84T2FqU0hiZkJ0RmVSaDBUX3JuSE5XdGd4Sm9xWWFjOFRKdm1vTjhTb1d3UGJKNEJKTU1VTjJKTkFkRG90b0NuREtiSzhNUGNEdHZiaGJkdE5LdXIySlF6UkVMcmxtcC1CZDhCUWtnY3c2Znd3TDFqVVB3?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1702,
     "propuesta": "2026-12-30T13:03:01.624480+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-30T13:03:01.624499+00:00"
+    "aprobada": "2026-12-30T13:03:01.624499+00:00",
+    "instagram_id": "17982893709173246",
+    "publicada": "2026-12-31T11:40:12.475114+00:00",
+    "facebook_id": "2392811011480112"
   },
   "a32ca247e5": {
     "publicable": true,
