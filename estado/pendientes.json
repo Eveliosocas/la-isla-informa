@@ -8075,7 +8075,7 @@
     "imagen": "publicaciones/2026-12-30/b8cdb4849e.png",
     "historia": "publicaciones/2026-12-30/b8cdb4849e-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/gobierno-y-cabildo-de-la-gomera-invertiran-41-millones-de-euros-en-el-centro-sociosanitario-del-norte-de-la-isla/",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnp3dzNMM1RsV0w0MHBucHEtV3ZZdlVZM3U5dEVpR3VadnFiZmQwUDJFZTFJSEVWZW1pQndFVkdWREhOVmJxOUMyLTMyVHJNUjlxT1BHZjJreW4wTFVjSGNqYVBocXBsM2w0dVFQUUpXYXZESjE1OGZwaUZNOTlaeURHcDJzcEEtNm15MXV4cVEzSkk3bTI0NnEwMkZsUjkxR2h1OWtVS1ExTnd4d0dTakdDZVBraTNkQ1dnNmlQa2VjQktPSl8ybUpjNWt5QlNYRnVBNTlZYWo?oc=5",
@@ -8087,12 +8087,15 @@
       "https://news.google.com/rss/articles/CBMijgJBVV95cUxObHVxd0pLZnpZdDVraVlQVU1fLXVrcmQzOUhjb00wYnlVZVJzdEZGa0hJMUZXRXVSS2VCNW5ycWJYUkh6OFdNLUtNa2V5dEU5RzA2SW9kaHVMeTZTdFYxdXVhMUc1djJaTXNfTjZQSDJ3V01wSUx3d0hRMjc1aTBPMlM2cEFRNUx0cXRTemVLU18xaDdfNTB2cGRWWW9hMHozeEZnNDJVdjZ4NUxtRnpBUXpWN1lxZHowZjRKY3FzbER2SG1mcE9mUm1nUS05YnhCRVo4bDlCV1JmVGFsdUlDdjNzakU2OVNHdlpTZHZ4UXZyVG9mNTcxN284TmYzZHFJOWVlNUw5MkdTeWxRQ2c?oc=5",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSFRka0tLTmFXa0VEazhpTm0xREIwalZsRmljOVVQZnJYYm9fR2dFYzdRWVZOcGx4MmtLV1YxamNhZS01RHhmNVh1Z2o4TXNfb2swdnNxY1JRNFRjS196TjU0UFU5eGl6UkwwZWFaems4dEs3Q3ZyYUVzUFlURXN5Um1MWG44OXJCVTRhNkVaZUJETDlmRHh2eEdNd0dBSEhDLWVFVmlUXzdfT2NsUVNNSVllQUo4anZacl9NQ2F3OWJJakdHSEpXdnhOU01NRG1XbTNVbjIzOEdkOFdpb2ZPQ28xSWFrYlBzbHVz?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1711,
     "propuesta": "2026-12-30T15:01:56.715038+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-30T15:01:56.715060+00:00"
+    "aprobada": "2026-12-30T15:01:56.715060+00:00",
+    "instagram_id": "18085301471765915",
+    "publicada": "2026-12-31T09:19:48.161382+00:00",
+    "facebook_id": "1767969281617277"
   },
   "a5e421f169": {
     "publicable": true,
