@@ -7798,7 +7798,7 @@
     "imagen": "publicaciones/2026-12-31/fb3b9a2469.png",
     "historia": "publicaciones/2026-12-31/fb3b9a2469-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/lanzarote/remodelada-pista-fronton-ciudad-deportiva-lanzarote-20261231071000-nt.html",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcU0yLXVfQkk1SjZ4UlhiUkZQakJXOVdPZjU3dzFHVjFJTVpTZmNrREZqMEoxY1RsLWVELVpSTG9qcnNZMGZDaE9VUXNoMWk2M0MwdjM4ZW5fS05abks1aW9KVU5zRnloeTlvNWFxMmtXVHBzN2l2RGZhYTVWZTk0QzdwanNmdjhCeEprQU40ZEdHZ3NkWjQwT1hIUVVlMm95V2Y3R1NjRjMwejNkakFUV3RfY2Q4WlhaNkHSAb8BQVVfeXFMTUJlYkI4bVZrMUgxZ1NCZW80YlhqVTRsVGNKQWZYMU5zN2ZiVFU2NTRUMnh1MlgtWFZ2Y2w4M0ZEYXpTcVVkaUd5OUhoUzktbHM0N3JKbDVmajZwTER3TllKUWZUeXVYZGozRGw3bkpqbzBOQ1VQOWdZcGdyVnJUcmJqUHo3ZUdFVzRscXRRTEREdmRDdmpuSkg1SXZFdTQyVGdwLXBJV3BNaGJMVVhYaTVUZHVubjNxZDA5SUpCSDQ?oc=5",
@@ -7806,12 +7806,15 @@
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGhJM21XdVprazljaXBPaVJ2cWVIZXpEeFNIdkZPelN2eXV5cndFQlVLYi1zejdrVi12M3pKVUJFVnNjekdtWHFNdEtMN1pMd0htOEZfTTJVZFItMTEtRHg3TDJnOVBiUmhmUk8wRHlWVHRmemJZd0tGVF9jWjkxUjlIaXBTNVhfUllnbll5aDUyRjJxb0R0RzZuUQ?oc=5",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVlMYTNjbE1UX1JZRFlUeHFfOE5QaFowSlVheTZOcFM0djVIdUpWajJCdmEyS2hCbzlZaFJSbmlFd1VkWXRSV3JFdU5QbTZTLVZhcGxuTkk4cGN0UmRPeklzQV9GM2ExcklBMDhLTTNvTElYZWZGeWFFY1Voa0ltRmZ3VWpYZnJod3paSlhCVGxpdlA1cVBrR3BnMzNNQzdQaHFSRGFkTUszYWvSAbABQVVfeXFMUGIyQjI0V3U1MEtCQUhNQmtnYklxcXhUQWxFdW1ZYXN2MXJDVTlmZktvQy0wX3RoSUxzNWdoR1dFT000LUstd2szWHZDazZoZjBVdzUtT1gxTkdmc0pBNHpyd3p0YXU2WFQ0NU1wN0VrQnJrWjdOMFdKcFVxUTBYcXVJR2tsdUowRnZkSkg4dW1veFFmSnZYRzFEMmFoX1g0TlJqMkVLeDVKQXoyMERQaWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1744,
     "propuesta": "2026-12-31T09:03:26.183424+00:00",
     "puntuacion": 20.5,
-    "aprobada": "2026-12-31T09:03:26.183448+00:00"
+    "aprobada": "2026-12-31T09:03:26.183448+00:00",
+    "instagram_id": "18095780492271920",
+    "publicada": "2026-12-31T18:51:40.498483+00:00",
+    "facebook_id": "1650360316774350"
   },
   "80d99501b2": {
     "publicable": true,
