@@ -1,4 +1,12 @@
 {
-  "vistos": {},
-  "ultima_comprobacion": "2026-12-30T23:55:06.618754+00:00"
+  "vistos": {
+    "costeros|202701011200|202701012359": {
+      "rango": 0,
+      "zonas": [
+        "Lanzarote"
+      ],
+      "fin": "2027-01-01T23:59:00+00:00"
+    }
+  },
+  "ultima_comprobacion": "2026-12-31T00:25:20.264188+00:00"
 }

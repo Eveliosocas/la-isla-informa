@@ -8575,5 +8575,41 @@
     "propuesta": "2026-12-30T17:03:28.089458+00:00",
     "puntuacion": 25.0,
     "aprobada": "2026-12-30T17:03:28.089481+00:00"
+  },
+  "aemet56f29e7a": {
+    "publicable": true,
+    "motivo": "Aviso oficial de AEMET (fuente oficial, sin IA).",
+    "tipo": "noticia",
+    "plantilla": "ultima_hora",
+    "etiqueta": "AVISO AMARILLO",
+    "color_etiqueta": "#F2B705",
+    "color_texto_etiqueta": "#0B3A5B",
+    "titular": "Aviso amarillo por fenómenos costeros en Lanzarote",
+    "resumen": "AEMET activa el aviso amarillo por fenómenos costeros el viernes 1 de 12:00 a medianoche.",
+    "isla": "Lanzarote",
+    "fuente_principal": "AEMET",
+    "texto_publicacion": "⚠️ AEMET activa el aviso amarillo por fenómenos costeros el viernes 1 de 12:00 a medianoche. Zonas afectadas: Lanzarote. Consulta el aviso completo en aemet.es antes de desplazarte.\n\nFuente: AEMET (https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65)",
+    "hashtags": [
+      "NoticiasCanarias",
+      "Lanzarote",
+      "AEMET",
+      "Costeros",
+      "LaIslaInforma"
+    ],
+    "alerta": true,
+    "imagen": "publicaciones/2026-12-31/aemet56f29e7a.png",
+    "historia": "publicaciones/2026-12-31/aemet56f29e7a-historia.png",
+    "reel": null,
+    "formato": "auto",
+    "enlaces": [
+      "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
+    ],
+    "estado": "aprobada",
+    "automatica": false,
+    "telegram_mensaje": 1732,
+    "propuesta": "2026-12-31T00:25:23.399141+00:00",
+    "aprobada": "2026-12-31T00:25:23.399157+00:00",
+    "puntuacion": 30.0,
+    "fin_alerta": "2027-01-01T23:59:00+00:00"
   }
 }
