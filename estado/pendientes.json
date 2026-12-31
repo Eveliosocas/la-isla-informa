@@ -7587,7 +7587,7 @@
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLU1nR2NmcUJDNGwtazBrTFAyZnNvU3RQQWJQdUhxWlh6SlVrLWxHWHZYcFAwa3VDWnltVC1HYllUUHFoYTZzY2MxcDdRaDlSczJlSm1Kb0thMjZlZGtad3ZmV09Tcmw1VW8wS0pDdTFzQXdFNFY0bmg0aHRGNWFCdkxDODFzLTNxZ3AwQXFYOA?oc=5",
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZnNBZmtfNmstaHBfNnJDV1FpLUFiRnZFZ1htYk4tWGFaU3pjcVgxeWsyV2tpc25YWEswN01WNjVSSXZ4Z2JDR090SUZ5eG1ScUUyRlBieGxLOGVTOGhjSEpqYjFNRmh1NmllaEhnQW1LWVhfYWxSa2FEWjhOR2hMTzB0WG5ldndMQy1WZkJIa1p6NF9FZlBISWgwRlhnRWFTcWlqYXBYeVFndGdYYUhudnFnNXdpa05aUTRyNk5lbHVEQ3VZbzE1R2taVFQxUkx2YkJ5WjlSbUxrVmVOeWt1WjBkLVFybE0?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "caducada",
     "automatica": false,
     "telegram_mensaje": 1714,
     "propuesta": "2026-12-30T15:01:59.353283+00:00",
@@ -8695,7 +8695,7 @@
     "imagen": "publicaciones/2026-12-31/e0c5e83b63.png",
     "historia": "publicaciones/2026-12-31/e0c5e83b63-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/canarias/supermercados-abiertos-diciembre-enero-canarias-horario-hiperdino-20261229090000-nt.html",
       "https://www.eldiario.es/canariasahora/tiempo-canarias/prealerta-canarias-oleaje_1_13768422.html",
@@ -8705,12 +8705,15 @@
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWh1WUtrMGVqV29KSjFWT1lKQnc4aF92V2pWd09TUDZhWWRRYVUxemRjWGxCOUMxS1FQeTV1ZjlRMXZyNVM0MW0xWTJ6Q1ljQ1hEMjBwNG9JOUNCcUlCejFHNTFmUkliM3VBblB5OFFzTWpILUljRS1GeE1leXF3SzdWNmhhaVVBWFVPYzhVUmxBV1ZlU0ZDQWFLUdIBoAFBVV95cUxQNHVna0hjTzN3UnFXb2JVS1JZUlVIR3JUSGFWRHl3LW9UdGhBTVNWVFBSMVd1UjM1RkdEcVRYRmUwbG9sZWlrcWRZX0RKUjQwRmplNHdsZENFYnliMC1qVnlRdnZON0pJWEdXbVpiWkQyeVE4SmthT3ItLU9tMVpneGZENjJEVWhDdXZjX1hyWVdYRXFSUW5SRWUtZTFWNTZX?oc=5",
       "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qOWlVbjBnek11WGtlaVhzTzhmTjhBUXBHdG9vWV9SRlNPcjItbkNYaFVBYmU5akc0dG5pMTN2SFNlX0diaHp5OW8xWHN6LUI4ZkZ0akFkSnZIbXNINk41QnpqQjE0SlQycURZMnpvSQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": true,
     "telegram_mensaje": 1774,
     "propuesta": "2026-12-31T15:02:09.931108+00:00",
     "puntuacion": 28.5,
-    "aprobada": "2026-12-31T15:02:09.931127+00:00"
+    "aprobada": "2026-12-31T15:02:09.931127+00:00",
+    "publicada": "2026-12-31T15:02:24.388424+00:00",
+    "instagram_id": "18001119662840727",
+    "facebook_id": "122114677947575456"
   },
   "a766ce272d": {
     "publicable": true,
