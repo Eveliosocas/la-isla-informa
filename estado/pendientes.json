@@ -7493,7 +7493,7 @@
     "imagen": "publicaciones/2026-12-30/a5e421f169.png",
     "historia": "publicaciones/2026-12-30/a5e421f169-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/oliva-valida-presupuesto-millones-euros-2027-20261230071100-nt.html",
       "https://www3.gobiernodecanarias.org/noticias/turismo-incrementa-en-mas-de-tres-millones-de-euros-el-presupuesto-anual-a-hecansa-desde-2025/",
@@ -7503,12 +7503,15 @@
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFhmbTJRMVo5czdaODBBSUU5VXVpNTRsS0ZOREJLYWcxMnlpc0o5Z0dNLXZuZjZRcDdmS29XR1NEYml5dHljQ0d1RUxwRFctUGtRd293R1BrdkVZVjFDYlJzQ0dQbVA0Zk51RW9NejdzLVoxbnA5cGFWSm9pa196UEFtS2pQekZzdXdoNDdDTHkxcnFxSnpmMzViSTJmVHBucDlaV1lya1RCTlAyVW9Lcw?oc=5",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkw5eHlza1VfaTE2TXhBME5henB6LWxzZTd2cGgzVFo1aE9vX3hSMEt6ZWxvV1BZRmxTQnFRdl9fVFZTMzRXNUxLSVR5ZFFaRTl0QmU4S0VvM2dTQm5qdWFKemhBd0tHTUVkRExuV25jaWlTaDg1WUIwRnB2VDNlZ3c4ZTFVQS1RRm42REgxTS02bWtyeDhoNEF6UmdTUThLVmpLam9MNjVoN0g0MWwwOTJaUnlWakRmMExha0p4cF9DeHZoWmI2Z0pBc1BkQQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1712,
     "propuesta": "2026-12-30T15:01:57.760669+00:00",
     "puntuacion": 29.5,
-    "aprobada": "2026-12-30T15:01:57.760690+00:00"
+    "aprobada": "2026-12-30T15:01:57.760690+00:00",
+    "instagram_id": "18134053291848355",
+    "publicada": "2026-12-31T14:02:29.100980+00:00",
+    "facebook_id": "1505249911084934"
   },
   "0667db4500": {
     "publicable": true,
