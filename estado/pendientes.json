@@ -7578,7 +7578,7 @@
     "imagen": "publicaciones/2026-12-30/15153fc322.png",
     "historia": "publicaciones/2026-12-30/15153fc322-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sociedad/canarias-vuelos-nochevieja-aena-31-diciembre_1_13766402.html",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQalBxamQwcHJ0ZTRBM2R2Q3BYc3BhRlpTbE5BTXBoZXpvTUhMTEdxWTJCdW40a0V0VjZpS3BWVmRZNmFmVlBfQXBWeWEycm9MM0pNellqM2h0RURNRXlLd0VqTUZnNGV0V3oyS2ZFS0ZNY2RxeE5zanFBb2Q2RnJ6QXVTZkF1Y2VIc09mSTFn?oc=5",
@@ -7590,12 +7590,15 @@
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQalBxamQwcHJ0ZTRBM2R2Q3BYc3BhRlpTbE5BTXBoZXpvTUhMTEdxWTJCdW40a0V0VjZpS3BWVmRZNmFmVlBfQXBWeWEycm9MM0pNellqM2h0RURNRXlLd0VqTUZnNGV0V3oyS2ZFS0ZNY2RxeE5zanFBb2Q2RnJ6QXVTZkF1Y2VIc09mSTFn?oc=5",
       "https://news.google.com/rss/articles/CBMia0FVX3lxTE9waUlBM3RYSGZaa2RYLUw5R0kwbnljalVHNmxCRlZReXhmNjRROGdmQ3FsVFh0eWR3RkxFekNBTDJRMENobzRoUThwcHFxaVRqUUZSU0lERGswZWY2NHROVGVMSmtQaWxRMVZZ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1704,
     "propuesta": "2026-12-30T13:03:03.691761+00:00",
     "puntuacion": 30.5,
-    "aprobada": "2026-12-30T13:03:03.691779+00:00"
+    "aprobada": "2026-12-30T13:03:03.691779+00:00",
+    "instagram_id": "17988803523152503",
+    "publicada": "2026-12-31T12:25:12.901922+00:00",
+    "facebook_id": "1486594909774782"
   },
   "d74e408d9e": {
     "publicable": true,
