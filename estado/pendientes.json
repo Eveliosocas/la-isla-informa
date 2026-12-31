@@ -7560,7 +7560,7 @@
     "imagen": "publicaciones/2026-12-31/3c5976e1c4.png",
     "historia": "publicaciones/2026-12-31/3c5976e1c4-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/sociedad/salud/cabildo-gran-canaria-rebaja-tarifas-parking-insular-20261230161031-nt.html",
       "https://www.eldiario.es/canariasahora/politica/bajar-precio-aparcamiento-hospital-insular-gran-canaria_1_13767302.html",
@@ -7571,12 +7571,15 @@
       "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Zk43TEFPNHlWVDMxd3hiRlg2RFF6LS1rYWQ5VE9DZ2pub3VDUjRSX191SmZZbHd5VmdPdGoxQzE2V0s4M21Nc2xIWHlnM2ZPbndjakZMQzlYekxiTkQ4RmxpODZ3VWItVVhkbWRB?oc=5",
       "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Zk43TEFPNHlWVDMxd3hiRlg2RFF6LS1rYWQ5VE9DZ2pub3VDUjRSX191SmZZbHd5VmdPdGoxQzE2V0s4M21Nc2xIWHlnM2ZPbndjakZMQzlYekxiTkQ4RmxpODZ3VWItVVhkbWRB?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1736,
     "propuesta": "2026-12-31T07:02:29.684071+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-31T07:02:29.684080+00:00"
+    "aprobada": "2026-12-31T07:02:29.684080+00:00",
+    "instagram_id": "18108034733397966",
+    "publicada": "2026-12-31T17:26:16.166235+00:00",
+    "facebook_id": "1032250262802135"
   },
   "18813df7b4": {
     "publicable": true,
