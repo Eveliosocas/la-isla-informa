@@ -7482,19 +7482,22 @@
     "imagen": "publicaciones/2026-12-30/3b96c419a5.png",
     "historia": "publicaciones/2026-12-30/3b96c419a5-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/aemet-lluvias-en-canarias-nochevieja/",
       "https://www.eldiario.es/canariasahora/tiempo-canarias/canarias-espera-lluvias-despedir-ano-dar-bienvenida-2027-prediccion-aemet-proximos-dias_1_13765131.html",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzRCRm9xaUJvNU5QNk4tUUt6dW4tQTFhcENoOXRVX3RPa09CWVRRVmY1NVdDSGNNV1ZkTGRjMldYWlRRc0VWLWZlUEZFRC1NZklqZ1pvb2RhYWtCem1hOV9UUzlrZnZyRFVnWXNYUUszQS12eFZMM2l4VUR6emtMWVBHcGY4VmFEU1HSAY8BQVVfeXFMTVE1d2FSNzhPY3ZGRDAwLUlUOHIwUThDQjNDZ0xqSml1Tmh3NmRPUXEyNXVJR1VKd2o2TmNoS3NxbG5NYzlydVEwQTVoMlV0TVRfdUlPTGxrQTZLWGNxbEMxQnNlTGJGTWl6UTNucURFMi1kT0xxYnd1NVMzczZlMmFaUGJVdUdVY0RLNG9aZ1k?oc=5",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWHN2aGNDcl9Bc05pdDBDcjNlMEZveEV3d3NnSkIyWTVCNC1MUF91Z1JiTjhHUWo2SjhfakRnMlpIRzRQaGs2MXc2VzRHS0lNY0diZUJoTjdPS1dfUE9vQmxOV29MZmpUT0NMMjd3NDdBMnVYR3hJeFNuWHI4VWxpUVlwc216VlhNRjZISWtxc2ZTS3VrMWRiMVhUVHpIZ0k?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1722,
     "propuesta": "2026-12-30T17:03:26.601874+00:00",
     "puntuacion": 26.0,
-    "aprobada": "2026-12-30T17:03:26.601895+00:00"
+    "aprobada": "2026-12-30T17:03:26.601895+00:00",
+    "instagram_id": "18430543903155919",
+    "publicada": "2026-12-31T15:48:21.078486+00:00",
+    "facebook_id": "1165401379862614"
   },
   "006deb330f": {
     "publicable": true,
