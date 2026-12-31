@@ -7519,7 +7519,7 @@
     "imagen": "publicaciones/2026-12-30/006deb330f.png",
     "historia": "publicaciones/2026-12-30/006deb330f-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/politica/palmas-gran-canaria-pago-facturas-pendientes-proveedores_1_13767075.html",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVRxSXM0RnM2T01HMkp3ekdxemFITkYwT055UTFSVm9YbnJMQ1dXV1NobTNVNlFEUl9PTXJUTnZ0Ukw4VVRnVmlDaXBPamhCZmlSNS1WS2ZjQW1VLWhyY3lnX2tCSGJUb2RtQUNOelgySzJpX0ZrbjZrYVFWaVF6WDJTejYxa05oQjZ5X1JrdVItQ1pPTEE3NHVCN1o3bWlvVmc4eTh2RGJLMW1Tdmx0MW9uTG5JWlM0V2VN?oc=5",
@@ -7529,12 +7529,15 @@
       "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQmF4VW1qX0NPdndQWUlfZUNrQU5xd2RPR1VxZXRnaVFmWUs4NHFHd05iRU1Mb1FLalRUQWJoSXpEQkxYY3RJaENzbDhLMGFmTHZyM0NVcWp2WS1rYzBFMXZiU2Fvc0JUVGREc1dXU0JCZ0JCQ3VNUE1SY1FXLW5nUmdfS3psUzBHbi1kMFFPN1dmbC1YOElMT2oxODFBNWd3cGVqZDhZUWMzRTRZdU4zcFVPLTlqYnB5MjNUbjk0QmJQekNqVmh6am1WVmlMLUo2WVlTSEw0UFlneXVPS2x1LUNlYVNyRUZNbmUzNmhjMk9lS0lmQTVVa3pBSjBxZU01YmdRRWU2MDhGdF9zaXc?oc=5",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVRxSXM0RnM2T01HMkp3ekdxemFITkYwT055UTFSVm9YbnJMQ1dXV1NobTNVNlFEUl9PTXJUTnZ0Ukw4VVRnVmlDaXBPamhCZmlSNS1WS2ZjQW1VLWhyY3lnX2tCSGJUb2RtQUNOelgySzJpX0ZrbjZrYVFWaVF6WDJTejYxa05oQjZ5X1JrdVItQ1pPTEE3NHVCN1o3bWlvVmc4eTh2RGJLMW1Tdmx0MW9uTG5JWlM0V2VN?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1723,
     "propuesta": "2026-12-30T17:03:27.337123+00:00",
     "puntuacion": 25.5,
-    "aprobada": "2026-12-30T17:03:27.337145+00:00"
+    "aprobada": "2026-12-30T17:03:27.337145+00:00",
+    "instagram_id": "18038826926676263",
+    "publicada": "2026-12-31T16:32:54.945270+00:00",
+    "facebook_id": "1604735635034461"
   },
   "678a9cea86": {
     "publicable": true,
