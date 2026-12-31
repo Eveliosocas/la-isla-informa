@@ -7650,7 +7650,7 @@
     "imagen": "publicaciones/2026-12-30/a32ca247e5.png",
     "historia": "publicaciones/2026-12-30/a32ca247e5-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/la-fundacion-la-caixa-ha-aumentado-a-19-millones-de-euros-su-presupuesto-para-accion-social-en-canarias/",
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaUJTYTV0Z1IwSTR5amZKNnlWU1FwQndlenRpOHp1Z3ppbFc3STBfTTdTRkY0dlU5ODB1X1RUdlVKZk02Tm1hZ1k0dC1vUEhQMklpOS14ZWdCeUFaNDRiM0tlaEFhb21zZEZBTEE3R1lfak5vZll5Uzh4S3RXNVU2MnFYcnVrRkpmY2phNGMtQVlSWUp0UWJuTENqMTBTVmNRQmo2MmhjdTJNMVNSLXY0cFBfT0hxZmVya0F4aUxjS2xWQlJ4ZEtxX2NkSzBkMFJyU0VTTU9jVU1nMTI3MlVQLWRRSnNkOVhqZU5IWUJ3?oc=5",
@@ -7662,12 +7662,15 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkR3ZG44YS1FU1RPZ3hMSmdPUEd1elJuQjNXRUJzSDgyckJ3Z19HYURjVWVrMXZzMlRSeUVFTzV4ZXJ1SDBuTVdTVUducUI4bFBFbDFCSnB2SG9mTDNKQ01rTzI5Y2hucE9JTWhVenpqXzdtV3NiQWhIVXlnVnJHalZrZF9OWlNFXzhSbjB6MU1VSUhuUUJBajBWckhTYVpGZlNBUUNIY3ZCcWc0V3RtZEdB?oc=5",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmJyUEQtTWxvWE42c1Vic1dXOE45akVEYjlVZVhnYS1UcEVsenB2aHBZQlMtLU85Y2lZR3U4Wm12Vk1MTFNKS2tfRkVaLXBtMldKbDdONXIwTkdpV09aMGxnLU5HVmdQY1oyY1FvQlRqbVZSVmVrd1RnMzdBWXk1RGVSOTdQMVdYMVNlell3eUJhM3gtQ0NrV2JOaVfSAaIBQVVfeXFMT3JNT1R5UEVMYzVIbzc0Q3pqZjZacGZmSWRsRHV5OVdiMjdlaWdUSm54ckMteDMwN2ZHbnNvM0RuSGJkNS1CUTdZNlJ1ZVVlWjNxQVpBVGNnZF95cms2b0dTa0VvaVpqVUF1ZnNqckF6dWg5Y3ZDamtMdTRZLTJqYWVhV2xEWWd3WE84NjMwNjQzUG5HUkNrWUNVaVQ5aXREcHJn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1703,
     "propuesta": "2026-12-30T13:03:02.771918+00:00",
     "puntuacion": 31.5,
-    "aprobada": "2026-12-30T13:03:02.771938+00:00"
+    "aprobada": "2026-12-30T13:03:02.771938+00:00",
+    "publicada": "2026-12-31T12:00:39.505170+00:00",
+    "instagram_id": "18027086954953787",
+    "facebook_id": "122114629155575456"
   },
   "15153fc322": {
     "publicable": true,
