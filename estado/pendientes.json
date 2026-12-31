@@ -8566,7 +8566,7 @@
     "imagen": "publicaciones/2026-12-31/59878ff992.png",
     "historia": "publicaciones/2026-12-31/59878ff992-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/fuerteventura/pajara-aprueba-presupuesto-2027-20261231071400-nt.html",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkR3ZG44YS1FU1RPZ3hMSmdPUEd1elJuQjNXRUJzSDgyckJ3Z19HYURjVWVrMXZzMlRSeUVFTzV4ZXJ1SDBuTVdTVUducUI4bFBFbDFCSnB2SG9mTDNKQ01rTzI5Y2hucE9JTWhVenpqXzdtV3NiQWhIVXlnVnJHalZrZF9OWlNFXzhSbjB6MU1VSUhuUUJBajBWckhTYVpGZlNBUUNIY3ZCcWc0V3RtZEdB?oc=5",
@@ -8578,12 +8578,15 @@
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkR3ZG44YS1FU1RPZ3hMSmdPUEd1elJuQjNXRUJzSDgyckJ3Z19HYURjVWVrMXZzMlRSeUVFTzV4ZXJ1SDBuTVdTVUducUI4bFBFbDFCSnB2SG9mTDNKQ01rTzI5Y2hucE9JTWhVenpqXzdtV3NiQWhIVXlnVnJHalZrZF9OWlNFXzhSbjB6MU1VSUhuUUJBajBWckhTYVpGZlNBUUNIY3ZCcWc0V3RtZEdB?oc=5",
       "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVFmVENSTmo3NlpGc2VfN0hnQ0ZCYk4xcDNielRaV2dZLUh6aFE5NmRHY2pjVXQyYnlRaHNTekpwcmZ1SkNTT2dOZUZ0TlBpNVFVU3VjaW0zLTd6cWVVcDBsX3ZmcWJwS05CaDJCbXIxM2xEYWpfV3Uyd2hsOHJOU1hiMzQxaWItb2pCdmM4cTl4UkpfT1o5V1dlZ0c1aU1iVGdidjdn?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1740,
     "propuesta": "2026-12-31T09:03:22.689553+00:00",
     "puntuacion": 32.5,
-    "aprobada": "2026-12-31T09:03:22.689578+00:00"
+    "aprobada": "2026-12-31T09:03:22.689578+00:00",
+    "instagram_id": "17962287483300478",
+    "publicada": "2026-12-31T10:43:12.627901+00:00",
+    "facebook_id": "1187847000293893"
   },
   "408aa1826e": {
     "publicable": true,
