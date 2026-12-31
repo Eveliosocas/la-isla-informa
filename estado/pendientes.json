@@ -8427,7 +8427,7 @@
     "imagen": "publicaciones/2026-12-31/d4e73c02ae.png",
     "historia": "publicaciones/2026-12-31/d4e73c02ae-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.eldiario.es/canariasahora/sucesos/herida-mujer-atropellada-guagua-avenida-jose-mesa-lopez_1_13768205.html",
       "https://www3.gobiernodecanarias.org/noticias/una-mujer-herida-tras-ser-atropellada-en-gran-canaria-7/",
@@ -8451,12 +8451,15 @@
       "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTUV6Q28wOUV2NFNEakVuSHc2ZFpSd3ZFZkd6T0hGeGNmUGYyRVRwTzhTUkZZU2RBV2I3TXQ4SThyWnRtaVNSdUltM2MxaDl4SFhVeHBkTjlaMjl1Vnd3OFdBRVpsZmMtS1Y0MEFEV2JBcXVWeXFpUE5DT2poTHdzb3B5YndsQkVVelh4dzRuSDdYelFlTkp4MXZoNHA5blZYODNEWHlESlFSZjVyLVJadzdzWG1FamloQ0s1dUNSb0JkUFpfX0t1S1RwT1pDX3VUYWo5UHhJNlc4UQ?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZnNIYWtGZW9LVDRiUXowVUVRSUNyMDQ0alo5NzZQLVdMRllHaVVQOU1jZm03cWRJYjdXblhqNzgzNkMyNDRqbW8zTGVfbEJXczFpYkR5Wk9vWkRjSWJ6d0thXzdfQ2JHVmUwUzJYQWRZa2tZ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1765,
     "propuesta": "2026-12-31T13:03:18.158982+00:00",
     "puntuacion": 53.0,
-    "aprobada": "2026-12-31T13:03:18.159004+00:00"
+    "aprobada": "2026-12-31T13:03:18.159004+00:00",
+    "instagram_id": "18151299994597896",
+    "publicada": "2026-12-31T13:34:02.505040+00:00",
+    "facebook_id": "1300281382945312"
   },
   "61f4b1d3c3": {
     "publicable": true,
