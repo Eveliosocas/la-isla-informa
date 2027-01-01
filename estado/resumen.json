@@ -1,6 +1,6 @@
 {
   "fecha": "2027-01-01",
-  "estado": "preparado",
+  "estado": "publicado",
   "preparado": "2027-01-01T20:00:59.958607+00:00",
   "portada": "publicaciones/2027-01-01/resumen.png",
   "imagenes": [
@@ -16,5 +16,7 @@
     "Canarias despide 2026 con cielos nubosos y probables lluvias débiles",
     "Aviso amarillo por fenómenos costeros en Lanzarote",
     "Guaguas y Global, gratis para los corredores de la San Silvestre"
-  ]
+  ],
+  "instagram_id": "18124961405040128",
+  "facebook_id": "1390198787520133_122115049653575456"
 }
