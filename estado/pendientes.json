@@ -7986,7 +7986,7 @@
     "imagen": "publicaciones/2026-12-31/9d034a0095.png",
     "historia": "publicaciones/2026-12-31/9d034a0095-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://diariodeavisos.elespanol.com/2026/12/persecucion-en-santa-cruz-policial/",
       "https://www.eldiario.es/canariasahora/tenerifeahora/sucesos/policia-detiene-hombre-persecucion-santa-cruz-tenerife-52-gramos-cocaina_1_13768327.html",
@@ -7996,12 +7996,15 @@
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVZRSXJBQkZQZ1dZUllvT0RIUElSVE5TYjlOTUVkemwtVTFRS1BKeXRBVWJGbTNfYWxFWXB0Y3pWVDNGRmltX3h3czZwOXJkNWNoWWxGMDhNRW9GVjJwRXdKRmY5b0Y1X1pkWTZRLV9DUFYzc3V4emNOaW9GWWREVXpzT25hR2loUFd5WUQxcU4zWmZ3SDFVSE1B?oc=5",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY19lQTV6S1NTekU4ZUZXOE5JZnBmcWtxVWtSaU1KMnJZV3MtWmxrM3o1Y3VNNEUzeXhwQTJhQTY5a3YxUkZEYmN0V3gxUGJZWWd3NzB3c2hCeWZsYVdXTTh1c0c5ZllCaUdQNXRoZVRLNVpVTTJ4RTl1TzMzbmVGTkw2MHhaYmVRRFA1VVVvNzV1bGhrbnp2VW93QmhmaDlLc0ZFWTBzZHE3QjQ3RWpOVU13YVlPdUdpdEpaczNyLUNFdV9NWHZscDFfelpReXE4NW9aOU1aYTZBclBlQlVCYkd30gHnAUFVX3lxTE9nM2gzcHhPU3AzZWFNNWYzbUJUYXdBbHlxZzlfQ01YU05MN09SOXVaQVNuZnNtSjFLaGQxY2lzYUZWV0pVRWMyVmVLSHI0OUhLQk82QkFXLVdUNkpfYlZMOFVJc3lCTXVTSTU2UjNGSHJJWUVGNFNHclpfbVhEalZBMjB3OGFBRjN6UjhFYl8xcWpwbkRWTElFdXRQS3RWMm9MbVo3dnlHTHllbmV0NUJwU2dWNkJXTld2ei1JRmZpd016M2FfUUdQMkNzREVvRmE3bENQQlN3RmxFYjRaN3k4Q05xWlJXcw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1776,
     "propuesta": "2026-12-31T15:02:11.536860+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-31T15:02:11.536881+00:00"
+    "aprobada": "2026-12-31T15:02:11.536881+00:00",
+    "instagram_id": "17904276756615172",
+    "publicada": "2027-01-01T09:39:41.544470+00:00",
+    "facebook_id": "3327474340917568"
   },
   "19e7037389": {
     "publicable": true,
