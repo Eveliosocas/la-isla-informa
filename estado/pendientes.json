@@ -7563,7 +7563,7 @@
     "imagen": "publicaciones/2026-12-31/75438752c6.png",
     "historia": "publicaciones/2026-12-31/75438752c6-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVdqTE5iR2w5a21YRWNyV1lLeGFENlBxTnBiVk4tLWVZaTBUalNUbTdlendWSExPd2U3SUFYaXNTdjRXRW5TRDFVY09rZW54VWV4U1R2Q1dDZWo3Vm53OUJ6ZE5wR0NxNkNIZXQ4eVl5YXZOLXc5Wm5aQUF3bTF2SERaZ3dqVWM2X016aW1QRWZUX2t2anRmUzRfbVJ3bzBvOElMcTctTmVmMnJCSkFnV0g3UXN5aGpJZEg1NUhhaHhLemZxWW9MMQ?oc=5",
       "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZWNCd1dVRlZmd0dKdU5mSVYwSXkybTBRcG1uQjJoYVFDNUpENFpQZ0wxSzRMRTJMb1Jnd1V6a3dUV3VYUjBvYjVBZHZqTlg5aVdwMTRiNGpSUndkTUh5OEVNdWRVWXgwcDFfOFFfMEdxSF95Y1FxSU9n?oc=5",
@@ -7574,12 +7574,15 @@
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVVpUc2VkOHNNN3UydmNsUUZIa3lnOThlMDJ6TEZBNTZDSDlzTno1MTRLb0lUOHZ0anZBYkRfb1lKemZsUlpudU1NZzU4bnhBcmpwcXJ4aXU1TllwSHk0MGVVb1lTbm5HWUEwbXI0OTZjVmNfb25xUEtiYk8zOVMwSHJhNXFEajhWS1BacHdwa1dpMkNzS0JGaTZwbG5PWTJjanNMczhiX2RlOS1iYkhxYTZJeVgxdFY5eTdCcFdBVnJzV2tScUVJSHlBeWdodXhjcG0tc2szM0FISVlNcUpzRUhqTDU?oc=5",
       "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVVpUc2VkOHNNN3UydmNsUUZIa3lnOThlMDJ6TEZBNTZDSDlzTno1MTRLb0lUOHZ0anZBYkRfb1lKemZsUlpudU1NZzU4bnhBcmpwcXJ4aXU1TllwSHk0MGVVb1lTbm5HWUEwbXI0OTZjVmNfb25xUEtiYk8zOVMwSHJhNXFEajhWS1BacHdwa1dpMkNzS0JGaTZwbG5PWTJjanNMczhiX2RlOS1iYkhxYTZJeVgxdFY5eTdCcFdBVnJzV2tScUVJSHlBeWdodXhjcG0tc2szM0FISVlNcUpzRUhqTDU?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1755,
     "propuesta": "2026-12-31T11:03:18.447301+00:00",
     "puntuacion": 27.0,
-    "aprobada": "2026-12-31T11:03:18.447324+00:00"
+    "aprobada": "2026-12-31T11:03:18.447324+00:00",
+    "instagram_id": "18032472539876619",
+    "publicada": "2027-01-01T09:23:20.072563+00:00",
+    "facebook_id": "1738296301284298"
   },
   "d5a517718b": {
     "publicable": true,
