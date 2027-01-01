@@ -7886,7 +7886,8 @@
     "telegram_mensaje": 1766,
     "propuesta": "2026-12-31T13:03:18.921318+00:00",
     "puntuacion": 39.0,
-    "aprobada": "2026-12-31T13:03:18.921339+00:00"
+    "aprobada": "2026-12-31T13:03:18.921339+00:00",
+    "intentos": 1
   },
   "a2309c7ffe": {
     "publicable": true,
