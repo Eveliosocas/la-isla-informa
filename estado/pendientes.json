@@ -7489,7 +7489,7 @@
     "imagen": "publicaciones/2026-12-31/a766ce272d.png",
     "historia": "publicaciones/2026-12-31/a766ce272d-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www.canarias7.es/sucesos/detenido-dos-robos-fuerza-mediante-escalo-complejo-20261231101715-nt.html",
       "https://www.eldiario.es/canariasahora/sucesos/guardia-civil-detiene-hombre-robos-complejo-hotelero-corralejo_1_13768001.html",
@@ -7499,12 +7499,15 @@
       "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTUxFenBUTzdsMlFYQ1FIdUtOZGo0RGNib2Zzd0xFVlhHRGhsOTJTV3ZMdks5VTV1azFVanlqY1NIOHRXbjJqdlVrMFFEN185aTZzODJack9lTUFzYS1PbUxyYmZLNFdYU0RmYk5MNVEyRDFtN1lCMzBzWG15Qi0wZzNJNi1PcFJ3bWZpOFJQMzZhNWVMNWFKVE01UnAzdGRHT18tem9zejhBQlh4OGJtVjNfUWc5Vjk3ckVfdW5vSlV5UlFzaTFTcjlHX1VyZFlwSnNzSFJVWmZvTW9Gb0JUaThFQQ?oc=5",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnlxN3FHOXotRlQxX0R4Z3BUQ1cyVkNhQ3cxckdSS25YN0FHNC1WQmY5WHN2NGFGbm1SRnFkUERVZ2xYdDBqeUFpTEgybzZCX2RRMGJpVjhCVWhYeEtoV1VFcVZxWTZuT0t0dDB2X0x2VHRqVkNfQ1VnaDQ5QlZCQWRoNGZ0aGt2RndaakZKTm1nOGZoUXZkU29kVWNDYktVa0dNVWhSbkJIUEVreDJUa1RzZw?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1775,
     "propuesta": "2026-12-31T15:02:10.749218+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-31T15:02:10.749239+00:00"
+    "aprobada": "2026-12-31T15:02:10.749239+00:00",
+    "publicada": "2027-01-01T12:08:18.787459+00:00",
+    "instagram_id": "18485376289143623",
+    "facebook_id": "122114945307575456"
   },
   "9d034a0095": {
     "publicable": true,
