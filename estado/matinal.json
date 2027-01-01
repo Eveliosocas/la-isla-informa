@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-31",
-  "estado": "publicado",
-  "preparado": "2026-12-31T08:01:00.814165+00:00",
-  "portada": "publicaciones/2026-12-31/matinal.png",
+  "fecha": "2027-01-01",
+  "estado": "preparado",
+  "preparado": "2027-01-01T08:00:38.360035+00:00",
+  "portada": "publicaciones/2027-01-01/matinal.png",
   "imagenes": [
-    "publicaciones/2026-12-31/b7121b4630.png",
-    "publicaciones/2026-12-31/8baad110a3.png",
-    "publicaciones/2026-12-31/d381b82a02.png",
-    "publicaciones/2026-12-30/a646cd892b.png",
-    "publicaciones/2026-12-30/7759353490.png"
+    "publicaciones/2026-12-31/3d6a58f138.png",
+    "publicaciones/2026-12-31/61f4b1d3c3.png",
+    "publicaciones/2026-12-31/80d99501b2.png",
+    "publicaciones/2026-12-31/a2309c7ffe.png",
+    "publicaciones/2026-12-31/5639f4ccda.png"
   ],
   "titulares": [
-    "Las Palmas de Gran Canaria despide 2026 con las campanadas de TVE",
-    "El SCS fija las fechas de los últimos exámenes de estabilización",
-    "Fin de la prealerta por posible contaminación marina en Lanzarote",
-    "Canarias concede 881.713 euros en ayudas a 25 cofradías de pescadores",
-    "Canarias supera por primera vez los 150.000 autónomos"
-  ],
-  "instagram_id": "18108867545174742",
-  "facebook_id": "1390198787520133_122114570277575456"
+    "Herido un motorista al chocar con un turismo en Puerto del Rosario",
+    "Cortes de tráfico en Las Palmas de Gran Canaria por la San Silvestre",
+    "Canarias despide 2026 con cielos nubosos y probables lluvias débiles",
+    "Canarias aprueba un presupuesto de 13.209 millones para 2027",
+    "Las Palmas de Gran Canaria despide 2026 con campanadas y conciertos"
+  ]
 }
