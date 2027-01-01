@@ -7360,7 +7360,7 @@
     "imagen": "publicaciones/2026-12-31/055c36faa2.png",
     "historia": "publicaciones/2026-12-31/055c36faa2-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.canarias7.es/canarias/aeropuertos-canarios-despiden-2026-1165-vuelos-programados-20261231091303-nt.html",
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU1RIaDJlZGUxOTFheVltQzVaNy12TFExb0FrVmg5a05wX25ONWVyRFN0ODV4ZDJta3Y2SlBabVVpcmR2TG1mTXFCTWJsTFJhUnB1QnVmMnJ0c0VoaHZHTjdDQ2wxMmdFRXpwRmlvNURwbC1YQm5raHRGV21ZbS01dWhLLXhVTkg5U3J2WTNyN3NXUnVFSXlVdDZEU1hndHJwaXk0UXZiY1dJX0pKTVRNalo3UTAtcW9QWmtUbUh5Q2I2S0ZRazRFdUI5SnNuUE1abFpnZDl30gHgAUFVX3lxTE5fRS02bFI0dWpQdXhDWlJ5dDhyMmw0N2tmRUZaSjJzSnFuQXZOS3ZId3JjLVVmTThOVmhPcW1xaWY5d2J5RGc5QkhDTlJRLU8xOUNMS1doUXhNdzFvWHpGdUJDbUhDNVdIdGZ1cnZXTmpLZDh2b3RpcU1GZ0JaaUJhUXNGSllYZUMyRDQzb2JNQ28ydmZqdTlKcHc1bDMwX1VoaGJacjhTbWY1dUlIMS1PMjVVLVBtMHl1cXJybG1HT1ZXZkhzaXNGWS01eTliRUUtckV0dG1tR2p3anpWRVNw?oc=5",
@@ -7370,12 +7370,15 @@
       "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU1RIaDJlZGUxOTFheVltQzVaNy12TFExb0FrVmg5a05wX25ONWVyRFN0ODV4ZDJta3Y2SlBabVVpcmR2TG1mTXFCTWJsTFJhUnB1QnVmMnJ0c0VoaHZHTjdDQ2wxMmdFRXpwRmlvNURwbC1YQm5raHRGV21ZbS01dWhLLXhVTkg5U3J2WTNyN3NXUnVFSXlVdDZEU1hndHJwaXk0UXZiY1dJX0pKTVRNalo3UTAtcW9QWmtUbUh5Q2I2S0ZRazRFdUI5SnNuUE1abFpnZDl30gHgAUFVX3lxTE5fRS02bFI0dWpQdXhDWlJ5dDhyMmw0N2tmRUZaSjJzSnFuQXZOS3ZId3JjLVVmTThOVmhPcW1xaWY5d2J5RGc5QkhDTlJRLU8xOUNMS1doUXhNdzFvWHpGdUJDbUhDNVdIdGZ1cnZXTmpLZDh2b3RpcU1GZ0JaaUJhUXNGSllYZUMyRDQzb2JNQ28ydmZqdTlKcHc1bDMwX1VoaGJacjhTbWY1dUlIMS1PMjVVLVBtMHl1cXJybG1HT1ZXZkhzaXNGWS01eTliRUUtckV0dG1tR2p3anpWRVNw?oc=5",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdG1YNWRBeWRzNC1DWkZoTHNIOW51NHkyQmEycUI5NE5xV2o3S2dYOWEySFhjd3lSOGFtSEdQQjdTWEk1VU5WQlFQVG1GTUVhTjJhM3hlakpRdTlaZnhHUkhScnVMU3JkMl9CUGp5SVp4YV92bnRoZ1ltd3ZTdVllS0hGbUlfUzZtcXVGa1N1SnJKRzBzWVUwdjc5a3l3OWRPSVpLcVN4VTJseUhxWVB2anF3elUwOFZIUEVqNjVuelNlZ2x3bHJyZkFKSjM?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1769,
     "propuesta": "2026-12-31T13:03:33.168999+00:00",
     "puntuacion": 26.5,
-    "aprobada": "2026-12-31T13:03:33.169020+00:00"
+    "aprobada": "2026-12-31T13:03:33.169020+00:00",
+    "instagram_id": "18428553220087328",
+    "publicada": "2027-01-01T11:24:36.372055+00:00",
+    "facebook_id": "3547585775413210"
   },
   "3d6a58f138": {
     "publicable": true,
