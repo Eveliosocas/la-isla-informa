@@ -7532,7 +7532,7 @@
     "imagen": "publicaciones/2026-12-31/19e7037389.png",
     "historia": "publicaciones/2026-12-31/19e7037389-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/el-servicio-canario-de-empleo-logra-el-sello-de-calidad-a-la-transparencia-digital-en-canarias/",
       "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb1YzZm50bEhlcGwtTTFMVEpBWmgwRkV5a3ZBWXA4SDVVM3FEODJTTTl0N0VacGU2dFdVaXB2M2thNjk2S1RabDA4ZHNwYmN3NmROZWc2b09KSXcxaWVBcTVHMXptT1drVFR3RmkybnNGV1lqMU5aYmdUSVlZLUVYd25BVV9ndk04Wl9xc1lhLU1kUGpqanUybXltQlRxMVpWMTRQbFQ0aTcxMUVwWVZadnRTdFhpNmdqeUlfbVlGUzNLTmNqaFh3RDQ3d2tzZw?oc=5",
@@ -7542,12 +7542,15 @@
       "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWXgtNkZEZ2RMeUotWDdwSVdBTW9xeXZ1TmY4NDBMVm45QVlCU1JfaWlQNVk4LVNpVzZURUlhNzVhZlY2RmhyYVkzR2dDNVJ1dTR1Q0pmZ05JRmh2SDkxNWdhZE9JN3RkOTZXTHQ4WEhfOVBkRFg4VS1heWlYZzhEbG1mWk1BV241VVI2SVJpeG5wRkd1Qjlnb1BQVEpEa215NWRTOEFtZnR6M0ptMzhiNmtndFVUU1Y5NVpXSWFVMjVDTzd4UUJxOGFxM2xxX0k4WWNNQ3F0OGxiWHJnbUg1VTFkXzE1M2dKSFVLZzhwbG1UQdIB_AFBVV95cUxNXzR5eFY2YVctdUFldEVrSUlVVjB0M25NU2MzcTdmNW85VS0xYjF4VnlFM2J4alg2QVdaeWJaV3BUZDdVc0FISkFGSGVrNDVtSTF6WDhNeHBRNGF3aFVlV1BiUVpnbGYxTmZmT2NJMndIVnhFTUpsUjNxRXdlVzZrVmUwcXRLUDA4TllxN0ZNRjFxUkc4ck4wUVl6NjFKWUQ4b0tWN3k4al90RGM5bFA1cU13a0M2S2J6SXZzUHhid1NibDBZa1EtMU13aWZnR2RVaVQwbTFybzN4dWhWVDJNeHFpSkRuVUVSRFFMQXRqRGZLNTFXTllIYkk0ZGw?oc=5",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hYlphMHZ4YUNFbkZSTGhWeGh1WmozSU14bW91M0tHVWN2MFE0aURjTjlJODRnN1ZRV19Xb211WlJsWHdubW1ZUTZIc1pYRkI3NzItMUVodGI4Wm5sUVhydXpVZExMYlctdmlSbVNoY0hzLTFrY2NuWVZiZ2JBUQ?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1777,
     "propuesta": "2026-12-31T15:02:13.040116+00:00",
     "puntuacion": 27.5,
-    "aprobada": "2026-12-31T15:02:13.040135+00:00"
+    "aprobada": "2026-12-31T15:02:13.040135+00:00",
+    "instagram_id": "17921535462587041",
+    "publicada": "2027-01-01T12:45:01.683831+00:00",
+    "facebook_id": "1416231380447923"
   },
   "aemeta2ce2dbe": {
     "publicable": true,
