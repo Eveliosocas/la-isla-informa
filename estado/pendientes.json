@@ -7775,16 +7775,19 @@
     "imagen": "publicaciones/2027-01-01/aemeta2ce2dbe.png",
     "historia": "publicaciones/2027-01-01/aemeta2ce2dbe-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "historia",
     "enlaces": [
       "https://www.aemet.es/es/eltiempo/prediccion/avisos?l=65"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1801,
     "propuesta": "2027-01-01T10:25:22.403828+00:00",
     "aprobada": "2027-01-01T10:25:22.403842+00:00",
     "puntuacion": 30.0,
-    "fin_alerta": "2027-01-02T01:59:00+00:00"
+    "fin_alerta": "2027-01-02T01:59:00+00:00",
+    "instagram_id": "18125082758007346",
+    "publicada": "2027-01-01T10:39:37.869621+00:00",
+    "facebook_id": "1807569176990698"
   }
 }
