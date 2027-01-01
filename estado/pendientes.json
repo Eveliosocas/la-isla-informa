@@ -8024,7 +8024,7 @@
     "imagen": "publicaciones/2026-12-31/3d6a58f138.png",
     "historia": "publicaciones/2026-12-31/3d6a58f138-historia.png",
     "reel": null,
-    "formato": "auto",
+    "formato": "imagen",
     "enlaces": [
       "https://www3.gobiernodecanarias.org/noticias/un-motorista-herido-en-un-accidente-de-trafico-en-fuerteventura-3/",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE1leXl5aEZoR3ZBMGUzWm9HaV9QR3YtZU94NEM1RjNBNk9WM2hoWXlGQktTM29tNndtcDRyVTQ5UlBnUjVMbEtObV9JY25ZOVBTdFdnWVRLZl9VamlraVM0T2wyQWVRdkFrQWFURVFrSDZhTURQZWd5bEw2SQ?oc=5",
@@ -8043,12 +8043,15 @@
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVk3bk8td1EtVnhFT2VacVkyWGc1eGJ3dV9FSVdzTEphWldJNzg0WnhwSXFzNEZKSDlQYWFPRnVWUVhLNGgxbW53SkxLV2t0eUVMckxQQXFNWWI1cnJXdng3TXl3U0doT21DODJOaDRoc3JwWG1FWXBrZGtrSk5oU0dVS1RHNjVfd3d0UUpZdkJWdXFLSTFXVmc1X3RnbEQyWlI4U1EyUXI4TTNtZ2d5TmdVUQ?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaV9PeUFNX1YtNXJEb2hIdktXZ3ludTZXTTRmUFRmZDNrNFlSb2pnNXlvemdkNDRRUzVKZ2RieS1GWklITy1va281cmZuYXFjR05SdlJIWmxzbVZ4U2lXTVhqcWtmUzRTVkk4elR2M251a2Q5VTlkemlEQ2ljUjloalZYbUFiN1V4QlhQOXpwWWhUclVfRnVtM19SaC12MTRWeXppOFdtdTNIZG1kOExrbEhIb05GX0tGQmfSAb8BQVVfeXFMTUpfblUxSE5DVm1VSjZDNzRpbTNpdEt0UkVlXzExRmFoS1JNREhDaFVrekgzR2NHaTZMaDJiWDg0UlZvUHpDN0ROMGM1N1Bsd3d0MjZQUmlhdkhHdjViT2E1cFFSMWJTZzgtZnVZQi1taTZEektMZXFncWlJNWVmUW55SkJidGdXbkZvRFV3UWZtOHdZcDNCM2VKSkY4RUJVZTkxN2hZdVd1V19WWU94eThnSTNxd1QtNDItMnZUaWc?oc=5"
     ],
-    "estado": "aprobada",
+    "estado": "publicada",
     "automatica": false,
     "telegram_mensaje": 1773,
     "propuesta": "2026-12-31T15:02:08.892351+00:00",
     "puntuacion": 43.0,
-    "aprobada": "2026-12-31T15:02:08.892372+00:00"
+    "aprobada": "2026-12-31T15:02:08.892372+00:00",
+    "publicada": "2027-01-01T08:03:30.876659+00:00",
+    "instagram_id": "18346206835279375",
+    "facebook_id": "122114887983575456"
   },
   "e0c5e83b63": {
     "publicable": true,
