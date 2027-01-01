@@ -1,22 +1,20 @@
 {
-  "fecha": "2026-12-31",
-  "estado": "publicado",
-  "preparado": "2026-12-31T20:00:27.635934+00:00",
-  "portada": "publicaciones/2026-12-31/resumen.png",
+  "fecha": "2027-01-01",
+  "estado": "preparado",
+  "preparado": "2027-01-01T20:00:59.958607+00:00",
+  "portada": "publicaciones/2027-01-01/resumen.png",
   "imagenes": [
-    "publicaciones/2026-12-31/b7121b4630.png",
-    "publicaciones/2026-12-31/d4e73c02ae.png",
-    "publicaciones/2026-12-31/8baad110a3.png",
-    "publicaciones/2026-12-31/d381b82a02.png",
-    "publicaciones/2026-12-31/59878ff992.png"
+    "publicaciones/2026-12-31/3d6a58f138.png",
+    "publicaciones/2026-12-31/61f4b1d3c3.png",
+    "publicaciones/2026-12-31/80d99501b2.png",
+    "publicaciones/2027-01-01/aemeta2ce2dbe.png",
+    "publicaciones/2026-12-31/a854070b49.png"
   ],
   "titulares": [
-    "Las Palmas de Gran Canaria despide 2026 con las campanadas de TVE",
-    "Herida una mujer atropellada por una guagua en Mesa y López",
-    "El SCS fija las fechas de los últimos exámenes de estabilización",
-    "Fin de la prealerta por posible contaminación marina en Lanzarote",
-    "Pájara aprueba un presupuesto de 59 millones de euros para 2027"
-  ],
-  "instagram_id": "17917044888667649",
-  "facebook_id": "1390198787520133_122114750577575456"
+    "Herido un motorista al chocar con un turismo en Puerto del Rosario",
+    "Cortes de tráfico en Las Palmas de Gran Canaria por la San Silvestre",
+    "Canarias despide 2026 con cielos nubosos y probables lluvias débiles",
+    "Aviso amarillo por fenómenos costeros en Lanzarote",
+    "Guaguas y Global, gratis para los corredores de la San Silvestre"
+  ]
 }
