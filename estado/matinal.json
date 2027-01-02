@@ -1,22 +1,4 @@
 {
-  "fecha": "2027-01-01",
-  "estado": "publicado",
-  "preparado": "2027-01-01T08:00:38.360035+00:00",
-  "portada": "publicaciones/2027-01-01/matinal.png",
-  "imagenes": [
-    "publicaciones/2026-12-31/3d6a58f138.png",
-    "publicaciones/2026-12-31/61f4b1d3c3.png",
-    "publicaciones/2026-12-31/80d99501b2.png",
-    "publicaciones/2026-12-31/a2309c7ffe.png",
-    "publicaciones/2026-12-31/5639f4ccda.png"
-  ],
-  "titulares": [
-    "Herido un motorista al chocar con un turismo en Puerto del Rosario",
-    "Cortes de tráfico en Las Palmas de Gran Canaria por la San Silvestre",
-    "Canarias despide 2026 con cielos nubosos y probables lluvias débiles",
-    "Canarias aprueba un presupuesto de 13.209 millones para 2027",
-    "Las Palmas de Gran Canaria despide 2026 con campanadas y conciertos"
-  ],
-  "instagram_id": "18125498195076970",
-  "facebook_id": "1390198787520133_122114887563575456"
+  "fecha": "2027-01-02",
+  "estado": "omitido"
 }
