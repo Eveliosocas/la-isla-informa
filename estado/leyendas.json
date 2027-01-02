@@ -15,9 +15,17 @@
       "instagram_id": "18177892594482383",
       "facebook_id": "1517625647125967",
       "musica": "misterio-1.mp3"
+    },
+    {
+      "id": "san-borondon",
+      "fecha": "2027-01-02",
+      "publicada": "2027-01-02T18:18:23.538804+00:00",
+      "instagram_id": null,
+      "facebook_id": "1181525451186640",
+      "musica": "misterio-2.mp3"
     }
   ],
   "intentos": {
-    "2026-12-30": 1
+    "2027-01-02": 1
   }
 }
