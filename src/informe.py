@@ -152,6 +152,12 @@ def main() -> None:
     texto = preparar(media, seguidores, estado.get("seguidores"), desde.astimezone(local.tzinfo), local)
     for i in range(0, len(texto), 4000):  # límite de Telegram por mensaje
         telegram.avisar(texto[i:i + 4000])
+    # Se guarda también qué funcionó cada semana (últimas 12), para decidir con datos y no a ojo.
+    semana = {"fecha": local.date().isoformat(), "seguidores": seguidores, "publicaciones": [
+        {"titulo": _titulo(m), "formato": _formato(m), "fecha": m.get("timestamp"), "me_gusta": m.get("like_count", 0),
+         "comentarios": m.get("comments_count", 0), "compartidos": m.get("shares"), "guardados": m.get("saved"),
+         "alcance": m.get("reach"), "enlace": m.get("permalink")} for m in sorted(media, key=_puntos, reverse=True)]}
     guardar_json("informe.json", {"fecha": local.date().isoformat(), "seguidores": seguidores
-                                  if seguidores is not None else estado.get("seguidores")})
+                                  if seguidores is not None else estado.get("seguidores"),
+                                  "historial": [*estado.get("historial", []), semana][-12:]})
     print("Informe semanal enviado por Telegram.")
